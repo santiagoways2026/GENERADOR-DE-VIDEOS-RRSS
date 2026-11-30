@@ -38,92 +38,118 @@ CAMINO = ["cesar/v115.mp4@0", "cesar/v182.mp4@0", "cesar/v69.mp4@0", "cesar/v113
 PUEBLOS = ["cesar/v09.mp4@0", "cesar/v57.mp4@0", "cesar/v05.mp4@0", "cesar/v189.mp4@0", "dji/IMG_5440.mp4@0", "cesar/v77.mp4@0"]
 GENTE = ["cesar/v198.mp4@0", "cesar/v69.mp4@0", "cesar/v107.mp4@0", "cesar/v106.mp4@0", "cesar/v196.mp4@0"]
 
+# Cierres de Nahema (único CTA de cada short). Tramos del vídeo fuente:
+# A "Our team will be happy to help you turn it into a real journey."
+# B "Please contact us and we will help you plan it." (para los Q&A)
+# C "Until then, from all of us in Santiago Ways, Buen Camino." El final es fijo:
+#   desde 1744,5 el original funde a blanco con música, no hay silencio.
+CIERRES = {
+    "A": [1705.55, 1709.07],
+    "B": [1210.96, 1213.64],
+    "C": [1739.45, 1744.45, "fijo"],
+}
+
 SHORTS = {
     "w01-puerta-santa": {
+        "cierre": "A",
         "tramos": [[171.5, 177.4], [189.5, 215.2]],
         "titulo": ["A door that only", "[opens] in a", "Holy Year"],
         "pool": CATEDRAL,
         "cartelas": [["centuries", 4.5, "Sealed with a stone wall", "The Holy Door"], ["silver", 4.5, "Three strikes", "With a silver hammer"]],
     },
     "w02-por-que-2027": {
+        "cierre": "C",
         "tramos": [[216.4, 246.3], [248.4, 273.3]],
         "titulo": ["Why 2027 is a", "[Holy Year]"],
         "pool": CATEDRAL,
         "cartelas": [["July", 4.5, "St James' Day", "25 July on a Sunday"], ["calendar", 6.0, "Next Holy Years", "2032 · 2038 · 2049"]],
     },
     "w03-botafumeiro": {
+        "cierre": "A",
         "tramos": [[284.5, 315.9]],
         "titulo": ["The [Botafumeiro],", "explained"],
         "pool": CATEDRAL,
         "cartelas": [["weighing", 4.5, "Silver incense burner", "Over 50 kg"]],
     },
     "w04-holy-year-2010": {
+        "cierre": "C",
         "tramos": [[342.2, 394.6]],
         "titulo": ["What happened in", "the last [Holy Year]"],
         "pool": GENTE + CAMINO,
         "cartelas": [["twice", 4.5, "2010 vs 2009", "Almost twice the pilgrims"], ["sports", 4.5, "Sarria, July 2010", "Two sports halls opened"]],
     },
     "w05-pueblos-pequenos": {
+        "cierre": "A",
         "tramos": [[404.1, 458.5]],
         "titulo": ["Why rooms [run out]", "on the Camino"],
         "pool": PUEBLOS,
         "cartelas": [["seven", 4.5, "Family-run guesthouses", "6 or 7 rooms"], ["private", 4.5, "Every stage", "Private room and bathroom"]],
     },
     "w06-ambiente-o-tranquilidad": {
+        "cierre": "C",
         "tramos": [[497.4, 559.3]],
         "titulo": ["Lively or quiet?", "[Pick your Camino]"],
         "pool": CAMINO + GENTE,
         "cartelas": [["French", 5.0, "Lively", "French and Portuguese Ways"], ["English", 5.0, "Quiet", "English, Primitivo, Northern"]],
     },
     "w07-cuatro-estaciones": {
+        "cierre": "A",
         "tramos": [[596.6, 640.8]],
         "titulo": ["The Camino in", "[four seasons]"],
         "pool": ["brutos/campo-flores.mp4@0", "cesar/v115.mp4@0", "cesar/v99.mp4@0", "cesar/v118.mp4@0", "cesar/v182.mp4@0"],
         "cartelas": [["spring", 3.5, "Spring", "Green fields, gentle temperatures"], ["Summer", 3.5, "Summer", "Long days, local fiestas"], ["Autumn", 3.5, "Autumn", "Golden light, grape harvest"], ["Winter", 3.5, "Winter", "Quiet paths, a fireplace"]],
     },
     "w08-conciertos": {
+        "cierre": "C",
         "tramos": [[682.0, 693.1], [710.7, 745.5]],
         "titulo": ["They all played", "[the Holy Year]"],
         "pool": ["xacobeo/stock/multitud-calle.mp4@0", "dji/IMG_5543.mp4@3", "xacobeo/stock/catedral-siluetas.mp4@0", "cesar/v198.mp4@0", "xacobeo/stock/brindis.mp4@0"],
         "cartelas": [["Rolling", 5.5, "Previous Holy Years", "Stones · Springsteen · Dylan"], ["Imagine", 5.0, "And more", "Imagine Dragons · Muse"]],
     },
     "w09-conciertos-2027": {
+        "cierre": "A",
         "tramos": [[746.8, 789.5]],
         "titulo": ["Holy Year 2027:", "[who's confirmed]"],
         "pool": CATEDRAL,
         "cartelas": [["Rufus", 5.0, "12 March 2027", "Rufus Wainwright"], ["Camilo", 4.0, "16 April 2027", "Michel Camilo"], ["organ", 5.0, "Inside the cathedral", "Bach Compostela"]],
     },
     "w10-llegar-a-santiago": {
+        "cierre": "C",
         "tramos": [[923.0, 954.3]],
         "titulo": ["Arriving in", "[Santiago]"],
         "pool": CATEDRAL,
         "cartelas": [],
     },
     "w11-epoca-tranquila": {
-        "tramos": [[1147.8, 1181.6]],
+        "cierre": "B",
+        "tramos": [[1147.8, 1176.0]],
         "titulo": ["The quietest time", "to walk [in 2027]"],
         "pool": CAMINO,
         "cartelas": [["winter", 4.0, "Quietest", "Winter"], ["route", 4.5, "Or a quieter route", "English or Primitivo Way"]],
     },
     "w12-mes-mas-gente": {
+        "cierre": "B",
         "tramos": [[1215.2, 1244.5]],
         "titulo": ["The [busiest month]", "on the Camino"],
         "pool": GENTE,
         "cartelas": [["September", 4.0, "Busiest month", "September"], ["July", 4.0, "Holy Year 2027", "Around 25 July"]],
     },
     "w13-entrenar": {
+        "cierre": "B",
         "tramos": [[1407.2, 1441.3]],
         "titulo": ["Do you need to", "[train] for the Camino?"],
         "pool": CAMINO,
         "cartelas": [["shoes", 4.5, "Train with", "Your shoes and backpack"]],
     },
     "w14-efectivo-propinas": {
+        "cierre": "B",
         "tramos": [[1620.0, 1650.6]],
         "titulo": ["Cash or card", "[on the Camino?]"],
         "pool": PUEBLOS,
         "cartelas": [["euros", 4.0, "Tip", "Carry some euros"], ["gratuities", 3.5, "In Spain", "No tipping culture"]],
     },
     "w15-perderse": {
+        "cierre": "B",
         "tramos": [[1304.6, 1330.6]],
         "titulo": ["Do you need", "a [guide]?"],
         "pool": ["dji/DJI_20260929090406_0053_D.mp4@1", "cesar/v113.mp4@0", "cesar/v117.mp4@0"],
@@ -219,8 +245,12 @@ def construir(sid):
     planos, recursos, pal, en = [], [], [], 0.0
     pool = list(s["pool"])
     usados = 0
-    for k, (a, b) in enumerate(s["tramos"]):
-        ini, fin = ajustar(a, b, k == len(s["tramos"]) - 1)
+    tramos = [list(t) for t in s["tramos"]] + [CIERRES[s["cierre"]]]
+    for k, t in enumerate(tramos):
+        a, b = t[0], t[1]
+        ini, fin = ajustar(a, b, k == len(tramos) - 1)
+        if len(t) > 2 and t[2] == "fijo":
+            fin = b
         n = round((fin - ini) * FPS)
         d = n / FPS
         src = f"wshorts/{sid}-{k}.mp4"
