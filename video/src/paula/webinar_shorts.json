@@ -3643,15 +3643,22 @@
    "Lively or quiet?",
    "[Pick your Camino]"
   ],
-  "duracion": 62.567,
-  "finVoz": 62.567,
+  "duracion": 68.1,
+  "finVoz": 68.1,
   "planos": [
    {
     "src": "wshorts/w06-ambiente-o-tranquilidad-0.mp4",
     "desde": 0,
-    "dur": 62.567,
+    "dur": 62.433,
     "en": 0.0,
     "zoom": 1.0
+   },
+   {
+    "src": "wshorts/w06-ambiente-o-tranquilidad-1.mp4",
+    "desde": 0,
+    "dur": 5.667,
+    "en": 62.433,
+    "zoom": 1.06
    }
   ],
   "recursos": [
@@ -3729,7 +3736,7 @@
    },
    {
     "en": 61.38,
-    "dur": 1.35,
+    "dur": 1.22,
     "src": "cesar/v196.mp4",
     "desde": 0.0
    }
@@ -4423,22 +4430,82 @@
    {
     "t": "the",
     "en": 61.2,
-    "fin": 61.4
+    "fin": 61.38
    },
    {
     "t": "sea",
-    "en": 61.4,
+    "en": 61.38,
     "fin": 61.62
    },
    {
     "t": "beside",
     "en": 61.62,
-    "fin": 62.04
+    "fin": 62.02
    },
    {
     "t": "you.",
-    "en": 62.04,
+    "en": 62.02,
     "fin": 62.32
+   },
+   {
+    "t": "it.",
+    "en": 62.43,
+    "fin": 62.71
+   },
+   {
+    "t": "Until",
+    "en": 63.57,
+    "fin": 63.65
+   },
+   {
+    "t": "then,",
+    "en": 63.65,
+    "fin": 64.13
+   },
+   {
+    "t": "from",
+    "en": 64.81,
+    "fin": 64.85
+   },
+   {
+    "t": "all",
+    "en": 64.85,
+    "fin": 65.15
+   },
+   {
+    "t": "of",
+    "en": 65.15,
+    "fin": 65.35
+   },
+   {
+    "t": "us",
+    "en": 65.35,
+    "fin": 65.57
+   },
+   {
+    "t": "in",
+    "en": 65.57,
+    "fin": 65.71
+   },
+   {
+    "t": "Santiago",
+    "en": 65.71,
+    "fin": 66.17
+   },
+   {
+    "t": "ways,",
+    "en": 66.17,
+    "fin": 66.59
+   },
+   {
+    "t": "buen",
+    "en": 67.49,
+    "fin": 67.67
+   },
+   {
+    "t": "Camino.",
+    "en": 67.67,
+    "fin": 68.01
    }
   ],
   "cartelas": [
