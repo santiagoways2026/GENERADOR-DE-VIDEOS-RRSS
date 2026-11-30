@@ -218,6 +218,10 @@ export const Mapa: React.FC<{
           width: z11.ancho * s,
           height: z11.alto * s,
           maxWidth: "none",
+          // Bordes difuminados: así no se ve el corte con la capa amplia.
+          maskImage:
+            "linear-gradient(to right, transparent, #000 8%, #000 92%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent)",
+          maskComposite: "intersect",
         }}
       />
       <AbsoluteFill

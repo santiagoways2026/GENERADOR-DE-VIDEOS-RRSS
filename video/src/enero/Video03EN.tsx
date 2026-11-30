@@ -88,8 +88,9 @@ const TODAS = RUTAS.map((r) => r.id);
 /** Plano general: algo más estrecho y desplazado a la izquierda para que el
  *  número de Sarria no caiga en la franja derecha que tapa la interfaz. */
 const GENERAL: Camara = (() => {
-  const cam = encuadrar(TODAS, 780, 720);
-  return { ...cam, x: cam.x + 40 / cam.escala };
+  const cam = encuadrar(TODAS, 700, 560);
+  // Subido para que los subtítulos no pisen el mapa.
+  return { ...cam, x: cam.x + 40 / cam.escala, y: cam.y + 40 / cam.escala };
 })();
 const ease = Easing.bezier(...curva);
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;

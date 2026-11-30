@@ -19,7 +19,18 @@ COLA = 0.3
 TONO = "+0Hz"  # lo que se deja tras la última palabra (edge-tts deja casi 0,9 s)
 
 
-async def sintetiza(texto, voz, rate, destino, pitch="+0Hz"):
+async def sintetiza(texto, voz, rate, destino, pitch="+0Hz", intentos=5):
+    """El servicio de voz falla a veces sin motivo: se reintenta."""
+    for i in range(intentos):
+        try:
+            return await _sintetiza(texto, voz, rate, destino, pitch)
+        except edge_tts.exceptions.NoAudioReceived:
+            if i == intentos - 1:
+                raise
+            await asyncio.sleep(3 * (i + 1))
+
+
+async def _sintetiza(texto, voz, rate, destino, pitch):
     c = edge_tts.Communicate(texto, voz, rate=rate, pitch=pitch, boundary="WordBoundary", proxy=PROXY)
     palabras = []
     with open(destino, "wb") as f:
