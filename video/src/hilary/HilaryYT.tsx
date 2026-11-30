@@ -1,0 +1,433 @@
+import { AbsoluteFill, Composition, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import "../fuentes";
+import { easeOut, fontFamily, paleta } from "../brand/theme";
+import v1 from "./v1-edicion.json";
+
+/**
+ * Vídeos horizontales de YouTube de Hilary (1920x1080).
+ *
+ * Esta composición pinta solo las capas que van encima del plano de Hilary:
+ * portada, rótulo, recursos a pantalla completa, mapas, fotos flotantes y las
+ * cartelas del kit de motion graphics de Santiago Ways, pasadas al Brandbook
+ * 2027 (verde Ways en lugar de lima, verde sendero en lugar de bosque,
+ * Montserrat, minúscula de frase salvo antetítulos y etiquetas). El fondo es
+ * transparente; el plano de Hilary y su audio se montan debajo con ffmpeg
+ * (herramientas/scripts/montar_hilary_yt.sh), así el render es ligero.
+ *
+ * Los tiempos de cada pieza (`en`) son segundos del vídeo limpio de Hilary;
+ * la portada va antes y desplaza todo `INTRO` segundos.
+ */
+
+const FPS = 30;
+const curva = Easing.bezier(...easeOut);
+const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+const SOMBRA = "0 8px 32px rgba(46, 46, 45, 0.12)";
+const M = 72; // margen
+
+type Pieza = { tipo: string; en: number; dur: number; [k: string]: unknown };
+type Edicion = { id: string; intro: number; total: number; titulo: [string, string]; piezas: Pieza[] };
+
+/** Entrada y salida: barrido lateral corto con fundido, curva de la marca. */
+const useAnim = (dur: number, desde: "izq" | "der" | "abajo" = "izq") => {
+  const f = useCurrentFrame();
+  const n = Math.round(dur * FPS);
+  const ent = interpolate(f, [0, 16], [0, 1], { ...clamp, easing: curva });
+  const sal = interpolate(f, [n - 12, n], [1, 0], { ...clamp, easing: curva });
+  const v = Math.min(ent, sal);
+  const d = (1 - v) * 60;
+  const transform = desde === "abajo" ? `translateY(${d}px)` : `translateX(${desde === "izq" ? -d : d}px)`;
+  return { opacity: v, transform, clip: interpolate(f, [0, 18], [100, 0], { ...clamp, easing: curva }) };
+};
+
+/* ----------------------------- cartelas ----------------------------- */
+
+const Antetitulo: React.FC<{ children: React.ReactNode; color?: string }> = ({ children, color = paleta.sendero }) => (
+  <div style={{ fontSize: 20, fontWeight: 700, letterSpacing: 3, color, textTransform: "uppercase" }}>{children}</div>
+);
+
+/** Rótulo de presentación (kit: nombre en placa blanca y cargo en banda verde). */
+const Rotulo: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur);
+  return (
+    <div style={{ position: "absolute", left: M, bottom: 110, fontFamily, opacity: a.opacity, transform: a.transform, clipPath: `inset(0 ${a.clip}% 0 0)` }}>
+      <div style={{ background: paleta.blanco, color: paleta.sendero, fontWeight: 800, fontSize: 54, padding: "10px 28px", display: "inline-block" }}>{p.nombre as string}</div>
+      <div style={{ background: paleta.verdeWays, color: paleta.blanco, fontWeight: 700, fontSize: 28, padding: "10px 28px" }}>{p.cargo as string}</div>
+    </div>
+  );
+};
+
+/** Chip de etapa (kit: número en verde y tramo en blanco). */
+const Chip: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur);
+  return (
+    <div style={{ position: "absolute", left: M, top: 64, display: "flex", fontFamily, fontSize: 34, borderRadius: 999, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
+      <div style={{ background: paleta.verdeWays, color: paleta.blanco, fontWeight: 800, padding: "14px 28px" }}>{p.num as string}</div>
+      <div style={{ background: paleta.blanco, color: paleta.grafito, fontWeight: 700, padding: "14px 34px" }}>{p.tramo as string}</div>
+    </div>
+  );
+};
+
+/** Ficha de etapa (kit: cabecera verde, etapa, tramo y datos). */
+const Etapa: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur, "der");
+  const datos = (p.datos as [string, string][]) ?? [];
+  return (
+    <div style={{ position: "absolute", right: M, top: 64, width: 640, fontFamily, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
+      <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, display: "flex", justifyContent: "space-between", padding: "20px 32px", fontWeight: 700, fontSize: 28 }}>
+        <span>{(p.ruta as string) ?? "Coastal Way"}</span>
+        <span>{p.num as string}</span>
+      </div>
+      <div style={{ background: paleta.blanco, padding: "26px 32px 30px" }}>
+        <Antetitulo>{p.antetitulo as string}</Antetitulo>
+        <div style={{ fontSize: 44, fontWeight: 800, color: paleta.grafito, marginTop: 6, lineHeight: 1.1 }}>{p.tramo as string}</div>
+        <div style={{ height: 2, background: paleta.niebla, margin: "20px 0 16px" }} />
+        <div style={{ display: "flex", gap: 44 }}>
+          {datos.map(([k, v]) => (
+            <div key={k}>
+              <Antetitulo color={paleta.gris}>{k}</Antetitulo>
+              <div style={{ fontSize: 32, fontWeight: 800, color: paleta.sendero, marginTop: 4 }}>{v}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+/** Caja de dato (kit: verde con cifra grande). */
+const Dato: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur, (p.lado as "izq" | "der") ?? "izq");
+  const lado = p.lado === "der" ? { right: M } : { left: M };
+  return (
+    <div style={{ position: "absolute", ...lado, top: 64, width: 560, fontFamily, background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "34px 40px 40px", borderRadius: 14, boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
+      <Antetitulo color={paleta.blanco}>{p.antetitulo as string}</Antetitulo>
+      <div style={{ fontSize: 110, fontWeight: 800, lineHeight: 1, marginTop: 14 }}>{p.cifra as string}</div>
+      <div style={{ fontSize: 32, lineHeight: 1.35, marginTop: 14 }}>{p.texto as string}</div>
+    </div>
+  );
+};
+
+/** Dos opciones enfrentadas (Porto o Baiona). */
+const DosOpciones: React.FC<{ p: Pieza }> = ({ p }) => {
+  const f = useCurrentFrame();
+  const n = Math.round(p.dur * FPS);
+  const ops = p.opciones as { titulo: string; lineas: string[] }[];
+  const sal = interpolate(f, [n - 12, n], [1, 0], clamp);
+  return (
+    <AbsoluteFill style={{ fontFamily, justifyContent: "flex-start", alignItems: "flex-start", flexDirection: "row", gap: 32, padding: `64px ${M}px`, opacity: sal }}>
+      {ops.map((o, k) => {
+        const e = interpolate(f, [k * 14, k * 14 + 18], [0, 1], { ...clamp, easing: curva });
+        return (
+          <div key={k} style={{ width: 470, background: paleta.blanco, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: e, transform: `translateY(${(1 - e) * 40}px)` }}>
+            <div style={{ background: k === 0 ? paleta.sendero : "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "20px 30px", fontSize: 40, fontWeight: 800 }}>{o.titulo}</div>
+            <div style={{ padding: "22px 30px 28px" }}>
+              {o.lineas.map((l) => (
+                <div key={l} style={{ fontSize: 30, fontWeight: 700, color: paleta.grafito, lineHeight: 1.6 }}>{l}</div>
+              ))}
+            </div>
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+/** Aviso (kit: banda verde oscura con icono). */
+const Aviso: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur);
+  return (
+    <div style={{ position: "absolute", left: M, top: 64, width: 720, fontFamily, background: paleta.sendero, color: paleta.blanco, padding: "26px 34px 30px", borderRadius: 14, boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7AA606" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" />
+          <path d="M12 9v4" />
+          <path d="M12 17h.01" />
+        </svg>
+        <Antetitulo color={paleta.verdeWays}>{(p.antetitulo as string) ?? "Notice"}</Antetitulo>
+      </div>
+      <div style={{ fontSize: 38, fontWeight: 800, marginTop: 10, lineHeight: 1.15 }}>{p.titulo as string}</div>
+      {p.texto ? <div style={{ fontSize: 28, marginTop: 10, lineHeight: 1.4, opacity: 0.9 }}>{p.texto as string}</div> : null}
+    </div>
+  );
+};
+
+/** Consejo (kit: tarjeta blanca con columna verde de icono). */
+const Consejo: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur);
+  return (
+    <div style={{ position: "absolute", left: M, top: 64, width: 760, display: "flex", fontFamily, background: paleta.blanco, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
+      <div style={{ width: 110, background: "linear-gradient(135deg, #7AA606, #628A04)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 6, color: paleta.blanco }}>
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M9 18h6" />
+          <path d="M10 22h4" />
+          <path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z" />
+        </svg>
+        <div style={{ fontSize: 18, fontWeight: 800, letterSpacing: 2 }}>TIP</div>
+      </div>
+      <div style={{ padding: "26px 32px 28px" }}>
+        {p.antetitulo ? <Antetitulo>{p.antetitulo as string}</Antetitulo> : null}
+        <div style={{ fontSize: 38, fontWeight: 800, color: paleta.grafito, lineHeight: 1.15, marginTop: 6 }}>{p.titulo as string}</div>
+        {p.texto ? <div style={{ fontSize: 28, color: paleta.gris, marginTop: 10, lineHeight: 1.4 }}>{p.texto as string}</div> : null}
+      </div>
+    </div>
+  );
+};
+
+/** Lista que entra escalonada (kit: imprescindibles), con check al decirse. */
+const Lista: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur);
+  const f = useCurrentFrame();
+  const items = p.items as [string, number][]; // texto y segundo (relativo) en que se dice
+  return (
+    <div style={{ position: "absolute", left: M, top: 64, width: 720, fontFamily, background: paleta.blanco, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
+      <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "18px 30px", fontSize: 34, fontWeight: 800 }}>{p.titulo as string}</div>
+      <div style={{ padding: "20px 30px 26px" }}>
+        {items.map(([t, s], k) => {
+          const e = interpolate(f, [s * FPS - 6, s * FPS + 8], [0, 1], { ...clamp, easing: curva });
+          return (
+            <div key={k} style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 32, fontWeight: 700, color: paleta.grafito, lineHeight: 1.7, opacity: 0.25 + 0.75 * e }}>
+              <div style={{ width: 34, height: 34, borderRadius: 999, background: e > 0.5 ? paleta.verdeWays : paleta.niebla, display: "flex", alignItems: "center", justifyContent: "center" }}>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" style={{ opacity: e }}>
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+              </div>
+              {t}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
+/** Cartela de estación o titular corto (kit: antetítulo, palabra grande y banda). */
+const Banda: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur);
+  return (
+    <div style={{ position: "absolute", left: M, bottom: 120, fontFamily, opacity: a.opacity, transform: a.transform, clipPath: `inset(0 ${a.clip}% 0 0)` }}>
+      <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "18px 34px 14px", display: "inline-block" }}>
+        <Antetitulo color={paleta.blanco}>{p.antetitulo as string}</Antetitulo>
+        <div style={{ fontSize: 76, fontWeight: 800, lineHeight: 1.05 }}>{p.titulo as string}</div>
+      </div>
+      {p.texto ? <div style={{ background: paleta.blanco, color: paleta.grafito, fontSize: 30, fontWeight: 600, padding: "12px 34px" }}>{p.texto as string}</div> : null}
+    </div>
+  );
+};
+
+/** Pregunta (kit: "antes de reservar" con la pregunta en verde y respuesta corta). */
+const Pregunta: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur);
+  return (
+    <div style={{ position: "absolute", left: M, top: 64, fontFamily, opacity: a.opacity, transform: a.transform, clipPath: `inset(0 ${a.clip}% 0 0)` }}>
+      <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "14px 32px 16px", display: "inline-block" }}>
+        <Antetitulo color={paleta.blanco}>{(p.antetitulo as string) ?? "Your questions"}</Antetitulo>
+        <div style={{ fontSize: 52, fontWeight: 800, lineHeight: 1.1, marginTop: 4 }}>{p.titulo as string}</div>
+      </div>
+      {p.texto ? <div style={{ background: paleta.blanco, color: paleta.grafito, fontSize: 28, fontWeight: 600, padding: "10px 32px" }}>{p.texto as string}</div> : null}
+    </div>
+  );
+};
+
+/** Cita (kit: banda con frase entre comillas y firma en verde). */
+const Cita: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur);
+  return (
+    <div style={{ position: "absolute", left: M, bottom: 120, maxWidth: 1100, fontFamily, background: paleta.sendero, color: paleta.blanco, padding: "22px 34px", borderLeft: `10px solid ${paleta.verdeWays}`, opacity: a.opacity, transform: a.transform }}>
+      <div style={{ fontSize: 42, fontWeight: 800, lineHeight: 1.2 }}>“{p.texto as string}”</div>
+      {p.firma ? <div style={{ marginTop: 10 }}><Antetitulo color={paleta.verdeWays}>{p.firma as string}</Antetitulo></div> : null}
+    </div>
+  );
+};
+
+/** Opción de servicio (kit: icono, antetítulo y servicio en mayúscula de etiqueta). */
+const Servicio: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur);
+  return (
+    <div style={{ position: "absolute", left: M, top: 64, fontFamily, opacity: a.opacity, transform: a.transform, clipPath: `inset(0 ${a.clip}% 0 0)` }}>
+      <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "16px 32px", display: "flex", alignItems: "center", gap: 20 }}>
+        <div style={{ width: 64, height: 64, borderRadius: 999, background: paleta.blanco, display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke={paleta.verdeWays} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+            {p.icono === "maleta" ? (
+              <>
+                <rect x="4" y="7" width="16" height="13" rx="2" />
+                <path d="M9 7V4h6v3" />
+                <path d="M9 20v1M15 20v1" />
+              </>
+            ) : (
+              <>
+                <path d="M3 21V8l9-5 9 5v13" />
+                <path d="M9 21v-6h6v6" />
+              </>
+            )}
+          </svg>
+        </div>
+        <div>
+          <Antetitulo color={paleta.blanco}>{p.antetitulo as string}</Antetitulo>
+          <div style={{ fontSize: 46, fontWeight: 800, lineHeight: 1.1 }}>{p.titulo as string}</div>
+        </div>
+      </div>
+      {p.texto ? <div style={{ background: paleta.blanco, color: paleta.grafito, fontSize: 28, fontWeight: 600, padding: "10px 32px" }}>{p.texto as string}</div> : null}
+    </div>
+  );
+};
+
+/** Fotos flotantes a los lados de Hilary, como en el primer vídeo. */
+const Fotos: React.FC<{ p: Pieza }> = ({ p }) => {
+  const f = useCurrentFrame();
+  const n = Math.round(p.dur * FPS);
+  const fotos = p.fotos as string[];
+  const pos = [
+    { left: 60, top: 60, rot: -2 },
+    { right: 60, top: 80, rot: 2 },
+    { left: 90, top: 470, rot: 1.5 },
+  ];
+  return (
+    <AbsoluteFill>
+      {fotos.map((src, k) => {
+        const e = interpolate(f, [k * 10, k * 10 + 16], [0, 1], { ...clamp, easing: curva });
+        const s = interpolate(f, [n - 12, n], [1, 0], clamp);
+        const { rot, ...xy } = pos[k % pos.length];
+        return (
+          <div key={k} style={{ position: "absolute", ...xy, width: 460, height: 300, borderRadius: 14, overflow: "hidden", border: "8px solid #FFFFFF", boxShadow: "0 8px 32px rgba(46,46,45,0.25)", opacity: Math.min(e, s), transform: `translateY(${(1 - e) * 40}px) rotate(${rot}deg)` }}>
+            <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+/** Recurso o mapa a pantalla completa, con fundido corto y acercamiento lento. */
+const Recurso: React.FC<{ p: Pieza }> = ({ p }) => {
+  const f = useCurrentFrame();
+  const n = Math.round(p.dur * FPS);
+  const o = Math.min(interpolate(f, [0, 8], [0, 1], clamp), interpolate(f, [n - 8, n], [1, 0], clamp));
+  const zoom = p.mapa ? 1 : interpolate(f, [0, n], [1, 1.06]);
+  const esFoto = /\.(jpe?g|png)$/i.test(p.src as string);
+  return (
+    <AbsoluteFill style={{ opacity: o, backgroundColor: paleta.grafito }}>
+      {esFoto ? (
+        <Img src={staticFile(p.src as string)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom})` }} />
+      ) : (
+        <OffthreadVideo
+          src={staticFile(p.src as string)}
+          startFrom={Math.round(((p.desde as number) ?? 0) * FPS)}
+          muted
+          playbackRate={(p.velocidad as number) ?? 1}
+          style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: (p.encuadre as string) ?? "50% 50%", transform: `scale(${zoom})` }}
+        />
+      )}
+    </AbsoluteFill>
+  );
+};
+
+/** Portada del principio: logo y título, como en el primer vídeo. */
+const Portada: React.FC<{ titulo: [string, string]; dur: number }> = ({ titulo, dur }) => {
+  const f = useCurrentFrame();
+  const n = Math.round(dur * FPS);
+  const e = interpolate(f, [4, 22], [0, 1], { ...clamp, easing: curva });
+  const s = interpolate(f, [n - 10, n], [1, 0], clamp);
+  return (
+    <AbsoluteFill style={{ backgroundColor: paleta.blanco, opacity: s, alignItems: "center", justifyContent: "center", fontFamily }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 56 }}>
+        <Img src={staticFile("logo/santiago-ways-verde.png")} style={{ height: 210, opacity: e }} />
+        <div style={{ width: 5, height: 300 * e, background: paleta.verdeWays, borderRadius: 4 }} />
+        <div style={{ fontSize: 76, fontWeight: 800, color: paleta.sendero, lineHeight: 1.1, opacity: e, transform: `translateX(${(1 - e) * -30}px)` }}>
+          {titulo[0]}
+          <br />
+          {titulo[1]}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** Cierre: logo y web arriba, botón de suscripción abajo (kit). */
+const Cierre: React.FC<{ p: Pieza }> = ({ p }) => {
+  const f = useCurrentFrame();
+  const n = Math.round(p.dur * FPS);
+  const s = interpolate(f, [n - 12, n], [1, 0], clamp);
+  const e1 = interpolate(f, [0, 18], [0, 1], { ...clamp, easing: curva });
+  const e2 = interpolate(f, [24, 42], [0, 1], { ...clamp, easing: curva });
+  return (
+    <AbsoluteFill style={{ fontFamily, opacity: s }}>
+      <div style={{ position: "absolute", top: 60, left: "50%", transform: `translate(-50%, ${(1 - e1) * -40}px)`, opacity: e1, background: paleta.blanco, borderRadius: 999, padding: "18px 44px", display: "flex", alignItems: "center", gap: 36, boxShadow: SOMBRA }}>
+        <Img src={staticFile("logo/santiago-ways-verde.png")} style={{ height: 64 }} />
+        <div style={{ fontSize: 30, fontWeight: 700, color: paleta.grafito }}>santiagoways.com</div>
+      </div>
+      <div style={{ position: "absolute", bottom: 70, left: "50%", transform: `translate(-50%, ${(1 - e2) * 40}px)`, opacity: e2, background: paleta.verdeWays, borderRadius: 999, padding: "16px 48px 16px 18px", display: "flex", alignItems: "center", gap: 24, color: paleta.blanco }}>
+        <div style={{ width: 76, height: 76, borderRadius: 999, background: paleta.blanco, display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#7AA606" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+            <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
+          </svg>
+        </div>
+        <div>
+          <div style={{ fontSize: 46, fontWeight: 800, letterSpacing: 2, lineHeight: 1 }}>SUBSCRIBE</div>
+          <div style={{ fontSize: 26, fontWeight: 600, marginTop: 4 }}>{(p.texto as string) ?? "and don't miss a single stage"}</div>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const PIEZAS: Record<string, React.FC<{ p: Pieza }>> = {
+  rotulo: Rotulo,
+  chip: Chip,
+  etapa: Etapa,
+  dato: Dato,
+  dos: DosOpciones,
+  aviso: Aviso,
+  consejo: Consejo,
+  lista: Lista,
+  banda: Banda,
+  pregunta: Pregunta,
+  cita: Cita,
+  servicio: Servicio,
+  fotos: Fotos,
+  recurso: Recurso,
+  cierre: Cierre,
+};
+
+/** Orden de capas: recursos y mapas debajo, cartelas encima. */
+const capa = (t: string) => (t === "recurso" ? 0 : t === "fotos" ? 1 : 2);
+
+export const CapasHilary: React.FC<{ e: Edicion }> = ({ e }) => {
+  const { fps } = useVideoConfig();
+  const piezas = [...e.piezas].sort((a, b) => capa(a.tipo) - capa(b.tipo));
+  return (
+    <AbsoluteFill>
+      <Sequence durationInFrames={Math.round(e.intro * fps)}>
+        <Portada titulo={e.titulo} dur={e.intro} />
+      </Sequence>
+      {piezas.map((p, k) => {
+        const C = PIEZAS[p.tipo];
+        if (!C) return null;
+        return (
+          <Sequence key={k} from={Math.round((e.intro + p.en) * fps)} durationInFrames={Math.round(p.dur * fps)}>
+            <C p={p} />
+          </Sequence>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+const EDICIONES = [v1 as unknown as Edicion];
+
+export const ComposicionesHilaryYT: React.FC = () => (
+  <>
+    {EDICIONES.map((e) => (
+      <Composition
+        key={e.id}
+        id={`HilaryYT-${e.id}`}
+        component={CapasHilary}
+        defaultProps={{ e }}
+        durationInFrames={Math.round((e.intro + e.total) * FPS)}
+        fps={FPS}
+        width={1920}
+        height={1080}
+      />
+    ))}
+  </>
+);
