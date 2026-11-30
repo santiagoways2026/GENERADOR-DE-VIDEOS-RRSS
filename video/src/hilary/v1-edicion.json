@@ -65,8 +65,8 @@
    "tipo": "recurso",
    "en": 68.4,
    "dur": 4.0,
-   "src": "hilary/youtube.mp4",
-   "desde": 17.3
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
+   "desde": 8.0
   },
   {
    "tipo": "recurso",
@@ -89,15 +89,15 @@
    "tipo": "recurso",
    "en": 79.4,
    "dur": 2.6,
-   "src": "hilary/youtube.mp4",
-   "desde": 159.4
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-4.mp4",
+   "desde": 1.0
   },
   {
    "tipo": "recurso",
    "en": 82.0,
    "dur": 2.2,
-   "src": "hilary/youtube.mp4",
-   "desde": 183.6
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-3.mp4",
+   "desde": 8.0
   },
   {
    "tipo": "recurso",
@@ -385,16 +385,16 @@
   {
    "tipo": "recurso",
    "en": 219.0,
-   "dur": 4.8,
-   "src": "hilary/youtube.mp4",
-   "desde": 497.6
+   "dur": 2.4,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
+   "desde": 12.0
   },
   {
    "tipo": "recurso",
    "en": 266.0,
    "dur": 3.9,
-   "src": "hilary/youtube.mp4",
-   "desde": 25.9
+   "src": "hilary1/b/peregrinos/sendero-peregrinos.mp4",
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
@@ -407,24 +407,24 @@
   {
    "tipo": "recurso",
    "en": 273.7,
-   "dur": 3.9,
-   "src": "hilary/youtube.mp4",
-   "desde": 115.2
+   "dur": 2.0,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-4.mp4",
+   "desde": 3.0
   },
   {
    "tipo": "recurso",
    "en": 277.6,
-   "dur": 2.6,
-   "src": "hilary/youtube.mp4",
-   "desde": 23.2
+   "dur": 2.9,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-4.mp4",
+   "desde": 7.0
   },
   {
    "tipo": "recurso",
    "en": 280.6,
-   "dur": 3.8,
-   "src": "hilary/youtube.mp4",
-   "desde": 9.5,
-   "velocidad": 0.32
+   "dur": 3.4,
+   "src": "hilary1/b/peregrinos/plaza-peregrinos.mp4",
+   "desde": 0.0,
+   "velocidad": 0.5
   },
   {
    "tipo": "banda",
@@ -445,22 +445,22 @@
    "tipo": "recurso",
    "en": 321.8,
    "dur": 2.4,
-   "src": "hilary/youtube.mp4",
-   "desde": 549.7
+   "src": "hilary1/b/hoteles/HOTELES.mp4",
+   "desde": 1.0
   },
   {
    "tipo": "recurso",
    "en": 324.2,
    "dur": 2.4,
-   "src": "hilary/youtube.mp4",
-   "desde": 531.8
+   "src": "hilary1/b/hoteles/galeria-hotel.mp4",
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
    "en": 326.6,
-   "dur": 2.2,
-   "src": "hilary/youtube.mp4",
-   "desde": 535.0
+   "dur": 2.1,
+   "src": "hilary1/b/hoteles/habitacion-ventanal.mp4",
+   "desde": 0.0
   },
   {
    "tipo": "servicio",
@@ -474,37 +474,37 @@
   {
    "tipo": "recurso",
    "en": 332.2,
-   "dur": 2.6,
-   "src": "hilary/youtube.mp4",
-   "desde": 551.1
+   "dur": 2.0,
+   "src": "hilary1/b/hoteles/HOTELES.mp4",
+   "desde": 3.0
   },
   {
    "tipo": "recurso",
    "en": 334.8,
    "dur": 4.0,
-   "src": "hilary/youtube.mp4",
-   "desde": 552.7
+   "src": "hilary1/b/hoteles/HOTELES.mp4",
+   "desde": 5.0
   },
   {
    "tipo": "recurso",
    "en": 343.8,
    "dur": 1.2,
-   "src": "hilary/youtube.mp4",
-   "desde": 479.5
+   "src": "hilary1/b/servicios/TRANSPORTE-EQUIPAJE.mp4",
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
    "en": 345.0,
-   "dur": 1.6,
-   "src": "hilary/youtube.mp4",
-   "desde": 481.7
+   "dur": 1.4,
+   "src": "hilary1/b/servicios/TRANSPORTE-EQUIPAJE.mp4",
+   "desde": 1.0
   },
   {
    "tipo": "recurso",
    "en": 346.6,
-   "dur": 3.0,
-   "src": "hilary/youtube.mp4",
-   "desde": 483.4
+   "dur": 2.0,
+   "src": "hilary1/b/servicios/TRANSPORTE-EQUIPAJE.mp4",
+   "desde": 2.0
   },
   {
    "tipo": "servicio",
@@ -518,9 +518,9 @@
   {
    "tipo": "recurso",
    "en": 352.4,
-   "dur": 3.6,
-   "src": "hilary/youtube.mp4",
-   "desde": 498.0
+   "dur": 3.3,
+   "src": "hilary1/b/servicios/TRANSPORTE-EQUIPAJE.mp4",
+   "desde": 4.2
   },
   {
    "tipo": "lista",
@@ -605,23 +605,16 @@
   {
    "tipo": "recurso",
    "en": 453.7,
-   "dur": 3.5,
-   "src": "hilary/youtube.mp4",
-   "desde": 237.0
+   "dur": 3.0,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-2.mp4",
+   "desde": 5.0
   },
   {
    "tipo": "recurso",
    "en": 457.2,
-   "dur": 3.0,
-   "src": "hilary/youtube.mp4",
-   "desde": 297.4
-  },
-  {
-   "tipo": "recurso",
-   "en": 460.2,
-   "dur": 3.4,
-   "src": "hilary/youtube.mp4",
-   "desde": 274.6
+   "dur": 2.9,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
+   "desde": 4.0
   },
   {
    "tipo": "consejo",
@@ -675,9 +668,9 @@
   {
    "tipo": "recurso",
    "en": 494.4,
-   "dur": 5.8,
-   "src": "hilary/youtube.mp4",
-   "desde": 596.3
+   "dur": 2.9,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
+   "desde": 8.0
   },
   {
    "tipo": "banda",
@@ -691,8 +684,8 @@
    "tipo": "recurso",
    "en": 500.8,
    "dur": 2.8,
-   "src": "hilary/youtube.mp4",
-   "desde": 280.4
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
+   "desde": 4.0
   },
   {
    "tipo": "banda",
@@ -714,22 +707,22 @@
    "tipo": "recurso",
    "en": 510.8,
    "dur": 1.5,
-   "src": "hilary/youtube.mp4",
-   "desde": 441.8
+   "src": "hilary1/b/comida/COMIDA.mp4",
+   "desde": 2.0
   },
   {
    "tipo": "recurso",
    "en": 512.3,
    "dur": 1.6,
-   "src": "hilary/youtube.mp4",
-   "desde": 440.2
+   "src": "hilary1/b/comida/COMIDA.mp4",
+   "desde": 0.2
   },
   {
    "tipo": "recurso",
    "en": 513.9,
    "dur": 2.2,
-   "src": "hilary/youtube.mp4",
-   "desde": 448.6
+   "src": "hilary1/b/comida/COMIDA.mp4",
+   "desde": 8.0
   },
   {
    "tipo": "fotos",
@@ -804,6 +797,27 @@
    "tipo": "cierre",
    "en": 601.3,
    "dur": 11.5
+  },
+  {
+   "tipo": "recurso",
+   "en": 221.4,
+   "dur": 2.4,
+   "src": "hilary1/b/peregrinos/grupo-calle.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 275.7,
+   "dur": 1.9,
+   "src": "hilary1/b/santiago/soportales-rua.mp4",
+   "desde": 0.5
+  },
+  {
+   "tipo": "recurso",
+   "en": 497.3,
+   "dur": 2.9,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-3.mp4",
+   "desde": 4.0
   }
  ]
 }
