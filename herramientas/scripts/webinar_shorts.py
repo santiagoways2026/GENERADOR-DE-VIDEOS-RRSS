@@ -200,7 +200,7 @@ def palabras(f, desfase):
 
 
 ARREGLOS = {r"\bNaema\b": "Nahema", r"\bSaria\b": "Sarria", r"\bnaff\b": "nave", r"\brobe\b": "rope", r"\bholy\b": "Holy",
-            r"\bcamino\b": "Camino", r"\bJacoveo\b": "Xacobeo", r"\bObradorio\b": "Obradoiro", r"\bMichael\b": "Michel",
+            r"\bcamino\b": "Camino", r"\bJacoveo\b": "Xacobeo", r"\bObradorio\b": "Obradoiro", r"\bMichael\b": "Michel", r"\bMaikel\b": "Michel", r"\bCamillo\b": "Camilo", r"\bFilharmonica\b": "Filharmonía",
             r"^muses,$": "Muse,", r"\bBack\b": "Bach", r"\bChetnas\b": "chestnuts", r"\bfaquette\b": "façade"}
 
 

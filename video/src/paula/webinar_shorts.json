@@ -5136,5 +5136,527 @@
   },
   "sinCierre": true,
   "cartelasTop": 230
+ },
+ {
+  "id": "w09-conciertos-2027",
+  "titulo": [
+   "Holy Year 2027:",
+   "who's confirmed"
+  ],
+  "tituloCaja": [
+   "Holy Year 2027:",
+   "[who's confirmed]"
+  ],
+  "duracion": 43.433,
+  "finVoz": 43.433,
+  "planos": [
+   {
+    "src": "wshorts/w09-conciertos-2027-0.mp4",
+    "desde": 0,
+    "dur": 43.433,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 8.26,
+    "dur": 4.0,
+    "src": "dji/IMG_5543.mp4",
+    "desde": 1.0
+   },
+   {
+    "en": 12.26,
+    "dur": 3.367,
+    "src": "dji/IMG_5542.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 15.627,
+    "dur": 1.283,
+    "src": "cesar/v24.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 27.76,
+    "dur": 4.0,
+    "src": "dji/IMG_5543.mp4",
+    "desde": 9.0
+   },
+   {
+    "en": 31.76,
+    "dur": 4.4,
+    "src": "cesar/v122.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "So",
+    "en": 0.0,
+    "fin": 0.26
+   },
+   {
+    "t": "what",
+    "en": 0.26,
+    "fin": 0.9
+   },
+   {
+    "t": "about",
+    "en": 0.9,
+    "fin": 1.16
+   },
+   {
+    "t": "2027?",
+    "en": 1.16,
+    "fin": 1.98
+   },
+   {
+    "t": "Who's",
+    "en": 2.4,
+    "fin": 2.7
+   },
+   {
+    "t": "confirmed",
+    "en": 2.7,
+    "fin": 3.04
+   },
+   {
+    "t": "so",
+    "en": 3.04,
+    "fin": 3.34
+   },
+   {
+    "t": "far?",
+    "en": 3.34,
+    "fin": 3.64
+   },
+   {
+    "t": "Well,",
+    "en": 4.24,
+    "fin": 4.4
+   },
+   {
+    "t": "the",
+    "en": 5.02,
+    "fin": 5.1
+   },
+   {
+    "t": "full",
+    "en": 5.1,
+    "fin": 5.36
+   },
+   {
+    "t": "program",
+    "en": 5.36,
+    "fin": 5.78
+   },
+   {
+    "t": "is",
+    "en": 5.78,
+    "fin": 6.08
+   },
+   {
+    "t": "still",
+    "en": 6.08,
+    "fin": 6.3
+   },
+   {
+    "t": "taking",
+    "en": 6.3,
+    "fin": 6.62
+   },
+   {
+    "t": "shape",
+    "en": 6.62,
+    "fin": 7.1
+   },
+   {
+    "t": "and",
+    "en": 7.1,
+    "fin": 7.62
+   },
+   {
+    "t": "some",
+    "en": 7.62,
+    "fin": 8.02
+   },
+   {
+    "t": "names",
+    "en": 8.02,
+    "fin": 8.52
+   },
+   {
+    "t": "are",
+    "en": 8.52,
+    "fin": 8.76
+   },
+   {
+    "t": "already",
+    "en": 8.76,
+    "fin": 9.2
+   },
+   {
+    "t": "confirmed.",
+    "en": 9.2,
+    "fin": 9.82
+   },
+   {
+    "t": "Rufus",
+    "en": 10.48,
+    "fin": 10.74
+   },
+   {
+    "t": "Wainwright",
+    "en": 10.74,
+    "fin": 11.18
+   },
+   {
+    "t": "will",
+    "en": 11.18,
+    "fin": 11.46
+   },
+   {
+    "t": "perform",
+    "en": 11.46,
+    "fin": 11.9
+   },
+   {
+    "t": "in",
+    "en": 11.9,
+    "fin": 12.1
+   },
+   {
+    "t": "Santiago",
+    "en": 12.1,
+    "fin": 12.62
+   },
+   {
+    "t": "with",
+    "en": 12.62,
+    "fin": 12.92
+   },
+   {
+    "t": "the",
+    "en": 12.92,
+    "fin": 13.12
+   },
+   {
+    "t": "Real",
+    "en": 13.12,
+    "fin": 13.3
+   },
+   {
+    "t": "Filharmonía",
+    "en": 13.3,
+    "fin": 13.92
+   },
+   {
+    "t": "de",
+    "en": 13.92,
+    "fin": 14.06
+   },
+   {
+    "t": "Galicia",
+    "en": 14.06,
+    "fin": 14.5
+   },
+   {
+    "t": "on",
+    "en": 14.5,
+    "fin": 15.04
+   },
+   {
+    "t": "March",
+    "en": 15.04,
+    "fin": 15.74
+   },
+   {
+    "t": "12th.",
+    "en": 15.74,
+    "fin": 17.02
+   },
+   {
+    "t": "And",
+    "en": 17.02,
+    "fin": 17.26
+   },
+   {
+    "t": "jazz",
+    "en": 17.26,
+    "fin": 17.46
+   },
+   {
+    "t": "pianist,",
+    "en": 17.46,
+    "fin": 18.06
+   },
+   {
+    "t": "Michel",
+    "en": 18.3,
+    "fin": 18.66
+   },
+   {
+    "t": "Camilo",
+    "en": 18.66,
+    "fin": 19.0
+   },
+   {
+    "t": "on",
+    "en": 19.0,
+    "fin": 19.44
+   },
+   {
+    "t": "April",
+    "en": 19.44,
+    "fin": 19.84
+   },
+   {
+    "t": "16th.",
+    "en": 19.84,
+    "fin": 20.52
+   },
+   {
+    "t": "There's",
+    "en": 21.1,
+    "fin": 21.8
+   },
+   {
+    "t": "also",
+    "en": 21.8,
+    "fin": 22.12
+   },
+   {
+    "t": "something",
+    "en": 22.12,
+    "fin": 22.54
+   },
+   {
+    "t": "very",
+    "en": 22.54,
+    "fin": 22.82
+   },
+   {
+    "t": "different",
+    "en": 22.82,
+    "fin": 23.3
+   },
+   {
+    "t": "that",
+    "en": 23.3,
+    "fin": 23.64
+   },
+   {
+    "t": "I'm",
+    "en": 23.64,
+    "fin": 24.08
+   },
+   {
+    "t": "excited",
+    "en": 24.08,
+    "fin": 24.44
+   },
+   {
+    "t": "about",
+    "en": 24.44,
+    "fin": 24.92
+   },
+   {
+    "t": "happening",
+    "en": 24.92,
+    "fin": 25.48
+   },
+   {
+    "t": "inside",
+    "en": 25.48,
+    "fin": 26.18
+   },
+   {
+    "t": "the",
+    "en": 26.18,
+    "fin": 26.44
+   },
+   {
+    "t": "cathedral.",
+    "en": 26.44,
+    "fin": 26.92
+   },
+   {
+    "t": "Bach",
+    "en": 26.92,
+    "fin": 27.84
+   },
+   {
+    "t": "Compostela,",
+    "en": 27.84,
+    "fin": 28.7
+   },
+   {
+    "t": "a",
+    "en": 29.36,
+    "fin": 29.52
+   },
+   {
+    "t": "series",
+    "en": 29.52,
+    "fin": 29.8
+   },
+   {
+    "t": "of",
+    "en": 29.8,
+    "fin": 30.32
+   },
+   {
+    "t": "organ",
+    "en": 30.32,
+    "fin": 30.66
+   },
+   {
+    "t": "concerts",
+    "en": 30.66,
+    "fin": 31.36
+   },
+   {
+    "t": "dedicated",
+    "en": 31.36,
+    "fin": 32.18
+   },
+   {
+    "t": "to",
+    "en": 32.18,
+    "fin": 32.8
+   },
+   {
+    "t": "Johann",
+    "en": 32.8,
+    "fin": 33.08
+   },
+   {
+    "t": "Sebastian",
+    "en": 33.08,
+    "fin": 33.68
+   },
+   {
+    "t": "Bach.",
+    "en": 33.68,
+    "fin": 34.04
+   },
+   {
+    "t": "Just",
+    "en": 35.02,
+    "fin": 35.26
+   },
+   {
+    "t": "imagine",
+    "en": 35.26,
+    "fin": 36.24
+   },
+   {
+    "t": "the",
+    "en": 36.24,
+    "fin": 36.84
+   },
+   {
+    "t": "first",
+    "en": 36.84,
+    "fin": 37.16
+   },
+   {
+    "t": "notes",
+    "en": 37.16,
+    "fin": 37.54
+   },
+   {
+    "t": "of",
+    "en": 37.54,
+    "fin": 37.84
+   },
+   {
+    "t": "the",
+    "en": 37.84,
+    "fin": 38.06
+   },
+   {
+    "t": "organ",
+    "en": 38.06,
+    "fin": 38.38
+   },
+   {
+    "t": "filling",
+    "en": 38.38,
+    "fin": 38.96
+   },
+   {
+    "t": "those",
+    "en": 38.96,
+    "fin": 39.42
+   },
+   {
+    "t": "stone",
+    "en": 39.42,
+    "fin": 40.22
+   },
+   {
+    "t": "vaults",
+    "en": 40.22,
+    "fin": 40.64
+   },
+   {
+    "t": "and",
+    "en": 40.64,
+    "fin": 41.12
+   },
+   {
+    "t": "the",
+    "en": 41.12,
+    "fin": 41.3
+   },
+   {
+    "t": "sound",
+    "en": 41.3,
+    "fin": 41.66
+   },
+   {
+    "t": "wrapping",
+    "en": 41.66,
+    "fin": 42.44
+   },
+   {
+    "t": "around",
+    "en": 42.44,
+    "fin": 42.82
+   },
+   {
+    "t": "you.",
+    "en": 42.82,
+    "fin": 43.18
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 10.48,
+    "dur": 5.0,
+    "principal": "Rufus Wainwright",
+    "secundaria": "12 March 2027"
+   },
+   {
+    "en": 18.66,
+    "dur": 4.0,
+    "principal": "Michel Camilo",
+    "secundaria": "16 April 2027"
+   },
+   {
+    "en": 30.32,
+    "dur": 5.0,
+    "principal": "Bach Compostela",
+    "secundaria": "Inside the cathedral"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
  }
 ]
