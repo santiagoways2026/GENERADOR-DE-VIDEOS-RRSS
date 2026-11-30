@@ -263,13 +263,21 @@ def construir(sid):
         for x, y in fuera_de_plano(ini, fin):
             t = x - ini + en
             resto = y - x + 0.15
+            intentos = 0
             while resto > 0.2:
+                # Un resto corto alarga el recurso anterior si va pegado; si
+                # no, se cubre igual. Antes se quedaba en bucle buscando un
+                # clip de 0,6 s que nunca cabía.
+                if resto < 0.6 and recursos and abs(recursos[-1]["en"] + recursos[-1]["dur"] - t) < 0.01:
+                    recursos[-1]["dur"] = round(recursos[-1]["dur"] + resto, 3)
+                    break
                 clip = pool[usados % len(pool)]
                 usados += 1
+                intentos += 1
                 c, desde = clip.split("@")
                 dmax = duracion(c) - float(desde) - 0.1
                 dd = min(resto, dmax, 4.0)
-                if dd < 0.6:
+                if dd < min(0.6, resto) and intentos <= len(pool):
                     continue
                 recursos.append({"en": round(t, 3), "dur": round(dd, 3), "src": c, "desde": float(desde)})
                 t += dd
