@@ -59,7 +59,7 @@ SHORTS = {
     },
     "w02-por-que-2027": {
         "cierre": "C",
-        "tramos": [[216.4, 246.3], [248.4, 273.3]],
+        "tramos": [[216.4, 235.3], [248.4, 273.3]],
         "titulo": ["Why 2027 is a", "[Holy Year]"],
         "pool": CATEDRAL,
         "cartelas": [["July", 4.5, "St James' Day", "25 July on a Sunday"], ["calendar", 6.0, "Next Holy Years", "2032 · 2038 · 2049"]],
@@ -87,7 +87,7 @@ SHORTS = {
     },
     "w06-ambiente-o-tranquilidad": {
         "cierre": "C",
-        "tramos": [[497.4, 559.3]],
+        "tramos": [[497.4, 500.7], [507.6, 533.2], [538.2, 559.3]],
         "titulo": ["Lively or quiet?", "[Pick your Camino]"],
         "pool": CAMINO + GENTE,
         "cartelas": [["French", 5.0, "Lively", "French and Portuguese Ways"], ["English", 5.0, "Quiet", "English, Primitivo, Northern"]],
@@ -194,7 +194,8 @@ def palabras(f, desfase):
     from faster_whisper import WhisperModel
     if _modelo is None:
         _modelo = WhisperModel("medium.en", device="cpu", compute_type="int8", cpu_threads=2)
-    segs, _ = _modelo.transcribe(f, word_timestamps=True, condition_on_previous_text=False)
+    # Temperatura fija: con las reintentos a más temperatura se quedaba colgado en algún tramo.
+    segs, _ = _modelo.transcribe(f, word_timestamps=True, condition_on_previous_text=False, temperature=0.0, beam_size=5)
     out = []
     for s in segs:
         for w in s.words:
