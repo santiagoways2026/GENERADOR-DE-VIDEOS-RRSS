@@ -6553,5 +6553,400 @@
   },
   "sinCierre": true,
   "cartelasTop": 230
+ },
+ {
+  "id": "w12-mes-mas-gente",
+  "titulo": [
+   "The busiest month",
+   "on the Camino"
+  ],
+  "tituloCaja": [
+   "The [busiest month]",
+   "on the Camino"
+  ],
+  "duracion": 30.4,
+  "finVoz": 30.4,
+  "planos": [
+   {
+    "src": "wshorts/w12-mes-mas-gente-0.mp4",
+    "desde": 0,
+    "dur": 30.4,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [],
+  "palabras": [
+   {
+    "t": "Which",
+    "en": 0.0,
+    "fin": 0.34
+   },
+   {
+    "t": "is",
+    "en": 0.34,
+    "fin": 0.56
+   },
+   {
+    "t": "the",
+    "en": 0.56,
+    "fin": 0.78
+   },
+   {
+    "t": "busiest",
+    "en": 0.78,
+    "fin": 1.14
+   },
+   {
+    "t": "month?",
+    "en": 1.14,
+    "fin": 1.72
+   },
+   {
+    "t": "I",
+    "en": 2.26,
+    "fin": 2.8
+   },
+   {
+    "t": "would",
+    "en": 2.8,
+    "fin": 3.0
+   },
+   {
+    "t": "say",
+    "en": 3.0,
+    "fin": 3.4
+   },
+   {
+    "t": "probably",
+    "en": 3.4,
+    "fin": 4.22
+   },
+   {
+    "t": "September.",
+    "en": 4.22,
+    "fin": 5.06
+   },
+   {
+    "t": "September",
+    "en": 5.64,
+    "fin": 6.18
+   },
+   {
+    "t": "is",
+    "en": 6.18,
+    "fin": 6.56
+   },
+   {
+    "t": "a",
+    "en": 6.56,
+    "fin": 6.78
+   },
+   {
+    "t": "great",
+    "en": 6.78,
+    "fin": 7.02
+   },
+   {
+    "t": "month",
+    "en": 7.02,
+    "fin": 7.44
+   },
+   {
+    "t": "weather",
+    "en": 7.44,
+    "fin": 7.86
+   },
+   {
+    "t": "-wise,",
+    "en": 7.86,
+    "fin": 8.24
+   },
+   {
+    "t": "so",
+    "en": 8.56,
+    "fin": 8.94
+   },
+   {
+    "t": "many",
+    "en": 8.94,
+    "fin": 9.24
+   },
+   {
+    "t": "people",
+    "en": 9.24,
+    "fin": 9.58
+   },
+   {
+    "t": "choose",
+    "en": 9.58,
+    "fin": 9.88
+   },
+   {
+    "t": "to",
+    "en": 9.88,
+    "fin": 10.16
+   },
+   {
+    "t": "do",
+    "en": 10.16,
+    "fin": 10.34
+   },
+   {
+    "t": "the",
+    "en": 10.34,
+    "fin": 10.84
+   },
+   {
+    "t": "the",
+    "en": 10.84,
+    "fin": 11.06
+   },
+   {
+    "t": "Camino",
+    "en": 11.06,
+    "fin": 11.5
+   },
+   {
+    "t": "on",
+    "en": 11.5,
+    "fin": 11.86
+   },
+   {
+    "t": "that",
+    "en": 11.86,
+    "fin": 12.08
+   },
+   {
+    "t": "dates,",
+    "en": 12.08,
+    "fin": 12.52
+   },
+   {
+    "t": "and",
+    "en": 12.92,
+    "fin": 13.38
+   },
+   {
+    "t": "it",
+    "en": 13.38,
+    "fin": 13.96
+   },
+   {
+    "t": "is",
+    "en": 13.96,
+    "fin": 14.14
+   },
+   {
+    "t": "normally",
+    "en": 14.14,
+    "fin": 14.58
+   },
+   {
+    "t": "quite",
+    "en": 14.58,
+    "fin": 14.96
+   },
+   {
+    "t": "warm",
+    "en": 14.96,
+    "fin": 15.44
+   },
+   {
+    "t": "in",
+    "en": 15.44,
+    "fin": 16.0
+   },
+   {
+    "t": "Galicia,",
+    "en": 16.0,
+    "fin": 16.46
+   },
+   {
+    "t": "so",
+    "en": 17.22,
+    "fin": 17.44
+   },
+   {
+    "t": "many",
+    "en": 17.44,
+    "fin": 17.7
+   },
+   {
+    "t": "people",
+    "en": 17.7,
+    "fin": 18.0
+   },
+   {
+    "t": "are",
+    "en": 18.0,
+    "fin": 18.2
+   },
+   {
+    "t": "interested.",
+    "en": 18.2,
+    "fin": 18.8
+   },
+   {
+    "t": "Also",
+    "en": 19.34,
+    "fin": 19.78
+   },
+   {
+    "t": "this",
+    "en": 19.78,
+    "fin": 20.42
+   },
+   {
+    "t": "year,",
+    "en": 20.42,
+    "fin": 20.72
+   },
+   {
+    "t": "because",
+    "en": 20.72,
+    "fin": 21.02
+   },
+   {
+    "t": "of",
+    "en": 21.02,
+    "fin": 21.22
+   },
+   {
+    "t": "the",
+    "en": 21.22,
+    "fin": 21.38
+   },
+   {
+    "t": "Holy",
+    "en": 21.38,
+    "fin": 21.6
+   },
+   {
+    "t": "year,",
+    "en": 21.6,
+    "fin": 21.92
+   },
+   {
+    "t": "there's",
+    "en": 21.96,
+    "fin": 22.24
+   },
+   {
+    "t": "many",
+    "en": 22.24,
+    "fin": 22.48
+   },
+   {
+    "t": "people",
+    "en": 22.48,
+    "fin": 22.84
+   },
+   {
+    "t": "interested",
+    "en": 22.84,
+    "fin": 23.38
+   },
+   {
+    "t": "in",
+    "en": 23.38,
+    "fin": 23.68
+   },
+   {
+    "t": "being",
+    "en": 23.68,
+    "fin": 24.02
+   },
+   {
+    "t": "in",
+    "en": 24.02,
+    "fin": 24.36
+   },
+   {
+    "t": "Galicia",
+    "en": 24.36,
+    "fin": 24.84
+   },
+   {
+    "t": "for",
+    "en": 24.84,
+    "fin": 25.6
+   },
+   {
+    "t": "July",
+    "en": 25.6,
+    "fin": 25.98
+   },
+   {
+    "t": "25th,",
+    "en": 25.98,
+    "fin": 27.18
+   },
+   {
+    "t": "so",
+    "en": 27.18,
+    "fin": 27.52
+   },
+   {
+    "t": "it",
+    "en": 27.52,
+    "fin": 27.78
+   },
+   {
+    "t": "will",
+    "en": 27.78,
+    "fin": 27.94
+   },
+   {
+    "t": "also",
+    "en": 27.94,
+    "fin": 28.28
+   },
+   {
+    "t": "be",
+    "en": 28.28,
+    "fin": 28.64
+   },
+   {
+    "t": "quite",
+    "en": 28.64,
+    "fin": 29.0
+   },
+   {
+    "t": "a",
+    "en": 29.0,
+    "fin": 29.16
+   },
+   {
+    "t": "busy",
+    "en": 29.16,
+    "fin": 29.46
+   },
+   {
+    "t": "period.",
+    "en": 29.46,
+    "fin": 29.96
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 4.22,
+    "dur": 4.0,
+    "principal": "September",
+    "secundaria": "Busiest month"
+   },
+   {
+    "en": 25.6,
+    "dur": 4.0,
+    "principal": "Around 25 July",
+    "secundaria": "Holy Year 2027"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
  }
 ]
