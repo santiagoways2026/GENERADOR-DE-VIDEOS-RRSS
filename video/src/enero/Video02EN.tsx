@@ -188,12 +188,12 @@ const DIAS = ["M", "T", "W", "T ", "F", "S", "S "];
 const Calendario: React.FC = () => {
   const f = useCurrentFrame();
   // Pasa de año en año hasta 2027, el primero en que el 25 de julio es domingo.
-  const anios = [2022, 2023, 2024, 2025, 2026, 2027];
+  const anios = [2027];
   const paso = 9;
   const k = Math.min(anios.length - 1, Math.max(0, Math.floor((f - 6) / paso)));
   const anio = anios[k];
   const final = k === anios.length - 1;
-  const primero = (new Date(Date.UTC(anio, 6, 1)).getUTCDay() + 6) % 7; // 0 = lunes
+  const primero = (new Date(Date.UTC(2027, 6, 1)).getUTCDay() + 6) % 7; // La cuadrícula es siempre la de 2027: solo cambia el año de la cabecera, así no salta.
   const celdas = Array.from({ length: 42 }, (_, i) => i - primero + 1);
   const llegada = 6 + paso * (anios.length - 1);
   const marca = interpolate(f, [llegada, llegada + 8], [0, 1], {

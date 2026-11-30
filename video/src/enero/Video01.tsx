@@ -1,6 +1,5 @@
 import React from "react";
-import { AbsoluteFill, interpolate, Sequence, staticFile } from "remotion";
-import { Audio } from "@remotion/media";
+import { AbsoluteFill, Sequence } from "remotion";
 import voz from "../../public/enero/voz/01.json";
 import { fuente, s2f } from "./marca";
 import { Boton } from "./Boton";
@@ -68,21 +67,6 @@ export const TOMAS_01: Toma[] = [
 export const Video01: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#2E2E2D", fontFamily: fuente }}>
     <VozEnOff id="01" />
-    {/* Campanas sintetizadas: presentes al principio y al final, bajas bajo la voz. */}
-    <Audio
-      src={staticFile("enero/audio/campanas.wav")}
-      volume={(f) =>
-        interpolate(
-          f,
-          [0, 12, 45, 150, 540, 600, DURACION_01 - 20, DURACION_01],
-          [0, 0.55, 0.3, 0.16, 0.16, 0.32, 0.32, 0],
-          {
-            extrapolateLeft: "clamp",
-            extrapolateRight: "clamp",
-          },
-        )
-      }
-    />
     <Montaje tomas={TOMAS_01} fundido={12} />
     <Velo />
     <Sequence durationInFrames={s2f(5.5)} name="Titular">

@@ -1,6 +1,5 @@
 import React from "react";
-import { AbsoluteFill, interpolate, Sequence, staticFile } from "remotion";
-import { Audio } from "@remotion/media";
+import { AbsoluteFill, Sequence } from "remotion";
 import voz from "../../public/enero/voz-en/01.json";
 import { fuente, s2f } from "./marca";
 import { Boton } from "./Boton";
@@ -38,7 +37,12 @@ const TOMAS_01: Toma[] = [
     encuadre: "64% 50%",
     volumen: 0.12,
   },
-  { src: "enero/clips/vertical-v190.mp4", ini: S[1] + 2.6, fin: S[2], volumen: 0.12 },
+  {
+    src: "enero/clips/vertical-v190.mp4",
+    ini: S[1] + 2.6,
+    fin: S[2],
+    volumen: 0.12,
+  },
   // 2027 y los peregrinos que llegarán.
   {
     src: "enero/fotos/pinaculos.jpg",
@@ -47,7 +51,12 @@ const TOMAS_01: Toma[] = [
     encuadre: "40% 50%",
     zoom: [1.12, 1.02],
   },
-  { src: "enero/clips/vertical-v23.mp4", ini: S[2] + 1.6, fin: S[2] + 3.8, volumen: 0.15 },
+  {
+    src: "enero/clips/vertical-v23.mp4",
+    ini: S[2] + 1.6,
+    fin: S[2] + 3.8,
+    volumen: 0.15,
+  },
   {
     src: "enero/clips/santiago-153.mp4",
     ini: S[2] + 3.8,
@@ -69,21 +78,6 @@ const TOMAS_01: Toma[] = [
 export const Video01EN: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#2E2E2D", fontFamily: fuente }}>
     <VozEnOff id="01" carpeta="voz-en" />
-    {/* Campanas sintetizadas: presentes al principio y al final, bajas bajo la voz. */}
-    <Audio
-      src={staticFile("enero/audio/campanas.wav")}
-      volume={(f) =>
-        interpolate(
-          f,
-          [0, 12, 45, 120, s2f(S[3]) - 30, s2f(S[3]), DURACION_01_EN - 20, DURACION_01_EN],
-          [0, 0.55, 0.3, 0.16, 0.16, 0.32, 0.32, 0],
-          {
-            extrapolateLeft: "clamp",
-            extrapolateRight: "clamp",
-          },
-        )
-      }
-    />
     <Montaje tomas={TOMAS_01} fundido={12} />
     <Velo />
     <Sequence durationInFrames={s2f(5.5)} name="Titular">
