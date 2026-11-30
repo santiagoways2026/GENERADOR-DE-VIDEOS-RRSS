@@ -114,7 +114,7 @@ const DosOpciones: React.FC<{ p: Pieza }> = ({ p }) => {
   const ops = p.opciones as { titulo: string; lineas: string[] }[];
   const sal = interpolate(f, [n - 12, n], [1, 0], clamp);
   return (
-    <AbsoluteFill style={{ fontFamily, justifyContent: "flex-start", alignItems: "flex-start", flexDirection: "row", gap: 32, padding: `64px ${M}px`, opacity: sal }}>
+    <AbsoluteFill style={{ fontFamily, justifyContent: "space-between", alignItems: "flex-start", flexDirection: "row", padding: `64px ${M}px`, opacity: sal }}>
       {ops.map((o, k) => {
         const e = interpolate(f, [k * 14, k * 14 + 18], [0, 1], { ...clamp, easing: curva });
         return (
@@ -136,7 +136,7 @@ const DosOpciones: React.FC<{ p: Pieza }> = ({ p }) => {
 const Aviso: React.FC<{ p: Pieza }> = ({ p }) => {
   const a = useAnim(p.dur);
   return (
-    <div style={{ position: "absolute", left: M, top: 64, width: 720, fontFamily, background: paleta.sendero, color: paleta.blanco, padding: "26px 34px 30px", borderRadius: 14, boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
+    <div style={{ position: "absolute", left: M, top: 64, width: 620, fontFamily, background: paleta.sendero, color: paleta.blanco, padding: "26px 34px 30px", borderRadius: 14, boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
       <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7AA606" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
           <path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" />
@@ -155,7 +155,7 @@ const Aviso: React.FC<{ p: Pieza }> = ({ p }) => {
 const Consejo: React.FC<{ p: Pieza }> = ({ p }) => {
   const a = useAnim(p.dur);
   return (
-    <div style={{ position: "absolute", left: M, top: 64, width: 760, display: "flex", fontFamily, background: paleta.blanco, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
+    <div style={{ position: "absolute", left: M, top: 64, width: 640, display: "flex", fontFamily, background: paleta.blanco, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
       <div style={{ width: 110, background: "linear-gradient(135deg, #7AA606, #628A04)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 6, color: paleta.blanco }}>
         <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M9 18h6" />
@@ -179,7 +179,7 @@ const Lista: React.FC<{ p: Pieza }> = ({ p }) => {
   const f = useCurrentFrame();
   const items = p.items as [string, number][]; // texto y segundo (relativo) en que se dice
   return (
-    <div style={{ position: "absolute", left: M, top: 64, width: 720, fontFamily, background: paleta.blanco, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
+    <div style={{ position: "absolute", left: M, top: 64, width: 600, fontFamily, background: paleta.blanco, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
       <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "18px 30px", fontSize: 34, fontWeight: 800 }}>{p.titulo as string}</div>
       <div style={{ padding: "20px 30px 26px" }}>
         {items.map(([t, s], k) => {
@@ -207,7 +207,7 @@ const Banda: React.FC<{ p: Pieza }> = ({ p }) => {
     <div style={{ position: "absolute", left: M, bottom: 120, fontFamily, opacity: a.opacity, transform: a.transform, clipPath: `inset(0 ${a.clip}% 0 0)` }}>
       <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "18px 34px 14px", display: "inline-block" }}>
         <Antetitulo color={paleta.blanco}>{p.antetitulo as string}</Antetitulo>
-        <div style={{ fontSize: 76, fontWeight: 800, lineHeight: 1.05 }}>{p.titulo as string}</div>
+        <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1.05 }}>{p.titulo as string}</div>
       </div>
       {p.texto ? <div style={{ background: paleta.blanco, color: paleta.grafito, fontSize: 30, fontWeight: 600, padding: "12px 34px" }}>{p.texto as string}</div> : null}
     </div>
