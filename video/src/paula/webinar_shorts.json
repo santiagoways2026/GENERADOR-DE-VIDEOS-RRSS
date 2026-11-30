@@ -7392,5 +7392,403 @@
   },
   "sinCierre": true,
   "cartelasTop": 230
+ },
+ {
+  "id": "w14-efectivo-propinas",
+  "titulo": [
+   "Cash or card",
+   "on the Camino?"
+  ],
+  "tituloCaja": [
+   "Cash or card",
+   "[on the Camino?]"
+  ],
+  "duracion": 32.367,
+  "finVoz": 32.367,
+  "planos": [
+   {
+    "src": "wshorts/w14-efectivo-propinas-0.mp4",
+    "desde": 0,
+    "dur": 32.367,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 0.0,
+    "dur": 2.96,
+    "src": "cesar/v09.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 30.06,
+    "dur": 2.45,
+    "src": "cesar/v57.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Is",
+    "en": 0.0,
+    "fin": 1.12
+   },
+   {
+    "t": "it",
+    "en": 1.12,
+    "fin": 1.32
+   },
+   {
+    "t": "advisable",
+    "en": 1.32,
+    "fin": 1.78
+   },
+   {
+    "t": "to",
+    "en": 1.78,
+    "fin": 2.2
+   },
+   {
+    "t": "carry",
+    "en": 2.2,
+    "fin": 2.56
+   },
+   {
+    "t": "sufficient",
+    "en": 2.56,
+    "fin": 3.3
+   },
+   {
+    "t": "cash",
+    "en": 3.3,
+    "fin": 3.8
+   },
+   {
+    "t": "or",
+    "en": 3.8,
+    "fin": 4.46
+   },
+   {
+    "t": "daily's",
+    "en": 4.46,
+    "fin": 5.16
+   },
+   {
+    "t": "expenses",
+    "en": 5.16,
+    "fin": 5.7
+   },
+   {
+    "t": "especially",
+    "en": 5.7,
+    "fin": 6.22
+   },
+   {
+    "t": "in",
+    "en": 6.22,
+    "fin": 6.6
+   },
+   {
+    "t": "Portugal?",
+    "en": 6.6,
+    "fin": 7.08
+   },
+   {
+    "t": "Well",
+    "en": 8.18,
+    "fin": 8.38
+   },
+   {
+    "t": "I",
+    "en": 8.38,
+    "fin": 8.74
+   },
+   {
+    "t": "recommend",
+    "en": 8.74,
+    "fin": 9.18
+   },
+   {
+    "t": "to",
+    "en": 9.18,
+    "fin": 9.48
+   },
+   {
+    "t": "always",
+    "en": 9.48,
+    "fin": 10.0
+   },
+   {
+    "t": "be",
+    "en": 10.0,
+    "fin": 10.38
+   },
+   {
+    "t": "carrying",
+    "en": 10.38,
+    "fin": 10.82
+   },
+   {
+    "t": "some",
+    "en": 10.82,
+    "fin": 11.26
+   },
+   {
+    "t": "cash",
+    "en": 11.26,
+    "fin": 11.82
+   },
+   {
+    "t": "just",
+    "en": 11.82,
+    "fin": 13.14
+   },
+   {
+    "t": "in",
+    "en": 13.14,
+    "fin": 13.72
+   },
+   {
+    "t": "case",
+    "en": 13.72,
+    "fin": 14.0
+   },
+   {
+    "t": "that",
+    "en": 14.0,
+    "fin": 14.56
+   },
+   {
+    "t": "the",
+    "en": 14.56,
+    "fin": 15.1
+   },
+   {
+    "t": "the",
+    "en": 15.1,
+    "fin": 15.64
+   },
+   {
+    "t": "credit",
+    "en": 15.64,
+    "fin": 15.96
+   },
+   {
+    "t": "card",
+    "en": 15.96,
+    "fin": 16.24
+   },
+   {
+    "t": "machine",
+    "en": 16.24,
+    "fin": 16.66
+   },
+   {
+    "t": "is",
+    "en": 16.66,
+    "fin": 16.9
+   },
+   {
+    "t": "not",
+    "en": 16.9,
+    "fin": 17.12
+   },
+   {
+    "t": "working",
+    "en": 17.12,
+    "fin": 17.54
+   },
+   {
+    "t": "that",
+    "en": 17.54,
+    "fin": 17.9
+   },
+   {
+    "t": "day",
+    "en": 17.9,
+    "fin": 18.34
+   },
+   {
+    "t": "or",
+    "en": 18.34,
+    "fin": 18.5
+   },
+   {
+    "t": "maybe",
+    "en": 18.5,
+    "fin": 18.8
+   },
+   {
+    "t": "you",
+    "en": 18.8,
+    "fin": 19.06
+   },
+   {
+    "t": "arrive",
+    "en": 19.06,
+    "fin": 19.32
+   },
+   {
+    "t": "somewhere",
+    "en": 19.32,
+    "fin": 19.78
+   },
+   {
+    "t": "very",
+    "en": 19.78,
+    "fin": 20.1
+   },
+   {
+    "t": "local",
+    "en": 20.1,
+    "fin": 20.46
+   },
+   {
+    "t": "where",
+    "en": 20.46,
+    "fin": 20.74
+   },
+   {
+    "t": "they",
+    "en": 20.74,
+    "fin": 20.9
+   },
+   {
+    "t": "don't",
+    "en": 20.9,
+    "fin": 21.14
+   },
+   {
+    "t": "take",
+    "en": 21.14,
+    "fin": 21.58
+   },
+   {
+    "t": "card.",
+    "en": 21.58,
+    "fin": 22.22
+   },
+   {
+    "t": "So",
+    "en": 23.3,
+    "fin": 24.14
+   },
+   {
+    "t": "I",
+    "en": 24.14,
+    "fin": 24.4
+   },
+   {
+    "t": "would",
+    "en": 24.4,
+    "fin": 24.58
+   },
+   {
+    "t": "recommend",
+    "en": 24.58,
+    "fin": 25.0
+   },
+   {
+    "t": "to",
+    "en": 25.0,
+    "fin": 25.24
+   },
+   {
+    "t": "carry",
+    "en": 25.24,
+    "fin": 25.68
+   },
+   {
+    "t": "some",
+    "en": 25.68,
+    "fin": 26.34
+   },
+   {
+    "t": "euros",
+    "en": 26.34,
+    "fin": 26.74
+   },
+   {
+    "t": "with",
+    "en": 26.74,
+    "fin": 27.04
+   },
+   {
+    "t": "you.",
+    "en": 27.04,
+    "fin": 27.36
+   },
+   {
+    "t": "Also",
+    "en": 27.8,
+    "fin": 28.06
+   },
+   {
+    "t": "as",
+    "en": 28.06,
+    "fin": 28.26
+   },
+   {
+    "t": "a",
+    "en": 28.26,
+    "fin": 28.42
+   },
+   {
+    "t": "curiosity,",
+    "en": 28.42,
+    "fin": 28.94
+   },
+   {
+    "t": "in",
+    "en": 29.4,
+    "fin": 29.5
+   },
+   {
+    "t": "Spain",
+    "en": 29.5,
+    "fin": 29.86
+   },
+   {
+    "t": "they",
+    "en": 29.86,
+    "fin": 30.16
+   },
+   {
+    "t": "don't",
+    "en": 30.16,
+    "fin": 30.46
+   },
+   {
+    "t": "do",
+    "en": 30.46,
+    "fin": 30.82
+   },
+   {
+    "t": "gratuities.",
+    "en": 30.82,
+    "fin": 31.88
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 26.34,
+    "dur": 4.0,
+    "principal": "Carry some euros",
+    "secundaria": "Tip"
+   },
+   {
+    "en": 30.82,
+    "dur": 1.25,
+    "principal": "No tipping culture",
+    "secundaria": "In Spain"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
  }
 ]
