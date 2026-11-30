@@ -38,15 +38,10 @@ CAMINO = ["cesar/v115.mp4@0", "cesar/v182.mp4@0", "cesar/v69.mp4@0", "cesar/v113
 PUEBLOS = ["cesar/v09.mp4@0", "cesar/v57.mp4@0", "cesar/v05.mp4@0", "cesar/v189.mp4@0", "dji/IMG_5440.mp4@0", "cesar/v77.mp4@0"]
 GENTE = ["cesar/v198.mp4@0", "cesar/v69.mp4@0", "cesar/v107.mp4@0", "cesar/v106.mp4@0", "cesar/v196.mp4@0"]
 
-# Cierre de Nahema, igual en todos los shorts y único CTA (decisión de Paula):
-# B "Please contact us and we will help you plan it."
-# C "Until then, from all of us in Santiago Ways, Buen Camino." Final fijo con
-#   Nahema aún en plano: desde 1744,5 el original funde a blanco con música.
-CIERRES = {
-    "B": [1210.96, 1213.64],
-    "C": [1739.45, 1744.50, "fijo"],
-}
-CIERRE = ["B", "C"]
+# Sin cierre añadido (decisión de Paula): cada short acaba en la frase de
+# remate de su propio tramo, 0,25 s después de la última palabra.
+CIERRES = {}
+CIERRE = []
 
 SHORTS = {
     "w01-puerta-santa": {
@@ -110,7 +105,7 @@ SHORTS = {
         "cartelas": [],
     },
     "w11-epoca-tranquila": {
-        "tramos": [[1147.8, 1176.0]],
+        "tramos": [[1147.8, 1181.12]],
         "titulo": ["The quietest time", "to walk [in 2027]"],
         "pool": CAMINO,
         "cartelas": [["winter", 4.0, "Quietest", "Winter"], ["route", 4.5, "Or a quieter route", "English or Primitivo Way"]],
@@ -154,8 +149,25 @@ def rms(a, d):
     return 20 * np.log10(np.sqrt((x[: n * k].reshape(n, k) ** 2).mean(1)) + 1e-9)
 
 
+_PAL = None
+
+
+def fin_de_palabra(b):
+    """Los tramos se anotan con el inicio de su última palabra; devuelve su final
+    según Whisper (que lo da pronto, por eso luego se busca el silencio real).
+    Sin esto, el corte caía en una pausa dentro de la palabra ("20 | 27")."""
+    global _PAL
+    if _PAL is None:
+        d = json.load(open("/home/user/trabajo/yt/tr.json"))
+        _PAL = [w for seg in d["segs"] for w in seg["w"]]
+    cerca = [w for w in _PAL if abs(w[0] - b) < 0.12]
+    return max(cerca[0][1], b + 0.2) if cerca else b + 0.3
+
+
 def ajustar(a, b, ultimo):
-    """Entrada en el silencio previo; salida en el primer silencio real."""
+    """Entrada en el silencio previo; salida en el primer silencio real después
+    del final de la última palabra."""
+    b = fin_de_palabra(b)
     r = rms(a - 1.0, b - a + 3.0)
     t = lambda i: a - 1.0 + i / 100
     um = -50.0
