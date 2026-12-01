@@ -59,8 +59,20 @@ def main():
         if len(idx):
             ini = max(off, off + idx[0] / 100 - ANTES)
             dentro = [w[0] for w in palabras if off <= w[0] < off + d]
+            # si antes de la primera palabra hay más de 1 s de voz, Whisper se
+            # ha saltado algo: manda la voz
+            if dentro and sost[i0:int((min(dentro) - 0.12) * 100)].sum() > 100:
+                dentro = []
             if dentro:
-                ini = max(ini, min(dentro) - 0.15)
+                # manda la primera palabra: ni antes (risa, ruido al volver
+                # de la cámara) ni después (una palabra dicha flojito)
+                ini = max(off, min(dentro) - 0.12)
+                # Whisper a veces da la palabra tarde: se retrocede mientras
+                # siga habiendo voz pegada, hasta el silencio de antes
+                k = int(ini * 100)
+                while k > int(off * 100) and k > int((ini - 0.8) * 100) and not calla[k - 1]:
+                    k -= 1
+                ini = max(off, k / 100 - 0.05)
             fin = min(off + d, off + (idx[-1] + 3) / 100 + DESPUES)
             tramos.append([ini, fin])
         off += d
@@ -85,7 +97,12 @@ def main():
                 j = i
                 while j < top and calla[j]:
                     j += 1
-                if (j - i) / 100 > PAUSA_MAX and j < top:
+                # Solo se corta entre frases: la palabra de antes acaba en
+                # puntuación. Una pausa a media frase se deja, para no
+                # partirle la frase.
+                antes = [w for w in palabras if w[1] <= i / 100 + 0.3 and w[0] < i / 100]
+                fin_frase = (not palabras) or (antes and antes[-1][2].strip()[-1:] in ".?!,:;")
+                if (j - i) / 100 > PAUSA_MAX and j < top and fin_frase:
                     nuevos.append([cur, i / 100 + PAUSA_DEJA / 2])
                     cur = j / 100 - PAUSA_DEJA / 2
                 i = j
@@ -94,6 +111,8 @@ def main():
         nuevos.append([cur, b])
     tramos = nuevos
     json.dump(tramos, open(salida + ".tramos.json", "w"), indent=1)
+    if os.environ.get("SOLO_TRAMOS") == "1":
+        return
     tmp = salida + ".trozos"
     os.makedirs(tmp, exist_ok=True)
     lista = []
