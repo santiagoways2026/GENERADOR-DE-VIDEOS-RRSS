@@ -10,8 +10,9 @@ y acaba cada uno antes de elegir el trozo.
 import subprocess, sys, tempfile, os, json
 from PIL import Image
 
-FF = "/home/user/centrodecontrol/video/node_modules/@remotion/compositor-linux-x64-gnu/ffmpeg"
-FP = "/home/user/centrodecontrol/video/node_modules/@remotion/compositor-linux-x64-gnu/ffprobe"
+import shutil
+FF = shutil.which("ffmpeg") or "ffmpeg"
+FP = shutil.which("ffprobe") or "ffprobe"
 
 
 def duracion(src):

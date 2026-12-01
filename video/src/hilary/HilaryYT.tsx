@@ -2,6 +2,7 @@ import { AbsoluteFill, Composition, Easing, Img, interpolate, OffthreadVideo, Se
 import "../fuentes";
 import { easeOut, fontFamily, paleta } from "../brand/theme";
 import v1 from "./v1-edicion.json";
+import v1r from "./v1-recursos.json";
 
 /**
  * Vídeos horizontales de YouTube de Hilary (1920x1080).
@@ -304,6 +305,26 @@ const Recurso: React.FC<{ p: Pieza }> = ({ p }) => {
   const o = Math.min(interpolate(f, [0, 8], [0, 1], clamp), interpolate(f, [n - 8, n], [1, 0], clamp));
   const zoom = p.mapa ? 1 : interpolate(f, [0, n], [1, 1.06]);
   const esFoto = /\.(jpe?g|png)$/i.test(p.src as string);
+  if (p.ventana) {
+    // Ventana vertical a la izquierda, en el hueco libre junto a la persona:
+    // tarjeta de esquinas 22 px con la sombra de la marca, entra con fundido y
+    // un desplazamiento corto.
+    const e = interpolate(f, [0, 12], [0, 1], { ...clamp, easing: curva });
+    const s = interpolate(f, [n - 10, n], [1, 0], clamp);
+    return (
+      <AbsoluteFill>
+        <div style={{ position: "absolute", left: 72, top: 120, width: 470, height: 836, borderRadius: 22, overflow: "hidden", boxShadow: "0 8px 32px rgba(46,46,45,0.12)", border: "6px solid #FFFFFF", opacity: Math.min(e, s), transform: `translateX(${(1 - e) * -30}px)` }}>
+          <OffthreadVideo
+            src={staticFile(p.src as string)}
+            startFrom={Math.round(((p.desde as number) ?? 0) * FPS)}
+            muted
+            playbackRate={(p.velocidad as number) ?? 1}
+            style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: (p.encuadre as string) ?? "50% 50%", transform: `scale(${zoom})` }}
+          />
+        </div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: paleta.grafito }}>
       {esFoto ? (
@@ -397,9 +418,11 @@ export const CapasHilary: React.FC<{ e: Edicion }> = ({ e }) => {
   const piezas = [...e.piezas].sort((a, b) => capa(a.tipo) - capa(b.tipo));
   return (
     <AbsoluteFill>
-      <Sequence durationInFrames={Math.round(e.intro * fps)}>
-        <Portada titulo={e.titulo} dur={e.intro} />
-      </Sequence>
+      {e.intro > 0 ? (
+        <Sequence durationInFrames={Math.round(e.intro * fps)}>
+          <Portada titulo={e.titulo} dur={e.intro} />
+        </Sequence>
+      ) : null}
       {piezas.map((p, k) => {
         const C = PIEZAS[p.tipo];
         if (!C) return null;
@@ -413,7 +436,7 @@ export const CapasHilary: React.FC<{ e: Edicion }> = ({ e }) => {
   );
 };
 
-const EDICIONES = [v1 as unknown as Edicion];
+const EDICIONES = [v1 as unknown as Edicion, v1r as unknown as Edicion];
 
 export const ComposicionesHilaryYT: React.FC = () => (
   <>

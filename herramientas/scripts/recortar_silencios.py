@@ -117,8 +117,8 @@ def main():
     os.makedirs(tmp, exist_ok=True)
     lista = []
     escala = f"scale=-2:{alto}," if alto != 1080 else ""
-    crf = "24" if alto < 1080 else "18"
-    tope = ["-maxrate", "3M", "-bufsize", "6M"] if alto < 1080 else []
+    crf = "24" if alto < 1080 else "20"
+    tope = ["-maxrate", "3M", "-bufsize", "6M"] if alto < 1080 else ["-maxrate", "10M", "-bufsize", "20M"]
     for k, (a, b) in enumerate(tramos):
         n = max(1, round((b - a) * 30))
         d = n / 30
