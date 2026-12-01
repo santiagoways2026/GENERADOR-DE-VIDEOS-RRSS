@@ -103,7 +103,7 @@ def main():
             ["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-i", bruto, "-t", f"{d:.4f}",
              "-vf", "fps=30,format=yuv420p", "-frames:v", str(n),
              "-af", f"aresample=48000,apad,atrim=0:{d:.4f},afade=t=in:d=0.015,afade=t=out:st={max(0, d - 0.02):.4f}:d=0.02",
-             "-c:v", "libx264", "-preset", "fast", "-crf", "17", "-c:a", "pcm_s16le", f], check=True)
+             "-c:v", "libx264", "-preset", "fast", "-crf", os.environ.get("CRF", "17"), "-c:a", "pcm_s16le", f], check=True)
         lista.append(f"file '{os.path.abspath(f)}'")
     open(os.path.join(tmp, "lista.txt"), "w").write("\n".join(lista) + "\n")
     # Con poco disco: el bruto ya no hace falta (está en Drive) y se borra
