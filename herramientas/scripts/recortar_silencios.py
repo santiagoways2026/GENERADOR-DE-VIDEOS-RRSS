@@ -24,6 +24,9 @@ import numpy as np
 VOZ_DB = -35.0      # por encima: voz
 ANTES = 0.10        # s que se dejan antes de la primera palabra
 DESPUES = 0.25      # s que se dejan después de la última (CLAUDE.md: 0,25 s)
+SILENCIO_DB = -45.0 # por debajo: silencio de verdad (para las pausas internas)
+PAUSA_MAX = 0.7     # s: una pausa más larga dentro de un trozo se acorta
+PAUSA_DEJA = 0.35   # s que se dejan de esa pausa
 
 
 def energia(wav):
@@ -44,6 +47,7 @@ def main():
     palabras = json.load(open(sys.argv[6])) if len(sys.argv) > 6 else []
     r = energia(voz)
     habla = r > VOZ_DB
+    calla = r < SILENCIO_DB
     # voz sostenida: tres tramos de 10 ms seguidos
     sost = habla & np.r_[habla[1:], False] & np.r_[habla[2:], False, False]
     cortes = json.load(open(limpio + ".cortes.json"))
@@ -72,6 +76,23 @@ def main():
             if qb < b:
                 nuevos.append([qb, b])
         tramos = nuevos
+    # pausas largas dentro de un trozo (se queda pensando): se dejan en PAUSA_DEJA
+    nuevos = []
+    for a, b in tramos:
+        i, top, cur = int(a * 100), int(b * 100), a
+        while i < top:
+            if calla[i]:
+                j = i
+                while j < top and calla[j]:
+                    j += 1
+                if (j - i) / 100 > PAUSA_MAX and j < top:
+                    nuevos.append([cur, i / 100 + PAUSA_DEJA / 2])
+                    cur = j / 100 - PAUSA_DEJA / 2
+                i = j
+            else:
+                i += 1
+        nuevos.append([cur, b])
+    tramos = nuevos
     json.dump(tramos, open(salida + ".tramos.json", "w"), indent=1)
     tmp = salida + ".trozos"
     os.makedirs(tmp, exist_ok=True)
