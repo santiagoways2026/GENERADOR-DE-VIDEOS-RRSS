@@ -290,7 +290,7 @@ def construir(sid):
         if not m:
             print(f"  ! {sid}: no encuentro '{clave}'")
             continue
-        t0 = m[0]["en"]
+        t0 = max(m[0]["en"], 3.6)  # nunca encima del titular del principio (3,4 s)
         if cartelas and t0 < cartelas[-1]["en"] + cartelas[-1]["dur"]:
             t0 = cartelas[-1]["en"] + cartelas[-1]["dur"] + 0.1
         cartelas.append({"en": round(t0, 2), "dur": min(dur, round(total - t0 - 0.3, 2)), "principal": principal, "secundaria": ante})
