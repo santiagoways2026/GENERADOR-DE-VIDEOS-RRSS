@@ -3,8 +3,8 @@
  "intro": 3,
  "total": 612.83,
  "titulo": [
-  "Porto",
-  "or Baiona?"
+  "Portuguese",
+  "Coastal Camino"
  ],
  "piezas": [
   {
@@ -17,23 +17,34 @@
   {
    "tipo": "recurso",
    "en": 7.4,
-   "dur": 4.8,
-   "src": "hilary1/mapas/costa-seguimiento.mp4",
-   "desde": 0.0,
+   "dur": 8.0,
+   "src": "hilary1/mapas/costa-completa.mp4",
+   "desde": 0.3,
+   "velocidad": 1.0,
    "mapa": true
   },
   {
    "tipo": "recurso",
    "en": 33.6,
-   "dur": 8.4,
-   "src": "hilary1/mapas/costa-completa.mp4",
-   "desde": 0.0,
+   "dur": 8.5,
+   "src": "hilary1/mapas/costa-seguimiento.mp4",
+   "desde": 2.3,
+   "velocidad": 2.0,
+   "mapa": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 42.6,
+   "dur": 8.6,
+   "src": "hilary1/mapas/costa-baiona.mp4",
+   "desde": 2.3,
+   "velocidad": 2.0,
    "mapa": true
   },
   {
    "tipo": "dos",
-   "en": 42.1,
-   "dur": 15.6,
+   "en": 51.6,
+   "dur": 7.5,
    "opciones": [
     {
      "titulo": "Porto",
@@ -73,7 +84,8 @@
    "en": 72.4,
    "dur": 4.4,
    "src": "hilary1/mapas/caminos-sin-titulo.mp4",
-   "desde": 2.0,
+   "desde": 0.0,
+   "velocidad": 3.0,
    "mapa": true
   },
   {
@@ -104,7 +116,8 @@
    "en": 89.3,
    "dur": 4.0,
    "src": "hilary1/mapas/costa-seguimiento.mp4",
-   "desde": 0.2,
+   "desde": 0.6,
+   "velocidad": 1.5,
    "mapa": true
   },
   {
@@ -133,6 +146,15 @@
      "Beaches and boardwalks"
     ]
    ]
+  },
+  {
+   "tipo": "recurso",
+   "en": 106.7,
+   "dur": 4.6,
+   "src": "hilary1/mapas/costa-seguimiento.mp4",
+   "desde": 2.4,
+   "velocidad": 0.6,
+   "mapa": true
   },
   {
    "tipo": "etapa",
@@ -211,6 +233,14 @@
    ]
   },
   {
+   "tipo": "consejo",
+   "en": 169.0,
+   "dur": 5.0,
+   "antetitulo": "Stage 05",
+   "titulo": "Check the boat times the day before",
+   "texto": "Tide and weather can change them"
+  },
+  {
    "tipo": "etapa",
    "en": 173.9,
    "dur": 6.5,
@@ -228,6 +258,30 @@
      "Monastery of Oia"
     ]
    ]
+  },
+  {
+   "tipo": "consejo",
+   "en": 187.8,
+   "dur": 4.4,
+   "antetitulo": "Stage 06",
+   "titulo": "We can split it in two",
+   "texto": "31 km is a long day"
+  },
+  {
+   "tipo": "recurso",
+   "en": 193.1,
+   "dur": 6.0,
+   "src": "hilary1/mapas/costa-baiona.mp4",
+   "desde": 2.3,
+   "velocidad": 2.85,
+   "mapa": true
+  },
+  {
+   "tipo": "banda",
+   "en": 193.4,
+   "dur": 5.3,
+   "antetitulo": "Baiona",
+   "titulo": "The short route starts here"
   },
   {
    "tipo": "etapa",
@@ -266,6 +320,20 @@
      "Joins the Central route"
     ]
    ]
+  },
+  {
+   "tipo": "recurso",
+   "en": 219.0,
+   "dur": 2.4,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
+   "desde": 12.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 221.4,
+   "dur": 2.4,
+   "src": "hilary1/b/peregrinos/grupo-calle.mp4",
+   "desde": 0.0
   },
   {
    "tipo": "etapa",
@@ -345,64 +413,19 @@
   },
   {
    "tipo": "recurso",
-   "en": 106.7,
-   "dur": 4.6,
-   "src": "hilary1/mapas/costa-seguimiento.mp4",
-   "desde": 1.4,
-   "mapa": true
-  },
-  {
-   "tipo": "consejo",
-   "en": 169.0,
-   "dur": 5.0,
-   "antetitulo": "Stage 05",
-   "titulo": "Check the boat times the day before",
-   "texto": "Tide and weather can change them"
-  },
-  {
-   "tipo": "consejo",
-   "en": 187.8,
-   "dur": 4.4,
-   "antetitulo": "Stage 06",
-   "titulo": "We can split it in two",
-   "texto": "31 km is a long day"
-  },
-  {
-   "tipo": "recurso",
-   "en": 193.1,
-   "dur": 5.8,
-   "src": "hilary1/mapas/costa-seguimiento.mp4",
-   "desde": 7.6,
-   "mapa": true
-  },
-  {
-   "tipo": "banda",
-   "en": 193.4,
-   "dur": 5.3,
-   "antetitulo": "Baiona",
-   "titulo": "The short route starts here"
-  },
-  {
-   "tipo": "recurso",
-   "en": 219.0,
-   "dur": 2.4,
-   "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
-   "desde": 12.0
-  },
-  {
-   "tipo": "recurso",
    "en": 266.0,
-   "dur": 3.9,
-   "src": "hilary1/b/peregrinos/sendero-peregrinos.mp4",
-   "desde": 0.0
+   "dur": 4.2,
+   "src": "hilary1/mapas/costa-seguimiento.mp4",
+   "desde": 12.6,
+   "velocidad": 1.7,
+   "mapa": true
   },
   {
    "tipo": "recurso",
    "en": 270.2,
-   "dur": 3.4,
-   "src": "hilary1/mapas/costa-seguimiento.mp4",
-   "desde": 12.5,
-   "mapa": true
+   "dur": 3.5,
+   "src": "hilary1/b/peregrinos/sendero-peregrinos.mp4",
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
@@ -410,6 +433,13 @@
    "dur": 2.0,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-4.mp4",
    "desde": 3.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 275.7,
+   "dur": 1.9,
+   "src": "hilary1/b/santiago/soportales-rua.mp4",
+   "desde": 0.5
   },
   {
    "tipo": "recurso",
@@ -449,6 +479,15 @@
    "desde": 1.0
   },
   {
+   "tipo": "servicio",
+   "en": 322.0,
+   "dur": 6.6,
+   "icono": "casa",
+   "antetitulo": "The other way",
+   "titulo": "HOTELS AND GUESTHOUSES",
+   "texto": "Your own room and your own bathroom"
+  },
+  {
    "tipo": "recurso",
    "en": 324.2,
    "dur": 2.4,
@@ -461,15 +500,6 @@
    "dur": 2.1,
    "src": "hilary1/b/hoteles/habitacion-ventanal.mp4",
    "desde": 0.0
-  },
-  {
-   "tipo": "servicio",
-   "en": 322.0,
-   "dur": 6.6,
-   "icono": "casa",
-   "antetitulo": "The other way",
-   "titulo": "HOTELS AND GUESTHOUSES",
-   "texto": "Your own room and your own bathroom"
   },
   {
    "tipo": "recurso",
@@ -493,6 +523,15 @@
    "desde": 0.0
   },
   {
+   "tipo": "servicio",
+   "en": 343.9,
+   "dur": 6.2,
+   "icono": "maleta",
+   "antetitulo": "Included",
+   "titulo": "LUGGAGE TRANSFER",
+   "texto": "Your suitcase travels to the next hotel"
+  },
+  {
    "tipo": "recurso",
    "en": 345.0,
    "dur": 1.4,
@@ -505,15 +544,6 @@
    "dur": 2.0,
    "src": "hilary1/b/servicios/TRANSPORTE-EQUIPAJE.mp4",
    "desde": 2.0
-  },
-  {
-   "tipo": "servicio",
-   "en": 343.9,
-   "dur": 6.2,
-   "icono": "maleta",
-   "antetitulo": "Included",
-   "titulo": "LUGGAGE TRANSFER",
-   "texto": "Your suitcase travels to the next hotel"
   },
   {
    "tipo": "recurso",
@@ -682,6 +712,13 @@
   },
   {
    "tipo": "recurso",
+   "en": 497.3,
+   "dur": 2.9,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-3.mp4",
+   "desde": 4.0
+  },
+  {
+   "tipo": "recurso",
    "en": 500.8,
    "dur": 2.8,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
@@ -797,27 +834,6 @@
    "tipo": "cierre",
    "en": 601.3,
    "dur": 11.5
-  },
-  {
-   "tipo": "recurso",
-   "en": 221.4,
-   "dur": 2.4,
-   "src": "hilary1/b/peregrinos/grupo-calle.mp4",
-   "desde": 0.0
-  },
-  {
-   "tipo": "recurso",
-   "en": 275.7,
-   "dur": 1.9,
-   "src": "hilary1/b/santiago/soportales-rua.mp4",
-   "desde": 0.5
-  },
-  {
-   "tipo": "recurso",
-   "en": 497.3,
-   "dur": 2.9,
-   "src": "hilary1/b/servicios/PLANOS-RECURSO-3.mp4",
-   "desde": 4.0
   }
  ]
 }

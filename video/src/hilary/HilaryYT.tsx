@@ -330,9 +330,9 @@ const Portada: React.FC<{ titulo: [string, string]; dur: number }> = ({ titulo, 
   return (
     <AbsoluteFill style={{ backgroundColor: paleta.blanco, opacity: s, alignItems: "center", justifyContent: "center", fontFamily }}>
       <div style={{ display: "flex", alignItems: "center", gap: 56 }}>
-        <Img src={staticFile("logo/santiago-ways-verde.png")} style={{ height: 210, opacity: e }} />
+        <Img src={staticFile("logo/santiago-ways-verde.png")} style={{ height: 170, opacity: e }} />
         <div style={{ width: 5, height: 300 * e, background: paleta.verdeWays, borderRadius: 4 }} />
-        <div style={{ fontSize: 76, fontWeight: 800, color: paleta.sendero, lineHeight: 1.1, opacity: e, transform: `translateX(${(1 - e) * -30}px)` }}>
+        <div style={{ fontSize: 76, fontWeight: 800, color: paleta.sendero, lineHeight: 1.1, whiteSpace: "nowrap", opacity: e, transform: `translateX(${(1 - e) * -30}px)` }}>
           {titulo[0]}
           <br />
           {titulo[1]}
