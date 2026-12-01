@@ -106,6 +106,10 @@ def main():
              "-c:v", "libx264", "-preset", "fast", "-crf", "17", "-c:a", "pcm_s16le", f], check=True)
         lista.append(f"file '{os.path.abspath(f)}'")
     open(os.path.join(tmp, "lista.txt"), "w").write("\n".join(lista) + "\n")
+    # Con poco disco: el bruto ya no hace falta (está en Drive) y se borra
+    # antes de juntar los trozos.
+    if os.environ.get("BORRAR_BRUTO") == "1":
+        os.remove(bruto)
     subprocess.run(
         ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "lista.txt"),
          "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", salida], check=True)
