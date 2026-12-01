@@ -12,7 +12,8 @@
    "en": 8.51,
    "dur": 2.96,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "sinSalida": true
   },
   {
    "tipo": "recurso",
@@ -20,7 +21,8 @@
    "dur": 7.7,
    "src": "hilary1/mapas/costa-completa.mp4",
    "desde": 0.3,
-   "mapa": true
+   "mapa": true,
+   "sinEntrada": true
   },
   {
    "tipo": "recurso",
@@ -81,15 +83,17 @@
    "en": 145.66,
    "dur": 2.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
-   "desde": 6.75
+   "desde": 6.75,
+   "sinSalida": true
   },
   {
    "tipo": "recurso",
-   "en": 148.48,
+   "en": 148.37,
    "dur": 3.2,
    "src": "hilary1/b/peregrinos/mojon-sendero.mp4",
    "desde": 0.0,
-   "velocidad": 0.5
+   "velocidad": 0.5,
+   "sinEntrada": true
   },
   {
    "tipo": "recurso",
@@ -105,14 +109,16 @@
    "en": 209.76,
    "dur": 2.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 8.75
+   "desde": 8.75,
+   "sinSalida": true
   },
   {
    "tipo": "recurso",
-   "en": 213.0,
+   "en": 212.47,
    "dur": 2.4,
    "src": "hilary1/b/peregrinos/grupo-calle.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "sinEntrada": true
   },
   {
    "tipo": "recurso",
@@ -142,28 +148,32 @@
    "en": 257.76,
    "dur": 4.0,
    "src": "hilary1/b/peregrinos/sendero-peregrinos.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "sinSalida": true
   },
   {
    "tipo": "recurso",
-   "en": 262.18,
+   "en": 261.76,
    "dur": 1.96,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-4.mp4",
-   "desde": 1.25
+   "desde": 1.25,
+   "sinEntrada": true
   },
   {
    "tipo": "recurso",
    "en": 266.92,
    "dur": 2.2,
    "src": "hilary1/b/santiago/plaza-obradoiro.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "sinSalida": true
   },
   {
    "tipo": "recurso",
    "en": 269.12,
    "dur": 1.7,
    "src": "hilary1/b/peregrinos/plaza-peregrinos.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "sinEntrada": true
   },
   {
    "tipo": "recurso",
@@ -223,21 +233,25 @@
    "en": 467.83,
    "dur": 3.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 69.0
+   "desde": 69.0,
+   "sinSalida": true
   },
   {
    "tipo": "recurso",
-   "en": 471.66,
+   "en": 471.54,
    "dur": 4.28,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 102.75
+   "desde": 102.75,
+   "sinEntrada": true,
+   "sinSalida": true
   },
   {
    "tipo": "recurso",
-   "en": 475.94,
+   "en": 475.82,
    "dur": 2.53,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
-   "desde": 12.5
+   "desde": 12.5,
+   "sinEntrada": true
   },
   {
    "tipo": "recurso",
@@ -265,14 +279,16 @@
    "en": 518.86,
    "dur": 1.46,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
-   "desde": 9.5
+   "desde": 9.5,
+   "sinSalida": true
   },
   {
    "tipo": "recurso",
-   "en": 520.6,
+   "en": 520.32,
    "dur": 2.96,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 124.75
+   "desde": 124.75,
+   "sinEntrada": true
   },
   {
    "tipo": "recurso",

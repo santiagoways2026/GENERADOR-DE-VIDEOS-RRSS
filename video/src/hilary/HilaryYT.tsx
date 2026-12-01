@@ -302,7 +302,9 @@ const Fotos: React.FC<{ p: Pieza }> = ({ p }) => {
 const Recurso: React.FC<{ p: Pieza }> = ({ p }) => {
   const f = useCurrentFrame();
   const n = Math.round(p.dur * FPS);
-  const o = Math.min(interpolate(f, [0, 8], [0, 1], clamp), interpolate(f, [n - 8, n], [1, 0], clamp));
+  // Entre dos recursos pegados el corte es seco: sin fundido, para que no
+  // asome la persona medio segundo entre uno y otro.
+  const o = Math.min(p.sinEntrada ? 1 : interpolate(f, [0, 8], [0, 1], clamp), p.sinSalida ? 1 : interpolate(f, [n - 8, n], [1, 0], clamp));
   const zoom = p.mapa ? 1 : interpolate(f, [0, n], [1, 1.06]);
   const esFoto = /\.(jpe?g|png)$/i.test(p.src as string);
   if (p.ventana) {

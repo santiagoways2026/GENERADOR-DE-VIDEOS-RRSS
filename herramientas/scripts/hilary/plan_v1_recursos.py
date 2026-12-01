@@ -105,6 +105,15 @@ for a, b in zip(piezas, piezas[1:]):
             fin = a['desde'] + a['dur'] * v
             ok = [y for x, y in pl if a['desde'] < y <= fin + 0.02]
             if ok: a['dur'] = round((max(ok) - a['desde'] - 0.04) / v, 2)
+# Recursos casi pegados (menos de 1 s entre uno y otro, a pantalla completa):
+# el siguiente arranca justo cuando acaba el anterior y se corta en seco.
+for a, b in zip(piezas, piezas[1:]):
+    if a.get('ventana') or b.get('ventana'): continue
+    hueco = b['en'] - (a['en'] + a['dur'])
+    if -0.05 <= hueco < 1.0:
+        b['en'] = round(a['en'] + a['dur'], 2)
+        a['sinSalida'] = True; b['sinEntrada'] = True
+        print('PEGADOS', a['src'].split('/')[-1], '->', b['src'].split('/')[-1], f'hueco {hueco:.2f}', f"en {int(b['en']//60)}:{b['en']%60:04.1f}")
 ed = {'id': 'v1-recursos', 'intro': 0, 'total': TOTAL, 'titulo': ['Portuguese', 'Coastal Camino'], 'piezas': piezas}
 json.dump(ed, open('/home/user/GENERADOR-DE-VIDEOS-RRSS/video/src/hilary/v1-recursos.json', 'w'), ensure_ascii=False, indent=1)
 cub = sum(p['dur'] for p in piezas)
