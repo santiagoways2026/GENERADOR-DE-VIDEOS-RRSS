@@ -104,30 +104,22 @@
    "src": "hilary1/mapas/costa-baiona.mp4",
    "desde": 2.3,
    "velocidad": 1.9,
-   "mapa": true,
-   "sinSalida": true
-  },
-  {
-   "tipo": "recurso",
-   "en": 52.23,
-   "dur": 2.4,
-   "src": "hilary1/b/nuevos/santiago-plaza-obradoiro-gente-abrazandose.mp4",
-   "desde": 0.0
+   "mapa": true
   },
   {
    "tipo": "recurso",
    "en": 60.14,
    "dur": 4.2,
    "src": "hilary1/b/nuevos/chicha-acostada-mirando-movil.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
    "en": 70.29,
    "dur": 2.6,
    "src": "hilary1/b/nuevos/pareja-mayor-encima-de-mojon.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
@@ -142,8 +134,7 @@
    "en": 80.07,
    "dur": 2.3,
    "src": "hilary1/b/nuevos/senor-ensenando-compostela-sellada.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
@@ -151,37 +142,38 @@
    "dur": 9.56,
    "src": "hilary1/b/nuevos/6644883-porto-autumn-river-boats-historic-architecture-by-chelsea-abbott-artlist-4k.mp4",
    "desde": 0.0,
-   "velocidad": 0.41
+   "velocidad": 0.41,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
    "en": 99.64,
    "dur": 4.0,
    "src": "hilary1/b/nuevos/perosna-con-mochila-cmaianndo-por-playa-arnea.mp4",
-   "desde": 3.0,
-   "ventana": "h"
+   "desde": 3.0
   },
   {
    "tipo": "recurso",
    "en": 106.61,
    "dur": 3.5,
    "src": "hilary1/b/nuevos/playas-de-protugal.mp4",
-   "desde": 10.0
+   "desde": 10.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
    "en": 117.63,
    "dur": 4.5,
    "src": "hilary1/b/nuevos/portugal-cmaino-costa.mp4",
-   "desde": 7.0,
-   "ventana": "h"
+   "desde": 7.0
   },
   {
    "tipo": "recurso",
    "en": 128.48,
    "dur": 3.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
-   "desde": 3.0
+   "desde": 3.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
@@ -197,7 +189,6 @@
    "dur": 2.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
    "desde": 6.75,
-   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -206,8 +197,7 @@
    "dur": 3.2,
    "src": "hilary1/b/peregrinos/mojon-sendero.mp4",
    "desde": 0.0,
-   "velocidad": 0.5,
-   "ventana": "h"
+   "velocidad": 0.5
   },
   {
    "tipo": "recurso",
@@ -240,15 +230,15 @@
    "en": 184.13,
    "dur": 3.5,
    "src": "hilary1/b/nuevos/playas-de-protugal.mp4",
-   "desde": 18.0
+   "desde": 18.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
    "en": 193.99,
    "dur": 3.5,
    "src": "hilary1/b/nuevos/perosna-con-mochila-cmaianndo-por-playa-arnea.mp4",
-   "desde": 12.0,
-   "ventana": "h"
+   "desde": 12.0
   },
   {
    "tipo": "recurso",
@@ -256,6 +246,7 @@
    "dur": 2.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
    "desde": 8.75,
+   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -263,7 +254,8 @@
    "en": 212.07,
    "dur": 3.3,
    "src": "hilary1/b/nuevos/perosna-spro-el-cmaino-sonriendo.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
@@ -271,15 +263,15 @@
    "dur": 3.39,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-2.mp4",
    "desde": 0.0,
-   "velocidad": 0.8,
-   "ventana": "h"
+   "velocidad": 0.8
   },
   {
    "tipo": "recurso",
    "en": 230.24,
    "dur": 2.21,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-3.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
@@ -311,7 +303,6 @@
    "dur": 4.02,
    "src": "hilary1/b/nuevos/perosna-cmqaiando-llegad-snatiago.mp4",
    "desde": 0.0,
-   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -319,8 +310,7 @@
    "en": 261.38,
    "dur": 4.0,
    "src": "hilary1/b/nuevos/basilica-snatiago-plaza-obradoiro.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
@@ -328,7 +318,6 @@
    "dur": 2.6,
    "src": "hilary1/b/nuevos/llegada-a-santiago.mp4",
    "desde": 3.0,
-   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -336,8 +325,7 @@
    "en": 268.72,
    "dur": 1.8,
    "src": "hilary1/b/nuevos/santiago-plaza-obradoiro-gente.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
@@ -354,22 +342,23 @@
    "dur": 4.0,
    "src": "hilary1/b/peregrinos/sendero-pareja.mp4",
    "desde": 0.0,
-   "velocidad": 0.52
+   "velocidad": 0.52,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
    "en": 310.01,
    "dur": 9.6,
    "src": "hilary1/b/hoteles/HOTELES.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
    "en": 324.13,
    "dur": 3.8,
    "src": "hilary1/b/nuevos/desayuno.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
@@ -377,7 +366,6 @@
    "dur": 7.5,
    "src": "hilary1/b/servicios/TRANSPORTE-EQUIPAJE.mp4",
    "desde": 0.0,
-   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -385,8 +373,7 @@
    "en": 337.02,
    "dur": 3.6,
    "src": "hilary1/b/nuevos/chciha-poneidno-mochila-con-logo-snatiagoways.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
@@ -394,6 +381,7 @@
    "dur": 2.0,
    "src": "hilary1/b/nuevos/sellando-credencial.mp4",
    "desde": 0.0,
+   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -401,7 +389,8 @@
    "en": 346.1,
    "dur": 5.0,
    "src": "hilary1/b/nuevos/app.mp4",
-   "desde": 1.0
+   "desde": 1.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
@@ -416,38 +405,37 @@
    "en": 370.12,
    "dur": 4.0,
    "src": "hilary1/b/nuevos/569400-sea-bridge-rocks-ocean-by-jmg-visuals-artlist-4k.mp4",
-   "desde": 0.8,
-   "ventana": "h"
+   "desde": 0.8
   },
   {
    "tipo": "recurso",
    "en": 431.53,
    "dur": 2.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 115.5
+   "desde": 115.5,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
    "en": 436.11,
    "dur": 3.9,
    "src": "hilary1/b/nuevos/hombre-atando-botas.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
    "en": 442.77,
    "dur": 3.0,
    "src": "hilary1/b/nuevos/botas.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
    "en": 459.37,
    "dur": 3.2,
    "src": "hilary1/b/nuevos/perosna-spro-el-cmaino-sonriendo.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
@@ -455,6 +443,7 @@
    "dur": 3.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
    "desde": 69.0,
+   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -463,6 +452,7 @@
    "dur": 4.28,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
    "desde": 102.75,
+   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -470,30 +460,30 @@
    "en": 475.02,
    "dur": 2.53,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
-   "desde": 12.5
+   "desde": 12.5,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
    "en": 482.38,
    "dur": 1.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 3.0,
-   "ventana": "h"
+   "desde": 3.0
   },
   {
    "tipo": "recurso",
    "en": 485.4,
    "dur": 4.0,
    "src": "hilary1/b/nuevos/encendiendo-fuego-chimenea.mp4",
-   "desde": 0.5
+   "desde": 0.5,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
    "en": 492.18,
    "dur": 3.7,
    "src": "hilary1/b/nuevos/pan.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
@@ -501,6 +491,7 @@
    "dur": 2.1,
    "src": "hilary1/b/nuevos/pulpo.mp4",
    "desde": 0.0,
+   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -508,15 +499,15 @@
    "en": 502.54,
    "dur": 3.2,
    "src": "hilary1/b/nuevos/pimientos-d-epadron.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
    "en": 508.9,
    "dur": 3.3,
    "src": "hilary1/b/nuevos/caldo-gallego.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
@@ -524,6 +515,7 @@
    "dur": 1.46,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
    "desde": 9.5,
+   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -531,7 +523,8 @@
    "en": 519.92,
    "dur": 2.96,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 124.75
+   "desde": 124.75,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
@@ -539,15 +532,15 @@
    "dur": 3.2,
    "src": "hilary1/b/peregrinos/mojon-sendero.mp4",
    "desde": 0.0,
-   "velocidad": 0.5,
-   "ventana": "h"
+   "velocidad": 0.5
   },
   {
    "tipo": "recurso",
    "en": 533.7,
    "dur": 3.46,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 80.25
+   "desde": 80.25,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
