@@ -42,7 +42,7 @@ M = 'hilary1/mapas/'; B = 'hilary1/b/'; PR = B + 'servicios/PLANOS-RECURSO.mp4';
 # 0:00 gancho: costa portuguesa
 rec(0.0, t('the ocean beside you') + 0.4, N + 'portugal-cmaino-costa.mp4', 0.0)
 rec(t('the ocean beside you'), t('little fishing villages') - t('the ocean beside you') + 0.4, N + '569400-sea-bridge-rocks-ocean-by-jmg-visuals-artlist-4k.mp4', 0.0)
-rec(t('little fishing villages'), t('this is the portuguese coastal') - t('little fishing villages') + 0.2, N + '6644883-porto-autumn-river-boats-historic-architecture-by-chelsea-abbott-artlist-4k.mp4', 0.0)
+rec(t('little fishing villages'), t('this is the portuguese coastal') - t('little fishing villages') + 0.2, N + 'pueblo-pesquero.mp4', 2.0)
 mapa(t('this is the portuguese coastal') - 0.2, M + 'costa-completa.mp4', 0.3, 8.0, 1.0)
 mapa(t('the full coastal camino from porto') - 0.1, M + 'costa-seguimiento.mp4', 2.3, 19.9, 1.9)
 rec(t('a night in santiago to celebrate'), 2.4, N + 'santiago-plaza-obradoiro-gente-abrazandose.mp4', 0.0)
