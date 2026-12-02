@@ -269,26 +269,45 @@
   {
    "tipo": "recurso",
    "en": 308.97,
-   "dur": 3.2,
-   "src": "hilary1/b/hoteles/habitacion-ventanal.mp4",
+   "dur": 3.0,
+   "src": "hilary1/b/hoteles/HOTELES.mp4",
    "desde": 0.0,
-   "velocidad": 0.65,
    "completo": true,
    "sinSalida": true
   },
   {
    "tipo": "recurso",
-   "en": 311.77,
-   "dur": 7.2,
-   "src": "hilary1/b/hoteles/HOTELES.mp4",
+   "en": 311.57,
+   "dur": 2.04,
+   "src": "hilary1/b/hoteles/habitacion-piedra.mp4",
    "desde": 0.0,
+   "velocidad": 0.6,
+   "completo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 313.21,
+   "dur": 2.45,
+   "src": "hilary1/b/hoteles/HOTELES.mp4",
+   "desde": 7.25,
    "completo": true
   },
   {
    "tipo": "recurso",
-   "en": 324.13,
-   "dur": 3.8,
-   "src": "hilary1/b/nuevos/desayuno.mp4",
+   "en": 318.83,
+   "dur": 2.7,
+   "src": "hilary1/b/hoteles/habitacion-buhardilla.mp4",
+   "desde": 0.0,
+   "velocidad": 0.6,
+   "completo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 321.13,
+   "dur": 3.6,
+   "src": "hilary1/b/nuevos/hotel.mp4",
    "desde": 0.0,
    "completo": true
   },

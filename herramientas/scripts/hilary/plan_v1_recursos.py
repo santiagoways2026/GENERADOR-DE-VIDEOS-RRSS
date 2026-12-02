@@ -88,9 +88,11 @@ rec(t('you can walk 25'), 4.0, B + 'peregrinos/sendero-pareja.mp4', 0.0, 0.52)
 # hoteles y equipaje
 # Hoteles: secuencia seguida a pantalla completa, encadenada, con todos los planos bonitos
 H = B + 'hoteles/'
-rec(t('hotels and rural houses'), 3.2, H + 'habitacion-ventanal.mp4', 0.0, 0.65, completo=True)
-rec(t('with your own room'), 7.2, H + 'HOTELES.mp4', 0.0, completo=True)
-rec(t('really feel looked after'), 3.8, N + 'desayuno.mp4', 0.0, completo=True)
+rec(t('hotels and rural houses'), 3.0, H + 'HOTELES.mp4', 0.0, completo=True)                     # casa de piedra por fuera
+rec(t('with your own room'), 2.8, H + 'habitacion-piedra.mp4', 0.0, 0.6, completo=True)          # habitación cálida
+rec(t('your own bathroom'), 2.45, H + 'HOTELES.mp4', 7.25, completo=True)                       # habitación con vistas al lago
+rec(t('chosen personally') - 0.6, 2.7, H + 'habitacion-buhardilla.mp4', 0.0, 0.6, completo=True) # buhardilla de madera
+rec(t('family run places') - 0.4, 3.6, N + 'hotel.mp4', 0.0, completo=True)                      # casa rural por fuera
 rec(t('your suitcase at reception') - 0.4, 7.5, B + 'servicios/TRANSPORTE-EQUIPAJE.mp4', 0.0)
 rec(t('with a small day pack'), 3.6, N + 'chciha-poneidno-mochila-con-logo-snatiagoways.mp4', 0.0)
 rec(t('your pilgrims credential', 300), 2.4, N + 'sellando-credencial.mp4', 0.0)
