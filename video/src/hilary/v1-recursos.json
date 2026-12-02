@@ -330,7 +330,8 @@
    "dur": 4.0,
    "src": "hilary1/b/nuevos/v60.mp4",
    "desde": 0.0,
-   "ventana": true
+   "ventana": true,
+   "tamano": 0.55
   },
   {
    "tipo": "recurso",

@@ -96,6 +96,7 @@ rec(t('with a small day pack'), 3.6, N + 'chciha-poneidno-mochila-con-logo-snati
 rec(t('your pilgrims credential', 300), 2.4, N + 'sellando-credencial.mp4', 0.0)
 rec(t('your pilgrims credential', 300) + 2.0, 5.0, N + 'app.mp4', 1.0)
 rec(t('the hotels luggage'), 4.0, N + 'v60.mp4', 0.0, ventana=True)
+piezas[-1]['tamano'] = 0.55  # la etiqueta de la maleta no debe leerse
 # parte honesta
 rec(t('by the sea is stronger'), 4.0, N + '569400-sea-bridge-rocks-ocean-by-jmg-visuals-artlist-4k.mp4', 0.8)
 # forma y calzado
