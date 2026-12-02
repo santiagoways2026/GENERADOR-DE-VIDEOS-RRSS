@@ -10,6 +10,7 @@ def t(frase, desde=0.0):
         if toks[i:i + len(f)] == f: return W[i][0]
     raise SystemExit(f'no encuentro: {frase}')
 def dur(src):
+    if src.lower().endswith(('.jpg', '.png')): return 1e9
     return float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',P+src],capture_output=True,text=True).stdout)
 PL = {}
 for l in open('/home/user/trabajo/hil1/plan/planos.txt'):
@@ -36,65 +37,85 @@ def rec(en, d, src, desde=0.0, vel=1.0, ventana=False, mapa=False, encuadre=None
     piezas.append(p)
 def mapa(en, src, desde, hasta, vel):
     rec(en, (hasta - desde) / vel, src, desde, vel, mapa=True)
-M = 'hilary1/mapas/'; B = 'hilary1/b/'; PR = B + 'servicios/PLANOS-RECURSO.mp4'
+M = 'hilary1/mapas/'; B = 'hilary1/b/'; PR = B + 'servicios/PLANOS-RECURSO.mp4'; N = B + 'nuevos/'
 
-# 0:00 gancho
-rec(t('wooden boardwalks') - 0.3, 3.0, B + 'servicios/PLANOS-RECURSO-1.mp4', 0.0)            # río y bosque
-mapa(t('this is the portuguese coastal') - 0.2, M + 'costa-completa.mp4', 0.3, 8.0, 1.0)     # mapa rápido entero
-# 0:32 Porto: mapa lento entero, acelerado
+# 0:00 gancho: costa portuguesa
+rec(0.0, t('the ocean beside you') + 0.4, N + 'portugal-cmaino-costa.mp4', 0.0)
+rec(t('the ocean beside you'), t('little fishing villages') - t('the ocean beside you') + 0.4, N + '569400-sea-bridge-rocks-ocean-by-jmg-visuals-artlist-4k.mp4', 0.0)
+rec(t('little fishing villages'), t('this is the portuguese coastal') - t('little fishing villages') + 0.2, N + '6644883-porto-autumn-river-boats-historic-architecture-by-chelsea-abbott-artlist-4k.mp4', 0.0)
+mapa(t('this is the portuguese coastal') - 0.2, M + 'costa-completa.mp4', 0.3, 8.0, 1.0)
 mapa(t('the full coastal camino from porto') - 0.1, M + 'costa-seguimiento.mp4', 2.3, 19.9, 1.9)
-# 0:58 a tu ritmo
-rec(t('more days shorter stages'), 4.0, B + 'hoteles/habitacion-alojamiento.mp4', 0.0, 0.8, ventana=True)
-# 1:05 nuevo en el Camino
-rec(t('many pilgrims are over'), 3.0, PR, 33.0)                                               # grupo de peregrinos
-# credencial: vídeo vertical de peregrinos sellando, en la ventana lateral
+rec(t('a night in santiago to celebrate'), 2.4, N + 'santiago-plaza-obradoiro-gente-abrazandose.mp4', 0.0)
+rec(t('more days shorter stages'), 4.2, N + 'chicha-acostada-mirando-movil.mp4', 0.0)
+# nuevo en el Camino y credencial
+rec(t('many pilgrims are over'), 2.6, N + 'pareja-mayor-encima-de-mojon.mp4', 0.0)
 rec(t('walk at least the last'), t('receive the compostela') - t('walk at least the last'), B + 'credencial/sello-credencial.mp4', 0.0, ventana=True)
-rec(t('receive the compostela'), 2.0, B + 'servicios/PLANOS-RECURSO-4.mp4', 1.25)             # compostelas
-rec(t('your pilgrims credential', 300), 3.6, B + 'credencial/sello-credencial.mp4', 9.5, ventana=True)
-# 1:38 el Atlántico / etapas de Portugal
-rec(t('the atlantic walks with you'), 3.0, PR, 3.0)
-rec(t('flat and easy to follow') - 0.2, 2.6, B + 'peregrinos/pareja-sendero.mp4', 0.0, 0.9)
-rec(t('the route turns inland'), 3.0, B + 'servicios/PLANOS-RECURSO-1.mp4', 4.5)             # bosque
+rec(t('receive the compostela'), 2.3, N + 'senor-ensenando-compostela-sellada.mp4', 0.0)
+# Oporto y primeras etapas por la costa
+rec(t('officially begins in porto'), 3.9, N + '6644883-porto-autumn-river-boats-historic-architecture-by-chelsea-abbott-artlist-4k.mp4', 0.0, 1.0)
+rec(t('a night in porto'), 3.6, N + 'hotel.mp4', 0.0)
+rec(t('the atlantic walks with you'), 4.0, N + 'perosna-con-mochila-cmaianndo-por-playa-arnea.mp4', 3.0)
+rec(t('beaches and wooden boardwalks'), 3.5, N + 'playas-de-protugal.mp4', 10.0)
+rec(t('wooden boardwalks small coastal paths'), 4.5, N + 'portugal-cmaino-costa.mp4', 7.0)
+rec(t('the route turns inland'), 3.0, B + 'servicios/PLANOS-RECURSO-1.mp4', 4.5)
+rec(t('take the funicular'), 4.0, N + 'basilics-santa-lucia.jpg', 0.0)
 rec(t('sea pine forest'), 3.0, B + 'servicios/PLANOS-RECURSO-1.mp4', 7.5)
 rec(t('you can feel spain getting'), 3.2, B + 'peregrinos/mojon-sendero.mp4', 0.0, 0.5)
-# 3:03 la ruta corta empieza en Baiona: mapa lento entero, acelerado
+# etapa 6: Oia, Silleiro, Cíes
+rec(t('the monastery of'), 2.4, N + 'monasterio-de-oia.jpg', 0.0)
+rec(t('the monastery of') + 2.4, 2.2, N + 'cabo-silleiro.jpg', 0.0)
+rec(t('the monastery of') + 4.6, 3.0, N + 'islas-cies.jpg', 0.0, ventana=True, encuadre='50% 50%')
 mapa(t('this is where the short route') - 0.1, M + 'costa-baiona.mp4', 2.3, 19.9, 1.9)
-# 3:24 Redondela: más peregrinos
+rec(t('beaches seaside'), 3.5, N + 'playas-de-protugal.mp4', 18.0)
 rec(t('from this point'), 3.0, PR, 9.0)
-rec(t('many more buen caminos'), 2.4, B + 'peregrinos/grupo-calle.mp4', 0.0)
-rec(t('green rural galicia'), 3.0, B + 'servicios/PLANOS-RECURSO-2.mp4', 0.0, 0.8)            # puente de piedra y río
+rec(t('many more buen caminos'), 3.3, N + 'perosna-spro-el-cmaino-sonriendo.mp4', 0.0)
+rec(t('green rural galicia'), 3.0, B + 'servicios/PLANOS-RECURSO-2.mp4', 0.0, 0.8)
 rec(t('forest in small villages'), 3.0, B + 'servicios/PLANOS-RECURSO-3.mp4', 0.0)
+rec(t('thermal waters'), 3.0, N + 'fuentes-termales.jpg', 0.0)
+rec(t('thermal waters') + 2.6, 2.7, N + '121.mp4', 0.0)
 rec(t('according to legend'), 3.3, B + 'santiago/capilla-piedra.mp4', 0.0, ventana=True)
-rec(t('the most emotional day'), 4.0, B + 'peregrinos/sendero-peregrinos.mp4', 0.0)
-rec(t('city getting closer') + 1.0, 3.0, B + 'servicios/PLANOS-RECURSO-4.mp4', 3.0)          # torres de la catedral
-rec(t('people just sit down') - 2.2, 2.2, B + 'santiago/plaza-obradoiro.mp4', 0.0)
-rec(t('people just sit down'), 1.7, B + 'peregrinos/plaza-peregrinos.mp4', 0.0)
-# 4:37 albergues
+# llegada a Santiago
+rec(t('the most emotional day'), 4.4, N + 'perosna-cmqaiando-llegad-snatiago.mp4', 0.0)
+rec(t('city getting closer') + 0.6, 4.0, N + 'basilica-snatiago-plaza-obradoiro.mp4', 0.0)
+rec(t('people just sit down') - 2.6, 2.6, N + 'llegada-a-santiago.mp4', 3.0)
+rec(t('people just sit down'), 1.8, N + 'santiago-plaza-obradoiro-gente.mp4', 0.0)
+# albergues
 rec(t('shared dormitories'), 3.0, B + 'hoteles/habitacion-camas-a.mp4', 0.0, 0.7, ventana=True)
 rec(t('you can walk 25'), 4.0, B + 'peregrinos/sendero-pareja.mp4', 0.0, 0.52)
-# 5:08 hoteles y equipaje
+# hoteles y equipaje
 rec(t('rural houses booked'), 9.6, B + 'hoteles/HOTELES.mp4', 0.0)
-rec(t('family run places'), 4.3, B + 'hoteles/jardin-alojamiento.mp4', 0.0, ventana=True)
+rec(t('really feel looked after'), 3.8, N + 'desayuno.mp4', 0.0)
 rec(t('your suitcase at reception') - 0.4, 7.5, B + 'servicios/TRANSPORTE-EQUIPAJE.mp4', 0.0)
-# 7:08 forma y calzado
-rec(t('if you can walk four'), 3.0, PR, 115.5)
-rec(t('wear trail shoes'), 2.7, B + 'servicios/PLANOS-RECURSO-2.mp4', 5.5)                   # pies caminando
-rec(t('so many people come back'), 2.5, PR, 69.0)                                            # brindis
-# 7:48 estaciones
+rec(t('with a small day pack'), 3.6, N + 'chciha-poneidno-mochila-con-logo-snatiagoways.mp4', 0.0)
+rec(t('your pilgrims credential', 300), 2.4, N + 'sellando-credencial.mp4', 0.0)
+rec(t('your pilgrims credential', 300) + 2.0, 5.0, N + 'app.mp4', 1.0)
+rec(t('the hotels luggage'), 4.0, N + 'v60.mp4', 0.0, ventana=True)
+# parte honesta
+rec(t('by the sea is stronger'), 4.0, N + '569400-sea-bridge-rocks-ocean-by-jmg-visuals-artlist-4k.mp4', 0.8)
+# forma y calzado
+rec(t('if you can walk four'), 2.7, PR, 115.5)
+rec(t('walk a little in the weeks'), 3.9, N + 'hombre-atando-botas.mp4', 0.0)
+rec(t('never walk the camino in brand'), 3.0, N + 'botas.mp4', 0.0)
+rec(t('every stage can be adapted'), 3.2, N + 'perosna-spro-el-cmaino-sonriendo.mp4', 0.0)
+rec(t('so many people come back'), 2.5, PR, 69.0)
+# estaciones
 rec(t('everything green'), 3.0, PR, 105.0)
 rec(t('summer is the liveliest'), 3.0, B + 'servicios/PLANOS-RECURSO-1.mp4', 12.5)
-rec(t('autumn is quieter'), 3.0, PR, 3.0 + 0.1)
-# 8:12 comida
-rec(t('as for food'), 10.4, B + 'comida/COMIDA.mp4', 0.0)
-rec(t('look out for the pilgrims'), 2.2, B + 'comida/terraza-comida.mp4', 0.0)
-# 8:33 señalización y seguridad
+rec(t('autumn is quieter'), 3.0, PR, 3.1)
+rec(t('winter brings'), 4.0, N + 'encendiendo-fuego-chimenea.mp4', 0.5)
+# comida
+rec(t('as for food'), 3.7, N + 'pan.mp4', 0.0)
+rec(t('octopus') - 0.3, 2.5, N + 'pulpo.mp4', 0.0)
+rec(t('octopus') + 1.8, 3.2, N + 'pimientos-d-epadron.mp4', 0.0)
+rec(t('look out for the pilgrims'), 3.3, N + 'caldo-gallego.mp4', 0.0)
+# señalización, seguridad, soledad
 rec(t('marked with yellow arrows'), 3.0, B + 'servicios/PLANOS-RECURSO-1.mp4', 9.5)
 rec(t('stone markers'), 3.0, PR, 124.5)
 rec(t('watching that number go'), 3.2, B + 'peregrinos/mojon-sendero.mp4', 0.0, 0.5)
 rec(t('other pilgrims wishing you'), 3.0, PR, 81.0)
-rec(t('many people walk it alone'), 3.0, PR, 120.5)
-# 9:02 costa o interior: mapa de todos los Caminos, entero y acelerado
+rec(t('many people walk it alone'), 2.9, N + 'v68.mp4', 0.0, ventana=True)
 mapa(t('choose the coast') - 0.1, M + 'caminos-sin-titulo.mp4', 0.3, 16.0, 1.9)
+rec(t('hola or gracias'), 4.6, N + 'v69.mp4', 0.0, ventana=True)
 rec(t('carry a little cash'), 3.2, B + 'santiago/soportales-obradoiro.mp4', 0.0, ventana=True)
 
 piezas.sort(key=lambda p: p['en'])
@@ -115,7 +136,11 @@ for a, b in zip(piezas, piezas[1:]):
     hueco = b['en'] - (a['en'] + a['dur'])
     if -0.05 <= hueco < 1.0:
         # encadenado: el siguiente empieza 0,4 s antes de que acabe el anterior
-        b['en'] = round(a['en'] + a['dur'] - 0.4, 2)
+        # (si lo siguiente es un mapa, el mapa no se adelanta: el anterior se alarga por debajo)
+        if b.get('mapa') and not PL.get(a['src'].split('/')[-1]):
+            a['dur'] = round(b['en'] - a['en'] + 0.4, 2)
+        else:
+            b['en'] = round(a['en'] + a['dur'] - 0.4, 2)
         a['sinSalida'] = True
         print('PEGADOS', a['src'].split('/')[-1], '->', b['src'].split('/')[-1], f'hueco {hueco:.2f}', f"en {int(b['en']//60)}:{b['en']%60:04.1f}")
 ed = {'id': 'v1-recursos', 'intro': 0, 'total': TOTAL, 'titulo': ['Portuguese', 'Coastal Camino'], 'piezas': piezas}

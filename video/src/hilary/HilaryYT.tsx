@@ -319,6 +319,9 @@ const Recurso: React.FC<{ p: Pieza }> = ({ p }) => {
     return (
       <AbsoluteFill>
         <div style={{ position: "absolute", left: 72, top: 120, width: 470, height: 836, borderRadius: 22, overflow: "hidden", boxShadow: "0 8px 32px rgba(46,46,45,0.12)", border: "6px solid #FFFFFF", opacity: Math.min(e, s), transform: `translateX(${(1 - e) * -30}px)` }}>
+          {esFoto ? (
+            <Img src={staticFile(p.src as string)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: (p.encuadre as string) ?? "50% 50%", transform: `scale(${interpolate(f, [0, n], [1, 1.06])})` }} />
+          ) : (
           <OffthreadVideo
             src={staticFile(p.src as string)}
             startFrom={Math.round(((p.desde as number) ?? 0) * FPS)}
@@ -326,6 +329,7 @@ const Recurso: React.FC<{ p: Pieza }> = ({ p }) => {
             playbackRate={(p.velocidad as number) ?? 1}
             style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: (p.encuadre as string) ?? "50% 50%", transform: `scale(${zoom})` }}
           />
+          )}
         </div>
       </AbsoluteFill>
     );
@@ -333,7 +337,7 @@ const Recurso: React.FC<{ p: Pieza }> = ({ p }) => {
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: paleta.grafito }}>
       {esFoto ? (
-        <Img src={staticFile(p.src as string)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom})` }} />
+        <Img src={staticFile(p.src as string)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: (p.encuadre as string) ?? "50% 50%", transform: `scale(${zoom})` }} />
       ) : (
         <OffthreadVideo
           src={staticFile(p.src as string)}
