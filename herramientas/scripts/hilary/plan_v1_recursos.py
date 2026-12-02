@@ -65,8 +65,9 @@ rec(t('you can feel spain getting'), 3.2, B + 'peregrinos/mojon-sendero.mp4', 0.
 rec(t('the monastery of'), 2.4, N + 'monasterio-de-oia.jpg', 0.0)
 rec(t('the monastery of') + 2.4, 2.2, N + 'cabo-silleiro.jpg', 0.0)
 rec(t('the monastery of') + 4.6, 3.0, N + 'islas-cies.jpg', 0.0, ventana=True, encuadre='50% 50%')
-mapa(t('this is where the short route') - 0.1, M + 'costa-baiona.mp4', 2.3, 19.9, 1.9)
-rec(t('beaches seaside'), 3.5, N + 'playas-de-protugal.mp4', 18.0)
+mapa(t('starting in bayona') - 0.2, M + 'costa-baiona.mp4', 2.3, 19.9, 1.9)
+rec(t('this is where the short route'), 3.5, N + 'playas-de-protugal.mp4', 18.0)
+rec(t('beaches seaside'), 3.5, N + 'perosna-con-mochila-cmaianndo-por-playa-arnea.mp4', 12.0)
 rec(t('from this point'), 3.0, PR, 9.0)
 rec(t('many more buen caminos'), 3.3, N + 'perosna-spro-el-cmaino-sonriendo.mp4', 0.0)
 rec(t('green rural galicia'), 3.0, B + 'servicios/PLANOS-RECURSO-2.mp4', 0.0, 0.8)
@@ -129,10 +130,25 @@ for a, b in zip(piezas, piezas[1:]):
             fin = a['desde'] + a['dur'] * v
             ok = [y for x, y in pl if a['desde'] < y <= fin + 0.02]
             if ok: a['dur'] = round((max(ok) - a['desde'] - 0.04) / v, 2)
+# La intro es ella: nada encima hasta que plantea las dos opciones.
+INTRO = t('so you really have two options')
+piezas = [p for p in piezas if p['en'] >= INTRO - 0.1]
+# Alternar: un recurso a pantalla completa, el siguiente en ventana lateral
+# horizontal (sin tapar la cara). Los que van seguidos comparten modo.
+k = 0; prev = None
+for p in piezas:
+    if p.get('mapa') or p.get('ventana'):
+        prev = p; continue
+    if prev and not prev.get('mapa') and p['en'] - (prev['en'] + prev['dur']) < 1.0 and prev.get('ventana') in (None, 'h'):
+        if prev.get('ventana') == 'h': p['ventana'] = 'h'
+    else:
+        if k % 2 == 1: p['ventana'] = 'h'
+        k += 1
+    prev = p
 # Recursos casi pegados (menos de 1 s entre uno y otro, a pantalla completa):
 # el siguiente arranca justo cuando acaba el anterior y se corta en seco.
 for a, b in zip(piezas, piezas[1:]):
-    if a.get('ventana') or b.get('ventana'): continue
+    if a.get('ventana') != b.get('ventana'): continue
     hueco = b['en'] - (a['en'] + a['dur'])
     if -0.05 <= hueco < 1.0:
         # encadenado: el siguiente empieza 0,4 s antes de que acabe el anterior

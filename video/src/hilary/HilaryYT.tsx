@@ -314,11 +314,14 @@ const Recurso: React.FC<{ p: Pieza }> = ({ p }) => {
     // Ventana vertical a la izquierda, en el hueco libre junto a la persona:
     // tarjeta de esquinas 22 px con la sombra de la marca, entra con fundido y
     // un desplazamiento corto.
-    const e = interpolate(f, [0, 12], [0, 1], { ...clamp, easing: curva });
-    const s = interpolate(f, [n - 10, n], [1, 0], clamp);
+    // "h": ventana horizontal 16:9, también a la izquierda y sin llegar a la cara.
+    const h = p.ventana === "h";
+    const caja = h ? { left: 60, top: 300, width: 780, height: 439 } : { left: 72, top: 120, width: 470, height: 836 };
+    const e = p.sinEntrada ? 1 : interpolate(f, [0, 12], [0, 1], { ...clamp, easing: curva });
+    const s = p.sinSalida ? 1 : interpolate(f, [n - 12, n], [1, 0], { ...clamp, easing: curva });
     return (
       <AbsoluteFill>
-        <div style={{ position: "absolute", left: 72, top: 120, width: 470, height: 836, borderRadius: 22, overflow: "hidden", boxShadow: "0 8px 32px rgba(46,46,45,0.12)", border: "6px solid #FFFFFF", opacity: Math.min(e, s), transform: `translateX(${(1 - e) * -30}px)` }}>
+        <div style={{ position: "absolute", ...caja, borderRadius: 22, overflow: "hidden", boxShadow: "0 8px 32px rgba(46,46,45,0.12)", border: "6px solid #FFFFFF", opacity: Math.min(e, s), transform: `translateX(${p.sinEntrada ? 0 : (1 - e) * -30}px)` }}>
           {esFoto ? (
             <Img src={staticFile(p.src as string)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: (p.encuadre as string) ?? "50% 50%", transform: `scale(${interpolate(f, [0, n], [1, 1.06])})` }} />
           ) : (
