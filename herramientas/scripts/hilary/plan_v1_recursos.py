@@ -185,7 +185,8 @@ zooms = [
     z('we answer every single one', 'every single one'),
     z('buen camino', 'buen camino', 580),
 ]
-ed = {'id': 'v1-recursos', 'base': 'hilary1/base/limpio.mp4', 'cortes': cortes, 'zooms': zooms, 'intro': 0, 'total': TOTAL, 'titulo': ['Portuguese', 'Coastal Camino'], 'piezas': piezas}
+# sin zooms en la cara (a Paula no le gustan): ni cortes ni zooms
+ed = {'id': 'v1-recursos', 'base': 'hilary1/base/limpio.mp4', 'intro': 0, 'total': TOTAL, 'titulo': ['Portuguese', 'Coastal Camino'], 'piezas': piezas}
 json.dump(ed, open('/home/user/GENERADOR-DE-VIDEOS-RRSS/video/src/hilary/v1-recursos.json', 'w'), ensure_ascii=False, indent=1)
 cub = sum(p['dur'] for p in piezas)
 print(len(piezas), 'piezas,', round(cub), 's cubiertos de', round(TOTAL))
