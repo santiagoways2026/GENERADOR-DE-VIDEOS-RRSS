@@ -231,19 +231,19 @@
    "en": 261.38,
    "dur": 4.0,
    "src": "hilary1/b/nuevos/basilica-snatiago-plaza-obradoiro.mp4",
-   "desde": 0.0
-  },
-  {
-   "tipo": "recurso",
-   "en": 266.52,
-   "dur": 2.6,
-   "src": "hilary1/b/nuevos/llegada-a-santiago.mp4",
-   "desde": 3.0,
+   "desde": 0.0,
    "sinSalida": true
   },
   {
    "tipo": "recurso",
-   "en": 268.72,
+   "en": 264.98,
+   "dur": 2.6,
+   "src": "hilary1/b/nuevos/llegada-a-santiago.mp4",
+   "desde": 3.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 269.12,
    "dur": 1.8,
    "src": "hilary1/b/nuevos/santiago-plaza-obradoiro-gente.mp4",
    "desde": 0.0
@@ -268,10 +268,59 @@
   },
   {
    "tipo": "recurso",
-   "en": 310.01,
-   "dur": 9.6,
+   "en": 308.97,
+   "dur": 3.2,
+   "src": "hilary1/b/hoteles/habitacion-ventanal.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65,
+   "completo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 311.77,
+   "dur": 2.04,
+   "src": "hilary1/b/hoteles/habitacion-piedra.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65,
+   "completo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 313.41,
+   "dur": 2.58,
+   "src": "hilary1/b/hoteles/galeria-hotel.mp4",
+   "desde": 0.0,
+   "velocidad": 0.9,
+   "completo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 315.59,
+   "dur": 2.68,
    "src": "hilary1/b/hoteles/HOTELES.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "completo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 317.87,
+   "dur": 2.5,
+   "src": "hilary1/b/hoteles/habitacion-buhardilla.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65,
+   "completo": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 320.93,
+   "dur": 3.0,
+   "src": "hilary1/b/hoteles/terraza-casa-piedra.mp4",
+   "desde": 0.0,
+   "ventana": true
   },
   {
    "tipo": "recurso",
@@ -279,7 +328,7 @@
    "dur": 3.8,
    "src": "hilary1/b/nuevos/desayuno.mp4",
    "desde": 0.0,
-   "ventana": "h"
+   "completo": true
   },
   {
    "tipo": "recurso",

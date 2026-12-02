@@ -25,7 +25,7 @@ def encajar(src, desde, d, vel):
     b = min(ends, key=lambda y: abs(y - fin))
     return a, (b - a - 0.04) / vel
 piezas = []
-def rec(en, d, src, desde=0.0, vel=1.0, ventana=False, mapa=False, encuadre=None):
+def rec(en, d, src, desde=0.0, vel=1.0, ventana=False, mapa=False, encuadre=None, completo=False):
     desde, d = encajar(src, desde, d, vel)
     disp = (dur(src) - desde) / vel
     assert d <= disp + 0.05, f'{src} desde {desde}: pide {d:.2f}s y hay {disp:.2f}s'
@@ -36,6 +36,7 @@ def rec(en, d, src, desde=0.0, vel=1.0, ventana=False, mapa=False, encuadre=None
     if ventana: p['ventana'] = ventana
     if mapa: p['mapa'] = True
     if encuadre: p['encuadre'] = encuadre
+    if completo: p['completo'] = True
     piezas.append(p)
 def mapa(en, src, desde, hasta, vel):
     rec(en, (hasta - desde) / vel, src, desde, vel, mapa=True)
@@ -85,8 +86,15 @@ rec(t('people just sit down'), 1.8, N + 'santiago-plaza-obradoiro-gente.mp4', 0.
 rec(t('shared dormitories'), 3.0, B + 'hoteles/habitacion-camas-a.mp4', 0.0, 0.7, ventana=True)
 rec(t('you can walk 25'), 4.0, B + 'peregrinos/sendero-pareja.mp4', 0.0, 0.52)
 # hoteles y equipaje
-rec(t('rural houses booked'), 9.6, B + 'hoteles/HOTELES.mp4', 0.0)
-rec(t('really feel looked after'), 3.8, N + 'desayuno.mp4', 0.0)
+# Hoteles: secuencia seguida a pantalla completa, encadenada, con todos los planos bonitos
+H = B + 'hoteles/'
+rec(t('hotels and rural houses'), 3.2, H + 'habitacion-ventanal.mp4', 0.0, 0.65, completo=True)
+rec(t('with your own room'), 2.5, H + 'habitacion-piedra.mp4', 0.0, 0.65, completo=True)
+rec(t('your own bathroom'), 2.9, H + 'galeria-hotel.mp4', 0.0, 0.9, completo=True)
+rec(t('santiago ways places'), 4.7, H + 'HOTELES.mp4', 0.0, completo=True)
+rec(t('chosen personally'), 2.5, H + 'habitacion-buhardilla.mp4', 0.0, 0.65, completo=True)
+rec(t('often small family'), 3.0, H + 'terraza-casa-piedra.mp4', 0.0, ventana=True)
+rec(t('really feel looked after'), 3.8, N + 'desayuno.mp4', 0.0, completo=True)
 rec(t('your suitcase at reception') - 0.4, 7.5, B + 'servicios/TRANSPORTE-EQUIPAJE.mp4', 0.0)
 rec(t('with a small day pack'), 3.6, N + 'chciha-poneidno-mochila-con-logo-snatiagoways.mp4', 0.0)
 rec(t('your pilgrims credential', 300), 2.4, N + 'sellando-credencial.mp4', 0.0)
@@ -138,7 +146,7 @@ piezas = [p for p in piezas if p['en'] >= INTRO - 0.1]
 # horizontal (sin tapar la cara). Los que van seguidos comparten modo.
 k = 0; prev = None
 for p in piezas:
-    if p.get('mapa') or p.get('ventana'):
+    if p.get('mapa') or p.get('ventana') or p.get('completo'):
         prev = p; continue
     if prev and not prev.get('mapa') and p['en'] - (prev['en'] + prev['dur']) < 1.0 and prev.get('ventana') in (None, 'h'):
         if prev.get('ventana') == 'h': p['ventana'] = 'h'
@@ -151,7 +159,7 @@ for p in piezas:
 for a, b in zip(piezas, piezas[1:]):
     if a.get('ventana') != b.get('ventana'): continue
     hueco = b['en'] - (a['en'] + a['dur'])
-    if -0.05 <= hueco < 1.0:
+    if -0.05 <= hueco < 1.3:
         # encadenado: el siguiente empieza 0,4 s antes de que acabe el anterior
         # (si lo siguiente es un mapa, el mapa no se adelanta: el anterior se alarga por debajo)
         if b.get('mapa') and not PL.get(a['src'].split('/')[-1]):
