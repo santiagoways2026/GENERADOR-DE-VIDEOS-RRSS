@@ -279,48 +279,10 @@
   {
    "tipo": "recurso",
    "en": 311.77,
-   "dur": 2.04,
-   "src": "hilary1/b/hoteles/habitacion-piedra.mp4",
-   "desde": 0.0,
-   "velocidad": 0.65,
-   "completo": true,
-   "sinSalida": true
-  },
-  {
-   "tipo": "recurso",
-   "en": 313.41,
-   "dur": 2.58,
-   "src": "hilary1/b/hoteles/galeria-hotel.mp4",
-   "desde": 0.0,
-   "velocidad": 0.9,
-   "completo": true,
-   "sinSalida": true
-  },
-  {
-   "tipo": "recurso",
-   "en": 315.59,
-   "dur": 2.68,
+   "dur": 7.2,
    "src": "hilary1/b/hoteles/HOTELES.mp4",
    "desde": 0.0,
-   "completo": true,
-   "sinSalida": true
-  },
-  {
-   "tipo": "recurso",
-   "en": 317.87,
-   "dur": 2.5,
-   "src": "hilary1/b/hoteles/habitacion-buhardilla.mp4",
-   "desde": 0.0,
-   "velocidad": 0.65,
    "completo": true
-  },
-  {
-   "tipo": "recurso",
-   "en": 320.93,
-   "dur": 3.0,
-   "src": "hilary1/b/hoteles/terraza-casa-piedra.mp4",
-   "desde": 0.0,
-   "ventana": true
   },
   {
    "tipo": "recurso",

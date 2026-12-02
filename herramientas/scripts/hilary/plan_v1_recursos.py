@@ -89,11 +89,7 @@ rec(t('you can walk 25'), 4.0, B + 'peregrinos/sendero-pareja.mp4', 0.0, 0.52)
 # Hoteles: secuencia seguida a pantalla completa, encadenada, con todos los planos bonitos
 H = B + 'hoteles/'
 rec(t('hotels and rural houses'), 3.2, H + 'habitacion-ventanal.mp4', 0.0, 0.65, completo=True)
-rec(t('with your own room'), 2.5, H + 'habitacion-piedra.mp4', 0.0, 0.65, completo=True)
-rec(t('your own bathroom'), 2.9, H + 'galeria-hotel.mp4', 0.0, 0.9, completo=True)
-rec(t('santiago ways places'), 4.7, H + 'HOTELES.mp4', 0.0, completo=True)
-rec(t('chosen personally'), 2.5, H + 'habitacion-buhardilla.mp4', 0.0, 0.65, completo=True)
-rec(t('often small family'), 3.0, H + 'terraza-casa-piedra.mp4', 0.0, ventana=True)
+rec(t('with your own room'), 7.2, H + 'HOTELES.mp4', 0.0, completo=True)
 rec(t('really feel looked after'), 3.8, N + 'desayuno.mp4', 0.0, completo=True)
 rec(t('your suitcase at reception') - 0.4, 7.5, B + 'servicios/TRANSPORTE-EQUIPAJE.mp4', 0.0)
 rec(t('with a small day pack'), 3.6, N + 'chciha-poneidno-mochila-con-logo-snatiagoways.mp4', 0.0)
