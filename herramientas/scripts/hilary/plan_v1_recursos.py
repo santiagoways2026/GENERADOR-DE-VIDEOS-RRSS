@@ -114,8 +114,9 @@ for a, b in zip(piezas, piezas[1:]):
     if a.get('ventana') or b.get('ventana'): continue
     hueco = b['en'] - (a['en'] + a['dur'])
     if -0.05 <= hueco < 1.0:
-        b['en'] = round(a['en'] + a['dur'], 2)
-        a['sinSalida'] = True; b['sinEntrada'] = True
+        # encadenado: el siguiente empieza 0,4 s antes de que acabe el anterior
+        b['en'] = round(a['en'] + a['dur'] - 0.4, 2)
+        a['sinSalida'] = True
         print('PEGADOS', a['src'].split('/')[-1], '->', b['src'].split('/')[-1], f'hueco {hueco:.2f}', f"en {int(b['en']//60)}:{b['en']%60:04.1f}")
 ed = {'id': 'v1-recursos', 'intro': 0, 'total': TOTAL, 'titulo': ['Portuguese', 'Coastal Camino'], 'piezas': piezas}
 json.dump(ed, open('/home/user/GENERADOR-DE-VIDEOS-RRSS/video/src/hilary/v1-recursos.json', 'w'), ensure_ascii=False, indent=1)

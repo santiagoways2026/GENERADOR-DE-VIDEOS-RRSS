@@ -304,7 +304,10 @@ const Recurso: React.FC<{ p: Pieza }> = ({ p }) => {
   const n = Math.round(p.dur * FPS);
   // Entre dos recursos pegados el corte es seco: sin fundido, para que no
   // asome la persona medio segundo entre uno y otro.
-  const o = Math.min(p.sinEntrada ? 1 : interpolate(f, [0, 8], [0, 1], clamp), p.sinSalida ? 1 : interpolate(f, [n - 8, n], [1, 0], clamp));
+  // Fundidos de 0,4 s. Entre dos recursos seguidos, el siguiente entra
+  // fundiéndose encima del anterior, que no se funde (sinSalida): encadenado
+  // suave sin que asome la persona entre uno y otro.
+  const o = Math.min(p.sinEntrada ? 1 : interpolate(f, [0, 12], [0, 1], { ...clamp, easing: curva }), p.sinSalida ? 1 : interpolate(f, [n - 12, n], [1, 0], { ...clamp, easing: curva }));
   const zoom = p.mapa ? 1 : interpolate(f, [0, n], [1, 1.06]);
   const esFoto = /\.(jpe?g|png)$/i.test(p.src as string);
   if (p.ventana) {
