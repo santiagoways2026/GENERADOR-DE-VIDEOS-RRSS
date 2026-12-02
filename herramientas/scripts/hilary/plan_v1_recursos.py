@@ -47,7 +47,10 @@ mapa(t('the full coastal camino from porto') - 0.1, M + 'costa-seguimiento.mp4',
 rec(t('more days shorter stages'), 4.0, B + 'hoteles/habitacion-alojamiento.mp4', 0.0, 0.8, ventana=True)
 # 1:05 nuevo en el Camino
 rec(t('many pilgrims are over'), 3.0, PR, 33.0)                                               # grupo de peregrinos
-rec(t('collect two stamps'), 3.25, B + 'servicios/PLANOS-RECURSO-4.mp4', 0.0)                # sellos y compostelas
+# credencial: vídeo vertical de peregrinos sellando, en la ventana lateral
+rec(t('walk at least the last'), t('receive the compostela') - t('walk at least the last'), B + 'credencial/sello-credencial.mp4', 0.0, ventana=True)
+rec(t('receive the compostela'), 2.0, B + 'servicios/PLANOS-RECURSO-4.mp4', 1.25)             # compostelas
+rec(t('your pilgrims credential', 300), 3.6, B + 'credencial/sello-credencial.mp4', 9.5, ventana=True)
 # 1:38 el Atlántico / etapas de Portugal
 rec(t('the atlantic walks with you'), 3.0, PR, 3.0)
 rec(t('flat and easy to follow') - 0.2, 2.6, B + 'peregrinos/pareja-sendero.mp4', 0.0, 0.9)
