@@ -29,9 +29,11 @@ def rec(en, d, src, desde=0.0, vel=1.0, ventana=False, mapa=False, encuadre=None
     desde, d = encajar(src, desde, d, vel)
     disp = (dur(src) - desde) / vel
     assert d <= disp + 0.05, f'{src} desde {desde}: pide {d:.2f}s y hay {disp:.2f}s'
+    if src.lower().endswith(('.jpg', '.png')) and not ventana:
+        ventana = 'h'  # las fotos, siempre en pequeño a su lado
     p = {'tipo': 'recurso', 'en': round(en, 2), 'dur': round(d, 2), 'src': src, 'desde': desde}
     if vel != 1.0: p['velocidad'] = vel
-    if ventana: p['ventana'] = True
+    if ventana: p['ventana'] = ventana
     if mapa: p['mapa'] = True
     if encuadre: p['encuadre'] = encuadre
     piezas.append(p)
@@ -52,8 +54,8 @@ rec(t('many pilgrims are over'), 2.6, N + 'pareja-mayor-encima-de-mojon.mp4', 0.
 rec(t('walk at least the last'), t('receive the compostela') - t('walk at least the last'), B + 'credencial/sello-credencial.mp4', 0.0, ventana=True)
 rec(t('receive the compostela'), 2.3, N + 'senor-ensenando-compostela-sellada.mp4', 0.0)
 # Oporto y primeras etapas por la costa
-rec(t('officially begins in porto'), 3.9, N + '6644883-porto-autumn-river-boats-historic-architecture-by-chelsea-abbott-artlist-4k.mp4', 0.0, 1.0)
-rec(t('a night in porto'), 3.6, N + 'hotel.mp4', 0.0)
+# Oporto: el plano de la ribera, a cámara lenta, de "begins in Porto" a "a night in Porto"
+rec(t('officially begins in porto'), t('a night in porto') + 1.2 - t('officially begins in porto'), N + '6644883-porto-autumn-river-boats-historic-architecture-by-chelsea-abbott-artlist-4k.mp4', 0.0, 0.41)
 rec(t('the atlantic walks with you'), 4.0, N + 'perosna-con-mochila-cmaianndo-por-playa-arnea.mp4', 3.0)
 rec(t('beaches and wooden boardwalks'), 3.5, N + 'playas-de-protugal.mp4', 10.0)
 rec(t('wooden boardwalks small coastal paths'), 4.5, N + 'portugal-cmaino-costa.mp4', 7.0)
@@ -159,7 +161,32 @@ for a, b in zip(piezas, piezas[1:]):
             b['en'] = round(a['en'] + a['dur'] - 0.4, 2)
         a['sinSalida'] = True
         print('PEGADOS', a['src'].split('/')[-1], '->', b['src'].split('/')[-1], f'hueco {hueco:.2f}', f"en {int(b['en']//60)}:{b['en']%60:04.1f}")
-ed = {'id': 'v1-recursos', 'intro': 0, 'total': TOTAL, 'titulo': ['Portuguese', 'Coastal Camino'], 'piezas': piezas}
+# Plano de Hilary con ritmo: uniones entre tomas (alterna encuadre) y frases clave (acercamiento)
+T = json.load(open('/home/user/trabajo/hil1/final-1080.mp4.tramos.json'))
+cortes, o = [], 0.0
+for a_, b_ in T[:-1]:
+    o += max(1, round((b_ - a_) * 30)) / 30
+    cortes.append(round(o, 3))
+def fin_de(frase, desde=0.0):
+    i0 = t(frase, desde)
+    f = [re.sub(r"[^a-z0-9]", "", x) for x in frase.lower().split()]
+    i = next(k for k in range(len(W)) if W[k][0] == i0)
+    return W[i + len(f) - 1][1]
+def z(a, b, desde=0.0):
+    ini = t(a, desde); return [round(ini, 2), round(max(fin_de(b, desde), ini + 2.0), 2)]
+zooms = [
+    z('the one mistake that ruins', 'easy one to avoid'),
+    z('its your camino not a race', 'not a race'),
+    z('spectacular', 'spectacular'),
+    z('the most emotional day', 'the most emotional day'),
+    z('now the mistake i promised', 'now the mistake i promised'),
+    z('your back and your knees', 'will thank you'),
+    z('the golden rule', 'brand new shoes'),
+    z('almost everyone finishes', 'something special'),
+    z('we answer every single one', 'every single one'),
+    z('buen camino', 'buen camino', 580),
+]
+ed = {'id': 'v1-recursos', 'base': 'hilary1/base/limpio.mp4', 'cortes': cortes, 'zooms': zooms, 'intro': 0, 'total': TOTAL, 'titulo': ['Portuguese', 'Coastal Camino'], 'piezas': piezas}
 json.dump(ed, open('/home/user/GENERADOR-DE-VIDEOS-RRSS/video/src/hilary/v1-recursos.json', 'w'), ensure_ascii=False, indent=1)
 cub = sum(p['dur'] for p in piezas)
 print(len(piezas), 'piezas,', round(cub), 's cubiertos de', round(TOTAL))

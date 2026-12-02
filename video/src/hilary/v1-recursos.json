@@ -1,5 +1,85 @@
 {
  "id": "v1-recursos",
+ "base": "hilary1/base/limpio.mp4",
+ "cortes": [
+  31.867,
+  56.867,
+  65.6,
+  84.8,
+  101.5,
+  111.8,
+  122.867,
+  139.8,
+  150.367,
+  167.267,
+  171.833,
+  179.667,
+  183.833,
+  199.933,
+  214.7,
+  224.167,
+  237.833,
+  253.3,
+  262.633,
+  268.7,
+  272.733,
+  287.467,
+  326.033,
+  356.867,
+  367.633,
+  390.833,
+  403.333,
+  417.533,
+  429.167,
+  469.767,
+  515.1,
+  528.333,
+  555.8,
+  562.333,
+  572.067
+ ],
+ "zooms": [
+  [
+   25.83,
+   31.71
+  ],
+  [
+   63.94,
+   65.94
+  ],
+  [
+   172.0,
+   174.0
+  ],
+  [
+   257.76,
+   259.76
+  ],
+  [
+   272.86,
+   274.86
+  ],
+  [
+   341.48,
+   344.02
+  ],
+  [
+   441.75,
+   445.61
+  ],
+  [
+   462.93,
+   466.83
+  ],
+  [
+   580.6,
+   582.6
+  ],
+  [
+   590.18,
+   592.18
+  ]
+ ],
  "intro": 0,
  "total": 591.1666666666667,
  "titulo": [
@@ -68,54 +148,48 @@
   {
    "tipo": "recurso",
    "en": 86.38,
-   "dur": 3.9,
+   "dur": 9.56,
    "src": "hilary1/b/nuevos/6644883-porto-autumn-river-boats-historic-architecture-by-chelsea-abbott-artlist-4k.mp4",
-   "desde": 0.0
-  },
-  {
-   "tipo": "recurso",
-   "en": 94.74,
-   "dur": 3.6,
-   "src": "hilary1/b/nuevos/hotel.mp4",
    "desde": 0.0,
-   "ventana": "h"
+   "velocidad": 0.41
   },
   {
    "tipo": "recurso",
    "en": 99.64,
    "dur": 4.0,
    "src": "hilary1/b/nuevos/perosna-con-mochila-cmaianndo-por-playa-arnea.mp4",
-   "desde": 3.0
+   "desde": 3.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
    "en": 106.61,
    "dur": 3.5,
    "src": "hilary1/b/nuevos/playas-de-protugal.mp4",
-   "desde": 10.0,
-   "ventana": "h"
+   "desde": 10.0
   },
   {
    "tipo": "recurso",
    "en": 117.63,
    "dur": 4.5,
    "src": "hilary1/b/nuevos/portugal-cmaino-costa.mp4",
-   "desde": 7.0
+   "desde": 7.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
    "en": 128.48,
    "dur": 3.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
-   "desde": 3.0,
-   "ventana": "h"
+   "desde": 3.0
   },
   {
    "tipo": "recurso",
    "en": 135.1,
    "dur": 4.0,
    "src": "hilary1/b/nuevos/basilics-santa-lucia.jpg",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
@@ -141,6 +215,7 @@
    "dur": 2.4,
    "src": "hilary1/b/nuevos/monasterio-de-oia.jpg",
    "desde": 0.0,
+   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -148,7 +223,8 @@
    "en": 174.98,
    "dur": 2.2,
    "src": "hilary1/b/nuevos/cabo-silleiro.jpg",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
@@ -164,15 +240,15 @@
    "en": 184.13,
    "dur": 3.5,
    "src": "hilary1/b/nuevos/playas-de-protugal.mp4",
-   "desde": 18.0,
-   "ventana": "h"
+   "desde": 18.0
   },
   {
    "tipo": "recurso",
    "en": 193.99,
    "dur": 3.5,
    "src": "hilary1/b/nuevos/perosna-con-mochila-cmaianndo-por-playa-arnea.mp4",
-   "desde": 12.0
+   "desde": 12.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
@@ -180,7 +256,6 @@
    "dur": 2.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
    "desde": 8.75,
-   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -188,8 +263,7 @@
    "en": 212.07,
    "dur": 3.3,
    "src": "hilary1/b/nuevos/perosna-spro-el-cmaino-sonriendo.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
@@ -197,30 +271,31 @@
    "dur": 3.39,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-2.mp4",
    "desde": 0.0,
-   "velocidad": 0.8
+   "velocidad": 0.8,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",
    "en": 230.24,
    "dur": 2.21,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-3.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 235.2,
+   "dur": 3.0,
+   "src": "hilary1/b/nuevos/fuentes-termales.jpg",
    "desde": 0.0,
    "ventana": "h"
   },
   {
    "tipo": "recurso",
-   "en": 235.2,
-   "dur": 2.6,
-   "src": "hilary1/b/nuevos/fuentes-termales.jpg",
-   "desde": 0.0,
-   "sinSalida": true
-  },
-  {
-   "tipo": "recurso",
-   "en": 237.4,
+   "en": 237.8,
    "dur": 2.7,
    "src": "hilary1/b/nuevos/121.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h"
   },
   {
    "tipo": "recurso",

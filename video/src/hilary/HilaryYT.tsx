@@ -26,7 +26,47 @@ const SOMBRA = "0 8px 32px rgba(46, 46, 45, 0.12)";
 const M = 72; // margen
 
 type Pieza = { tipo: string; en: number; dur: number; [k: string]: unknown };
-type Edicion = { id: string; intro: number; total: number; titulo: [string, string]; piezas: Pieza[] };
+type Edicion = {
+  id: string;
+  intro: number;
+  total: number;
+  titulo: [string, string];
+  piezas: Pieza[];
+  /** Vídeo de la persona debajo de todo (si no, la composición sale transparente). */
+  base?: string;
+  /** Uniones entre tomas (s): en cada una el encuadre alterna abierto / cerrado. */
+  cortes?: number[];
+  /** Frases clave (s): acercamiento suave, entra en 1,2 s y sale en 0,8 s. */
+  zooms?: [number, number][];
+  /** Punto de la cara, para centrar los acercamientos. */
+  cara?: string;
+};
+
+/**
+ * Plano de la persona con ritmo: en cada unión entre tomas el encuadre salta
+ * entre abierto y algo más cerrado (disimula el corte y da dinamismo), y en
+ * las frases clave hay un acercamiento suave (escala 1,08).
+ */
+const Base: React.FC<{ e: Edicion }> = ({ e }) => {
+  const f = useCurrentFrame();
+  const t = f / FPS;
+  const cortes = e.cortes ?? [];
+  const tramo = cortes.filter((c) => c <= t).length;
+  const salto = tramo % 2 === 1 ? 1.1 : 1;
+  let zoom = 1;
+  for (const [a, b] of e.zooms ?? []) {
+    if (t >= a - 0.1 && t <= b + 0.9) {
+      const entra = interpolate(t, [a, a + 1.2], [1, 1.08], { ...clamp, easing: curva });
+      const sale = interpolate(t, [b, b + 0.8], [1, 1 / 1.08], { ...clamp, easing: curva });
+      zoom = entra * sale;
+    }
+  }
+  return (
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <OffthreadVideo src={staticFile(e.base as string)} style={{ width: "100%", height: "100%", transform: `scale(${salto * zoom})`, transformOrigin: e.cara ?? "55% 32%" }} />
+    </AbsoluteFill>
+  );
+};
 
 /** Entrada y salida: barrido lateral corto con fundido, curva de la marca. */
 const useAnim = (dur: number, desde: "izq" | "der" | "abajo" = "izq") => {
@@ -430,6 +470,11 @@ export const CapasHilary: React.FC<{ e: Edicion }> = ({ e }) => {
   const piezas = [...e.piezas].sort((a, b) => capa(a.tipo) - capa(b.tipo));
   return (
     <AbsoluteFill>
+      {e.base ? (
+        <Sequence from={Math.round(e.intro * fps)}>
+          <Base e={e} />
+        </Sequence>
+      ) : null}
       {e.intro > 0 ? (
         <Sequence durationInFrames={Math.round(e.intro * fps)}>
           <Portada titulo={e.titulo} dur={e.intro} />
