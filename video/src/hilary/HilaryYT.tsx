@@ -1,4 +1,4 @@
-import { AbsoluteFill, Composition, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Composition, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import "../fuentes";
 import { easeOut, fontFamily, paleta } from "../brand/theme";
 import v1 from "./v1-edicion.json";
@@ -447,6 +447,9 @@ const Cierre: React.FC<{ p: Pieza }> = ({ p }) => {
   );
 };
 
+/** Efecto de sonido (whoosh, pop...). Volumen de la marca: EFECTOS (0,65) por el factor de la pieza. */
+const Sonido: React.FC<{ p: Pieza }> = ({ p }) => <Audio src={staticFile(p.src as string)} volume={0.65 * ((p.vol as number) ?? 1)} />;
+
 const PIEZAS: Record<string, React.FC<{ p: Pieza }>> = {
   rotulo: Rotulo,
   chip: Chip,
@@ -462,6 +465,7 @@ const PIEZAS: Record<string, React.FC<{ p: Pieza }>> = {
   servicio: Servicio,
   fotos: Fotos,
   recurso: Recurso,
+  sonido: Sonido,
   cierre: Cierre,
 };
 

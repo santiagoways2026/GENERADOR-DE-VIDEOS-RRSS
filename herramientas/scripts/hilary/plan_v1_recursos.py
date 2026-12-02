@@ -192,9 +192,35 @@ zooms = [
     z('we answer every single one', 'every single one'),
     z('buen camino', 'buen camino', 580),
 ]
+# Cartelas de la primera edición, llevadas a esta línea de tiempo por las palabras
+CART = [c for c in json.load(open('/home/user/trabajo/hil1/plan/cartelas_mapeadas.json')) if c['en'] is not None]
+for c in CART:
+    c['dur'] = round(min(c['dur'], TOTAL - c['en'] - 0.05), 2)
+IZQ = {'rotulo', 'dos', 'aviso', 'consejo', 'lista', 'banda', 'pregunta', 'servicio', 'dato'}
+def choca(p, c):
+    return p['en'] < c['en'] + c['dur'] and c['en'] < p['en'] + p['dur']
+limpias = []
+for p in piezas:
+    if p.get('ventana') and any(choca(p, c) for c in CART if c['tipo'] in IZQ):
+        if p['ventana'] is True:      # vertical: no cabe a pantalla completa, fuera
+            print('FUERA (choca con cartela)', p['src'].split('/')[-1], p['en']); continue
+        del p['ventana']; p.pop('tamano', None)   # horizontal: a pantalla completa con la cartela encima
+        print('A COMPLETA (cartela encima)', p['src'].split('/')[-1], p['en'])
+    limpias.append(p)
+piezas = limpias + CART
+# Efectos de sonido, discretos: whoosh al entrar un mapa, whoosh corto en las bandas, pop en etapas y preguntas
+SFX = []
+for p in piezas:
+    if p.get('mapa'): SFX.append({'tipo': 'sonido', 'en': round(max(0, p['en'] - 0.15), 2), 'dur': 1.5, 'src': 'sfx/whoosh.wav', 'vol': 0.6})
+    elif p['tipo'] == 'banda': SFX.append({'tipo': 'sonido', 'en': round(p['en'], 2), 'dur': 1.0, 'src': 'sfx/whoosh-corto.wav', 'vol': 0.5})
+    elif p['tipo'] in ('etapa', 'pregunta', 'consejo', 'aviso', 'servicio', 'dato', 'dos', 'lista'): SFX.append({'tipo': 'sonido', 'en': round(p['en'], 2), 'dur': 0.8, 'src': 'sfx/pop.wav', 'vol': 0.45})
+    elif p['tipo'] == 'cierre': SFX.append({'tipo': 'sonido', 'en': round(p['en'], 2), 'dur': 1.5, 'src': 'sfx/rise.wav', 'vol': 0.5})
+piezas += SFX
+piezas.sort(key=lambda p: p['en'])
+print(len(CART), 'cartelas,', len(SFX), 'efectos')
 # sin zooms en la cara (a Paula no le gustan): ni cortes ni zooms
 ed = {'id': 'v1-recursos', 'base': 'hilary1/base/limpio.mp4', 'intro': 0, 'total': TOTAL, 'titulo': ['Portuguese', 'Coastal Camino'], 'piezas': piezas}
 json.dump(ed, open('/home/user/GENERADOR-DE-VIDEOS-RRSS/video/src/hilary/v1-recursos.json', 'w'), ensure_ascii=False, indent=1)
 cub = sum(p['dur'] for p in piezas)
 print(len(piezas), 'piezas,', round(cub), 's cubiertos de', round(TOTAL))
-for p in piezas: print(f"{int(p['en']//60)}:{p['en']%60:04.1f} {p['dur']:5.2f} {'MAPA ' if p.get('mapa') else 'VENT ' if p.get('ventana') else '     '}{p['src'].split('/')[-1]} @{p['desde']}")
+for p in piezas: print(f"{int(p['en']//60)}:{p['en']%60:04.1f} {p['dur']:5.2f} {p['tipo']:8} {p.get('src','').split('/')[-1]} @{p.get('desde','')}")
