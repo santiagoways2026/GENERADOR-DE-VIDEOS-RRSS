@@ -105,6 +105,58 @@ La referencia es el short "How do you actually get the Compostela?"
 - Antes de entregar: revisar el vídeo entero en hoja de fotogramas y ser
   crítico (legibilidad en móvil, caras, un CTA, brandbook).
 
+## Vídeos largos de YouTube (aprobado en diciembre de 2026 con Hilary 1, se aplica siempre)
+
+La referencia es "Portuguese Coastal Camino" (Hilary 1): composición
+`HilaryYT` en `video/src/hilary/HilaryYT.tsx` y el plan que genera sus
+piezas, `herramientas/scripts/hilary/plan_v1_recursos.py`. Un vídeo largo
+nuevo se monta copiando ese esquema: base limpia de la persona hablando y,
+encima, piezas colocadas por palabras de la transcripción.
+
+- **Apertura:** 3 s de portada blanca con el logo y el titular. En el gancho,
+  si nombra varias cosas seguidas ("ocean, wooden boardwalks, fishing
+  villages"), clips pequeños a la izquierda con borde difuminado (nunca marco
+  blanco), arriba, sin comerse el hombro ni la cara.
+- **Cierre:** el del brandbook (`cola: 5`): tras la última frase, fundido a
+  blanco con el logo verde, un único CTA "Subscribe" y la web. Es el que
+  gusta; no se hacen dos versiones salvo que se pida.
+- **Cartelas:** todas a la izquierda, con la persona en el centro. Si hay dos
+  opciones (Porto/Baiona), una a cada lado y **del mismo verde**. Texto en una
+  sola línea: si no cabe, la tarjeta se ensancha. Entrada palabra a palabra
+  con desenfoque y un brillo suave que cruza la tarjeta.
+- **Nunca una cartela encima de un mapa.** El plan ya lo impide: la cartela
+  espera a que acabe el mapa, y si le quedaría un fogonazo, se quita.
+- **Recurso siempre en grande** (voz en off), a pantalla completa. Solo los
+  clips verticales van en ventana a la izquierda, y solo si no chocan con
+  una cartela.
+- **Cada recurso ilustra lo que se dice en ese momento, y solo eso:** comida
+  solo cuando habla de comida (y entonces toda la que haya, plato a plato,
+  con cortes secos); albergue = literas, no habitación de hotel; "small day
+  pack" = mochila pequeña de verdad; si nombra un sitio (Cíes, Oia), sale ese
+  sitio.
+- **Ningún clip repetido en todo el vídeo**, ni la misma toma de un montaje
+  de recursos (`PLANOS-RECURSO.mp4` tiene tomas de 1,25 a 3 s: mirar
+  `planos.txt` y no partir una toma por la mitad).
+- **Peregrinos caminando** en cualquier tramo de más de 15 s en el que solo
+  salga la persona hablando.
+- **Efectos de sonido discretos:** whoosh solo al entrar un mapa; nada de
+  whoosh encima de la voz; pops al 30 %.
+- **Revisión antes de entregar:** hoja de fotogramas cada 1-1,5 s de todo el
+  vídeo y fotogramas sueltos (`npx remotion still`) de cada cambio. Las
+  notas de la persona llegan con el minuto del vídeo entregado: restar los
+  3 s de portada para ir al tiempo de la base.
+
+### Sincronía de labios (error que ya pasó y no puede repetirse)
+
+`limpiar_bruto.py` y `recortar_silencios.py` cortan en muchos trozos y los
+juntan con el concat de ffmpeg. En Hilary 1 la voz se fue adelantando unos
+3 ms por corte, hasta 0,4 s al final: a mitad de vídeo la boca ya no casaba.
+Después de hacer un limpio, **comprobar la sincronía** en varios puntos
+(principio, mitad, final) comparando con el bruto. Si se ha ido, no se toca la
+voz (los tiempos de todo dependen de ella): se rehace la imagen con
+`herramientas/scripts/hilary/resincronizar_base.py`, que corta cada trozo del
+bruto donde está de verdad su voz.
+
 ## Zonas seguras de reels y shorts (1080x1920), plantilla TikTok/Instagram
 
 A rajatabla, ningún texto ni gráfico fuera de la zona blanca:
