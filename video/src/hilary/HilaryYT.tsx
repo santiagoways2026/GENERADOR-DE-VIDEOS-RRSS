@@ -110,10 +110,10 @@ const Chip: React.FC<{ p: Pieza }> = ({ p }) => {
 
 /** Ficha de etapa (kit: cabecera verde, etapa, tramo y datos). */
 const Etapa: React.FC<{ p: Pieza }> = ({ p }) => {
-  const a = useAnim(p.dur, "der");
+  const a = useAnim(p.dur, "izq");
   const datos = (p.datos as [string, string][]) ?? [];
   return (
-    <div style={{ position: "absolute", right: M, top: 64, width: 640, fontFamily, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
+    <div style={{ position: "absolute", left: M, top: 64, width: 640, fontFamily, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
       <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, display: "flex", justifyContent: "space-between", padding: "20px 32px", fontWeight: 700, fontSize: 28 }}>
         <span>{(p.ruta as string) ?? "Coastal Way"}</span>
         <span>{p.num as string}</span>
@@ -137,8 +137,9 @@ const Etapa: React.FC<{ p: Pieza }> = ({ p }) => {
 
 /** Caja de dato (kit: verde con cifra grande). */
 const Dato: React.FC<{ p: Pieza }> = ({ p }) => {
-  const a = useAnim(p.dur, (p.lado as "izq" | "der") ?? "izq");
-  const lado = p.lado === "der" ? { right: M } : { left: M };
+  // Todas las cartelas a la izquierda: la derecha es para ella.
+  const a = useAnim(p.dur, "izq");
+  const lado = { left: M };
   return (
     <div style={{ position: "absolute", ...lado, top: 64, width: 560, fontFamily, background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "34px 40px 40px", borderRadius: 14, boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
       <Antetitulo color={paleta.blanco}>{p.antetitulo as string}</Antetitulo>
@@ -155,7 +156,7 @@ const DosOpciones: React.FC<{ p: Pieza }> = ({ p }) => {
   const ops = p.opciones as { titulo: string; lineas: string[] }[];
   const sal = interpolate(f, [n - 12, n], [1, 0], clamp);
   return (
-    <AbsoluteFill style={{ fontFamily, justifyContent: "space-between", alignItems: "flex-start", flexDirection: "row", padding: `64px ${M}px`, opacity: sal }}>
+    <AbsoluteFill style={{ fontFamily, justifyContent: "flex-start", alignItems: "flex-start", flexDirection: "column", gap: 24, padding: `64px ${M}px`, opacity: sal }}>
       {ops.map((o, k) => {
         const e = interpolate(f, [k * 14, k * 14 + 18], [0, 1], { ...clamp, easing: curva });
         return (

@@ -208,7 +208,7 @@ zooms = [
 CART = [c for c in json.load(open('/home/user/trabajo/hil1/plan/cartelas_mapeadas.json')) if c['en'] is not None]
 for c in CART:
     c['dur'] = round(min(c['dur'], TOTAL - c['en'] - 0.05), 2)
-IZQ = {'rotulo', 'dos', 'aviso', 'consejo', 'lista', 'banda', 'pregunta', 'servicio', 'dato'}
+IZQ = {'rotulo', 'dos', 'aviso', 'consejo', 'lista', 'banda', 'pregunta', 'servicio', 'dato', 'etapa'}
 def choca(p, c):
     return p['en'] < c['en'] + c['dur'] and c['en'] < p['en'] + p['dur']
 limpias = []
@@ -231,7 +231,7 @@ piezas += SFX
 piezas.sort(key=lambda p: p['en'])
 print(len(CART), 'cartelas,', len(SFX), 'efectos')
 # sin zooms en la cara (a Paula no le gustan): ni cortes ni zooms
-ed = {'id': 'v1-recursos', 'base': 'hilary1/base/limpio.mp4', 'intro': 0, 'total': TOTAL, 'titulo': ['Portuguese', 'Coastal Camino'], 'piezas': piezas}
+ed = {'id': 'v1-recursos', 'base': 'hilary1/base/limpio.mp4', 'intro': 3, 'total': TOTAL, 'titulo': ['Portuguese', 'Coastal Camino'], 'piezas': piezas}
 json.dump(ed, open('/home/user/GENERADOR-DE-VIDEOS-RRSS/video/src/hilary/v1-recursos.json', 'w'), ensure_ascii=False, indent=1)
 cub = sum(p['dur'] for p in piezas)
 print(len(piezas), 'piezas,', round(cub), 's cubiertos de', round(TOTAL))

@@ -1,7 +1,7 @@
 {
  "id": "v1-recursos",
  "base": "hilary1/base/limpio.mp4",
- "intro": 0,
+ "intro": 3,
  "total": 591.1666666666667,
  "titulo": [
   "Portuguese",
@@ -221,8 +221,7 @@
    "en": 106.61,
    "dur": 3.5,
    "src": "hilary1/b/nuevos/playas-de-protugal.mp4",
-   "desde": 10.0,
-   "ventana": "h"
+   "desde": 10.0
   },
   {
    "tipo": "etapa",
@@ -288,8 +287,7 @@
    "en": 128.48,
    "dur": 3.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
-   "desde": 3.0,
-   "ventana": "h"
+   "desde": 3.0
   },
   {
    "tipo": "recurso",
@@ -414,7 +412,6 @@
    "dur": 2.4,
    "src": "hilary1/b/nuevos/monasterio-de-oia.jpg",
    "desde": 0.0,
-   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -534,8 +531,7 @@
    "en": 212.07,
    "dur": 3.3,
    "src": "hilary1/b/nuevos/perosna-spro-el-cmaino-sonriendo.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "etapa",
@@ -602,24 +598,21 @@
    "en": 230.24,
    "dur": 2.21,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-3.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
    "en": 235.2,
    "dur": 3.0,
    "src": "hilary1/b/nuevos/fuentes-termales.jpg",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
    "en": 237.8,
    "dur": 2.7,
    "src": "hilary1/b/nuevos/121.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "etapa",
@@ -646,14 +639,6 @@
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.45
-  },
-  {
-   "tipo": "recurso",
-   "en": 242.85,
-   "dur": 3.3,
-   "src": "hilary1/b/santiago/capilla-piedra.mp4",
-   "desde": 0.0,
-   "ventana": true
   },
   {
    "tipo": "etapa",
@@ -763,7 +748,7 @@
    "dur": 6.6,
    "icono": "casa",
    "antetitulo": "The other way",
-   "titulo": "HOTELS AND GUESTHOUSES",
+   "titulo": "Hotels and guesthouses",
    "texto": "Your own room and your own bathroom"
   },
   {
@@ -824,7 +809,7 @@
    "dur": 6.2,
    "icono": "maleta",
    "antetitulo": "Included",
-   "titulo": "LUGGAGE TRANSFER",
+   "titulo": "Luggage transfer",
    "texto": "Your suitcase travels to the next hotel"
   },
   {
