@@ -3,6 +3,7 @@ import {
   Audio,
   Composition,
   Easing,
+  Img,
   Interactive,
   interpolate,
   OffthreadVideo,
@@ -18,9 +19,10 @@ import { Subtitulos } from "../shorts/Subtitulos";
 import datosPaula from "./paula.json";
 import equipoPaula from "./equipo.json";
 import webinarShorts from "./webinar_shorts.json";
+import hilaryShorts from "./hilary_shorts.json";
 
 // Shorts del equipo y shorts verticales del webinar Holy Year 2027: misma composición.
-const equipo = [...equipoPaula, ...webinarShorts];
+const equipo = [...equipoPaula, ...webinarShorts, ...hilaryShorts];
 
 type Datos = typeof datosPaula;
 
@@ -59,6 +61,9 @@ export const ShortPaula: React.FC<{ id?: string }> = ({ id }) => {
             src={r.src}
             desde={r.desde}
             dur={f(r.dur)}
+            velocidad={(r as { velocidad?: number }).velocidad}
+            encuadre={(r as { encuadre?: string }).encuadre}
+            mapa={(r as { mapa?: boolean }).mapa}
             // Pegado al anterior entra en seco: un fundido dejaba ver a Paula un fotograma.
             // Si arranca a la vez que una toma, también en seco: el fundido
             // dejaba ver unos fotogramas de la toma nueva (un salto de plano).
@@ -141,16 +146,17 @@ const Toma: React.FC<{ src: string; desde: number; zoom: number; dur: number }> 
 };
 
 /** Metraje propio a pantalla completa; la voz sigue debajo. */
-const Recurso: React.FC<{ src: string; desde: number; dur: number; seguido: boolean }> = ({ src, desde, dur, seguido }) => {
+const Recurso: React.FC<{ src: string; desde: number; dur: number; seguido: boolean; velocidad?: number; encuadre?: string; mapa?: boolean }> = ({ src, desde, dur, seguido, velocidad = 1, encuadre, mapa }) => {
   const frame = useCurrentFrame();
+  // Los mapas no se acercan: el movimiento ya es suyo.
+  const estilo: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover", objectPosition: encuadre ?? "50% 50%", scale: mapa ? 1 : interpolate(frame, [0, dur], [1.02, 1.08], clamp) };
   return (
     <AbsoluteFill style={{ opacity: seguido ? 1 : interpolate(frame, [0, 3], [0, 1], clamp), overflow: "hidden" }}>
-      <OffthreadVideo
-        src={staticFile(src)}
-        trimBefore={f(desde)}
-        muted
-        style={{ width: "100%", height: "100%", objectFit: "cover", scale: interpolate(frame, [0, dur], [1.02, 1.08], clamp) }}
-      />
+      {/\.(jpe?g|png)$/i.test(src) ? (
+        <Img src={staticFile(src)} style={estilo} />
+      ) : (
+        <OffthreadVideo src={staticFile(src)} trimBefore={f(desde)} playbackRate={velocidad} muted style={estilo} />
+      )}
     </AbsoluteFill>
   );
 };
@@ -248,7 +254,7 @@ export const ComposicionPaula: React.FC = () => (
     {(equipo as unknown as (Datos & { id: string })[]).map((d) => (
       <Composition
         key={d.id}
-        id={d.id.startsWith("w") && /^w\d\d-/.test(d.id) ? `Webinar-short-${d.id}` : `Equipo-${d.id}`}
+        id={/^w\d\d-/.test(d.id) ? `Webinar-short-${d.id}` : /^h\d\d-/.test(d.id) ? `Hilary-short-${d.id}` : `Equipo-${d.id}`}
         component={ShortPaula}
         defaultProps={{ id: d.id }}
         durationInFrames={Math.round(d.duracion * fps)}
