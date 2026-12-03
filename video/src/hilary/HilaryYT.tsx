@@ -80,6 +80,40 @@ const useAnim = (dur: number, desde: "izq" | "der" | "abajo" = "izq") => {
   return { opacity: v, transform, clip: interpolate(f, [0, 18], [100, 0], { ...clamp, easing: curva }) };
 };
 
+
+/**
+ * Titular que entra palabra a palabra con desenfoque y subida corta (de los
+ * presets "desenfoque ascendente" del pack de CapCut, sin rebote).
+ */
+const Palabras: React.FC<{ t: string; desde?: number }> = ({ t, desde = 6 }) => {
+  const f = useCurrentFrame();
+  return (
+    <>
+      {String(t ?? "").split(" ").map((w, k) => {
+        const e = interpolate(f, [desde + k * 3, desde + k * 3 + 14], [0, 1], { ...clamp, easing: curva });
+        return (
+          <span key={k} style={{ display: "inline-block", whiteSpace: "pre", opacity: e, filter: `blur(${(1 - e) * 10}px)`, transform: `translateY(${(1 - e) * 18}px)` }}>
+            {w}
+            {" "}
+          </span>
+        );
+      })}
+    </>
+  );
+};
+
+/** Destello de luz que cruza la cartela una vez al entrar (preset "metal rise"), muy sutil. */
+const Destello: React.FC<{ desde?: number }> = ({ desde = 18 }) => {
+  const f = useCurrentFrame();
+  const x = interpolate(f, [desde, desde + 26], [-60, 160], { ...clamp, easing: curva });
+  if (f < desde || f > desde + 26) return null;
+  return (
+    <div style={{ position: "absolute", inset: 0, overflow: "hidden", borderRadius: "inherit", pointerEvents: "none" }}>
+      <div style={{ position: "absolute", top: "-20%", bottom: "-20%", left: `${x}%`, width: "28%", transform: "skewX(-20deg)", background: "linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,0.32), rgba(255,255,255,0))" }} />
+    </div>
+  );
+};
+
 /* ----------------------------- cartelas ----------------------------- */
 
 const Antetitulo: React.FC<{ children: React.ReactNode; color?: string }> = ({ children, color = paleta.sendero }) => (
@@ -91,8 +125,9 @@ const Rotulo: React.FC<{ p: Pieza }> = ({ p }) => {
   const a = useAnim(p.dur);
   return (
     <div style={{ position: "absolute", left: M, bottom: 110, fontFamily, opacity: a.opacity, transform: a.transform, clipPath: `inset(0 ${a.clip}% 0 0)` }}>
-      <div style={{ background: paleta.blanco, color: paleta.sendero, fontWeight: 800, fontSize: 54, padding: "10px 28px", display: "inline-block" }}>{p.nombre as string}</div>
+      <div style={{ background: paleta.blanco, color: paleta.sendero, fontWeight: 800, fontSize: 54, padding: "10px 28px", display: "inline-block" }}><Palabras t={p.nombre as string} /></div>
       <div style={{ background: paleta.verdeWays, color: paleta.blanco, fontWeight: 700, fontSize: 28, padding: "10px 28px" }}>{p.cargo as string}</div>
+      <Destello />
     </div>
   );
 };
@@ -120,7 +155,7 @@ const Etapa: React.FC<{ p: Pieza }> = ({ p }) => {
       </div>
       <div style={{ background: paleta.blanco, padding: "26px 32px 30px" }}>
         <Antetitulo>{p.antetitulo as string}</Antetitulo>
-        <div style={{ fontSize: 44, fontWeight: 800, color: paleta.grafito, marginTop: 6, lineHeight: 1.1 }}>{p.tramo as string}</div>
+        <div style={{ fontSize: 44, fontWeight: 800, color: paleta.grafito, marginTop: 6, lineHeight: 1.1 }}><Palabras t={p.tramo as string} /></div>
         <div style={{ height: 2, background: paleta.niebla, margin: "20px 0 16px" }} />
         <div style={{ display: "flex", gap: 44 }}>
           {datos.map(([k, v]) => (
@@ -131,6 +166,7 @@ const Etapa: React.FC<{ p: Pieza }> = ({ p }) => {
           ))}
         </div>
       </div>
+      <Destello />
     </div>
   );
 };
@@ -145,6 +181,7 @@ const Dato: React.FC<{ p: Pieza }> = ({ p }) => {
       <Antetitulo color={paleta.blanco}>{p.antetitulo as string}</Antetitulo>
       <div style={{ fontSize: 110, fontWeight: 800, lineHeight: 1, marginTop: 14 }}>{p.cifra as string}</div>
       <div style={{ fontSize: 32, lineHeight: 1.35, marginTop: 14 }}>{p.texto as string}</div>
+      <Destello />
     </div>
   );
 };
@@ -161,7 +198,7 @@ const DosOpciones: React.FC<{ p: Pieza }> = ({ p }) => {
         const e = interpolate(f, [k * 14, k * 14 + 18], [0, 1], { ...clamp, easing: curva });
         return (
           <div key={k} style={{ width: 470, background: paleta.blanco, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: e, transform: `translateY(${(1 - e) * 40}px)` }}>
-            <div style={{ background: k === 0 ? paleta.sendero : "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "20px 30px", fontSize: 40, fontWeight: 800 }}>{o.titulo}</div>
+            <div style={{ background: k === 0 ? paleta.sendero : "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "20px 30px", fontSize: 40, fontWeight: 800 }}><Palabras t={o.titulo} desde={k * 14 + 4} /></div>
             <div style={{ padding: "22px 30px 28px" }}>
               {o.lineas.map((l) => (
                 <div key={l} style={{ fontSize: 30, fontWeight: 700, color: paleta.grafito, lineHeight: 1.6 }}>{l}</div>
@@ -187,8 +224,9 @@ const Aviso: React.FC<{ p: Pieza }> = ({ p }) => {
         </svg>
         <Antetitulo color={paleta.verdeWays}>{(p.antetitulo as string) ?? "Notice"}</Antetitulo>
       </div>
-      <div style={{ fontSize: 38, fontWeight: 800, marginTop: 10, lineHeight: 1.15 }}>{p.titulo as string}</div>
+      <div style={{ fontSize: 38, fontWeight: 800, marginTop: 10, lineHeight: 1.15 }}><Palabras t={p.titulo as string} /></div>
       {p.texto ? <div style={{ fontSize: 28, marginTop: 10, lineHeight: 1.4, opacity: 0.9 }}>{p.texto as string}</div> : null}
+      <Destello />
     </div>
   );
 };
@@ -208,9 +246,10 @@ const Consejo: React.FC<{ p: Pieza }> = ({ p }) => {
       </div>
       <div style={{ padding: "26px 32px 28px" }}>
         {p.antetitulo ? <Antetitulo>{p.antetitulo as string}</Antetitulo> : null}
-        <div style={{ fontSize: 38, fontWeight: 800, color: paleta.grafito, lineHeight: 1.15, marginTop: 6 }}>{p.titulo as string}</div>
+        <div style={{ fontSize: 38, fontWeight: 800, color: paleta.grafito, lineHeight: 1.15, marginTop: 6 }}><Palabras t={p.titulo as string} /></div>
         {p.texto ? <div style={{ fontSize: 28, color: paleta.gris, marginTop: 10, lineHeight: 1.4 }}>{p.texto as string}</div> : null}
       </div>
+      <Destello />
     </div>
   );
 };
@@ -222,7 +261,7 @@ const Lista: React.FC<{ p: Pieza }> = ({ p }) => {
   const items = p.items as [string, number][]; // texto y segundo (relativo) en que se dice
   return (
     <div style={{ position: "absolute", left: M, top: 64, width: 600, fontFamily, background: paleta.blanco, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
-      <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "18px 30px", fontSize: 34, fontWeight: 800 }}>{p.titulo as string}</div>
+      <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "18px 30px", fontSize: 34, fontWeight: 800 }}><Palabras t={p.titulo as string} /></div>
       <div style={{ padding: "20px 30px 26px" }}>
         {items.map(([t, s], k) => {
           const e = interpolate(f, [s * FPS - 6, s * FPS + 8], [0, 1], { ...clamp, easing: curva });
@@ -238,6 +277,7 @@ const Lista: React.FC<{ p: Pieza }> = ({ p }) => {
           );
         })}
       </div>
+      <Destello />
     </div>
   );
 };
@@ -249,9 +289,10 @@ const Banda: React.FC<{ p: Pieza }> = ({ p }) => {
     <div style={{ position: "absolute", left: M, bottom: 120, fontFamily, opacity: a.opacity, transform: a.transform, clipPath: `inset(0 ${a.clip}% 0 0)` }}>
       <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "18px 34px 14px", display: "inline-block" }}>
         <Antetitulo color={paleta.blanco}>{p.antetitulo as string}</Antetitulo>
-        <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1.05 }}>{p.titulo as string}</div>
+        <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1.05 }}><Palabras t={p.titulo as string} /></div>
       </div>
       {p.texto ? <div style={{ background: paleta.blanco, color: paleta.grafito, fontSize: 30, fontWeight: 600, padding: "12px 34px" }}>{p.texto as string}</div> : null}
+      <Destello />
     </div>
   );
 };
@@ -263,9 +304,10 @@ const Pregunta: React.FC<{ p: Pieza }> = ({ p }) => {
     <div style={{ position: "absolute", left: M, top: 64, fontFamily, opacity: a.opacity, transform: a.transform, clipPath: `inset(0 ${a.clip}% 0 0)` }}>
       <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "14px 32px 16px", display: "inline-block" }}>
         <Antetitulo color={paleta.blanco}>{(p.antetitulo as string) ?? "Your questions"}</Antetitulo>
-        <div style={{ fontSize: 52, fontWeight: 800, lineHeight: 1.1, marginTop: 4 }}>{p.titulo as string}</div>
+        <div style={{ fontSize: 52, fontWeight: 800, lineHeight: 1.1, marginTop: 4 }}><Palabras t={p.titulo as string} /></div>
       </div>
       {p.texto ? <div style={{ background: paleta.blanco, color: paleta.grafito, fontSize: 28, fontWeight: 600, padding: "10px 32px" }}>{p.texto as string}</div> : null}
+      <Destello />
     </div>
   );
 };
@@ -305,10 +347,11 @@ const Servicio: React.FC<{ p: Pieza }> = ({ p }) => {
         </div>
         <div>
           <Antetitulo color={paleta.blanco}>{p.antetitulo as string}</Antetitulo>
-          <div style={{ fontSize: 46, fontWeight: 800, lineHeight: 1.1 }}>{p.titulo as string}</div>
+          <div style={{ fontSize: 46, fontWeight: 800, lineHeight: 1.1 }}><Palabras t={p.titulo as string} /></div>
         </div>
       </div>
       {p.texto ? <div style={{ background: paleta.blanco, color: paleta.grafito, fontSize: 28, fontWeight: 600, padding: "10px 32px" }}>{p.texto as string}</div> : null}
+      <Destello />
     </div>
   );
 };
