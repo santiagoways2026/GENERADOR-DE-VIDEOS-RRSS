@@ -49,7 +49,11 @@ const Tapa: React.FC<{ dura: number; planos: string[] }> = ({
     >
       <Montaje
         tomas={planos.map((p, i) => ({
-          src: `enero/clips/${p}.mp4`,
+          src: p.includes(".")
+            ? p
+            : p.includes("/")
+              ? `${p}.mp4`
+              : `enero/clips/${p}.mp4`,
           ini: i * tramo,
           fin: (i + 1) * tramo,
           velocidad: 0.85,
