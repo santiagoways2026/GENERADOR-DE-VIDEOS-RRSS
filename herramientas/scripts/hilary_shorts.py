@@ -72,7 +72,7 @@ SHORTS = {
     "h04-lo-que-nadie-cuenta": {
         "tramos": [["now the honest part", "part of the story"]],
         "titulo": ["5 honest things about", "the [Coastal Camino]"],
-        "cartelas": [["sun", 3.0, "First", "The sun"], ["wind", 3.0, "Second", "The wind"], ["boat", 3.5, "Third", "The boat at Caminha"], ["31", 3.5, "Fourth", "A Guarda to Baiona, 31 km"], ["rain", 3.0, "Fifth", "The rain"]],
+        "cartelas": [["stronger", 2.2, "First", "The sun"], ["second", 3.0, "Second", "The wind"], ["boat", 3.5, "Third", "The boat at Caminha"], ["31", 3.5, "Fourth", "A Guarda to Baiona, 31 km"], ["rain", 3.0, "Fifth", "The rain"]],
     },
     "h05-zapatillas-nuevas": {
         "tramos": [["walk a little in the weeks", "adapted to your pace"]],
