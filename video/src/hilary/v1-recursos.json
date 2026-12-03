@@ -16,6 +16,35 @@
    "cargo": "Portuguese Way specialist"
   },
   {
+   "tipo": "recurso",
+   "en": 6.93,
+   "dur": 2.13,
+   "src": "hilary1/b/nuevos/playas-de-protugal.mp4",
+   "desde": 2.0,
+   "ventana": "h",
+   "tamano": 0.8,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 8.66,
+   "dur": 1.66,
+   "src": "hilary1/b/nuevos/569400-sea-bridge-rocks-ocean-by-jmg-visuals-artlist-4k.mp4",
+   "desde": 0.5,
+   "ventana": "h",
+   "tamano": 0.8,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 9.92,
+   "dur": 1.9,
+   "src": "hilary1/b/nuevos/pueblo-pesquero.mp4",
+   "desde": 2.0,
+   "ventana": "h",
+   "tamano": 0.8
+  },
+  {
    "tipo": "sonido",
    "en": 33.78,
    "dur": 1.5,

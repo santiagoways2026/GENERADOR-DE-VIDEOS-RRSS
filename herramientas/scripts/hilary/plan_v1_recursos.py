@@ -141,6 +141,18 @@ for a, b in zip(piezas, piezas[1:]):
 # La intro es ella: nada encima hasta que plantea las dos opciones.
 INTRO = t('so you really have two options')
 piezas = [p for p in piezas if p['en'] >= INTRO - 0.1]
+# Excepción en la intro: "the ocean beside you, wooden boardwalks, little
+# fishing villages", tres clips pequeños a su izquierda, encadenados.
+_v = N
+_a, _b, _c, _fin = t('the ocean beside you') - 0.1, t('wooden boardwalks') - 0.15, t('little fishing villages') - 0.15, t('little fishing villages') + 1.75
+for _en, _hasta, _src, _desde, _ent, _sal in [
+        (_a, _b + 0.4, 'playas-de-protugal.mp4', 2.0, False, True),
+        (_b, _c + 0.4, '569400-sea-bridge-rocks-ocean-by-jmg-visuals-artlist-4k.mp4', 0.5, False, True),
+        (_c, _fin, 'pueblo-pesquero.mp4', 2.0, False, False)]:
+    rec(_en, _hasta - _en, _v + _src, _desde, ventana='h')
+    piezas[-1]['tamano'] = 0.8
+    if _sal: piezas[-1]['sinSalida'] = True
+    if _ent: piezas[-1]['sinEntrada'] = True
 # Alternar: un recurso a pantalla completa, el siguiente en ventana lateral
 # horizontal (sin tapar la cara). Los que van seguidos comparten modo.
 k = 0; prev = None

@@ -350,6 +350,13 @@ const Recurso: React.FC<{ p: Pieza }> = ({ p }) => {
   const o = Math.min(p.sinEntrada ? 1 : interpolate(f, [0, 12], [0, 1], { ...clamp, easing: curva }), p.sinSalida ? 1 : interpolate(f, [n - 12, n], [1, 0], { ...clamp, easing: curva }));
   const zoom = p.mapa ? 1 : interpolate(f, [0, n], [1, 1.06]);
   const esFoto = /\.(jpe?g|png)$/i.test(p.src as string);
+  // Sin marco blanco: la ventana se funde con el plano con un borde difuminado.
+  const BORDE_DIFUMINADO: React.CSSProperties = {
+    WebkitMaskImage: "linear-gradient(to right, transparent, #000 48px, #000 calc(100% - 48px), transparent), linear-gradient(to bottom, transparent, #000 48px, #000 calc(100% - 48px), transparent)",
+    WebkitMaskComposite: "source-in",
+    maskImage: "linear-gradient(to right, transparent, #000 48px, #000 calc(100% - 48px), transparent), linear-gradient(to bottom, transparent, #000 48px, #000 calc(100% - 48px), transparent)",
+    maskComposite: "intersect",
+  };
   if (p.ventana) {
     // Ventana vertical a la izquierda, en el hueco libre junto a la persona:
     // tarjeta de esquinas 22 px con la sombra de la marca, entra con fundido y
@@ -364,7 +371,7 @@ const Recurso: React.FC<{ p: Pieza }> = ({ p }) => {
     const s = p.sinSalida ? 1 : interpolate(f, [n - 12, n], [1, 0], { ...clamp, easing: curva });
     return (
       <AbsoluteFill>
-        <div style={{ position: "absolute", ...caja, borderRadius: 22, overflow: "hidden", boxShadow: "0 8px 32px rgba(46,46,45,0.12)", border: "6px solid #FFFFFF", opacity: Math.min(e, s), transform: `translateX(${p.sinEntrada ? 0 : (1 - e) * -30}px)` }}>
+        <div style={{ position: "absolute", ...caja, overflow: "hidden", ...BORDE_DIFUMINADO, opacity: Math.min(e, s), transform: `translateX(${p.sinEntrada ? 0 : (1 - e) * -30}px)` }}>
           {esFoto ? (
             <Img src={staticFile(p.src as string)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: (p.encuadre as string) ?? "50% 50%", transform: `scale(${interpolate(f, [0, n], [1, 1.06])})` }} />
           ) : (
