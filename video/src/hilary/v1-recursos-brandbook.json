@@ -150,7 +150,7 @@
    "en": 74.21,
    "dur": 1.46,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 4.75,
+   "desde": 10.0,
    "sinSalida": true
   },
   {
@@ -324,13 +324,6 @@
   },
   {
    "tipo": "recurso",
-   "en": 142.06,
-   "dur": 2.46,
-   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 72.75
-  },
-  {
-   "tipo": "recurso",
    "en": 145.66,
    "dur": 2.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
@@ -340,10 +333,18 @@
   {
    "tipo": "recurso",
    "en": 147.97,
-   "dur": 3.2,
+   "dur": 2.86,
    "src": "hilary1/b/peregrinos/mojon-sendero.mp4",
    "desde": 0.0,
-   "velocidad": 0.5
+   "velocidad": 0.5,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 150.43,
+   "dur": 2.46,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+   "desde": 72.75
   },
   {
    "tipo": "etapa",

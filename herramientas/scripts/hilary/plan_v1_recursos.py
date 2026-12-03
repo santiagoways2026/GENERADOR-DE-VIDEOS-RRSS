@@ -51,7 +51,7 @@ mapa(t('the full coastal camino from porto') - 0.1, M + 'costa-seguimiento.mp4',
 rec(t('more days shorter stages'), 4.2, N + 'chicha-acostada-mirando-movil.mp4', 0.0)
 # nuevo en el Camino y credencial
 rec(t('many pilgrims are over'), 2.6, N + 'pareja-mayor-encima-de-mojon.mp4', 0.0)
-rec(t('walk at least the last'), 2.7, PR, 5.5)   # peregrinos caminando
+rec(t('walk at least the last'), 2.4, PR, 10.0)   # peregrinos caminando
 rec(t('collect two stamps'), 2.0, B + 'credencial/sellando-credencial-2.mp4', 0.0)   # credencial sellada
 rec(t('receive the compostela'), 2.3, N + 'senor-ensenando-compostela-sellada.mp4', 0.0)
 # Oporto y primeras etapas por la costa
@@ -114,12 +114,11 @@ rec(t('summer is the liveliest'), 3.0, B + 'servicios/PLANOS-RECURSO-1.mp4', 12.
 rec(t('autumn is quieter'), 3.0, PR, 3.1)
 rec(t('winter brings'), 4.0, N + 'encendiendo-fuego-chimenea.mp4', 0.5)
 # más peregrinos caminando donde solo salía ella
-rec(t('ill have you choose'), 2.7, PR, 71.5)
-rec(t('villa prea de ancora'), 2.7, PR, 74.25)
+rec(t('villa prea de ancora', 150), 2.45, PR, 72.75)
 rec(t('the coast has more of it'), 3.2, N + 'portugal-cmaino-costa.mp4', 11.5)
-rec(t('aguada de bayona is around'), 2.7, PR, 112.75)
+rec(t('aguada de bayona is around'), 2.95, PR, 112.5)
 rec(t('a good rain jacket and a positive'), 2.8, B + 'peregrinos/horreo-peregrinos.mp4', 0.0)
-rec(t('you dont need to be a great athlete'), 2.7, PR, 121.0)
+rec(t('you dont need to be a great athlete'), 1.95, PR, 120.5)
 # comida: todo lo que hay, a pantalla completa, cada plato cuando lo nombra.
 # Montaje rápido con cortes secos entre platos (sin encajar en planos: va a mano).
 CO_ = B + 'comida/COMIDA.mp4'
