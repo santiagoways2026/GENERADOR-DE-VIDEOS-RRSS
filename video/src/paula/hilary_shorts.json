@@ -2206,5 +2206,722 @@
   },
   "sinCierre": true,
   "cartelasTop": 230
+ },
+ {
+  "id": "h05-zapatillas-nuevas",
+  "titulo": [
+   "Never walk the Camino",
+   "in brand new shoes"
+  ],
+  "tituloCaja": [
+   "Never walk the Camino",
+   "in [brand new shoes]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 26.767,
+  "finVoz": 26.767,
+  "planos": [
+   {
+    "src": "hshorts/h05-zapatillas-nuevas-0.mp4",
+    "desde": 0,
+    "dur": 26.767,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 0.32,
+    "dur": 3.9,
+    "src": "hilary1/b/nuevos/hombre-atando-botas.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 6.98,
+    "dur": 3.0,
+    "src": "hilary1/b/nuevos/botas.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 23.58,
+    "dur": 3.17,
+    "src": "hilary1/b/nuevos/perosna-spro-el-cmaino-sonriendo.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Walk",
+    "en": 0.32,
+    "fin": 0.48
+   },
+   {
+    "t": "a",
+    "en": 0.48,
+    "fin": 0.68
+   },
+   {
+    "t": "little",
+    "en": 0.68,
+    "fin": 0.94
+   },
+   {
+    "t": "in",
+    "en": 0.94,
+    "fin": 1.2
+   },
+   {
+    "t": "the",
+    "en": 1.2,
+    "fin": 1.3
+   },
+   {
+    "t": "weeks",
+    "en": 1.3,
+    "fin": 1.52
+   },
+   {
+    "t": "before",
+    "en": 1.52,
+    "fin": 1.86
+   },
+   {
+    "t": "your",
+    "en": 1.86,
+    "fin": 2.1
+   },
+   {
+    "t": "trip",
+    "en": 2.1,
+    "fin": 2.36
+   },
+   {
+    "t": "with",
+    "en": 2.36,
+    "fin": 3.02
+   },
+   {
+    "t": "the",
+    "en": 3.02,
+    "fin": 3.22
+   },
+   {
+    "t": "same",
+    "en": 3.22,
+    "fin": 3.5
+   },
+   {
+    "t": "shoes",
+    "en": 3.5,
+    "fin": 3.94
+   },
+   {
+    "t": "you'll",
+    "en": 3.94,
+    "fin": 4.48
+   },
+   {
+    "t": "use",
+    "en": 4.48,
+    "fin": 4.78
+   },
+   {
+    "t": "on",
+    "en": 4.78,
+    "fin": 5.1
+   },
+   {
+    "t": "the",
+    "en": 5.1,
+    "fin": 5.24
+   },
+   {
+    "t": "Camino,",
+    "en": 5.24,
+    "fin": 5.58
+   },
+   {
+    "t": "the",
+    "en": 5.96,
+    "fin": 6.08
+   },
+   {
+    "t": "golden",
+    "en": 6.08,
+    "fin": 6.36
+   },
+   {
+    "t": "rule.",
+    "en": 6.36,
+    "fin": 6.72
+   },
+   {
+    "t": "Never",
+    "en": 6.98,
+    "fin": 7.34
+   },
+   {
+    "t": "walk",
+    "en": 7.34,
+    "fin": 7.64
+   },
+   {
+    "t": "the",
+    "en": 7.64,
+    "fin": 7.86
+   },
+   {
+    "t": "Camino",
+    "en": 7.86,
+    "fin": 8.24
+   },
+   {
+    "t": "in",
+    "en": 8.24,
+    "fin": 8.7
+   },
+   {
+    "t": "brand",
+    "en": 8.7,
+    "fin": 9.02
+   },
+   {
+    "t": "new",
+    "en": 9.02,
+    "fin": 9.28
+   },
+   {
+    "t": "shoes.",
+    "en": 9.28,
+    "fin": 9.82
+   },
+   {
+    "t": "Wear",
+    "en": 10.4,
+    "fin": 10.48
+   },
+   {
+    "t": "trail",
+    "en": 10.48,
+    "fin": 10.82
+   },
+   {
+    "t": "shoes",
+    "en": 10.82,
+    "fin": 11.24
+   },
+   {
+    "t": "or",
+    "en": 11.24,
+    "fin": 11.5
+   },
+   {
+    "t": "light",
+    "en": 11.5,
+    "fin": 11.76
+   },
+   {
+    "t": "boots",
+    "en": 11.76,
+    "fin": 12.14
+   },
+   {
+    "t": "you've",
+    "en": 12.14,
+    "fin": 12.86
+   },
+   {
+    "t": "already",
+    "en": 12.86,
+    "fin": 13.22
+   },
+   {
+    "t": "used",
+    "en": 13.22,
+    "fin": 13.62
+   },
+   {
+    "t": "for",
+    "en": 13.62,
+    "fin": 13.88
+   },
+   {
+    "t": "at",
+    "en": 13.88,
+    "fin": 14.06
+   },
+   {
+    "t": "least",
+    "en": 14.06,
+    "fin": 14.46
+   },
+   {
+    "t": "a",
+    "en": 14.46,
+    "fin": 14.7
+   },
+   {
+    "t": "few",
+    "en": 14.7,
+    "fin": 14.84
+   },
+   {
+    "t": "weeks.",
+    "en": 14.84,
+    "fin": 15.4
+   },
+   {
+    "t": "bring",
+    "en": 15.4,
+    "fin": 16.22
+   },
+   {
+    "t": "good",
+    "en": 16.22,
+    "fin": 16.52
+   },
+   {
+    "t": "walking",
+    "en": 16.52,
+    "fin": 16.92
+   },
+   {
+    "t": "socks,",
+    "en": 16.92,
+    "fin": 17.48
+   },
+   {
+    "t": "something",
+    "en": 17.94,
+    "fin": 18.22
+   },
+   {
+    "t": "for",
+    "en": 18.22,
+    "fin": 18.52
+   },
+   {
+    "t": "blisters,",
+    "en": 18.52,
+    "fin": 18.9
+   },
+   {
+    "t": "and",
+    "en": 19.36,
+    "fin": 19.56
+   },
+   {
+    "t": "a",
+    "en": 19.56,
+    "fin": 19.7
+   },
+   {
+    "t": "windproof",
+    "en": 19.7,
+    "fin": 20.1
+   },
+   {
+    "t": "rain",
+    "en": 20.1,
+    "fin": 20.36
+   },
+   {
+    "t": "jacket,",
+    "en": 20.36,
+    "fin": 20.7
+   },
+   {
+    "t": "a",
+    "en": 21.22,
+    "fin": 21.22
+   },
+   {
+    "t": "hat,",
+    "en": 21.22,
+    "fin": 21.48
+   },
+   {
+    "t": "and",
+    "en": 21.68,
+    "fin": 21.82
+   },
+   {
+    "t": "sunscreen.",
+    "en": 21.82,
+    "fin": 22.28
+   },
+   {
+    "t": "And",
+    "en": 22.92,
+    "fin": 23.04
+   },
+   {
+    "t": "remember,",
+    "en": 23.04,
+    "fin": 23.38
+   },
+   {
+    "t": "every",
+    "en": 23.58,
+    "fin": 23.9
+   },
+   {
+    "t": "stage",
+    "en": 23.9,
+    "fin": 24.28
+   },
+   {
+    "t": "can",
+    "en": 24.28,
+    "fin": 24.62
+   },
+   {
+    "t": "be",
+    "en": 24.62,
+    "fin": 24.96
+   },
+   {
+    "t": "adapted",
+    "en": 24.96,
+    "fin": 25.62
+   },
+   {
+    "t": "to",
+    "en": 25.62,
+    "fin": 25.98
+   },
+   {
+    "t": "your",
+    "en": 25.98,
+    "fin": 26.1
+   },
+   {
+    "t": "pace.",
+    "en": 26.1,
+    "fin": 26.5
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 16.92,
+    "dur": 5.0,
+    "principal": "Socks, blister kit, rain jacket",
+    "secundaria": "Pack"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "h06-sin-mochila",
+  "titulo": [
+   "Walk the Camino",
+   "without the backpack"
+  ],
+  "tituloCaja": [
+   "Walk the Camino",
+   "[without the backpack]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 18.467,
+  "finVoz": 18.467,
+  "planos": [
+   {
+    "src": "hshorts/h06-sin-mochila-0.mp4",
+    "desde": 0,
+    "dur": 18.467,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 4.11,
+    "dur": 7.1,
+    "src": "hilary1/b/servicios/TRANSPORTE-EQUIPAJE.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 11.21,
+    "dur": 3.6,
+    "src": "hilary1/b/nuevos/chciha-poneidno-mochila-con-logo-snatiagoways.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "you",
+    "en": 0.39,
+    "fin": 0.53
+   },
+   {
+    "t": "don't",
+    "en": 0.53,
+    "fin": 0.73
+   },
+   {
+    "t": "need",
+    "en": 0.73,
+    "fin": 0.95
+   },
+   {
+    "t": "to",
+    "en": 0.95,
+    "fin": 1.15
+   },
+   {
+    "t": "carry",
+    "en": 1.15,
+    "fin": 1.37
+   },
+   {
+    "t": "a",
+    "en": 1.37,
+    "fin": 1.55
+   },
+   {
+    "t": "heavy",
+    "en": 1.55,
+    "fin": 1.79
+   },
+   {
+    "t": "backpack.",
+    "en": 1.79,
+    "fin": 2.21
+   },
+   {
+    "t": "In",
+    "en": 2.85,
+    "fin": 2.95
+   },
+   {
+    "t": "the",
+    "en": 2.95,
+    "fin": 3.15
+   },
+   {
+    "t": "morning",
+    "en": 3.15,
+    "fin": 3.51
+   },
+   {
+    "t": "you",
+    "en": 3.51,
+    "fin": 4.01
+   },
+   {
+    "t": "leave",
+    "en": 4.01,
+    "fin": 4.51
+   },
+   {
+    "t": "your",
+    "en": 4.51,
+    "fin": 4.77
+   },
+   {
+    "t": "suitcase",
+    "en": 4.77,
+    "fin": 5.15
+   },
+   {
+    "t": "at",
+    "en": 5.15,
+    "fin": 5.81
+   },
+   {
+    "t": "reception.",
+    "en": 5.81,
+    "fin": 6.31
+   },
+   {
+    "t": "When",
+    "en": 6.95,
+    "fin": 7.09
+   },
+   {
+    "t": "you",
+    "en": 7.09,
+    "fin": 7.23
+   },
+   {
+    "t": "arrive",
+    "en": 7.23,
+    "fin": 7.65
+   },
+   {
+    "t": "at",
+    "en": 7.65,
+    "fin": 7.99
+   },
+   {
+    "t": "your",
+    "en": 7.99,
+    "fin": 8.15
+   },
+   {
+    "t": "next",
+    "en": 8.15,
+    "fin": 8.47
+   },
+   {
+    "t": "hotel",
+    "en": 8.47,
+    "fin": 8.97
+   },
+   {
+    "t": "it's",
+    "en": 8.97,
+    "fin": 9.47
+   },
+   {
+    "t": "already",
+    "en": 9.47,
+    "fin": 9.85
+   },
+   {
+    "t": "waiting",
+    "en": 9.85,
+    "fin": 10.13
+   },
+   {
+    "t": "for",
+    "en": 10.13,
+    "fin": 10.47
+   },
+   {
+    "t": "you.",
+    "en": 10.47,
+    "fin": 10.73
+   },
+   {
+    "t": "You",
+    "en": 11.07,
+    "fin": 11.27
+   },
+   {
+    "t": "just",
+    "en": 11.27,
+    "fin": 11.57
+   },
+   {
+    "t": "walk",
+    "en": 11.57,
+    "fin": 12.23
+   },
+   {
+    "t": "with",
+    "en": 12.23,
+    "fin": 12.41
+   },
+   {
+    "t": "a",
+    "en": 12.41,
+    "fin": 12.53
+   },
+   {
+    "t": "small",
+    "en": 12.53,
+    "fin": 12.77
+   },
+   {
+    "t": "day",
+    "en": 12.77,
+    "fin": 12.93
+   },
+   {
+    "t": "pack,",
+    "en": 12.93,
+    "fin": 13.25
+   },
+   {
+    "t": "water,",
+    "en": 13.47,
+    "fin": 13.67
+   },
+   {
+    "t": "a",
+    "en": 13.97,
+    "fin": 14.07
+   },
+   {
+    "t": "snack,",
+    "en": 14.07,
+    "fin": 14.35
+   },
+   {
+    "t": "a",
+    "en": 14.53,
+    "fin": 14.65
+   },
+   {
+    "t": "rain",
+    "en": 14.65,
+    "fin": 14.79
+   },
+   {
+    "t": "jacket,",
+    "en": 14.79,
+    "fin": 15.13
+   },
+   {
+    "t": "your",
+    "en": 15.67,
+    "fin": 15.89
+   },
+   {
+    "t": "back",
+    "en": 15.89,
+    "fin": 16.23
+   },
+   {
+    "t": "and",
+    "en": 16.23,
+    "fin": 16.47
+   },
+   {
+    "t": "your",
+    "en": 16.47,
+    "fin": 16.67
+   },
+   {
+    "t": "knees",
+    "en": 16.67,
+    "fin": 16.95
+   },
+   {
+    "t": "will",
+    "en": 16.95,
+    "fin": 17.31
+   },
+   {
+    "t": "thank",
+    "en": 17.31,
+    "fin": 17.61
+   },
+   {
+    "t": "you.",
+    "en": 17.61,
+    "fin": 18.21
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 5.81,
+    "dur": 4.5,
+    "principal": "Hotel to hotel",
+    "secundaria": "Luggage transfer"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
  }
 ]
