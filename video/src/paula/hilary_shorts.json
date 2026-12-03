@@ -1,1 +1,2210 @@
-[]
+[
+ {
+  "id": "h01-error-albergue",
+  "titulo": [
+   "The #1 mistake on",
+   "the Coastal Camino"
+  ],
+  "tituloCaja": [
+   "The #1 mistake on",
+   "the [Coastal Camino]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 54.0,
+  "finVoz": 54.0,
+  "planos": [
+   {
+    "src": "hshorts/h01-error-albergue-0.mp4",
+    "desde": 0,
+    "dur": 54.0,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 9.62,
+    "dur": 3.0,
+    "src": "hilary1/b/hoteles/habitacion-camas-a.mp4",
+    "desde": 0.0,
+    "velocidad": 0.7
+   },
+   {
+    "en": 20.09,
+    "dur": 4.0,
+    "src": "hilary1/b/peregrinos/sendero-pareja.mp4",
+    "desde": 0.0,
+    "velocidad": 0.52
+   },
+   {
+    "en": 34.71,
+    "dur": 2.6,
+    "src": "hilary1/b/hoteles/HOTELES.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 37.31,
+    "dur": 1.64,
+    "src": "hilary1/b/hoteles/habitacion-piedra.mp4",
+    "desde": 0.0,
+    "velocidad": 0.6
+   },
+   {
+    "en": 38.95,
+    "dur": 2.45,
+    "src": "hilary1/b/hoteles/HOTELES.mp4",
+    "desde": 7.25
+   },
+   {
+    "en": 44.57,
+    "dur": 2.3,
+    "src": "hilary1/b/hoteles/habitacion-buhardilla.mp4",
+    "desde": 0.0,
+    "velocidad": 0.6
+   },
+   {
+    "en": 46.87,
+    "dur": 3.6,
+    "src": "hilary1/b/nuevos/hotel.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "A",
+    "en": 0.24,
+    "fin": 0.38
+   },
+   {
+    "t": "lot",
+    "en": 0.38,
+    "fin": 0.56
+   },
+   {
+    "t": "of",
+    "en": 0.56,
+    "fin": 0.7
+   },
+   {
+    "t": "people",
+    "en": 0.7,
+    "fin": 0.88
+   },
+   {
+    "t": "think",
+    "en": 0.88,
+    "fin": 1.3
+   },
+   {
+    "t": "they'll",
+    "en": 1.3,
+    "fin": 1.68
+   },
+   {
+    "t": "just",
+    "en": 1.68,
+    "fin": 1.88
+   },
+   {
+    "t": "find",
+    "en": 1.88,
+    "fin": 2.2
+   },
+   {
+    "t": "a",
+    "en": 2.2,
+    "fin": 2.42
+   },
+   {
+    "t": "bed",
+    "en": 2.42,
+    "fin": 2.8
+   },
+   {
+    "t": "when",
+    "en": 2.8,
+    "fin": 3.14
+   },
+   {
+    "t": "they",
+    "en": 3.14,
+    "fin": 3.28
+   },
+   {
+    "t": "arrive.",
+    "en": 3.28,
+    "fin": 3.74
+   },
+   {
+    "t": "Albergues,",
+    "en": 4.66,
+    "fin": 5.1
+   },
+   {
+    "t": "the",
+    "en": 5.26,
+    "fin": 5.36
+   },
+   {
+    "t": "pilgrim",
+    "en": 5.36,
+    "fin": 5.86
+   },
+   {
+    "t": "hostels,",
+    "en": 5.86,
+    "fin": 6.54
+   },
+   {
+    "t": "are",
+    "en": 6.7,
+    "fin": 7.12
+   },
+   {
+    "t": "cheap",
+    "en": 7.12,
+    "fin": 7.56
+   },
+   {
+    "t": "and",
+    "en": 7.56,
+    "fin": 8.12
+   },
+   {
+    "t": "very",
+    "en": 8.12,
+    "fin": 8.42
+   },
+   {
+    "t": "social,",
+    "en": 8.42,
+    "fin": 8.92
+   },
+   {
+    "t": "but",
+    "en": 8.92,
+    "fin": 9.36
+   },
+   {
+    "t": "they're",
+    "en": 9.36,
+    "fin": 9.62
+   },
+   {
+    "t": "shared",
+    "en": 9.62,
+    "fin": 9.82
+   },
+   {
+    "t": "dormitories",
+    "en": 9.82,
+    "fin": 10.5
+   },
+   {
+    "t": "with",
+    "en": 10.5,
+    "fin": 10.8
+   },
+   {
+    "t": "bunk",
+    "en": 10.8,
+    "fin": 11.08
+   },
+   {
+    "t": "beds",
+    "en": 11.08,
+    "fin": 11.5
+   },
+   {
+    "t": "and",
+    "en": 11.5,
+    "fin": 11.9
+   },
+   {
+    "t": "shared",
+    "en": 11.9,
+    "fin": 12.4
+   },
+   {
+    "t": "bathrooms.",
+    "en": 12.4,
+    "fin": 13.16
+   },
+   {
+    "t": "In",
+    "en": 13.29,
+    "fin": 13.55
+   },
+   {
+    "t": "most",
+    "en": 13.55,
+    "fin": 13.93
+   },
+   {
+    "t": "public,",
+    "en": 13.93,
+    "fin": 14.39
+   },
+   {
+    "t": "Albergues",
+    "en": 14.45,
+    "fin": 15.31
+   },
+   {
+    "t": "don't",
+    "en": 15.31,
+    "fin": 16.13
+   },
+   {
+    "t": "take",
+    "en": 16.13,
+    "fin": 16.39
+   },
+   {
+    "t": "bookings.",
+    "en": 16.39,
+    "fin": 16.91
+   },
+   {
+    "t": "It's",
+    "en": 16.97,
+    "fin": 17.35
+   },
+   {
+    "t": "first",
+    "en": 17.35,
+    "fin": 17.49
+   },
+   {
+    "t": "come,",
+    "en": 17.49,
+    "fin": 17.79
+   },
+   {
+    "t": "first",
+    "en": 17.95,
+    "fin": 18.09
+   },
+   {
+    "t": "served.",
+    "en": 18.09,
+    "fin": 18.45
+   },
+   {
+    "t": "So",
+    "en": 18.59,
+    "fin": 18.79
+   },
+   {
+    "t": "on",
+    "en": 18.79,
+    "fin": 18.91
+   },
+   {
+    "t": "the",
+    "en": 18.91,
+    "fin": 19.07
+   },
+   {
+    "t": "coast",
+    "en": 19.07,
+    "fin": 19.39
+   },
+   {
+    "t": "in",
+    "en": 19.39,
+    "fin": 19.73
+   },
+   {
+    "t": "summer,",
+    "en": 19.73,
+    "fin": 20.09
+   },
+   {
+    "t": "You",
+    "en": 20.09,
+    "fin": 20.61
+   },
+   {
+    "t": "can",
+    "en": 20.61,
+    "fin": 20.77
+   },
+   {
+    "t": "walk",
+    "en": 20.77,
+    "fin": 20.99
+   },
+   {
+    "t": "25",
+    "en": 20.99,
+    "fin": 21.57
+   },
+   {
+    "t": "kilometers",
+    "en": 21.57,
+    "fin": 22.03
+   },
+   {
+    "t": "arrive",
+    "en": 22.03,
+    "fin": 22.91
+   },
+   {
+    "t": "at",
+    "en": 22.91,
+    "fin": 23.33
+   },
+   {
+    "t": "3",
+    "en": 23.33,
+    "fin": 23.49
+   },
+   {
+    "t": "in",
+    "en": 23.49,
+    "fin": 23.59
+   },
+   {
+    "t": "the",
+    "en": 23.59,
+    "fin": 23.75
+   },
+   {
+    "t": "afternoon",
+    "en": 23.75,
+    "fin": 24.29
+   },
+   {
+    "t": "and",
+    "en": 24.29,
+    "fin": 25.31
+   },
+   {
+    "t": "there's",
+    "en": 25.31,
+    "fin": 25.69
+   },
+   {
+    "t": "no",
+    "en": 25.69,
+    "fin": 25.89
+   },
+   {
+    "t": "bed",
+    "en": 25.89,
+    "fin": 26.11
+   },
+   {
+    "t": "left",
+    "en": 26.11,
+    "fin": 26.53
+   },
+   {
+    "t": "Then",
+    "en": 26.53,
+    "fin": 27.25
+   },
+   {
+    "t": "you're",
+    "en": 27.25,
+    "fin": 27.57
+   },
+   {
+    "t": "walking",
+    "en": 27.57,
+    "fin": 27.89
+   },
+   {
+    "t": "again",
+    "en": 27.89,
+    "fin": 28.51
+   },
+   {
+    "t": "looking",
+    "en": 28.51,
+    "fin": 29.01
+   },
+   {
+    "t": "for",
+    "en": 29.01,
+    "fin": 29.57
+   },
+   {
+    "t": "somewhere",
+    "en": 29.57,
+    "fin": 30.17
+   },
+   {
+    "t": "to",
+    "en": 30.17,
+    "fin": 30.39
+   },
+   {
+    "t": "sleep",
+    "en": 30.39,
+    "fin": 30.81
+   },
+   {
+    "t": "on",
+    "en": 30.81,
+    "fin": 31.21
+   },
+   {
+    "t": "your",
+    "en": 31.21,
+    "fin": 31.39
+   },
+   {
+    "t": "most",
+    "en": 31.39,
+    "fin": 32.05
+   },
+   {
+    "t": "tired",
+    "en": 32.05,
+    "fin": 32.61
+   },
+   {
+    "t": "day",
+    "en": 32.61,
+    "fin": 33.23
+   },
+   {
+    "t": "The",
+    "en": 33.23,
+    "fin": 33.87
+   },
+   {
+    "t": "other",
+    "en": 33.87,
+    "fin": 34.05
+   },
+   {
+    "t": "way",
+    "en": 34.05,
+    "fin": 34.17
+   },
+   {
+    "t": "to",
+    "en": 34.17,
+    "fin": 34.31
+   },
+   {
+    "t": "do",
+    "en": 34.31,
+    "fin": 34.47
+   },
+   {
+    "t": "it",
+    "en": 34.47,
+    "fin": 34.71
+   },
+   {
+    "t": "hotels",
+    "en": 34.71,
+    "fin": 35.31
+   },
+   {
+    "t": "and",
+    "en": 35.31,
+    "fin": 35.75
+   },
+   {
+    "t": "rural",
+    "en": 35.75,
+    "fin": 36.11
+   },
+   {
+    "t": "houses",
+    "en": 36.11,
+    "fin": 36.65
+   },
+   {
+    "t": "booked",
+    "en": 36.65,
+    "fin": 37.15
+   },
+   {
+    "t": "in",
+    "en": 37.15,
+    "fin": 37.39
+   },
+   {
+    "t": "advance",
+    "en": 37.39,
+    "fin": 37.87
+   },
+   {
+    "t": "with",
+    "en": 37.87,
+    "fin": 38.21
+   },
+   {
+    "t": "your",
+    "en": 38.21,
+    "fin": 38.37
+   },
+   {
+    "t": "own",
+    "en": 38.37,
+    "fin": 38.77
+   },
+   {
+    "t": "room",
+    "en": 38.77,
+    "fin": 39.23
+   },
+   {
+    "t": "and",
+    "en": 39.23,
+    "fin": 39.91
+   },
+   {
+    "t": "your",
+    "en": 39.91,
+    "fin": 40.07
+   },
+   {
+    "t": "own",
+    "en": 40.07,
+    "fin": 40.29
+   },
+   {
+    "t": "bathroom",
+    "en": 40.29,
+    "fin": 40.73
+   },
+   {
+    "t": "That's",
+    "en": 40.73,
+    "fin": 41.59
+   },
+   {
+    "t": "what",
+    "en": 41.59,
+    "fin": 41.75
+   },
+   {
+    "t": "we",
+    "en": 41.75,
+    "fin": 41.99
+   },
+   {
+    "t": "do",
+    "en": 41.99,
+    "fin": 42.23
+   },
+   {
+    "t": "at",
+    "en": 42.23,
+    "fin": 42.49
+   },
+   {
+    "t": "Santiago",
+    "en": 42.49,
+    "fin": 42.99
+   },
+   {
+    "t": "ways",
+    "en": 42.99,
+    "fin": 43.63
+   },
+   {
+    "t": "places.",
+    "en": 43.63,
+    "fin": 44.45
+   },
+   {
+    "t": "We've",
+    "en": 44.45,
+    "fin": 45.17
+   },
+   {
+    "t": "chosen",
+    "en": 45.17,
+    "fin": 45.65
+   },
+   {
+    "t": "personally",
+    "en": 45.65,
+    "fin": 46.67
+   },
+   {
+    "t": "often",
+    "en": 46.67,
+    "fin": 47.55
+   },
+   {
+    "t": "small",
+    "en": 47.55,
+    "fin": 48.05
+   },
+   {
+    "t": "family",
+    "en": 48.05,
+    "fin": 48.45
+   },
+   {
+    "t": "-run",
+    "en": 48.45,
+    "fin": 48.61
+   },
+   {
+    "t": "places",
+    "en": 48.61,
+    "fin": 49.11
+   },
+   {
+    "t": "where",
+    "en": 49.11,
+    "fin": 49.61
+   },
+   {
+    "t": "you",
+    "en": 49.61,
+    "fin": 49.87
+   },
+   {
+    "t": "really",
+    "en": 49.87,
+    "fin": 50.29
+   },
+   {
+    "t": "feel",
+    "en": 50.29,
+    "fin": 50.67
+   },
+   {
+    "t": "looked",
+    "en": 50.67,
+    "fin": 51.03
+   },
+   {
+    "t": "after",
+    "en": 51.03,
+    "fin": 51.55
+   },
+   {
+    "t": "and",
+    "en": 51.55,
+    "fin": 51.76
+   },
+   {
+    "t": "you",
+    "en": 51.94,
+    "fin": 52.08
+   },
+   {
+    "t": "don't",
+    "en": 52.08,
+    "fin": 52.28
+   },
+   {
+    "t": "need",
+    "en": 52.28,
+    "fin": 52.5
+   },
+   {
+    "t": "to",
+    "en": 52.5,
+    "fin": 52.7
+   },
+   {
+    "t": "carry",
+    "en": 52.7,
+    "fin": 52.92
+   },
+   {
+    "t": "a",
+    "en": 52.92,
+    "fin": 53.1
+   },
+   {
+    "t": "heavy",
+    "en": 53.1,
+    "fin": 53.34
+   },
+   {
+    "t": "backpack.",
+    "en": 53.34,
+    "fin": 53.76
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 18.09,
+    "dur": 4.5,
+    "principal": "First come, first served",
+    "secundaria": "Public albergues"
+   },
+   {
+    "en": 37.39,
+    "dur": 4.5,
+    "principal": "Hotels booked in advance",
+    "secundaria": "The other way"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "h02-porto-o-baiona",
+  "titulo": [
+   "Porto or Baiona?",
+   "Two ways to walk it"
+  ],
+  "tituloCaja": [
+   "Porto or Baiona?",
+   "[Two ways] to walk it"
+  ],
+  "tituloCentrado": true,
+  "duracion": 38.233,
+  "finVoz": 38.233,
+  "planos": [
+   {
+    "src": "hshorts/h02-porto-o-baiona-0.mp4",
+    "desde": 0,
+    "dur": 38.233,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 1.98,
+    "dur": 9.44,
+    "src": "hilary1/mapas/costa-seguimiento.mp4",
+    "desde": 2.3,
+    "velocidad": 1.9,
+    "mapa": true
+   },
+   {
+    "en": 11.42,
+    "dur": 9.26,
+    "src": "hilary1/mapas/costa-baiona.mp4",
+    "desde": 2.3,
+    "velocidad": 1.9,
+    "mapa": true
+   },
+   {
+    "en": 28.19,
+    "dur": 4.2,
+    "src": "hilary1/b/nuevos/chicha-acostada-mirando-movil.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "So",
+    "en": 0.06,
+    "fin": 0.2
+   },
+   {
+    "t": "you",
+    "en": 0.2,
+    "fin": 0.34
+   },
+   {
+    "t": "really",
+    "en": 0.34,
+    "fin": 0.58
+   },
+   {
+    "t": "have",
+    "en": 0.58,
+    "fin": 0.8
+   },
+   {
+    "t": "two",
+    "en": 0.8,
+    "fin": 1.14
+   },
+   {
+    "t": "options.",
+    "en": 1.14,
+    "fin": 1.78
+   },
+   {
+    "t": "The",
+    "en": 2.08,
+    "fin": 2.22
+   },
+   {
+    "t": "full",
+    "en": 2.22,
+    "fin": 2.44
+   },
+   {
+    "t": "coastal",
+    "en": 2.44,
+    "fin": 2.82
+   },
+   {
+    "t": "Camino",
+    "en": 2.82,
+    "fin": 3.36
+   },
+   {
+    "t": "from",
+    "en": 3.36,
+    "fin": 3.68
+   },
+   {
+    "t": "Porto,",
+    "en": 3.68,
+    "fin": 4.24
+   },
+   {
+    "t": "around",
+    "en": 4.46,
+    "fin": 4.58
+   },
+   {
+    "t": "260",
+    "en": 4.58,
+    "fin": 5.5
+   },
+   {
+    "t": "kilometers,",
+    "en": 5.5,
+    "fin": 5.98
+   },
+   {
+    "t": "12",
+    "en": 6.44,
+    "fin": 6.62
+   },
+   {
+    "t": "days",
+    "en": 6.62,
+    "fin": 6.86
+   },
+   {
+    "t": "of",
+    "en": 6.86,
+    "fin": 7.1
+   },
+   {
+    "t": "walking,",
+    "en": 7.1,
+    "fin": 7.46
+   },
+   {
+    "t": "and",
+    "en": 7.66,
+    "fin": 7.78
+   },
+   {
+    "t": "about",
+    "en": 7.78,
+    "fin": 7.98
+   },
+   {
+    "t": "two",
+    "en": 7.98,
+    "fin": 8.28
+   },
+   {
+    "t": "weeks",
+    "en": 8.28,
+    "fin": 8.5
+   },
+   {
+    "t": "in",
+    "en": 8.5,
+    "fin": 8.72
+   },
+   {
+    "t": "total.",
+    "en": 8.72,
+    "fin": 9.08
+   },
+   {
+    "t": "We're",
+    "en": 9.58,
+    "fin": 9.76
+   },
+   {
+    "t": "the",
+    "en": 9.76,
+    "fin": 9.88
+   },
+   {
+    "t": "most",
+    "en": 9.88,
+    "fin": 10.1
+   },
+   {
+    "t": "popular",
+    "en": 10.1,
+    "fin": 10.56
+   },
+   {
+    "t": "option",
+    "en": 10.56,
+    "fin": 10.98
+   },
+   {
+    "t": "today,",
+    "en": 10.98,
+    "fin": 11.46
+   },
+   {
+    "t": "starting",
+    "en": 11.62,
+    "fin": 11.98
+   },
+   {
+    "t": "in",
+    "en": 11.98,
+    "fin": 12.3
+   },
+   {
+    "t": "Baiona",
+    "en": 12.3,
+    "fin": 12.68
+   },
+   {
+    "t": "in",
+    "en": 12.68,
+    "fin": 12.98
+   },
+   {
+    "t": "Spain,",
+    "en": 12.98,
+    "fin": 13.44
+   },
+   {
+    "t": "and",
+    "en": 13.84,
+    "fin": 14.04
+   },
+   {
+    "t": "walking",
+    "en": 14.04,
+    "fin": 14.46
+   },
+   {
+    "t": "just",
+    "en": 14.46,
+    "fin": 15.0
+   },
+   {
+    "t": "the",
+    "en": 15.0,
+    "fin": 15.24
+   },
+   {
+    "t": "last",
+    "en": 15.24,
+    "fin": 15.46
+   },
+   {
+    "t": "120",
+    "en": 15.46,
+    "fin": 16.24
+   },
+   {
+    "t": "kilometers.",
+    "en": 16.24,
+    "fin": 16.84
+   },
+   {
+    "t": "That's",
+    "en": 17.4,
+    "fin": 17.7
+   },
+   {
+    "t": "six",
+    "en": 17.7,
+    "fin": 17.88
+   },
+   {
+    "t": "days",
+    "en": 17.88,
+    "fin": 18.1
+   },
+   {
+    "t": "of",
+    "en": 18.1,
+    "fin": 18.3
+   },
+   {
+    "t": "walking,",
+    "en": 18.3,
+    "fin": 18.62
+   },
+   {
+    "t": "plus",
+    "en": 18.64,
+    "fin": 18.92
+   },
+   {
+    "t": "a",
+    "en": 18.92,
+    "fin": 19.2
+   },
+   {
+    "t": "night",
+    "en": 19.2,
+    "fin": 19.4
+   },
+   {
+    "t": "when",
+    "en": 19.4,
+    "fin": 19.66
+   },
+   {
+    "t": "you",
+    "en": 19.66,
+    "fin": 19.78
+   },
+   {
+    "t": "arrive,",
+    "en": 19.78,
+    "fin": 20.28
+   },
+   {
+    "t": "and",
+    "en": 20.66,
+    "fin": 20.86
+   },
+   {
+    "t": "a",
+    "en": 20.86,
+    "fin": 21.0
+   },
+   {
+    "t": "night",
+    "en": 21.0,
+    "fin": 21.12
+   },
+   {
+    "t": "in",
+    "en": 21.12,
+    "fin": 21.32
+   },
+   {
+    "t": "Santiago",
+    "en": 21.32,
+    "fin": 21.78
+   },
+   {
+    "t": "to",
+    "en": 21.78,
+    "fin": 22.1
+   },
+   {
+    "t": "celebrate.",
+    "en": 22.1,
+    "fin": 22.58
+   },
+   {
+    "t": "And",
+    "en": 22.72,
+    "fin": 22.96
+   },
+   {
+    "t": "it's",
+    "en": 22.96,
+    "fin": 23.3
+   },
+   {
+    "t": "enough",
+    "en": 23.3,
+    "fin": 23.6
+   },
+   {
+    "t": "for",
+    "en": 23.6,
+    "fin": 23.86
+   },
+   {
+    "t": "your",
+    "en": 23.86,
+    "fin": 24.02
+   },
+   {
+    "t": "Compostela.",
+    "en": 24.02,
+    "fin": 24.7
+   },
+   {
+    "t": "You",
+    "en": 25.09,
+    "fin": 25.27
+   },
+   {
+    "t": "can",
+    "en": 25.27,
+    "fin": 25.47
+   },
+   {
+    "t": "adapt",
+    "en": 25.47,
+    "fin": 25.85
+   },
+   {
+    "t": "either",
+    "en": 25.85,
+    "fin": 26.29
+   },
+   {
+    "t": "one",
+    "en": 26.29,
+    "fin": 26.75
+   },
+   {
+    "t": "however",
+    "en": 26.75,
+    "fin": 27.23
+   },
+   {
+    "t": "you",
+    "en": 27.23,
+    "fin": 27.51
+   },
+   {
+    "t": "like.",
+    "en": 27.51,
+    "fin": 27.81
+   },
+   {
+    "t": "More",
+    "en": 28.19,
+    "fin": 28.39
+   },
+   {
+    "t": "days,",
+    "en": 28.39,
+    "fin": 28.73
+   },
+   {
+    "t": "shorter",
+    "en": 28.91,
+    "fin": 29.09
+   },
+   {
+    "t": "stages,",
+    "en": 29.09,
+    "fin": 29.63
+   },
+   {
+    "t": "an",
+    "en": 29.87,
+    "fin": 30.01
+   },
+   {
+    "t": "extra",
+    "en": 30.01,
+    "fin": 30.27
+   },
+   {
+    "t": "night",
+    "en": 30.27,
+    "fin": 30.49
+   },
+   {
+    "t": "to",
+    "en": 30.49,
+    "fin": 30.73
+   },
+   {
+    "t": "rest",
+    "en": 30.73,
+    "fin": 30.87
+   },
+   {
+    "t": "your",
+    "en": 30.87,
+    "fin": 31.09
+   },
+   {
+    "t": "legs.",
+    "en": 31.09,
+    "fin": 31.51
+   },
+   {
+    "t": "It's",
+    "en": 31.99,
+    "fin": 32.09
+   },
+   {
+    "t": "your",
+    "en": 32.09,
+    "fin": 32.25
+   },
+   {
+    "t": "Camino,",
+    "en": 32.25,
+    "fin": 32.65
+   },
+   {
+    "t": "not",
+    "en": 32.93,
+    "fin": 33.19
+   },
+   {
+    "t": "a",
+    "en": 33.19,
+    "fin": 33.35
+   },
+   {
+    "t": "race.",
+    "en": 33.35,
+    "fin": 33.61
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 4.58,
+    "dur": 4.5,
+    "principal": "260 km · 12 walking days",
+    "secundaria": "From Porto"
+   },
+   {
+    "en": 15.46,
+    "dur": 4.5,
+    "principal": "120 km · 6 walking days",
+    "secundaria": "From Baiona"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "h03-compostela",
+  "titulo": [
+   "Your first Camino?",
+   "You can do this"
+  ],
+  "tituloCaja": [
+   "Your first Camino?",
+   "[You can do this]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 20.567,
+  "finVoz": 20.567,
+  "planos": [
+   {
+    "src": "hshorts/h03-compostela-0.mp4",
+    "desde": 0,
+    "dur": 15.867,
+    "en": 0.0,
+    "zoom": 1.0
+   },
+   {
+    "src": "hshorts/h03-compostela-1.mp4",
+    "desde": 0,
+    "dur": 4.7,
+    "en": 15.867,
+    "zoom": 1.06
+   }
+  ],
+  "recursos": [
+   {
+    "en": 4.67,
+    "dur": 2.6,
+    "src": "hilary1/b/nuevos/pareja-mayor-encima-de-mojon.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 14.45,
+    "dur": 1.42,
+    "src": "hilary1/b/nuevos/senor-ensenando-compostela-sellada.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 16.187,
+    "dur": 2.71,
+    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+    "desde": 115.5
+   }
+  ],
+  "palabras": [
+   {
+    "t": "New",
+    "en": 0.15,
+    "fin": 0.29
+   },
+   {
+    "t": "to",
+    "en": 0.29,
+    "fin": 0.47
+   },
+   {
+    "t": "the",
+    "en": 0.47,
+    "fin": 0.65
+   },
+   {
+    "t": "Camino,",
+    "en": 0.65,
+    "fin": 1.07
+   },
+   {
+    "t": "you",
+    "en": 1.29,
+    "fin": 1.57
+   },
+   {
+    "t": "don't",
+    "en": 1.57,
+    "fin": 1.95
+   },
+   {
+    "t": "need",
+    "en": 1.95,
+    "fin": 2.17
+   },
+   {
+    "t": "to",
+    "en": 2.17,
+    "fin": 2.33
+   },
+   {
+    "t": "be",
+    "en": 2.33,
+    "fin": 2.59
+   },
+   {
+    "t": "religious",
+    "en": 2.59,
+    "fin": 3.21
+   },
+   {
+    "t": "or",
+    "en": 3.21,
+    "fin": 3.73
+   },
+   {
+    "t": "an",
+    "en": 3.73,
+    "fin": 3.91
+   },
+   {
+    "t": "athlete",
+    "en": 3.91,
+    "fin": 4.29
+   },
+   {
+    "t": "and",
+    "en": 4.29,
+    "fin": 4.67
+   },
+   {
+    "t": "many",
+    "en": 4.67,
+    "fin": 4.99
+   },
+   {
+    "t": "pilgrims",
+    "en": 4.99,
+    "fin": 5.31
+   },
+   {
+    "t": "are",
+    "en": 5.31,
+    "fin": 5.65
+   },
+   {
+    "t": "over",
+    "en": 5.65,
+    "fin": 5.87
+   },
+   {
+    "t": "50,",
+    "en": 5.87,
+    "fin": 6.41
+   },
+   {
+    "t": "walking",
+    "en": 6.67,
+    "fin": 7.01
+   },
+   {
+    "t": "it",
+    "en": 7.01,
+    "fin": 7.19
+   },
+   {
+    "t": "for",
+    "en": 7.19,
+    "fin": 7.33
+   },
+   {
+    "t": "the",
+    "en": 7.33,
+    "fin": 7.43
+   },
+   {
+    "t": "first",
+    "en": 7.43,
+    "fin": 7.59
+   },
+   {
+    "t": "time.",
+    "en": 7.59,
+    "fin": 7.97
+   },
+   {
+    "t": "Walk",
+    "en": 8.59,
+    "fin": 8.71
+   },
+   {
+    "t": "at",
+    "en": 8.71,
+    "fin": 8.89
+   },
+   {
+    "t": "least",
+    "en": 8.89,
+    "fin": 9.23
+   },
+   {
+    "t": "the",
+    "en": 9.23,
+    "fin": 9.49
+   },
+   {
+    "t": "last",
+    "en": 9.49,
+    "fin": 9.73
+   },
+   {
+    "t": "100",
+    "en": 9.73,
+    "fin": 10.05
+   },
+   {
+    "t": "kilometers,",
+    "en": 10.05,
+    "fin": 10.49
+   },
+   {
+    "t": "collect",
+    "en": 10.95,
+    "fin": 11.13
+   },
+   {
+    "t": "two",
+    "en": 11.13,
+    "fin": 11.39
+   },
+   {
+    "t": "stamps",
+    "en": 11.39,
+    "fin": 11.73
+   },
+   {
+    "t": "a",
+    "en": 11.73,
+    "fin": 11.95
+   },
+   {
+    "t": "day",
+    "en": 11.95,
+    "fin": 12.23
+   },
+   {
+    "t": "in",
+    "en": 12.23,
+    "fin": 12.67
+   },
+   {
+    "t": "your",
+    "en": 12.67,
+    "fin": 12.85
+   },
+   {
+    "t": "pilgrim's",
+    "en": 12.85,
+    "fin": 13.29
+   },
+   {
+    "t": "credential",
+    "en": 13.29,
+    "fin": 13.71
+   },
+   {
+    "t": "and",
+    "en": 13.71,
+    "fin": 14.07
+   },
+   {
+    "t": "you'll",
+    "en": 14.07,
+    "fin": 14.45
+   },
+   {
+    "t": "receive",
+    "en": 14.45,
+    "fin": 14.83
+   },
+   {
+    "t": "the",
+    "en": 14.83,
+    "fin": 15.11
+   },
+   {
+    "t": "Compostela.",
+    "en": 15.11,
+    "fin": 15.67
+   },
+   {
+    "t": "If",
+    "en": 16.19,
+    "fin": 16.27
+   },
+   {
+    "t": "you",
+    "en": 16.27,
+    "fin": 16.39
+   },
+   {
+    "t": "can",
+    "en": 16.39,
+    "fin": 16.59
+   },
+   {
+    "t": "walk",
+    "en": 16.59,
+    "fin": 16.91
+   },
+   {
+    "t": "four",
+    "en": 16.91,
+    "fin": 17.21
+   },
+   {
+    "t": "or",
+    "en": 17.21,
+    "fin": 17.41
+   },
+   {
+    "t": "five",
+    "en": 17.41,
+    "fin": 17.63
+   },
+   {
+    "t": "hours",
+    "en": 17.63,
+    "fin": 18.19
+   },
+   {
+    "t": "with",
+    "en": 18.19,
+    "fin": 18.57
+   },
+   {
+    "t": "breaks,",
+    "en": 18.57,
+    "fin": 19.03
+   },
+   {
+    "t": "you",
+    "en": 19.29,
+    "fin": 19.43
+   },
+   {
+    "t": "can",
+    "en": 19.43,
+    "fin": 19.63
+   },
+   {
+    "t": "do",
+    "en": 19.63,
+    "fin": 19.79
+   },
+   {
+    "t": "this.",
+    "en": 19.79,
+    "fin": 20.21
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 9.73,
+    "dur": 4.5,
+    "principal": "Last 100 km, 2 stamps a day",
+    "secundaria": "To get the Compostela"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "h04-lo-que-nadie-cuenta",
+  "titulo": [
+   "5 honest things about",
+   "the Coastal Camino"
+  ],
+  "tituloCaja": [
+   "5 honest things about",
+   "the [Coastal Camino]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 35.933,
+  "finVoz": 35.933,
+  "planos": [
+   {
+    "src": "hshorts/h04-lo-que-nadie-cuenta-0.mp4",
+    "desde": 0,
+    "dur": 35.933,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 2.72,
+    "dur": 4.0,
+    "src": "hilary1/b/nuevos/569400-sea-bridge-rocks-ocean-by-jmg-visuals-artlist-4k.mp4",
+    "desde": 0.8
+   }
+  ],
+  "palabras": [
+   {
+    "t": "now",
+    "en": 0.09,
+    "fin": 0.25
+   },
+   {
+    "t": "the",
+    "en": 0.6,
+    "fin": 0.78
+   },
+   {
+    "t": "honest",
+    "en": 0.78,
+    "fin": 1.08
+   },
+   {
+    "t": "part",
+    "en": 1.08,
+    "fin": 1.5
+   },
+   {
+    "t": "first",
+    "en": 1.5,
+    "fin": 2.24
+   },
+   {
+    "t": "the",
+    "en": 2.24,
+    "fin": 2.46
+   },
+   {
+    "t": "Sun",
+    "en": 2.46,
+    "fin": 2.72
+   },
+   {
+    "t": "by",
+    "en": 2.72,
+    "fin": 3.2
+   },
+   {
+    "t": "the",
+    "en": 3.2,
+    "fin": 3.46
+   },
+   {
+    "t": "sea",
+    "en": 3.46,
+    "fin": 3.68
+   },
+   {
+    "t": "is",
+    "en": 3.68,
+    "fin": 3.94
+   },
+   {
+    "t": "stronger",
+    "en": 3.94,
+    "fin": 4.48
+   },
+   {
+    "t": "than",
+    "en": 4.48,
+    "fin": 4.72
+   },
+   {
+    "t": "you",
+    "en": 4.72,
+    "fin": 4.92
+   },
+   {
+    "t": "think",
+    "en": 4.92,
+    "fin": 5.18
+   },
+   {
+    "t": "and",
+    "en": 5.18,
+    "fin": 5.7
+   },
+   {
+    "t": "wind",
+    "en": 5.7,
+    "fin": 6.02
+   },
+   {
+    "t": "can",
+    "en": 6.02,
+    "fin": 6.22
+   },
+   {
+    "t": "hide",
+    "en": 6.22,
+    "fin": 6.62
+   },
+   {
+    "t": "it.",
+    "en": 6.62,
+    "fin": 7.06
+   },
+   {
+    "t": "Second,",
+    "en": 7.38,
+    "fin": 7.58
+   },
+   {
+    "t": "the",
+    "en": 7.92,
+    "fin": 8.08
+   },
+   {
+    "t": "wind",
+    "en": 8.08,
+    "fin": 8.26
+   },
+   {
+    "t": "itself.",
+    "en": 8.26,
+    "fin": 8.72
+   },
+   {
+    "t": "The",
+    "en": 8.98,
+    "fin": 9.12
+   },
+   {
+    "t": "coast",
+    "en": 9.12,
+    "fin": 9.44
+   },
+   {
+    "t": "has",
+    "en": 9.44,
+    "fin": 9.86
+   },
+   {
+    "t": "more",
+    "en": 9.86,
+    "fin": 10.42
+   },
+   {
+    "t": "of",
+    "en": 10.42,
+    "fin": 10.64
+   },
+   {
+    "t": "it",
+    "en": 10.64,
+    "fin": 10.8
+   },
+   {
+    "t": "than",
+    "en": 10.8,
+    "fin": 10.98
+   },
+   {
+    "t": "the",
+    "en": 10.98,
+    "fin": 11.14
+   },
+   {
+    "t": "inland",
+    "en": 11.14,
+    "fin": 11.44
+   },
+   {
+    "t": "route.",
+    "en": 11.44,
+    "fin": 11.7
+   },
+   {
+    "t": "Third,",
+    "en": 12.38,
+    "fin": 12.58
+   },
+   {
+    "t": "the",
+    "en": 12.84,
+    "fin": 12.98
+   },
+   {
+    "t": "boat",
+    "en": 12.98,
+    "fin": 13.16
+   },
+   {
+    "t": "across",
+    "en": 13.16,
+    "fin": 13.5
+   },
+   {
+    "t": "the",
+    "en": 13.5,
+    "fin": 13.76
+   },
+   {
+    "t": "Miño",
+    "en": 13.76,
+    "fin": 14.18
+   },
+   {
+    "t": "at",
+    "en": 14.18,
+    "fin": 14.56
+   },
+   {
+    "t": "Camina",
+    "en": 14.56,
+    "fin": 15.1
+   },
+   {
+    "t": "depends",
+    "en": 15.1,
+    "fin": 16.0
+   },
+   {
+    "t": "on",
+    "en": 16.0,
+    "fin": 16.28
+   },
+   {
+    "t": "the",
+    "en": 16.28,
+    "fin": 16.4
+   },
+   {
+    "t": "tide",
+    "en": 16.4,
+    "fin": 16.86
+   },
+   {
+    "t": "and",
+    "en": 16.86,
+    "fin": 17.14
+   },
+   {
+    "t": "the",
+    "en": 17.14,
+    "fin": 17.32
+   },
+   {
+    "t": "weather",
+    "en": 17.32,
+    "fin": 17.6
+   },
+   {
+    "t": "so",
+    "en": 17.6,
+    "fin": 18.0
+   },
+   {
+    "t": "planned",
+    "en": 18.0,
+    "fin": 18.3
+   },
+   {
+    "t": "around",
+    "en": 18.3,
+    "fin": 18.64
+   },
+   {
+    "t": "it.",
+    "en": 18.64,
+    "fin": 19.2
+   },
+   {
+    "t": "Fourth,",
+    "en": 19.66,
+    "fin": 19.88
+   },
+   {
+    "t": "A Guarda",
+    "en": 20.16,
+    "fin": 20.68
+   },
+   {
+    "t": "de",
+    "en": 20.68,
+    "fin": 20.9
+   },
+   {
+    "t": "Baiona",
+    "en": 20.9,
+    "fin": 21.38
+   },
+   {
+    "t": "is",
+    "en": 21.38,
+    "fin": 21.92
+   },
+   {
+    "t": "around",
+    "en": 21.92,
+    "fin": 22.44
+   },
+   {
+    "t": "31",
+    "en": 22.44,
+    "fin": 22.84
+   },
+   {
+    "t": "kilometers.",
+    "en": 22.84,
+    "fin": 23.3
+   },
+   {
+    "t": "If",
+    "en": 23.6,
+    "fin": 23.74
+   },
+   {
+    "t": "that's",
+    "en": 23.74,
+    "fin": 24.06
+   },
+   {
+    "t": "too",
+    "en": 24.06,
+    "fin": 24.26
+   },
+   {
+    "t": "much,",
+    "en": 24.26,
+    "fin": 24.58
+   },
+   {
+    "t": "we",
+    "en": 24.88,
+    "fin": 25.14
+   },
+   {
+    "t": "can",
+    "en": 25.14,
+    "fin": 25.3
+   },
+   {
+    "t": "split",
+    "en": 25.3,
+    "fin": 25.52
+   },
+   {
+    "t": "it",
+    "en": 25.52,
+    "fin": 25.72
+   },
+   {
+    "t": "in",
+    "en": 25.72,
+    "fin": 25.96
+   },
+   {
+    "t": "two.",
+    "en": 25.96,
+    "fin": 26.24
+   },
+   {
+    "t": "And",
+    "en": 26.9,
+    "fin": 26.98
+   },
+   {
+    "t": "fifth,",
+    "en": 26.98,
+    "fin": 27.18
+   },
+   {
+    "t": "rain.",
+    "en": 27.58,
+    "fin": 27.64
+   },
+   {
+    "t": "It",
+    "en": 28.04,
+    "fin": 28.26
+   },
+   {
+    "t": "will",
+    "en": 28.26,
+    "fin": 28.42
+   },
+   {
+    "t": "rain",
+    "en": 28.42,
+    "fin": 28.6
+   },
+   {
+    "t": "at",
+    "en": 28.6,
+    "fin": 28.82
+   },
+   {
+    "t": "some",
+    "en": 28.82,
+    "fin": 28.98
+   },
+   {
+    "t": "point.",
+    "en": 28.98,
+    "fin": 29.36
+   },
+   {
+    "t": "This",
+    "en": 29.42,
+    "fin": 29.76
+   },
+   {
+    "t": "is",
+    "en": 29.76,
+    "fin": 29.98
+   },
+   {
+    "t": "the",
+    "en": 29.98,
+    "fin": 30.16
+   },
+   {
+    "t": "Atlantic.",
+    "en": 30.16,
+    "fin": 30.54
+   },
+   {
+    "t": "A",
+    "en": 30.74,
+    "fin": 30.94
+   },
+   {
+    "t": "good",
+    "en": 30.94,
+    "fin": 31.2
+   },
+   {
+    "t": "rain",
+    "en": 31.2,
+    "fin": 31.46
+   },
+   {
+    "t": "jacket",
+    "en": 31.46,
+    "fin": 31.88
+   },
+   {
+    "t": "and",
+    "en": 31.88,
+    "fin": 32.08
+   },
+   {
+    "t": "a",
+    "en": 32.08,
+    "fin": 32.28
+   },
+   {
+    "t": "positive",
+    "en": 32.28,
+    "fin": 32.66
+   },
+   {
+    "t": "attitude",
+    "en": 32.66,
+    "fin": 33.24
+   },
+   {
+    "t": "and",
+    "en": 33.24,
+    "fin": 33.96
+   },
+   {
+    "t": "it",
+    "en": 33.96,
+    "fin": 34.08
+   },
+   {
+    "t": "becomes",
+    "en": 34.08,
+    "fin": 34.34
+   },
+   {
+    "t": "part",
+    "en": 34.34,
+    "fin": 34.8
+   },
+   {
+    "t": "of",
+    "en": 34.8,
+    "fin": 35.08
+   },
+   {
+    "t": "the",
+    "en": 35.08,
+    "fin": 35.22
+   },
+   {
+    "t": "story.",
+    "en": 35.22,
+    "fin": 35.68
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 5.7,
+    "dur": 3.0,
+    "principal": "The wind",
+    "secundaria": "Second"
+   },
+   {
+    "en": 12.98,
+    "dur": 3.5,
+    "principal": "The boat at Caminha",
+    "secundaria": "Third"
+   },
+   {
+    "en": 22.44,
+    "dur": 3.5,
+    "principal": "A Guarda to Baiona, 31 km",
+    "secundaria": "Fourth"
+   },
+   {
+    "en": 27.58,
+    "dur": 3.0,
+    "principal": "The rain",
+    "secundaria": "Fifth"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ }
+]
