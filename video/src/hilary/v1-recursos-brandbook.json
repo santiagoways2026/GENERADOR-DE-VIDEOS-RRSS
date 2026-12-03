@@ -1045,10 +1045,9 @@
   {
    "tipo": "recurso",
    "en": 467.83,
-   "dur": 3.71,
+   "dur": 2.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 69.0,
-   "sinSalida": true
+   "desde": 88.0
   },
   {
    "tipo": "banda",
@@ -1067,7 +1066,7 @@
   },
   {
    "tipo": "recurso",
-   "en": 471.14,
+   "en": 471.66,
    "dur": 4.28,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
    "desde": 102.75,
@@ -1075,7 +1074,7 @@
   },
   {
    "tipo": "recurso",
-   "en": 475.02,
+   "en": 475.54,
    "dur": 2.53,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
    "desde": 12.5
@@ -1144,24 +1143,15 @@
    "en": 492.18,
    "dur": 3.7,
    "src": "hilary1/b/nuevos/pan.mp4",
-   "desde": 0.0
-  },
-  {
-   "tipo": "recurso",
-   "en": 500.84,
-   "dur": 2.1,
-   "src": "hilary1/b/nuevos/pulpo.mp4",
-   "desde": 0.0,
-   "ventana": "h",
-   "sinSalida": true
-  },
-  {
-   "tipo": "recurso",
-   "en": 502.54,
-   "dur": 3.2,
-   "src": "hilary1/b/nuevos/pimientos-d-epadron.mp4",
    "desde": 0.0,
    "ventana": "h"
+  },
+  {
+   "tipo": "recurso",
+   "en": 502.94,
+   "dur": 3.2,
+   "src": "hilary1/b/nuevos/pimientos-d-epadron.mp4",
+   "desde": 0.0
   },
   {
    "tipo": "banda",
@@ -1220,7 +1210,8 @@
    "dur": 3.2,
    "src": "hilary1/b/peregrinos/mojon-sendero.mp4",
    "desde": 0.0,
-   "velocidad": 0.5
+   "velocidad": 0.5,
+   "ventana": "h"
   },
   {
    "tipo": "pregunta",

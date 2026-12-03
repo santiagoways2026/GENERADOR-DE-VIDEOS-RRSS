@@ -106,7 +106,7 @@ rec(t('if you can walk four'), 2.7, PR, 115.5)
 rec(t('walk a little in the weeks'), 3.9, N + 'hombre-atando-botas.mp4', 0.0)
 rec(t('never walk the camino in brand'), 3.0, N + 'botas.mp4', 0.0)
 rec(t('every stage can be adapted'), 3.2, N + 'perosna-spro-el-cmaino-sonriendo.mp4', 0.0)
-rec(t('so many people come back'), 2.5, PR, 69.0)
+rec(t('so many people come back'), 2.5, PR, 88.0)   # peregrinos con la Compostela (antes una cena: comida solo al hablar de comida)
 # estaciones
 rec(t('everything green'), 3.0, PR, 105.0)
 rec(t('summer is the liveliest'), 3.0, B + 'servicios/PLANOS-RECURSO-1.mp4', 12.5)
@@ -114,7 +114,6 @@ rec(t('autumn is quieter'), 3.0, PR, 3.1)
 rec(t('winter brings'), 4.0, N + 'encendiendo-fuego-chimenea.mp4', 0.5)
 # comida
 rec(t('as for food'), 3.7, N + 'pan.mp4', 0.0)
-rec(t('octopus') - 0.3, 2.5, N + 'pulpo.mp4', 0.0)
 rec(t('octopus') + 1.8, 3.2, N + 'pimientos-d-epadron.mp4', 0.0)
 rec(t('look out for the pilgrims'), 3.3, N + 'caldo-gallego.mp4', 0.0)
 # señalización, seguridad, soledad
