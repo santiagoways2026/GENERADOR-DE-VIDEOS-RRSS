@@ -41,6 +41,8 @@ RECORTE = "crop=608:1080:736:0,scale=1080:1920:flags=lanczos,setsar=1"
 # Topónimos y nombres que Whisper escribe mal. Secuencias de palabras
 # (minúsculas, sin puntuación) -> texto correcto.
 ARREGLOS = [
+    ("olla", "Oia"), ("cabo cierro", "Cabo Silleiro"), ("theas islands", "Cíes Islands"), ("to villa", "to Vigo"), ("center of river", "Douro River"),
+    ("pavua de verzim", "Póvoa de Varzim"), ("eshpusend", "Esposende"),
     ("pavua da verzine", "Póvoa de Varzim"), ("ávua de varzim", "Póvoa de Varzim"), ("povoa de varzim", "Póvoa de Varzim"),
     ("eshpusend", "Esposende"), ("viana de castello", "Viana do Castelo"), ("viana do castello", "Viana do Castelo"),
     ("villa prea de ancora", "Vila Praia de Âncora"), ("aguarda", "A Guarda"), ("aguada", "A Guarda"),
@@ -361,14 +363,14 @@ SHORTS = {
             "of the Portuguese",
             "Coastal Camino"
         ],
-        "etapas": true,
+        "etapas": True,
         "mapa": "hilary1/mapas-v/costa.mp4"
     },
     "h12-porto-a-baiona": {
         "tramos": [
             [
                 "stage 1",
-                "FIN_ETAPA_6"
+                "split it in two for you"
             ]
         ],
         "titulo": [
@@ -376,7 +378,7 @@ SHORTS = {
             "to Baiona:",
             "[stages 1 to 6]"
         ],
-        "etapas": true,
+        "etapas": True,
         "mapa": "hilary1/mapas-v/costa.mp4"
     },
     "h13-baiona-santiago": {
@@ -391,7 +393,7 @@ SHORTS = {
             "[the last 120 km]",
             "stages 7 to 12"
         ],
-        "etapas": true,
+        "etapas": True,
         "mapa": "hilary1/mapas-v/baiona.mp4"
     },
     "h14-12-etapas-60s": {
@@ -454,7 +456,7 @@ SHORTS = {
             "in [60 seconds]",
             "Porto to Santiago"
         ],
-        "etapas": true,
+        "etapas": True,
         "mapa": "hilary1/mapas-v/costa.mp4"
     }
 }
@@ -474,12 +476,20 @@ def sh(*a, **k):
 
 
 W = json.load(open(PALABRAS))
-NORM = [re.sub(r"[^\w'é]", "", w[2].lower()) for w in W]
+NUM = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8", "nine": "9", "ten": "10", "eleven": "11", "twelve": "12", "km": "kilometers"}
+
+
+def norm(x):
+    x = re.sub(r"[^\w'é]", "", x.lower())
+    return NUM.get(x, x)
+
+
+NORM = [norm(w[2]) for w in W]
 
 
 def buscar(frase, desde=0):
     """Índice de la primera palabra de `frase` a partir de `desde`."""
-    p = [re.sub(r"[^\w'é]", "", x) for x in frase.lower().split()]
+    p = [norm(x) for x in frase.split()]
     for i in range(desde, len(W) - len(p) + 1):
         if NORM[i:i + len(p)] == p:
             return i
@@ -600,7 +610,7 @@ def construir(sid):
         for i, p in enumerate(pal):
             if p["t"].lower().startswith("stage") and i + 1 < len(pal):
                 num = re.sub(r"[^\w]", "", pal[i + 1]["t"].lower())
-                num = {"seven": "7", "eight": "8"}.get(num, num)
+                num = NUM.get(num, num)
                 e = next((x for x in ETAPAS if x[0] == num), None)
                 if e:
                     t0 = max(p["en"], 3.6)
