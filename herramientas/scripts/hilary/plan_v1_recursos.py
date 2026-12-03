@@ -236,3 +236,10 @@ json.dump(ed, open('/home/user/GENERADOR-DE-VIDEOS-RRSS/video/src/hilary/v1-recu
 cub = sum(p['dur'] for p in piezas)
 print(len(piezas), 'piezas,', round(cub), 's cubiertos de', round(TOTAL))
 for p in piezas: print(f"{int(p['en']//60)}:{p['en']%60:04.1f} {p['dur']:5.2f} {p['tipo']:8} {p.get('src','').split('/')[-1]} @{p.get('desde','')}")
+
+# Versión con el cierre del brandbook: sin la cartela de cierre encima de
+# ella; tras la última palabra, 5 s de pantalla blanca con logo y un solo CTA.
+bb = dict(ed, id='v1-recursos-brandbook', cola=5.0,
+          piezas=[p for p in piezas if p['tipo'] != 'cierre' and not (p['tipo'] == 'sonido' and 'rise' in p.get('src', '') and p['en'] > TOTAL - 15)])
+json.dump(bb, open('/home/user/GENERADOR-DE-VIDEOS-RRSS/video/src/hilary/v1-recursos-brandbook.json', 'w'), ensure_ascii=False, indent=1)
+print('brandbook', len(bb['piezas']), 'piezas')

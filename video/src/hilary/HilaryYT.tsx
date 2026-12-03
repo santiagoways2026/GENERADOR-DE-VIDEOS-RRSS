@@ -3,6 +3,7 @@ import "../fuentes";
 import { easeOut, fontFamily, paleta } from "../brand/theme";
 import v1 from "./v1-edicion.json";
 import v1r from "./v1-recursos.json";
+import v1rb from "./v1-recursos-brandbook.json";
 
 /**
  * Vídeos horizontales de YouTube de Hilary (1920x1080).
@@ -40,6 +41,8 @@ type Edicion = {
   zooms?: [number, number][];
   /** Punto de la cara, para centrar los acercamientos. */
   cara?: string;
+  /** Segundos de pantalla de cierre del brandbook tras la última palabra. */
+  cola?: number;
 };
 
 /**
@@ -498,6 +501,36 @@ const Cierre: React.FC<{ p: Pieza }> = ({ p }) => {
   );
 };
 
+/**
+ * Cierre del brandbook (p. 31-32): pantalla blanca con el logo en verde Ways
+ * y un único CTA, después de la última palabra.
+ */
+const CierreBrandbook: React.FC<{ dur: number }> = ({ dur }) => {
+  const f = useCurrentFrame();
+  const n = Math.round(dur * FPS);
+  const fondo = interpolate(f, [0, 14], [0, 1], { ...clamp, easing: curva });
+  const e1 = interpolate(f, [8, 30], [0, 1], { ...clamp, easing: curva });
+  const e2 = interpolate(f, [26, 48], [0, 1], { ...clamp, easing: curva });
+  const s = interpolate(f, [n - 15, n], [1, 0], clamp);
+  return (
+    <AbsoluteFill style={{ backgroundColor: paleta.blanco, opacity: fondo, alignItems: "center", justifyContent: "center", fontFamily }}>
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 64, opacity: s }}>
+        <Img src={staticFile("logo/santiago-ways-verde.png")} style={{ height: 190, opacity: e1, transform: `translateY(${(1 - e1) * 30}px)` }} />
+        <div style={{ opacity: e2, transform: `translateY(${(1 - e2) * 30}px)`, display: "flex", alignItems: "center", gap: 24, background: paleta.verdeWays, color: paleta.blanco, borderRadius: 999, padding: "20px 56px 20px 22px" }}>
+          <div style={{ width: 80, height: 80, borderRadius: 999, background: paleta.blanco, display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#7AA606" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+              <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
+            </svg>
+          </div>
+          <div style={{ fontSize: 48, fontWeight: 800, lineHeight: 1 }}>Subscribe</div>
+        </div>
+        <div style={{ fontSize: 30, fontWeight: 600, color: paleta.grafito, opacity: e2 }}>santiagoways.com</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 /** Efecto de sonido (whoosh, pop...). Volumen de la marca: EFECTOS (0,65) por el factor de la pieza. */
 const Sonido: React.FC<{ p: Pieza }> = ({ p }) => <Audio src={staticFile(p.src as string)} volume={0.65 * ((p.vol as number) ?? 1)} />;
 
@@ -538,6 +571,13 @@ export const CapasHilary: React.FC<{ e: Edicion }> = ({ e }) => {
           <Portada titulo={e.titulo} dur={e.intro} />
         </Sequence>
       ) : null}
+      {e.cola ? (
+        // empieza a fundir a blanco 0,4 s antes del final, sobre el último plano
+        <Sequence from={Math.round((e.intro + e.total - 0.4) * fps)} durationInFrames={Math.round((e.cola + 0.4) * fps)}>
+          <CierreBrandbook dur={e.cola + 0.4} />
+          <Audio src={staticFile("sfx/rise.wav")} volume={0.65 * 0.5} />
+        </Sequence>
+      ) : null}
       {piezas.map((p, k) => {
         const C = PIEZAS[p.tipo];
         if (!C) return null;
@@ -551,7 +591,7 @@ export const CapasHilary: React.FC<{ e: Edicion }> = ({ e }) => {
   );
 };
 
-const EDICIONES = [v1 as unknown as Edicion, v1r as unknown as Edicion];
+const EDICIONES = [v1 as unknown as Edicion, v1r as unknown as Edicion, v1rb as unknown as Edicion];
 
 export const ComposicionesHilaryYT: React.FC = () => (
   <>
@@ -561,7 +601,7 @@ export const ComposicionesHilaryYT: React.FC = () => (
         id={`HilaryYT-${e.id}`}
         component={CapasHilary}
         defaultProps={{ e }}
-        durationInFrames={Math.round((e.intro + e.total) * FPS)}
+        durationInFrames={Math.round((e.intro + e.total + (e.cola ?? 0)) * FPS)}
         fps={FPS}
         width={1920}
         height={1080}

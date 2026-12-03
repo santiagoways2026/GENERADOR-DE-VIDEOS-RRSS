@@ -1,0 +1,1329 @@
+{
+ "id": "v1-recursos-brandbook",
+ "base": "hilary1/base/limpio.mp4",
+ "intro": 3,
+ "total": 591.1666666666667,
+ "titulo": [
+  "Portuguese",
+  "Coastal Camino"
+ ],
+ "piezas": [
+  {
+   "tipo": "rotulo",
+   "en": 0.05,
+   "dur": 5.5,
+   "nombre": "Camino Expert",
+   "cargo": "Portuguese Way specialist"
+  },
+  {
+   "tipo": "recurso",
+   "en": 6.93,
+   "dur": 2.13,
+   "src": "hilary1/b/nuevos/playas-de-protugal.mp4",
+   "desde": 2.0,
+   "ventana": "h",
+   "tamano": 0.8,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 8.66,
+   "dur": 1.66,
+   "src": "hilary1/b/nuevos/569400-sea-bridge-rocks-ocean-by-jmg-visuals-artlist-4k.mp4",
+   "desde": 0.5,
+   "ventana": "h",
+   "tamano": 0.8,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 9.92,
+   "dur": 1.9,
+   "src": "hilary1/b/nuevos/pueblo-pesquero.mp4",
+   "desde": 2.0,
+   "ventana": "h",
+   "tamano": 0.8
+  },
+  {
+   "tipo": "sonido",
+   "en": 33.78,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 33.93,
+   "dur": 9.84,
+   "src": "hilary1/mapas/costa-seguimiento.mp4",
+   "desde": 2.3,
+   "velocidad": 1.9,
+   "mapa": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "sonido",
+   "en": 43.22,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 43.37,
+   "dur": 9.26,
+   "src": "hilary1/mapas/costa-baiona.mp4",
+   "desde": 2.3,
+   "velocidad": 1.9,
+   "mapa": true
+  },
+  {
+   "tipo": "dos",
+   "en": 51.03,
+   "dur": 7.5,
+   "opciones": [
+    {
+     "titulo": "Porto",
+     "lineas": [
+      "Around 260 km",
+      "12 walking days",
+      "About two weeks"
+     ]
+    },
+    {
+     "titulo": "Baiona",
+     "lineas": [
+      "Around 120 km",
+      "6 walking days",
+      "8 days / 7 nights"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 51.03,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "banda",
+   "en": 57.02,
+   "dur": 8.6,
+   "antetitulo": "Your pace",
+   "titulo": "Your Camino, not a race",
+   "texto": "More days, shorter stages, extra nights"
+  },
+  {
+   "tipo": "sonido",
+   "en": 57.02,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.5
+  },
+  {
+   "tipo": "recurso",
+   "en": 60.14,
+   "dur": 4.2,
+   "src": "hilary1/b/nuevos/chicha-acostada-mirando-movil.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 70.29,
+   "dur": 2.6,
+   "src": "hilary1/b/nuevos/pareja-mayor-encima-de-mojon.mp4",
+   "desde": 0.0,
+   "ventana": "h"
+  },
+  {
+   "tipo": "dato",
+   "en": 74.17,
+   "dur": 7.4,
+   "antetitulo": "Good to know",
+   "cifra": "100 km",
+   "texto": "the minimum to receive the Compostela, with two stamps a day",
+   "lado": "izq"
+  },
+  {
+   "tipo": "sonido",
+   "en": 74.17,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 80.07,
+   "dur": 2.3,
+   "src": "hilary1/b/nuevos/senor-ensenando-compostela-sellada.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 86.38,
+   "dur": 9.56,
+   "src": "hilary1/b/nuevos/6644883-porto-autumn-river-boats-historic-architecture-by-chelsea-abbott-artlist-4k.mp4",
+   "desde": 0.0,
+   "velocidad": 0.41
+  },
+  {
+   "tipo": "banda",
+   "en": 89.06,
+   "dur": 9.0,
+   "antetitulo": "Where it starts",
+   "titulo": "Porto",
+   "texto": "Cobbled streets, the Douro and port wine cellars"
+  },
+  {
+   "tipo": "sonido",
+   "en": 89.06,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.5
+  },
+  {
+   "tipo": "recurso",
+   "en": 99.64,
+   "dur": 4.0,
+   "src": "hilary1/b/nuevos/perosna-con-mochila-cmaianndo-por-playa-arnea.mp4",
+   "desde": 3.0
+  },
+  {
+   "tipo": "etapa",
+   "en": 101.67,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "01 / 12",
+   "antetitulo": "Stage 01",
+   "tramo": "Porto → Póvoa de Varzim",
+   "datos": [
+    [
+     "Distance",
+     "31 km"
+    ],
+    [
+     "Highlight",
+     "Beaches and boardwalks"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 101.67,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 106.61,
+   "dur": 3.5,
+   "src": "hilary1/b/nuevos/playas-de-protugal.mp4",
+   "desde": 10.0
+  },
+  {
+   "tipo": "etapa",
+   "en": 112.01,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "02 / 12",
+   "antetitulo": "Stage 02",
+   "tramo": "Póvoa de Varzim → Esposende",
+   "datos": [
+    [
+     "Distance",
+     "20 km"
+    ],
+    [
+     "Highlight",
+     "Coastal paths"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 112.01,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 117.63,
+   "dur": 4.5,
+   "src": "hilary1/b/nuevos/portugal-cmaino-costa.mp4",
+   "desde": 7.0
+  },
+  {
+   "tipo": "etapa",
+   "en": 123.08,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "03 / 12",
+   "antetitulo": "Stage 03",
+   "tramo": "Esposende → Viana do Castelo",
+   "datos": [
+    [
+     "Distance",
+     "25 km"
+    ],
+    [
+     "Highlight",
+     "Santa Luzia basilica"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 123.08,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 128.48,
+   "dur": 3.71,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
+   "desde": 3.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 135.1,
+   "dur": 4.0,
+   "src": "hilary1/b/nuevos/basilics-santa-lucia.jpg",
+   "desde": 0.0,
+   "ventana": "h"
+  },
+  {
+   "tipo": "etapa",
+   "en": 139.6,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "04 / 12",
+   "antetitulo": "Stage 04",
+   "tramo": "Viana do Castelo → Vila Praia de Âncora",
+   "datos": [
+    [
+     "Distance",
+     "18 km"
+    ],
+    [
+     "Highlight",
+     "Sea and pine forest"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 139.6,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 145.66,
+   "dur": 2.71,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
+   "desde": 6.75,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 147.97,
+   "dur": 3.2,
+   "src": "hilary1/b/peregrinos/mojon-sendero.mp4",
+   "desde": 0.0,
+   "velocidad": 0.5
+  },
+  {
+   "tipo": "etapa",
+   "en": 150.54,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "05 / 12",
+   "antetitulo": "Stage 05",
+   "tramo": "Vila Praia de Âncora → A Guarda",
+   "datos": [
+    [
+     "Distance",
+     "13 km"
+    ],
+    [
+     "Highlight",
+     "Boat across the Miño"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 150.54,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "consejo",
+   "en": 162.34,
+   "dur": 5.0,
+   "antetitulo": "Stage 05",
+   "titulo": "Check the boat times the day before",
+   "texto": "Tide and weather can change them"
+  },
+  {
+   "tipo": "sonido",
+   "en": 162.34,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "etapa",
+   "en": 167.22,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "06 / 12",
+   "antetitulo": "Stage 06",
+   "tramo": "A Guarda → Baiona",
+   "datos": [
+    [
+     "Distance",
+     "31 km"
+    ],
+    [
+     "Highlight",
+     "Monastery of Oia"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 167.22,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 172.98,
+   "dur": 2.4,
+   "src": "hilary1/b/nuevos/monasterio-de-oia.jpg",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 174.98,
+   "dur": 2.2,
+   "src": "hilary1/b/nuevos/cabo-silleiro.jpg",
+   "desde": 0.0,
+   "ventana": "h"
+  },
+  {
+   "tipo": "consejo",
+   "en": 179.86,
+   "dur": 4.4,
+   "antetitulo": "Stage 06",
+   "titulo": "We can split it in two",
+   "texto": "31 km is a long day"
+  },
+  {
+   "tipo": "sonido",
+   "en": 179.86,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 184.13,
+   "dur": 3.5,
+   "src": "hilary1/b/nuevos/playas-de-protugal.mp4",
+   "desde": 18.0
+  },
+  {
+   "tipo": "banda",
+   "en": 184.19,
+   "dur": 5.3,
+   "antetitulo": "Baiona",
+   "titulo": "The short route starts here"
+  },
+  {
+   "tipo": "sonido",
+   "en": 184.19,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.5
+  },
+  {
+   "tipo": "etapa",
+   "en": 190.05,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "07 / 12",
+   "antetitulo": "Stage 07",
+   "tramo": "Baiona → Vigo",
+   "datos": [
+    [
+     "Distance",
+     "25 km"
+    ],
+    [
+     "Highlight",
+     "Beaches and promenades"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 190.05,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 193.99,
+   "dur": 3.5,
+   "src": "hilary1/b/nuevos/perosna-con-mochila-cmaianndo-por-playa-arnea.mp4",
+   "desde": 12.0
+  },
+  {
+   "tipo": "etapa",
+   "en": 199.83,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "08 / 12",
+   "antetitulo": "Stage 08",
+   "tramo": "Vigo → Arcade",
+   "datos": [
+    [
+     "Distance",
+     "23 km"
+    ],
+    [
+     "Highlight",
+     "Joins the Central route"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 199.83,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 209.76,
+   "dur": 2.71,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+   "desde": 8.75,
+   "ventana": "h",
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 212.07,
+   "dur": 3.3,
+   "src": "hilary1/b/nuevos/perosna-spro-el-cmaino-sonriendo.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "etapa",
+   "en": 214.81,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "09 / 12",
+   "antetitulo": "Stage 09",
+   "tramo": "Arcade → Pontevedra",
+   "datos": [
+    [
+     "Distance",
+     "12 km"
+    ],
+    [
+     "Highlight",
+     "Ponte Sampaio"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 214.81,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 219.17,
+   "dur": 3.39,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-2.mp4",
+   "desde": 0.0,
+   "velocidad": 0.8
+  },
+  {
+   "tipo": "etapa",
+   "en": 224.32,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "10 / 12",
+   "antetitulo": "Stage 10",
+   "tramo": "Pontevedra → Caldas de Reis",
+   "datos": [
+    [
+     "Distance",
+     "22 km"
+    ],
+    [
+     "Highlight",
+     "Thermal town"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 224.32,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 230.24,
+   "dur": 2.21,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-3.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 235.2,
+   "dur": 3.0,
+   "src": "hilary1/b/nuevos/fuentes-termales.jpg",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 237.8,
+   "dur": 2.7,
+   "src": "hilary1/b/nuevos/121.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "etapa",
+   "en": 238.09,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "11 / 12",
+   "antetitulo": "Stage 11",
+   "tramo": "Caldas de Reis → Padrón",
+   "datos": [
+    [
+     "Distance",
+     "19 km"
+    ],
+    [
+     "Highlight",
+     "Legend of St James"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 238.09,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "etapa",
+   "en": 253.46,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "12 / 12",
+   "antetitulo": "Stage 12",
+   "tramo": "Padrón → Santiago",
+   "datos": [
+    [
+     "Distance",
+     "25 km"
+    ],
+    [
+     "Highlight",
+     "Praza do Obradoiro"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 253.46,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 257.76,
+   "dur": 4.02,
+   "src": "hilary1/b/nuevos/perosna-cmqaiando-llegad-snatiago.mp4",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 261.38,
+   "dur": 4.0,
+   "src": "hilary1/b/nuevos/basilica-snatiago-plaza-obradoiro.mp4",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 264.98,
+   "dur": 2.6,
+   "src": "hilary1/b/nuevos/llegada-a-santiago.mp4",
+   "desde": 3.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 269.12,
+   "dur": 1.8,
+   "src": "hilary1/b/nuevos/santiago-plaza-obradoiro-gente.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "banda",
+   "en": 272.84,
+   "dur": 5.6,
+   "antetitulo": "The mistake",
+   "titulo": "\"I'll find a bed when I arrive\""
+  },
+  {
+   "tipo": "sonido",
+   "en": 272.84,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.5
+  },
+  {
+   "tipo": "recurso",
+   "en": 283.88,
+   "dur": 3.0,
+   "src": "hilary1/b/hoteles/habitacion-camas-a.mp4",
+   "desde": 0.0,
+   "velocidad": 0.7,
+   "ventana": true
+  },
+  {
+   "tipo": "aviso",
+   "en": 287.59,
+   "dur": 8.0,
+   "antetitulo": "Notice",
+   "titulo": "First come, first served",
+   "texto": "Most public albergues don't take bookings"
+  },
+  {
+   "tipo": "sonido",
+   "en": 287.59,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 294.35,
+   "dur": 4.0,
+   "src": "hilary1/b/peregrinos/sendero-pareja.mp4",
+   "desde": 0.0,
+   "velocidad": 0.52
+  },
+  {
+   "tipo": "servicio",
+   "en": 308.17,
+   "dur": 6.6,
+   "icono": "casa",
+   "antetitulo": "The other way",
+   "titulo": "Hotels and guesthouses",
+   "texto": "Your own room and your own bathroom"
+  },
+  {
+   "tipo": "sonido",
+   "en": 308.17,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 308.97,
+   "dur": 3.0,
+   "src": "hilary1/b/hoteles/HOTELES.mp4",
+   "desde": 0.0,
+   "completo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 311.57,
+   "dur": 2.04,
+   "src": "hilary1/b/hoteles/habitacion-piedra.mp4",
+   "desde": 0.0,
+   "velocidad": 0.6,
+   "completo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 313.21,
+   "dur": 2.45,
+   "src": "hilary1/b/hoteles/HOTELES.mp4",
+   "desde": 7.25,
+   "completo": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 318.83,
+   "dur": 2.7,
+   "src": "hilary1/b/hoteles/habitacion-buhardilla.mp4",
+   "desde": 0.0,
+   "velocidad": 0.6,
+   "completo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 321.13,
+   "dur": 3.6,
+   "src": "hilary1/b/nuevos/hotel.mp4",
+   "desde": 0.0,
+   "completo": true
+  },
+  {
+   "tipo": "servicio",
+   "en": 328.74,
+   "dur": 6.2,
+   "icono": "maleta",
+   "antetitulo": "Included",
+   "titulo": "Luggage transfer",
+   "texto": "Your suitcase travels to the next hotel"
+  },
+  {
+   "tipo": "sonido",
+   "en": 328.74,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 329.92,
+   "dur": 7.5,
+   "src": "hilary1/b/servicios/TRANSPORTE-EQUIPAJE.mp4",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 337.02,
+   "dur": 3.6,
+   "src": "hilary1/b/nuevos/chciha-poneidno-mochila-con-logo-snatiagoways.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 344.5,
+   "dur": 2.0,
+   "src": "hilary1/b/nuevos/sellando-credencial.mp4",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "lista",
+   "en": 344.54,
+   "dur": 9.0,
+   "titulo": "Also included",
+   "items": [
+    [
+     "Pilgrim's credential",
+     0.8
+    ],
+    [
+     "24-hour phone help",
+     1.9
+    ],
+    [
+     "Emergency assistance vehicle",
+     4.1
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 344.54,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 346.1,
+   "dur": 5.0,
+   "src": "hilary1/b/nuevos/app.mp4",
+   "desde": 1.0
+  },
+  {
+   "tipo": "banda",
+   "en": 356.99,
+   "dur": 10.8,
+   "antetitulo": "Free quote",
+   "titulo": "Ask for yours: link below",
+   "texto": "It takes two minutes and it's completely free"
+  },
+  {
+   "tipo": "sonido",
+   "en": 356.99,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.5
+  },
+  {
+   "tipo": "lista",
+   "en": 367.45,
+   "dur": 35.2,
+   "titulo": "The honest part",
+   "items": [
+    [
+     "Sun",
+     2.3
+    ],
+    [
+     "Wind",
+     7.2
+    ],
+    [
+     "Boat at Caminha",
+     12.1
+    ],
+    [
+     "31 km to Baiona",
+     19.2
+    ],
+    [
+     "Rain",
+     26.2
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 367.45,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 370.12,
+   "dur": 4.0,
+   "src": "hilary1/b/nuevos/569400-sea-bridge-rocks-ocean-by-jmg-visuals-artlist-4k.mp4",
+   "desde": 0.8
+  },
+  {
+   "tipo": "lista",
+   "en": 403.5,
+   "dur": 26.0,
+   "titulo": "Getting there",
+   "items": [
+    [
+     "Porto airport",
+     1.8
+    ],
+    [
+     "Vigo airport",
+     8.9
+    ],
+    [
+     "Santiago airport",
+     17.3
+    ],
+    [
+     "Private transfers",
+     22.0
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 403.5,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 431.53,
+   "dur": 2.71,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+   "desde": 115.5,
+   "ventana": "h"
+  },
+  {
+   "tipo": "recurso",
+   "en": 436.11,
+   "dur": 3.9,
+   "src": "hilary1/b/nuevos/hombre-atando-botas.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 442.77,
+   "dur": 3.0,
+   "src": "hilary1/b/nuevos/botas.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "consejo",
+   "en": 442.81,
+   "dur": 3.5,
+   "antetitulo": "The golden rule",
+   "titulo": "Never walk in brand-new shoes"
+  },
+  {
+   "tipo": "sonido",
+   "en": 442.81,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "lista",
+   "en": 446.19,
+   "dur": 13.0,
+   "titulo": "The essentials",
+   "items": [
+    [
+     "Trail shoes or light boots",
+     0.2
+    ],
+    [
+     "Good walking socks",
+     6.5
+    ],
+    [
+     "Something for blisters",
+     8.1
+    ],
+    [
+     "Windproof rain jacket",
+     9.3
+    ],
+    [
+     "Hat and sunscreen",
+     10.8
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 446.19,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 459.37,
+   "dur": 3.2,
+   "src": "hilary1/b/nuevos/perosna-spro-el-cmaino-sonriendo.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 467.83,
+   "dur": 3.71,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+   "desde": 69.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "banda",
+   "en": 470.18,
+   "dur": 5.4,
+   "antetitulo": "March to May",
+   "titulo": "Spring",
+   "texto": "Everything green, mild, fewer people"
+  },
+  {
+   "tipo": "sonido",
+   "en": 470.18,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.5
+  },
+  {
+   "tipo": "recurso",
+   "en": 471.14,
+   "dur": 4.28,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+   "desde": 102.75,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 475.02,
+   "dur": 2.53,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
+   "desde": 12.5
+  },
+  {
+   "tipo": "banda",
+   "en": 476.16,
+   "dur": 5.6,
+   "antetitulo": "June to September",
+   "titulo": "Summer",
+   "texto": "Long days and sunsets over the Atlantic"
+  },
+  {
+   "tipo": "sonido",
+   "en": 476.16,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.5
+  },
+  {
+   "tipo": "recurso",
+   "en": 482.38,
+   "dur": 1.71,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+   "desde": 3.0
+  },
+  {
+   "tipo": "banda",
+   "en": 482.46,
+   "dur": 2.8,
+   "antetitulo": "September and October",
+   "titulo": "Autumn",
+   "texto": "Quieter and more authentic"
+  },
+  {
+   "tipo": "sonido",
+   "en": 482.46,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.5
+  },
+  {
+   "tipo": "recurso",
+   "en": 485.4,
+   "dur": 4.0,
+   "src": "hilary1/b/nuevos/encendiendo-fuego-chimenea.mp4",
+   "desde": 0.5
+  },
+  {
+   "tipo": "banda",
+   "en": 485.4,
+   "dur": 3.0,
+   "antetitulo": "November to March",
+   "titulo": "Winter",
+   "texto": "Rain and wind, but real peace"
+  },
+  {
+   "tipo": "sonido",
+   "en": 485.4,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.5
+  },
+  {
+   "tipo": "recurso",
+   "en": 492.18,
+   "dur": 3.7,
+   "src": "hilary1/b/nuevos/pan.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 500.84,
+   "dur": 2.1,
+   "src": "hilary1/b/nuevos/pulpo.mp4",
+   "desde": 0.0,
+   "ventana": "h",
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 502.54,
+   "dur": 3.2,
+   "src": "hilary1/b/nuevos/pimientos-d-epadron.mp4",
+   "desde": 0.0,
+   "ventana": "h"
+  },
+  {
+   "tipo": "banda",
+   "en": 508.12,
+   "dur": 6.4,
+   "antetitulo": "Look out for",
+   "titulo": "The pilgrim's menu",
+   "texto": "Starter, main, dessert and wine"
+  },
+  {
+   "tipo": "sonido",
+   "en": 508.12,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.5
+  },
+  {
+   "tipo": "recurso",
+   "en": 508.9,
+   "dur": 3.3,
+   "src": "hilary1/b/nuevos/caldo-gallego.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "pregunta",
+   "en": 515.04,
+   "dur": 5.0,
+   "titulo": "Will I get lost?",
+   "texto": "Honestly, it's very hard"
+  },
+  {
+   "tipo": "sonido",
+   "en": 515.04,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 518.86,
+   "dur": 1.46,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
+   "desde": 9.5,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 519.92,
+   "dur": 2.96,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+   "desde": 124.75
+  },
+  {
+   "tipo": "recurso",
+   "en": 528.62,
+   "dur": 3.2,
+   "src": "hilary1/b/peregrinos/mojon-sendero.mp4",
+   "desde": 0.0,
+   "velocidad": 0.5
+  },
+  {
+   "tipo": "pregunta",
+   "en": 532.1,
+   "dur": 5.0,
+   "titulo": "Is it safe?",
+   "texto": "Very safe, and rarely lonely"
+  },
+  {
+   "tipo": "sonido",
+   "en": 532.1,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "recurso",
+   "en": 533.7,
+   "dur": 3.46,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+   "desde": 80.25
+  },
+  {
+   "tipo": "recurso",
+   "en": 539.08,
+   "dur": 2.9,
+   "src": "hilary1/b/nuevos/v68.mp4",
+   "desde": 0.0,
+   "ventana": true
+  },
+  {
+   "tipo": "pregunta",
+   "en": 543.3,
+   "dur": 12.6,
+   "titulo": "Coastal or Central?",
+   "texto": "Both meet in Redondela"
+  },
+  {
+   "tipo": "sonido",
+   "en": 543.3,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "sonido",
+   "en": 544.97,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 545.12,
+   "dur": 8.26,
+   "src": "hilary1/mapas/caminos-sin-titulo.mp4",
+   "desde": 0.3,
+   "velocidad": 1.9,
+   "mapa": true
+  },
+  {
+   "tipo": "pregunta",
+   "en": 557.19,
+   "dur": 7.8,
+   "titulo": "Do I need Spanish?",
+   "texto": "Not at all"
+  },
+  {
+   "tipo": "sonido",
+   "en": 557.19,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "pregunta",
+   "en": 565.59,
+   "dur": 6.6,
+   "titulo": "Can I pay by card?",
+   "texto": "Almost everywhere, but carry a little cash"
+  },
+  {
+   "tipo": "sonido",
+   "en": 565.59,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  },
+  {
+   "tipo": "pregunta",
+   "en": 572.18,
+   "dur": 8.0,
+   "antetitulo": "Your turn",
+   "titulo": "Porto or Baiona?",
+   "texto": "Tell us in the comments"
+  },
+  {
+   "tipo": "sonido",
+   "en": 572.18,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.45
+  }
+ ],
+ "cola": 5.0
+}
