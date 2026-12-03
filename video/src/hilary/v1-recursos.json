@@ -79,8 +79,8 @@
   },
   {
    "tipo": "dos",
-   "en": 51.03,
-   "dur": 7.5,
+   "en": 52.78,
+   "dur": 5.75,
    "opciones": [
     {
      "titulo": "Porto",
@@ -102,7 +102,7 @@
   },
   {
    "tipo": "sonido",
-   "en": 51.03,
+   "en": 52.78,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.45
@@ -1250,20 +1250,6 @@
    "src": "hilary1/b/nuevos/v68.mp4",
    "desde": 0.0,
    "ventana": true
-  },
-  {
-   "tipo": "pregunta",
-   "en": 543.3,
-   "dur": 12.6,
-   "titulo": "Coastal or Central?",
-   "texto": "Both meet in Redondela"
-  },
-  {
-   "tipo": "sonido",
-   "en": 543.3,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.45
   },
   {
    "tipo": "sonido",

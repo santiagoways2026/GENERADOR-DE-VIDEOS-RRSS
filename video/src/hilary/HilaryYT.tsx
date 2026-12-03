@@ -196,7 +196,8 @@ const DosOpciones: React.FC<{ p: Pieza }> = ({ p }) => {
   const ops = p.opciones as { titulo: string; lineas: string[] }[];
   const sal = interpolate(f, [n - 12, n], [1, 0], clamp);
   return (
-    <AbsoluteFill style={{ fontFamily, justifyContent: "flex-start", alignItems: "flex-start", flexDirection: "column", gap: 24, padding: `64px ${M}px`, opacity: sal }}>
+    // Una opción a cada lado, con la persona en medio.
+    <AbsoluteFill style={{ fontFamily, justifyContent: "space-between", alignItems: "flex-start", flexDirection: "row", padding: `64px ${M}px`, opacity: sal }}>
       {ops.map((o, k) => {
         const e = interpolate(f, [k * 14, k * 14 + 18], [0, 1], { ...clamp, easing: curva });
         return (
@@ -412,8 +413,9 @@ const Recurso: React.FC<{ p: Pieza }> = ({ p }) => {
     const h = p.ventana === "h";
     // `tamano` encoge la ventana (p. ej. 0,6) cuando no conviene que se lea lo que sale.
     const k = (p.tamano as number) ?? 1;
-    const base = h ? { left: 60, top: 300, width: 780, height: 439 } : { left: 72, top: 120, width: 470, height: 836 };
-    const caja = { left: base.left, top: base.top + (base.height * (1 - k)) / 2, width: base.width * k, height: base.height * k };
+    // Alta, para no comerse el hombro: las pequeñas se pegan arriba.
+    const base = h ? { left: 60, top: 110, width: 780, height: 439 } : { left: 72, top: 120, width: 470, height: 836 };
+    const caja = { left: base.left, top: base.top, width: base.width * k, height: base.height * k };
     const e = p.sinEntrada ? 1 : interpolate(f, [0, 12], [0, 1], { ...clamp, easing: curva });
     const s = p.sinSalida ? 1 : interpolate(f, [n - 12, n], [1, 0], { ...clamp, easing: curva });
     return (

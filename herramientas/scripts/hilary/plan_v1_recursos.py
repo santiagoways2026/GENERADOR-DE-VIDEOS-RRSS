@@ -219,6 +219,21 @@ for p in piezas:
         del p['ventana']; p.pop('tamano', None)   # horizontal: a pantalla completa con la cartela encima
         print('A COMPLETA (cartela encima)', p['src'].split('/')[-1], p['en'])
     limpias.append(p)
+# Ninguna cartela encima de un mapa: si entra durante el mapa, espera a que acabe;
+# si empezó antes, se retira cuando entra el mapa.
+MAPAS = [p for p in limpias if p.get('mapa')]
+for c in CART:
+    if c['tipo'] == 'cierre': continue
+    for m in MAPAS:
+        if not choca(m, c): continue
+        fin_c, fin_m = c['en'] + c['dur'], m['en'] + m['dur']
+        if c['en'] >= m['en']:
+            c['en'] = round(fin_m + 0.15, 2); c['dur'] = round(max(fin_c - c['en'], 3.0), 2)
+        else:
+            c['dur'] = round(m['en'] - 0.1 - c['en'], 2)
+        if c['dur'] < 2.5: c['quitar'] = True   # tan corta sería un fogonazo: fuera
+        print('CARTELA FUERA DEL MAPA', c['tipo'], c.get('titulo', ''), c['en'], c['dur'])
+CART = [c for c in CART if not c.get('quitar')]
 piezas = limpias + CART
 # Efectos de sonido, discretos: whoosh al entrar un mapa, whoosh corto en las bandas, pop en etapas y preguntas
 SFX = []
