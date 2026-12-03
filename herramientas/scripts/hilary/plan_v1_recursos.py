@@ -51,7 +51,8 @@ mapa(t('the full coastal camino from porto') - 0.1, M + 'costa-seguimiento.mp4',
 rec(t('more days shorter stages'), 4.2, N + 'chicha-acostada-mirando-movil.mp4', 0.0)
 # nuevo en el Camino y credencial
 rec(t('many pilgrims are over'), 2.6, N + 'pareja-mayor-encima-de-mojon.mp4', 0.0)
-rec(t('walk at least the last'), t('receive the compostela') - t('walk at least the last'), B + 'credencial/sello-credencial.mp4', 0.0, ventana=True)
+rec(t('walk at least the last'), 2.7, PR, 5.5)   # peregrinos caminando
+rec(t('collect two stamps'), 2.0, B + 'credencial/sellando-credencial-2.mp4', 0.0)   # credencial sellada
 rec(t('receive the compostela'), 2.3, N + 'senor-ensenando-compostela-sellada.mp4', 0.0)
 # Oporto y primeras etapas por la costa
 # Oporto: el plano de la ribera, a cámara lenta, de "begins in Porto" a "a night in Porto"
@@ -66,10 +67,10 @@ rec(t('you can feel spain getting'), 3.2, B + 'peregrinos/mojon-sendero.mp4', 0.
 # etapa 6: Oia, Silleiro, Cíes
 rec(t('the monastery of'), 2.4, N + 'monasterio-de-oia.jpg', 0.0)
 rec(t('the monastery of') + 2.4, 2.2, N + 'cabo-silleiro.jpg', 0.0)
-rec(t('the monastery of') + 4.6, 3.0, N + 'islas-cies.jpg', 0.0, ventana=True, encuadre='50% 50%')
+rec(t('the monastery of') + 4.6, 3.0, N + 'islas-cies.jpg', 0.0)   # a pantalla completa: en ventana chocaba con la cartela y se caía
 mapa(t('starting in bayona') - 0.2, M + 'costa-baiona.mp4', 2.3, 19.9, 1.9)
 rec(t('this is where the short route'), 3.5, N + 'playas-de-protugal.mp4', 18.0)
-rec(t('beaches seaside'), 3.5, N + 'perosna-con-mochila-cmaianndo-por-playa-arnea.mp4', 12.0)
+rec(t('beaches seaside'), 3.5, N + 'perosn-con-mocihila-en-plata-portugal.mp4', 0.0)   # otro plano: el de la playa ya salió antes
 rec(t('from this point'), 3.0, PR, 9.0)
 rec(t('many more buen caminos'), 3.3, N + 'perosna-spro-el-cmaino-sonriendo.mp4', 0.0)
 rec(t('green rural galicia'), 3.0, B + 'servicios/PLANOS-RECURSO-2.mp4', 0.0, 0.8)
@@ -83,7 +84,7 @@ rec(t('city getting closer') + 0.6, 4.0, N + 'basilica-snatiago-plaza-obradoiro.
 rec(t('people just sit down') - 2.6, 2.6, N + 'llegada-a-santiago.mp4', 3.0)
 rec(t('people just sit down'), 1.8, N + 'santiago-plaza-obradoiro-gente.mp4', 0.0)
 # albergues
-rec(t('shared dormitories'), 3.0, B + 'hoteles/habitacion-camas-a.mp4', 0.0, 0.7, ventana=True)
+rec(t('shared dormitories'), 3.0, B + 'albergue/literas.mp4', 0.0)   # literas de albergue, no habitación de hotel
 rec(t('you can walk 25'), 4.0, B + 'peregrinos/sendero-pareja.mp4', 0.0, 0.52)
 # hoteles y equipaje
 # Hoteles: secuencia seguida a pantalla completa, encadenada, con todos los planos bonitos
@@ -94,7 +95,7 @@ rec(t('your own bathroom'), 2.45, H + 'HOTELES.mp4', 7.25, completo=True)       
 rec(t('chosen personally') - 0.6, 2.7, H + 'habitacion-buhardilla.mp4', 0.0, 0.6, completo=True) # buhardilla de madera
 rec(t('family run places') - 0.4, 3.6, N + 'hotel.mp4', 0.0, completo=True)                      # casa rural por fuera
 rec(t('your suitcase at reception') - 0.4, 7.5, B + 'servicios/TRANSPORTE-EQUIPAJE.mp4', 0.0)
-rec(t('with a small day pack'), 3.6, N + 'chciha-poneidno-mochila-con-logo-snatiagoways.mp4', 0.0)
+rec(t('with a small day pack'), 3.6, B + 'peregrinos/sendero-peregrinos.mp4', 0.0)   # mochila pequeña de verdad
 rec(t('your pilgrims credential', 300), 2.4, N + 'sellando-credencial.mp4', 0.0)
 rec(t('your pilgrims credential', 300) + 2.0, 5.0, N + 'app.mp4', 1.0)
 rec(t('the hotels luggage'), 4.0, N + 'v60.mp4', 0.0, ventana=True)
@@ -105,17 +106,47 @@ rec(t('by the sea is stronger'), 4.0, N + '569400-sea-bridge-rocks-ocean-by-jmg-
 rec(t('if you can walk four'), 2.7, PR, 115.5)
 rec(t('walk a little in the weeks'), 3.9, N + 'hombre-atando-botas.mp4', 0.0)
 rec(t('never walk the camino in brand'), 3.0, N + 'botas.mp4', 0.0)
-rec(t('every stage can be adapted'), 3.2, N + 'perosna-spro-el-cmaino-sonriendo.mp4', 0.0)
-rec(t('so many people come back'), 2.5, PR, 88.0)   # peregrinos con la Compostela (antes una cena: comida solo al hablar de comida)
+rec(t('every stage can be adapted'), 2.3, B + 'peregrinos/pareja-sendero.mp4', 0.0)   # el grupo sonriendo ya salió al principio
+rec(t('so many people come back'), 2.4, N + 'santiago-plaza-obradoiro-gente-abrazandose.mp4', 0.0)   # peregrinos con la Compostela (antes una cena: comida solo al hablar de comida)
 # estaciones
 rec(t('everything green'), 3.0, PR, 105.0)
 rec(t('summer is the liveliest'), 3.0, B + 'servicios/PLANOS-RECURSO-1.mp4', 12.5)
 rec(t('autumn is quieter'), 3.0, PR, 3.1)
 rec(t('winter brings'), 4.0, N + 'encendiendo-fuego-chimenea.mp4', 0.5)
-# comida
-rec(t('as for food'), 3.7, N + 'pan.mp4', 0.0)
-rec(t('octopus') + 1.8, 3.2, N + 'pimientos-d-epadron.mp4', 0.0)
-rec(t('look out for the pilgrims'), 3.3, N + 'caldo-gallego.mp4', 0.0)
+# más peregrinos caminando donde solo salía ella
+rec(t('ill have you choose'), 2.7, PR, 71.5)
+rec(t('villa prea de ancora'), 2.7, PR, 74.25)
+rec(t('the coast has more of it'), 3.2, N + 'portugal-cmaino-costa.mp4', 11.5)
+rec(t('aguada de bayona is around'), 2.7, PR, 112.75)
+rec(t('a good rain jacket and a positive'), 2.8, B + 'peregrinos/horreo-peregrinos.mp4', 0.0)
+rec(t('you dont need to be a great athlete'), 2.7, PR, 121.0)
+# comida: todo lo que hay, a pantalla completa, cada plato cuando lo nombra.
+# Montaje rápido con cortes secos entre platos (sin encajar en planos: va a mano).
+CO_ = B + 'comida/COMIDA.mp4'
+_pad = t('padron', 400)
+_com = [  # (empieza, src, desde): cada uno dura hasta que empieza el siguiente
+    (t('as for food'), N + 'pan.mp4', 0.0),
+    (t('as for food') + 1.82, CO_, 0.05),              # arroz
+    (t('grilled sardines'), CO_, 2.02),                # vieiras / marisco
+    (t('grilled sardines') + 1.45, B + 'comida/terraza-comida.mp4', 0.2),
+    (t('pastel de nata'), N + 'desayuno.mp4', 0.3),    # café de la mañana
+    (t('in galicia'), N + 'pulpo-2.mp4', 0.2),         # pulpo
+    (t('in galicia') + 0.9, N + 'pulpo.mp4', 0.2),
+    (_pad - 0.2, N + 'pimientos-d-epadron.mp4', 0.0),
+    (t('a glass of'), CO_, 7.78),                      # pulpo con vino
+    (t('a glass of') + 1.45, CO_, 6.28),               # brindis
+    (t('a glass of') + 2.9, CO_, 9.28),
+    (t('look out for the pilgrims') - 0.6, N + 'caldo-gallego.mp4', 0.0),
+]
+_fin = t('look out for the pilgrims') - 0.6 + 3.35
+for k, (en, src, desde) in enumerate(_com):
+    hasta = _com[k + 1][0] if k + 1 < len(_com) else _fin
+    d = round(hasta - en, 2)
+    assert d <= dur(src) - desde + 0.02, (src, desde, d, dur(src))
+    p = {'tipo': 'recurso', 'en': round(en, 2), 'dur': d, 'src': src, 'desde': desde, 'completo': True}
+    if k > 0: p['sinEntrada'] = True
+    if k + 1 < len(_com): p['sinSalida'] = True
+    piezas.append(p)
 # señalización, seguridad, soledad
 rec(t('marked with yellow arrows'), 3.0, B + 'servicios/PLANOS-RECURSO-1.mp4', 9.5)
 rec(t('stone markers'), 3.0, PR, 124.5)
@@ -168,6 +199,7 @@ for p in piezas:
 # el siguiente arranca justo cuando acaba el anterior y se corta en seco.
 for a, b in zip(piezas, piezas[1:]):
     if a.get('ventana') != b.get('ventana'): continue
+    if a.get('completo') and b.get('completo') and a.get('sinSalida'): continue
     hueco = b['en'] - (a['en'] + a['dur'])
     if -0.05 <= hueco < 1.3:
         # encadenado: el siguiente empieza 0,4 s antes de que acabe el anterior
@@ -210,6 +242,10 @@ for c in CART:
 IZQ = {'rotulo', 'dos', 'aviso', 'consejo', 'lista', 'banda', 'pregunta', 'servicio', 'dato', 'etapa'}
 def choca(p, c):
     return p['en'] < c['en'] + c['dur'] and c['en'] < p['en'] + p['dur']
+# Todo el recurso en grande (voz en off), salvo las tres ventanas pequeñas de la intro
+for p in piezas:
+    if p.get('ventana') == 'h' and p['en'] > 15:   # las verticales siguen en ventana: a pantalla completa se recortan
+        p.pop('ventana'); p.pop('tamano', None)
 limpias = []
 for p in piezas:
     if p.get('ventana') and any(choca(p, c) for c in CART if c['tipo'] in IZQ):
@@ -238,8 +274,8 @@ piezas = limpias + CART
 SFX = []
 for p in piezas:
     if p.get('mapa'): SFX.append({'tipo': 'sonido', 'en': round(max(0, p['en'] - 0.15), 2), 'dur': 1.5, 'src': 'sfx/whoosh.wav', 'vol': 0.6})
-    elif p['tipo'] == 'banda': SFX.append({'tipo': 'sonido', 'en': round(p['en'], 2), 'dur': 1.0, 'src': 'sfx/whoosh-corto.wav', 'vol': 0.5})
-    elif p['tipo'] in ('etapa', 'pregunta', 'consejo', 'aviso', 'servicio', 'dato', 'dos', 'lista'): SFX.append({'tipo': 'sonido', 'en': round(p['en'], 2), 'dur': 0.8, 'src': 'sfx/pop.wav', 'vol': 0.45})
+    # (sin whoosh en las bandas: sonaba encima de la voz)
+    elif p['tipo'] in ('etapa', 'pregunta', 'consejo', 'aviso', 'servicio', 'dato', 'dos', 'lista'): SFX.append({'tipo': 'sonido', 'en': round(p['en'], 2), 'dur': 0.8, 'src': 'sfx/pop.wav', 'vol': 0.3})
     elif p['tipo'] == 'cierre': SFX.append({'tipo': 'sonido', 'en': round(p['en'], 2), 'dur': 1.5, 'src': 'sfx/rise.wav', 'vol': 0.5})
 piezas += SFX
 piezas.sort(key=lambda p: p['en'])

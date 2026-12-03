@@ -202,7 +202,7 @@ const DosOpciones: React.FC<{ p: Pieza }> = ({ p }) => {
         const e = interpolate(f, [k * 14, k * 14 + 18], [0, 1], { ...clamp, easing: curva });
         return (
           <div key={k} style={{ width: 470, background: paleta.blanco, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: e, transform: `translateY(${(1 - e) * 40}px)` }}>
-            <div style={{ background: k === 0 ? paleta.sendero : "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "20px 30px", fontSize: 40, fontWeight: 800 }}><Palabras t={o.titulo} desde={k * 14 + 4} /></div>
+            <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "20px 30px", fontSize: 40, fontWeight: 800 }}><Palabras t={o.titulo} desde={k * 14 + 4} /></div>
             <div style={{ padding: "22px 30px 28px" }}>
               {o.lineas.map((l) => (
                 <div key={l} style={{ fontSize: 30, fontWeight: 700, color: paleta.grafito, lineHeight: 1.6 }}>{l}</div>
@@ -264,13 +264,13 @@ const Lista: React.FC<{ p: Pieza }> = ({ p }) => {
   const f = useCurrentFrame();
   const items = p.items as [string, number][]; // texto y segundo (relativo) en que se dice
   return (
-    <div style={{ position: "absolute", left: M, top: 64, width: 600, fontFamily, background: paleta.blanco, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
+    <div style={{ position: "absolute", left: M, top: 64, width: 700, fontFamily, background: paleta.blanco, borderRadius: 14, overflow: "hidden", boxShadow: SOMBRA, opacity: a.opacity, transform: a.transform }}>
       <div style={{ background: "linear-gradient(135deg, #7AA606, #628A04)", color: paleta.blanco, padding: "18px 30px", fontSize: 34, fontWeight: 800 }}><Palabras t={p.titulo as string} /></div>
       <div style={{ padding: "20px 30px 26px" }}>
         {items.map(([t, s], k) => {
           const e = interpolate(f, [s * FPS - 6, s * FPS + 8], [0, 1], { ...clamp, easing: curva });
           return (
-            <div key={k} style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 32, fontWeight: 700, color: paleta.grafito, lineHeight: 1.7, opacity: 0.25 + 0.75 * e }}>
+            <div key={k} style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 32, fontWeight: 700, color: paleta.grafito, lineHeight: 1.7, whiteSpace: "nowrap", opacity: 0.25 + 0.75 * e }}>
               <div style={{ width: 34, height: 34, borderRadius: 999, background: e > 0.5 ? paleta.verdeWays : paleta.niebla, display: "flex", alignItems: "center", justifyContent: "center" }}>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" style={{ opacity: e }}>
                   <path d="M20 6 9 17l-5-5" />

@@ -105,7 +105,7 @@
    "en": 52.78,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "banda",
@@ -114,13 +114,6 @@
    "antetitulo": "Your pace",
    "titulo": "Your Camino, not a race",
    "texto": "More days, shorter stages, extra nights"
-  },
-  {
-   "tipo": "sonido",
-   "en": 57.02,
-   "dur": 1.0,
-   "src": "sfx/whoosh-corto.wav",
-   "vol": 0.5
   },
   {
    "tipo": "recurso",
@@ -134,8 +127,7 @@
    "en": 70.29,
    "dur": 2.6,
    "src": "hilary1/b/nuevos/pareja-mayor-encima-de-mojon.mp4",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "dato",
@@ -151,7 +143,22 @@
    "en": 74.17,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 74.21,
+   "dur": 1.46,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+   "desde": 4.75,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 75.27,
+   "dur": 2.0,
+   "src": "hilary1/b/credencial/sellando-credencial-2.mp4",
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
@@ -175,13 +182,6 @@
    "antetitulo": "Where it starts",
    "titulo": "Porto",
    "texto": "Cobbled streets, the Douro and port wine cellars"
-  },
-  {
-   "tipo": "sonido",
-   "en": 89.06,
-   "dur": 1.0,
-   "src": "sfx/whoosh-corto.wav",
-   "vol": 0.5
   },
   {
    "tipo": "recurso",
@@ -214,7 +214,7 @@
    "en": 101.67,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -247,7 +247,7 @@
    "en": 112.01,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -280,7 +280,7 @@
    "en": 123.08,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -294,8 +294,7 @@
    "en": 135.1,
    "dur": 4.0,
    "src": "hilary1/b/nuevos/basilics-santa-lucia.jpg",
-   "desde": 0.0,
-   "ventana": "h"
+   "desde": 0.0
   },
   {
    "tipo": "etapa",
@@ -321,7 +320,14 @@
    "en": 139.6,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 142.06,
+   "dur": 2.46,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+   "desde": 72.75
   },
   {
    "tipo": "recurso",
@@ -363,7 +369,7 @@
    "en": 150.54,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "consejo",
@@ -378,7 +384,7 @@
    "en": 162.34,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "etapa",
@@ -404,7 +410,7 @@
    "en": 167.22,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -420,7 +426,14 @@
    "dur": 2.2,
    "src": "hilary1/b/nuevos/cabo-silleiro.jpg",
    "desde": 0.0,
-   "ventana": "h"
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 176.78,
+   "dur": 3.0,
+   "src": "hilary1/b/nuevos/islas-cies.jpg",
+   "desde": 0.0
   },
   {
    "tipo": "consejo",
@@ -435,7 +448,7 @@
    "en": 179.86,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -450,13 +463,6 @@
    "dur": 5.3,
    "antetitulo": "Baiona",
    "titulo": "The short route starts here"
-  },
-  {
-   "tipo": "sonido",
-   "en": 184.19,
-   "dur": 1.0,
-   "src": "sfx/whoosh-corto.wav",
-   "vol": 0.5
   },
   {
    "tipo": "etapa",
@@ -482,14 +488,14 @@
    "en": 190.05,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
    "en": 193.99,
    "dur": 3.5,
-   "src": "hilary1/b/nuevos/perosna-con-mochila-cmaianndo-por-playa-arnea.mp4",
-   "desde": 12.0
+   "src": "hilary1/b/nuevos/perosn-con-mocihila-en-plata-portugal.mp4",
+   "desde": 0.0
   },
   {
    "tipo": "etapa",
@@ -515,7 +521,7 @@
    "en": 199.83,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -523,7 +529,6 @@
    "dur": 2.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
    "desde": 8.75,
-   "ventana": "h",
    "sinSalida": true
   },
   {
@@ -557,7 +562,7 @@
    "en": 214.81,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -591,7 +596,7 @@
    "en": 224.32,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -638,7 +643,7 @@
    "en": 238.09,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "etapa",
@@ -664,7 +669,7 @@
    "en": 253.46,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -704,20 +709,11 @@
    "titulo": "\"I'll find a bed when I arrive\""
   },
   {
-   "tipo": "sonido",
-   "en": 272.84,
-   "dur": 1.0,
-   "src": "sfx/whoosh-corto.wav",
-   "vol": 0.5
-  },
-  {
    "tipo": "recurso",
    "en": 283.88,
    "dur": 3.0,
-   "src": "hilary1/b/hoteles/habitacion-camas-a.mp4",
-   "desde": 0.0,
-   "velocidad": 0.7,
-   "ventana": true
+   "src": "hilary1/b/albergue/literas.mp4",
+   "desde": 0.0
   },
   {
    "tipo": "aviso",
@@ -732,7 +728,7 @@
    "en": 287.59,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -756,7 +752,7 @@
    "en": 308.17,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -817,7 +813,7 @@
    "en": 328.74,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -831,7 +827,7 @@
    "tipo": "recurso",
    "en": 337.02,
    "dur": 3.6,
-   "src": "hilary1/b/nuevos/chciha-poneidno-mochila-con-logo-snatiagoways.mp4",
+   "src": "hilary1/b/peregrinos/sendero-peregrinos.mp4",
    "desde": 0.0
   },
   {
@@ -867,7 +863,7 @@
    "en": 344.54,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -883,13 +879,6 @@
    "antetitulo": "Free quote",
    "titulo": "Ask for yours: link below",
    "texto": "It takes two minutes and it's completely free"
-  },
-  {
-   "tipo": "sonido",
-   "en": 356.99,
-   "dur": 1.0,
-   "src": "sfx/whoosh-corto.wav",
-   "vol": 0.5
   },
   {
    "tipo": "lista",
@@ -924,7 +913,7 @@
    "en": 367.45,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -932,6 +921,27 @@
    "dur": 4.0,
    "src": "hilary1/b/nuevos/569400-sea-bridge-rocks-ocean-by-jmg-visuals-artlist-4k.mp4",
    "desde": 0.8
+  },
+  {
+   "tipo": "recurso",
+   "en": 376.38,
+   "dur": 3.2,
+   "src": "hilary1/b/nuevos/portugal-cmaino-costa.mp4",
+   "desde": 11.5
+  },
+  {
+   "tipo": "recurso",
+   "en": 387.56,
+   "dur": 2.96,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+   "desde": 112.5
+  },
+  {
+   "tipo": "recurso",
+   "en": 398.14,
+   "dur": 2.8,
+   "src": "hilary1/b/peregrinos/horreo-peregrinos.mp4",
+   "desde": 0.0
   },
   {
    "tipo": "lista",
@@ -962,15 +972,22 @@
    "en": 403.5,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 431.53,
+   "en": 429.65,
+   "dur": 1.88,
+   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
+   "desde": 120.5,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 431.13,
    "dur": 2.71,
    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 115.5,
-   "ventana": "h"
+   "desde": 115.5
   },
   {
    "tipo": "recurso",
@@ -998,7 +1015,7 @@
    "en": 442.81,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "lista",
@@ -1033,21 +1050,21 @@
    "en": 446.19,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
    "en": 459.37,
-   "dur": 3.2,
-   "src": "hilary1/b/nuevos/perosna-spro-el-cmaino-sonriendo.mp4",
+   "dur": 2.3,
+   "src": "hilary1/b/peregrinos/pareja-sendero.mp4",
    "desde": 0.0
   },
   {
    "tipo": "recurso",
    "en": 467.83,
-   "dur": 2.71,
-   "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-   "desde": 88.0
+   "dur": 2.4,
+   "src": "hilary1/b/nuevos/santiago-plaza-obradoiro-gente-abrazandose.mp4",
+   "desde": 0.0
   },
   {
    "tipo": "banda",
@@ -1056,13 +1073,6 @@
    "antetitulo": "March to May",
    "titulo": "Spring",
    "texto": "Everything green, mild, fewer people"
-  },
-  {
-   "tipo": "sonido",
-   "en": 470.18,
-   "dur": 1.0,
-   "src": "sfx/whoosh-corto.wav",
-   "vol": 0.5
   },
   {
    "tipo": "recurso",
@@ -1088,13 +1098,6 @@
    "texto": "Long days and sunsets over the Atlantic"
   },
   {
-   "tipo": "sonido",
-   "en": 476.16,
-   "dur": 1.0,
-   "src": "sfx/whoosh-corto.wav",
-   "vol": 0.5
-  },
-  {
    "tipo": "recurso",
    "en": 482.38,
    "dur": 1.71,
@@ -1108,13 +1111,6 @@
    "antetitulo": "September and October",
    "titulo": "Autumn",
    "texto": "Quieter and more authentic"
-  },
-  {
-   "tipo": "sonido",
-   "en": 482.46,
-   "dur": 1.0,
-   "src": "sfx/whoosh-corto.wav",
-   "vol": 0.5
   },
   {
    "tipo": "recurso",
@@ -1132,26 +1128,113 @@
    "texto": "Rain and wind, but real peace"
   },
   {
-   "tipo": "sonido",
-   "en": 485.4,
-   "dur": 1.0,
-   "src": "sfx/whoosh-corto.wav",
-   "vol": 0.5
-  },
-  {
    "tipo": "recurso",
    "en": 492.18,
-   "dur": 3.7,
+   "dur": 1.82,
    "src": "hilary1/b/nuevos/pan.mp4",
    "desde": 0.0,
-   "ventana": "h"
+   "completo": true,
+   "sinSalida": true
   },
   {
    "tipo": "recurso",
-   "en": 502.94,
-   "dur": 3.2,
+   "en": 494.0,
+   "dur": 1.34,
+   "src": "hilary1/b/comida/COMIDA.mp4",
+   "desde": 0.05,
+   "completo": true,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 495.34,
+   "dur": 1.45,
+   "src": "hilary1/b/comida/COMIDA.mp4",
+   "desde": 2.02,
+   "completo": true,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 496.79,
+   "dur": 1.07,
+   "src": "hilary1/b/comida/terraza-comida.mp4",
+   "desde": 0.2,
+   "completo": true,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 497.86,
+   "dur": 2.8,
+   "src": "hilary1/b/nuevos/desayuno.mp4",
+   "desde": 0.3,
+   "completo": true,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 500.66,
+   "dur": 0.9,
+   "src": "hilary1/b/nuevos/pulpo-2.mp4",
+   "desde": 0.2,
+   "completo": true,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 501.56,
+   "dur": 1.02,
+   "src": "hilary1/b/nuevos/pulpo.mp4",
+   "desde": 0.2,
+   "completo": true,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 502.58,
+   "dur": 1.56,
    "src": "hilary1/b/nuevos/pimientos-d-epadron.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "completo": true,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 504.14,
+   "dur": 1.45,
+   "src": "hilary1/b/comida/COMIDA.mp4",
+   "desde": 7.78,
+   "completo": true,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 505.59,
+   "dur": 1.45,
+   "src": "hilary1/b/comida/COMIDA.mp4",
+   "desde": 6.28,
+   "completo": true,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 507.04,
+   "dur": 1.26,
+   "src": "hilary1/b/comida/COMIDA.mp4",
+   "desde": 9.28,
+   "completo": true,
+   "sinEntrada": true,
+   "sinSalida": true
   },
   {
    "tipo": "banda",
@@ -1162,18 +1245,13 @@
    "texto": "Starter, main, dessert and wine"
   },
   {
-   "tipo": "sonido",
-   "en": 508.12,
-   "dur": 1.0,
-   "src": "sfx/whoosh-corto.wav",
-   "vol": 0.5
-  },
-  {
    "tipo": "recurso",
-   "en": 508.9,
-   "dur": 3.3,
+   "en": 508.3,
+   "dur": 3.35,
    "src": "hilary1/b/nuevos/caldo-gallego.mp4",
-   "desde": 0.0
+   "desde": 0.0,
+   "completo": true,
+   "sinEntrada": true
   },
   {
    "tipo": "pregunta",
@@ -1187,7 +1265,7 @@
    "en": 515.04,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -1210,8 +1288,7 @@
    "dur": 3.2,
    "src": "hilary1/b/peregrinos/mojon-sendero.mp4",
    "desde": 0.0,
-   "velocidad": 0.5,
-   "ventana": "h"
+   "velocidad": 0.5
   },
   {
    "tipo": "pregunta",
@@ -1225,7 +1302,7 @@
    "en": 532.1,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -1270,7 +1347,7 @@
    "en": 557.19,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "pregunta",
@@ -1284,7 +1361,7 @@
    "en": 565.59,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "pregunta",
@@ -1299,7 +1376,7 @@
    "en": 572.18,
    "dur": 0.8,
    "src": "sfx/pop.wav",
-   "vol": 0.45
+   "vol": 0.3
   },
   {
    "tipo": "cierre",
