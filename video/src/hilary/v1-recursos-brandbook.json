@@ -416,23 +416,23 @@
   {
    "tipo": "recurso",
    "en": 172.98,
-   "dur": 2.4,
+   "dur": 2.6,
    "src": "hilary1/b/nuevos/monasterio-de-oia.jpg",
    "desde": 0.0,
    "sinSalida": true
   },
   {
    "tipo": "recurso",
-   "en": 174.98,
-   "dur": 2.2,
+   "en": 175.18,
+   "dur": 2.6,
    "src": "hilary1/b/nuevos/cabo-silleiro.jpg",
    "desde": 0.0,
    "sinSalida": true
   },
   {
    "tipo": "recurso",
-   "en": 176.78,
-   "dur": 3.0,
+   "en": 177.38,
+   "dur": 3.4,
    "src": "hilary1/b/nuevos/islas-cies.jpg",
    "desde": 0.0
   },

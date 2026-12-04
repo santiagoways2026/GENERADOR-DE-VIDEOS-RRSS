@@ -65,9 +65,9 @@ rec(t('take the funicular'), 4.0, N + 'basilics-santa-lucia.jpg', 0.0)
 rec(t('sea pine forest'), 3.0, B + 'servicios/PLANOS-RECURSO-1.mp4', 7.5)
 rec(t('you can feel spain getting'), 3.2, B + 'peregrinos/mojon-sendero.mp4', 0.0, 0.5)
 # etapa 6: Oia, Silleiro, Cíes
-rec(t('the monastery of'), 2.4, N + 'monasterio-de-oia.jpg', 0.0)
-rec(t('the monastery of') + 2.4, 2.2, N + 'cabo-silleiro.jpg', 0.0)
-rec(t('the monastery of') + 4.6, 3.0, N + 'islas-cies.jpg', 0.0)   # a pantalla completa: en ventana chocaba con la cartela y se caía
+rec(t('the monastery of'), 2.6, N + 'monasterio-de-oia.jpg', 0.0)
+rec(t('the monastery of') + 2.6, 2.6, N + 'cabo-silleiro.jpg', 0.0)
+rec(t('the monastery of') + 5.2, 3.4, N + 'islas-cies.jpg', 0.0)   # a pantalla completa: en ventana chocaba con la cartela y se caía
 mapa(t('starting in bayona') - 0.2, M + 'costa-baiona.mp4', 2.3, 19.9, 1.9)
 rec(t('this is where the short route'), 3.5, N + 'playas-de-protugal.mp4', 18.0)
 rec(t('beaches seaside'), 3.5, N + 'perosn-con-mocihila-en-plata-portugal.mp4', 0.0)   # otro plano: el de la playa ya salió antes
