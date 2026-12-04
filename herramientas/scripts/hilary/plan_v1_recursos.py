@@ -120,40 +120,30 @@ rec(t('aguada de bayona is around'), 2.95, PR, 112.5)
 rec(t('a good rain jacket and a positive'), 2.8, B + 'peregrinos/horreo-peregrinos.mp4', 0.0)
 rec(t('you dont need to be a great athlete'), 1.95, PR, 120.5)
 rec(t('last minute stress'), 3.4, B + 'hoteles/jardin-alojamiento.mp4', 0.0)   # tapa el salto de toma del 5:59
-# comida: todo lo que hay, a pantalla completa, cada plato cuando lo nombra.
-# Montaje rápido con cortes secos entre platos (sin encajar en planos: va a mano).
-CO_ = B + 'comida/COMIDA.mp4'
-_pad = t('padron', 400)
-_com = [  # (empieza, src, desde): cada uno dura hasta que empieza el siguiente
-    (t('as for food'), N + 'pan.mp4', 0.0),
-    (t('as for food') + 1.82, CO_, 0.05),              # arroz
-    (t('grilled sardines'), CO_, 2.02),                # vieiras / marisco
-    (t('grilled sardines') + 1.45, B + 'comida/terraza-comida.mp4', 0.2),
-    (t('pastel de nata'), N + 'desayuno.mp4', 0.3),    # café de la mañana
-    (t('in galicia'), N + 'pulpo-2.mp4', 0.2),         # pulpo
-    (t('in galicia') + 0.9, N + 'pulpo.mp4', 0.2),
-    (_pad - 0.2, N + 'pimientos-d-epadron.mp4', 0.0),
-    (t('a glass of'), CO_, 7.78),                      # pulpo con vino
-    (t('a glass of') + 1.45, CO_, 6.28),               # brindis
-    (t('a glass of') + 2.9, CO_, 9.28),
-    (t('look out for the pilgrims') - 0.6, N + 'caldo-gallego.mp4', 0.0),
-]
-_fin = t('look out for the pilgrims') - 0.6 + 3.35
-for k, (en, src, desde) in enumerate(_com):
-    hasta = _com[k + 1][0] if k + 1 < len(_com) else _fin
-    d = round(hasta - en, 2)
-    assert d <= dur(src) - desde + 0.02, (src, desde, d, dur(src))
-    p = {'tipo': 'recurso', 'en': round(en, 2), 'dur': d, 'src': src, 'desde': desde, 'completo': True}
-    if k > 0: p['sinEntrada'] = True
-    if k + 1 < len(_com): p['sinSalida'] = True
-    piezas.append(p)
+# comida: solo los tres clips que mandó Paula (pulpo, pimientos, caldo), en
+# pequeño a la izquierda como las ventanas de la intro, cada uno cuando lo nombra.
+_cv = B + 'comida/'
+for _en, _d, _src, _desde, _sal in [
+        (t('octopus') - 0.2, 2.25, 'usuaria-pulpo.mp4', 0.2, True),
+        (t('padron', 400) - 0.4, 3.0, 'usuaria-pimientos.mp4', 0.1, False),
+        (t('look out for the pilgrims'), 3.3, 'usuaria-caldo.mp4', 0.0, False)]:
+    rec(_en, _d, _cv + _src, _desde, ventana='h')
+    piezas[-1].update(tamano=0.8, fijo=True)
+    if _sal: piezas[-1]['sinSalida'] = True
 # señalización, seguridad, soledad
 rec(t('marked with yellow arrows'), 3.0, B + 'servicios/PLANOS-RECURSO-1.mp4', 9.5)
 rec(t('stone markers'), 3.0, PR, 124.5)
 rec(t('watching that number go'), 3.2, B + 'peregrinos/mojon-sendero.mp4', 0.0, 0.5)
 rec(t('other pilgrims wishing you'), 3.0, PR, 81.0)
 rec(t('many people walk it alone'), 2.9, N + 'v68.mp4', 0.0, ventana=True)
-mapa(t('choose the coast') - 0.1, M + 'caminos-sin-titulo.mp4', 0.3, 16.0, 1.9)
+# 9:10 costa o central: sin mapa; a su izquierda, primero costa y luego bosque
+for _en, _d, _src, _desde, _sal in [
+        (t('choose the coast'), 4.3, N + 'playas-de-protugal.mp4', 21.0, True),
+        (t('choose the central route') - 0.2, 2.0, PR, 110.5, True),
+        (t('choose the central route') + 1.6, 2.45, PR, 17.25, False)]:
+    rec(_en, _d, _src, _desde, ventana='h')
+    piezas[-1].update(tamano=0.8, fijo=True)
+    if _sal: piezas[-1]['sinSalida'] = True
 rec(t('hola or gracias'), 4.6, N + 'v69.mp4', 0.0, ventana=True)
 rec(t('carry a little cash'), 3.2, B + 'santiago/soportales-obradoiro.mp4', 0.0, ventana=True)
 
@@ -236,7 +226,7 @@ zooms = [
     z('buen camino', 'buen camino', 580),
 ]
 # Cartelas de la primera edición, llevadas a esta línea de tiempo por las palabras
-CART = [c for c in json.load(open('/home/user/trabajo/hil1/plan/cartelas_mapeadas.json')) if c['en'] is not None]
+CART = [c for c in json.load(open('/home/user/trabajo/hil1/plan/cartelas_mapeadas.json')) if c['en'] is not None and c.get('titulo') != 'Coastal or Central?']
 for c in CART:
     c['dur'] = round(min(c['dur'], TOTAL - c['en'] - 0.05), 2)
 IZQ = {'rotulo', 'dos', 'aviso', 'consejo', 'lista', 'banda', 'pregunta', 'servicio', 'dato', 'etapa'}
@@ -244,11 +234,11 @@ def choca(p, c):
     return p['en'] < c['en'] + c['dur'] and c['en'] < p['en'] + p['dur']
 # Todo el recurso en grande (voz en off), salvo las tres ventanas pequeñas de la intro
 for p in piezas:
-    if p.get('ventana') == 'h' and p['en'] > 15:   # las verticales siguen en ventana: a pantalla completa se recortan
+    if p.get('ventana') == 'h' and p['en'] > 15 and not p.get('fijo'):   # las verticales siguen en ventana: a pantalla completa se recortan
         p.pop('ventana'); p.pop('tamano', None)
 limpias = []
 for p in piezas:
-    if p.get('ventana') and any(choca(p, c) for c in CART if c['tipo'] in IZQ):
+    if p.get('ventana') and not p.get('fijo') and any(choca(p, c) for c in CART if c['tipo'] in IZQ):
         if p['ventana'] is True:      # vertical: no cabe a pantalla completa, fuera
             print('FUERA (choca con cartela)', p['src'].split('/')[-1], p['en']); continue
         del p['ventana']; p.pop('tamano', None)   # horizontal: a pantalla completa con la cartela encima
@@ -277,6 +267,15 @@ for p in piezas:
     # (sin whoosh en las bandas: sonaba encima de la voz)
     elif p['tipo'] in ('etapa', 'pregunta', 'consejo', 'aviso', 'servicio', 'dato', 'dos', 'lista'): SFX.append({'tipo': 'sonido', 'en': round(p['en'], 2), 'dur': 0.8, 'src': 'sfx/pop.wav', 'vol': 0.3})
     elif p['tipo'] == 'cierre': SFX.append({'tipo': 'sonido', 'en': round(p['en'], 2), 'dur': 1.5, 'src': 'sfx/rise.wav', 'vol': 0.5})
+# Acompañar algunas frases, pocas: error en "mistake", caja al pagar con tarjeta, algún ding
+def _sfx(en, src, vol, d=1.3): SFX.append({'tipo': 'sonido', 'en': round(en, 2), 'dur': d, 'src': 'sfx/' + src, 'vol': vol})
+_w = lambda frase, palabra, desde=0: next(w[0] for w in W if w[0] >= t(frase, desde) and re.sub(r"[^a-z]", "", w[2].lower()) == palabra)
+_sfx(_w('the one mistake that ruins', 'mistake'), 'error.wav', 0.35, 0.8)
+_sfx(_w('now the mistake i promised', 'mistake'), 'error.wav', 0.3, 0.8)
+_sfx(_w('can i pay by card', 'card'), 'caja.wav', 0.4)
+_sfx(t('spectacular'), 'ding.wav', 0.3)
+_sfx(t('not at all'), 'ding.wav', 0.3)
+_sfx(t('we answer every single one'), 'ding.wav', 0.3)
 piezas += SFX
 piezas.sort(key=lambda p: p['en'])
 print(len(CART), 'cartelas,', len(SFX), 'efectos')
