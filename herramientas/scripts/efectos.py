@@ -30,5 +30,16 @@ def pop(dur=0.18):
     f = 900 * np.exp(-t * 18) + 300
     return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 28)
 
+def click():
+    """Clic de ratón: dos golpes secos (pulsar y soltar) de ruido muy corto."""
+    rng = np.random.default_rng(3)
+    x = np.zeros(int(SR * 0.12))
+    for t0, amp in ((0.0, 1.0), (0.055, 0.6)):
+        n = int(SR * 0.006); i = int(SR * t0)
+        golpe = rng.standard_normal(n) * np.exp(-np.arange(n) / (SR * 0.0012))
+        golpe += 0.6 * np.sin(2 * np.pi * 3200 * np.arange(n) / SR) * np.exp(-np.arange(n) / (SR * 0.002))
+        x[i:i + n] += amp * golpe
+    return x
+
 d = sys.argv[1]
-guarda(f"{d}/whoosh.wav", whoosh()); guarda(f"{d}/pop.wav", pop())
+guarda(f"{d}/whoosh.wav", whoosh()); guarda(f"{d}/pop.wav", pop()); guarda(f"{d}/click.wav", click())

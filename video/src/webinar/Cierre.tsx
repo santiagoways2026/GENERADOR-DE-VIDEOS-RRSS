@@ -95,8 +95,8 @@ export const Cierre: React.FC<{ fondo: string; miniatura: string }> = ({
     ...clamp,
     easing: Easing.bezier(0.3, 0, 0.2, 1),
   });
-  const cx = interpolate(llega, [0, 1], [900, 560]);
-  const cy = interpolate(llega, [0, 1], [1500, 1030]);
+  const cx = interpolate(llega, [0, 1], [900, 525]);
+  const cy = interpolate(llega, [0, 1], [1500, 980]);
   const pulsa = interpolate(f, [60, 64, 70], [0, 1, 0], clamp);
   const onda = interpolate(f, [62, 82], [0, 1], clamp);
   const play = 1 + 0.12 * interpolate(f, [62, 68, 76], [0, 1, 0], clamp);
@@ -135,16 +135,17 @@ export const Cierre: React.FC<{ fondo: string; miniatura: string }> = ({
       >
         Watch the full webinar on our YouTube
       </div>
+      {/* Captura de la tarjeta del webinar en YouTube (miniatura, título y canal). */}
       <div
         style={{
           position: "absolute",
-          top: 760,
-          left: 120,
-          width: 790,
-          height: 444,
-          borderRadius: 24,
+          top: 720,
+          left: 96,
+          width: 840,
+          height: 572,
+          borderRadius: 26,
           overflow: "hidden",
-          border: "6px solid white",
+          backgroundColor: c.blanco,
           boxShadow: "0 14px 40px rgba(0,0,0,0.45)",
           opacity: mini,
           transform: `scale(${0.9 + 0.1 * mini})`,
@@ -152,16 +153,26 @@ export const Cierre: React.FC<{ fondo: string; miniatura: string }> = ({
       >
         <Img
           src={staticFile(miniatura)}
-          style={{ width: "100%", height: "100%", objectFit: "cover" }}
+          style={{ width: "100%", height: "100%", objectFit: "contain" }}
         />
-        <Play escala={play} />
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            top: 0,
+            width: "100%",
+            height: "86%",
+          }}
+        >
+          <Play escala={play} />
+        </div>
       </div>
       {onda > 0 && onda < 1 ? (
         <div
           style={{
             position: "absolute",
-            left: 515 - 90 * onda,
-            top: 982 - 90 * onda,
+            left: 516 - 90 * onda,
+            top: 966 - 90 * onda,
             width: 180 * onda,
             height: 180 * onda,
             borderRadius: "50%",
@@ -170,8 +181,8 @@ export const Cierre: React.FC<{ fondo: string; miniatura: string }> = ({
         />
       ) : null}
       {f >= 30 ? <Cursor x={cx} y={cy} pulsa={pulsa} /> : null}
-      <Sequence from={60} durationInFrames={15}>
-        <Audio src={staticFile("webinar/sfx/pop.wav")} volume={0.6} />
+      <Sequence from={61} durationInFrames={10}>
+        <Audio src={staticFile("webinar/sfx/click.wav")} volume={0.7} />
       </Sequence>
     </AbsoluteFill>
   );

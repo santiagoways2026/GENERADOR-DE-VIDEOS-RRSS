@@ -124,7 +124,7 @@ export const Webinar: React.FC<{ datos: DatosWebinar }> = ({ datos }) => {
       <Sequence from={s2f(datos.duracion)} name="Cierre YouTube">
         <Cierre
           fondo={`webinar/fin-${datos.id}.jpg`}
-          miniatura="webinar/miniatura.jpg"
+          miniatura="webinar/miniatura-youtube.png"
         />
       </Sequence>
     </AbsoluteFill>
