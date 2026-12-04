@@ -270,7 +270,6 @@ for p in piezas:
 # Acompañar algunas frases, pocas: error en "mistake", caja al pagar con tarjeta, algún ding
 def _sfx(en, src, vol, d=1.3): SFX.append({'tipo': 'sonido', 'en': round(en, 2), 'dur': d, 'src': 'sfx/' + src, 'vol': vol})
 _w = lambda frase, palabra, desde=0: next(w[0] for w in W if w[0] >= t(frase, desde) and re.sub(r"[^a-z]", "", w[2].lower()) == palabra)
-_sfx(_w('the one mistake that ruins', 'mistake'), 'error.wav', 0.35, 0.8)
 _sfx(_w('now the mistake i promised', 'mistake'), 'error.wav', 0.3, 0.8)
 _sfx(_w('can i pay by card', 'card'), 'caja.wav', 0.4)
 _sfx(t('spectacular'), 'ding.wav', 0.3)

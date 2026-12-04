@@ -46,13 +46,6 @@
   },
   {
    "tipo": "sonido",
-   "en": 26.31,
-   "dur": 0.8,
-   "src": "sfx/error.wav",
-   "vol": 0.35
-  },
-  {
-   "tipo": "sonido",
    "en": 33.78,
    "dur": 1.5,
    "src": "sfx/whoosh.wav",
