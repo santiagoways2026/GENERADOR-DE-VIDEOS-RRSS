@@ -717,13 +717,6 @@
    "titulo": "\"I'll find a bed when I arrive\""
   },
   {
-   "tipo": "sonido",
-   "en": 273.22,
-   "dur": 0.8,
-   "src": "sfx/error.wav",
-   "vol": 0.3
-  },
-  {
    "tipo": "recurso",
    "en": 283.88,
    "dur": 3.0,
