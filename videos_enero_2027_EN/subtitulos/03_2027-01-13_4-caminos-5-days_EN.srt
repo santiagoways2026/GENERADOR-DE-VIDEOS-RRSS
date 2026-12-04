@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:01,180
+Only have a week off?
+
+2
+00:00:01,180 --> 00:00:02,970
+Pick one of these 4 Caminos.
+
+3
+00:00:02,970 --> 00:00:04,541
+One: the French Way
+
+4
+00:00:04,541 --> 00:00:05,565
+from Sarria.
+
+5
+00:00:05,565 --> 00:00:06,362
+The classic,
+
+6
+00:00:06,362 --> 00:00:07,635
+and the liveliest.
+
+7
+00:00:07,635 --> 00:00:09,271
+Two: the English Way
+
+8
+00:00:09,271 --> 00:00:10,208
+from Ferrol.
+
+9
+00:00:10,208 --> 00:00:11,588
+Estuaries, harbours
+
+10
+00:00:11,588 --> 00:00:13,054
+and very few people.
+
+11
+00:00:13,054 --> 00:00:14,625
+Three: Santiago
+
+12
+00:00:14,625 --> 00:00:15,692
+to Finisterre.
+
+13
+00:00:15,692 --> 00:00:16,899
+It ends at the sea,
+
+14
+00:00:16,899 --> 00:00:18,732
+where the world once ended.
+
+15
+00:00:18,754 --> 00:00:19,980
+Four: the Primitive Way
+
+16
+00:00:19,980 --> 00:00:20,896
+from Lugo.
+
+17
+00:00:20,896 --> 00:00:22,146
+The oldest Camino,
+
+18
+00:00:22,146 --> 00:00:23,634
+through inland Galicia.
+
+19
+00:00:23,634 --> 00:00:24,559
+Comment your number
+
+20
+00:00:24,559 --> 00:00:25,848
+and we'll tell you more.

@@ -1,0 +1,405 @@
+{
+ "duracion": 25.848,
+ "segmentos": [
+  {
+   "voz": "Only have a week off? Pick one of these 4 Caminos.",
+   "clave": [
+    "4 Caminos."
+   ],
+   "ini": 0.05,
+   "fin": 2.985,
+   "palabras": [
+    {
+     "t": "Only",
+     "ini": 0.034,
+     "fin": 0.206
+    },
+    {
+     "t": "have",
+     "ini": 0.217,
+     "fin": 0.325
+    },
+    {
+     "t": "a",
+     "ini": 0.325,
+     "fin": 0.379
+    },
+    {
+     "t": "week",
+     "ini": 0.379,
+     "fin": 0.573
+    },
+    {
+     "t": "off",
+     "ini": 0.573,
+     "fin": 0.896
+    },
+    {
+     "t": "Pick",
+     "ini": 1.23,
+     "fin": 1.402
+    },
+    {
+     "t": "one",
+     "ini": 1.402,
+     "fin": 1.532
+    },
+    {
+     "t": "of",
+     "ini": 1.532,
+     "fin": 1.596
+    },
+    {
+     "t": "these",
+     "ini": 1.607,
+     "fin": 1.812
+    },
+    {
+     "t": "4",
+     "ini": 1.823,
+     "fin": 2.027
+    },
+    {
+     "t": "Caminos",
+     "ini": 2.038,
+     "fin": 2.685
+    }
+   ]
+  },
+  {
+   "voz": "One: the French Way from Sarria. The classic, and the liveliest.",
+   "clave": [
+    "Sarria."
+   ],
+   "ini": 3.045,
+   "fin": 7.65,
+   "palabras": [
+    {
+     "t": "One",
+     "ini": 3.05,
+     "fin": 3.352
+    },
+    {
+     "t": "the",
+     "ini": 3.891,
+     "fin": 3.977
+    },
+    {
+     "t": "French",
+     "ini": 3.977,
+     "fin": 4.279
+    },
+    {
+     "t": "Way",
+     "ini": 4.279,
+     "fin": 4.58
+    },
+    {
+     "t": "from",
+     "ini": 4.591,
+     "fin": 4.764
+    },
+    {
+     "t": "Sarria",
+     "ini": 4.774,
+     "fin": 5.292
+    },
+    {
+     "t": "The",
+     "ini": 5.615,
+     "fin": 5.669
+    },
+    {
+     "t": "classic",
+     "ini": 5.669,
+     "fin": 6.229
+    },
+    {
+     "t": "and",
+     "ini": 6.412,
+     "fin": 6.52
+    },
+    {
+     "t": "the",
+     "ini": 6.52,
+     "fin": 6.606
+    },
+    {
+     "t": "liveliest",
+     "ini": 6.617,
+     "fin": 7.35
+    }
+   ]
+  },
+  {
+   "voz": "Two: the English Way from Ferrol. Estuaries, harbours and very few people.",
+   "clave": [
+    "Ferrol."
+   ],
+   "ini": 7.71,
+   "fin": 13.026,
+   "palabras": [
+    {
+     "t": "Two",
+     "ini": 7.715,
+     "fin": 8.06
+    },
+    {
+     "t": "the",
+     "ini": 8.577,
+     "fin": 8.663
+    },
+    {
+     "t": "English",
+     "ini": 8.717,
+     "fin": 9.019
+    },
+    {
+     "t": "Way",
+     "ini": 9.03,
+     "fin": 9.31
+    },
+    {
+     "t": "from",
+     "ini": 9.321,
+     "fin": 9.493
+    },
+    {
+     "t": "Ferrol",
+     "ini": 9.504,
+     "fin": 9.924
+    },
+    {
+     "t": "Estuaries",
+     "ini": 10.258,
+     "fin": 10.894
+    },
+    {
+     "t": "harbours",
+     "ini": 11.163,
+     "fin": 11.627
+    },
+    {
+     "t": "and",
+     "ini": 11.638,
+     "fin": 11.799
+    },
+    {
+     "t": "very",
+     "ini": 11.81,
+     "fin": 12.112
+    },
+    {
+     "t": "few",
+     "ini": 12.122,
+     "fin": 12.295
+    },
+    {
+     "t": "people",
+     "ini": 12.306,
+     "fin": 12.726
+    }
+   ]
+  },
+  {
+   "voz": "Three: Santiago to Finisterre. It ends at the sea, where the world once ended.",
+   "clave": [
+    "Finisterre."
+   ],
+   "ini": 13.086,
+   "fin": 18.672,
+   "palabras": [
+    {
+     "t": "Three",
+     "ini": 13.134,
+     "fin": 13.458
+    },
+    {
+     "t": "Santiago",
+     "ini": 13.964,
+     "fin": 14.665
+    },
+    {
+     "t": "to",
+     "ini": 14.675,
+     "fin": 14.794
+    },
+    {
+     "t": "Finisterre",
+     "ini": 14.805,
+     "fin": 15.408
+    },
+    {
+     "t": "It",
+     "ini": 15.742,
+     "fin": 15.818
+    },
+    {
+     "t": "ends",
+     "ini": 15.882,
+     "fin": 16.076
+    },
+    {
+     "t": "at",
+     "ini": 16.076,
+     "fin": 16.13
+    },
+    {
+     "t": "the",
+     "ini": 16.141,
+     "fin": 16.206
+    },
+    {
+     "t": "sea",
+     "ini": 16.216,
+     "fin": 16.594
+    },
+    {
+     "t": "where",
+     "ini": 16.949,
+     "fin": 17.046
+    },
+    {
+     "t": "the",
+     "ini": 17.046,
+     "fin": 17.132
+    },
+    {
+     "t": "world",
+     "ini": 17.143,
+     "fin": 17.542
+    },
+    {
+     "t": "once",
+     "ini": 17.671,
+     "fin": 17.93
+    },
+    {
+     "t": "ended",
+     "ini": 17.984,
+     "fin": 18.372
+    }
+   ]
+  },
+  {
+   "voz": "Four: the Primitive Way from Lugo. The oldest Camino, through inland Galicia.",
+   "clave": [
+    "Lugo."
+   ],
+   "ini": 18.732,
+   "fin": 23.638,
+   "palabras": [
+    {
+     "t": "Four",
+     "ini": 18.834,
+     "fin": 19.136
+    },
+    {
+     "t": "the",
+     "ini": 19.362,
+     "fin": 19.448
+    },
+    {
+     "t": "Primitive",
+     "ini": 19.459,
+     "fin": 19.804
+    },
+    {
+     "t": "Way",
+     "ini": 19.804,
+     "fin": 20.03
+    },
+    {
+     "t": "from",
+     "ini": 20.03,
+     "fin": 20.213
+    },
+    {
+     "t": "Lugo",
+     "ini": 20.213,
+     "fin": 20.623
+    },
+    {
+     "t": "The",
+     "ini": 20.946,
+     "fin": 21.054
+    },
+    {
+     "t": "oldest",
+     "ini": 21.108,
+     "fin": 21.452
+    },
+    {
+     "t": "Camino",
+     "ini": 21.463,
+     "fin": 21.862
+    },
+    {
+     "t": "through",
+     "ini": 22.196,
+     "fin": 22.358
+    },
+    {
+     "t": "inland",
+     "ini": 22.368,
+     "fin": 22.81
+    },
+    {
+     "t": "Galicia",
+     "ini": 22.821,
+     "fin": 23.338
+    }
+   ]
+  },
+  {
+   "voz": "Comment your number and we'll tell you more.",
+   "clave": [
+    "number"
+   ],
+   "ini": 23.698,
+   "fin": 25.803,
+   "palabras": [
+    {
+     "t": "Comment",
+     "ini": 23.714,
+     "fin": 24.049
+    },
+    {
+     "t": "your",
+     "ini": 24.049,
+     "fin": 24.124
+    },
+    {
+     "t": "number",
+     "ini": 24.124,
+     "fin": 24.458
+    },
+    {
+     "t": "and",
+     "ini": 24.609,
+     "fin": 24.792
+    },
+    {
+     "t": "we'll",
+     "ini": 24.803,
+     "fin": 24.911
+    },
+    {
+     "t": "tell",
+     "ini": 24.911,
+     "fin": 25.072
+    },
+    {
+     "t": "you",
+     "ini": 25.083,
+     "fin": 25.169
+    },
+    {
+     "t": "more",
+     "ini": 25.169,
+     "fin": 25.503
+    }
+   ]
+  }
+ ]
+}

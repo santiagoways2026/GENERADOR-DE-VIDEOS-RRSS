@@ -1,0 +1,381 @@
+{
+ "duracion": 18.696,
+ "segmentos": [
+  {
+   "voz": "Want to arrive in Santiago at Easter in the Holy Year? Now is the time to book.",
+   "clave": [
+    "Easter"
+   ],
+   "ini": 0.05,
+   "fin": 4.59,
+   "palabras": [
+    {
+     "t": "Want",
+     "ini": 0.023,
+     "fin": 0.163
+    },
+    {
+     "t": "to",
+     "ini": 0.174,
+     "fin": 0.228
+    },
+    {
+     "t": "arrive",
+     "ini": 0.239,
+     "fin": 0.648
+    },
+    {
+     "t": "in",
+     "ini": 0.659,
+     "fin": 0.767
+    },
+    {
+     "t": "Santiago",
+     "ini": 0.767,
+     "fin": 1.295
+    },
+    {
+     "t": "at",
+     "ini": 1.305,
+     "fin": 1.467
+    },
+    {
+     "t": "Easter",
+     "ini": 1.478,
+     "fin": 1.844
+    },
+    {
+     "t": "in",
+     "ini": 1.855,
+     "fin": 1.984
+    },
+    {
+     "t": "the",
+     "ini": 1.995,
+     "fin": 2.06
+    },
+    {
+     "t": "Holy",
+     "ini": 2.071,
+     "fin": 2.405
+    },
+    {
+     "t": "Year",
+     "ini": 2.415,
+     "fin": 2.695
+    },
+    {
+     "t": "Now",
+     "ini": 3.03,
+     "fin": 3.385
+    },
+    {
+     "t": "is",
+     "ini": 3.396,
+     "fin": 3.514
+    },
+    {
+     "t": "the",
+     "ini": 3.525,
+     "fin": 3.611
+    },
+    {
+     "t": "time",
+     "ini": 3.622,
+     "fin": 3.881
+    },
+    {
+     "t": "to",
+     "ini": 3.892,
+     "fin": 3.978
+    },
+    {
+     "t": "book",
+     "ini": 3.989,
+     "fin": 4.29
+    }
+   ]
+  },
+  {
+   "voz": "May, June and September are the first months to fill up. And this year, Easter too.",
+   "clave": [
+    "Easter"
+   ],
+   "ini": 4.65,
+   "fin": 9.374,
+   "palabras": [
+    {
+     "t": "May",
+     "ini": 4.667,
+     "fin": 5.044
+    },
+    {
+     "t": "June",
+     "ini": 5.065,
+     "fin": 5.442
+    },
+    {
+     "t": "and",
+     "ini": 5.453,
+     "fin": 5.582
+    },
+    {
+     "t": "September",
+     "ini": 5.593,
+     "fin": 6.11
+    },
+    {
+     "t": "are",
+     "ini": 6.121,
+     "fin": 6.24
+    },
+    {
+     "t": "the",
+     "ini": 6.24,
+     "fin": 6.315
+    },
+    {
+     "t": "first",
+     "ini": 6.326,
+     "fin": 6.649
+    },
+    {
+     "t": "months",
+     "ini": 6.66,
+     "fin": 6.94
+    },
+    {
+     "t": "to",
+     "ini": 6.94,
+     "fin": 7.005
+    },
+    {
+     "t": "fill",
+     "ini": 7.016,
+     "fin": 7.242
+    },
+    {
+     "t": "up",
+     "ini": 7.253,
+     "fin": 7.468
+    },
+    {
+     "t": "And",
+     "ini": 7.824,
+     "fin": 8.007
+    },
+    {
+     "t": "this",
+     "ini": 8.018,
+     "fin": 8.223
+    },
+    {
+     "t": "year",
+     "ini": 8.233,
+     "fin": 8.481
+    },
+    {
+     "t": "Easter",
+     "ini": 8.524,
+     "fin": 8.794
+    },
+    {
+     "t": "too",
+     "ini": 8.794,
+     "fin": 9.074
+    }
+   ]
+  },
+  {
+   "voz": "Five stages from Sarria, with your room booked every night.",
+   "texto": "5 stages from Sarria, with your room booked every night.",
+   "clave": [
+    "room"
+   ],
+   "ini": 9.434,
+   "fin": 12.746,
+   "palabras": [
+    {
+     "t": "Five",
+     "ini": 9.493,
+     "fin": 9.687
+    },
+    {
+     "t": "stages",
+     "ini": 9.698,
+     "fin": 10.129
+    },
+    {
+     "t": "from",
+     "ini": 10.129,
+     "fin": 10.258
+    },
+    {
+     "t": "Sarria",
+     "ini": 10.269,
+     "fin": 10.711
+    },
+    {
+     "t": "with",
+     "ini": 11.077,
+     "fin": 11.196
+    },
+    {
+     "t": "your",
+     "ini": 11.207,
+     "fin": 11.325
+    },
+    {
+     "t": "room",
+     "ini": 11.325,
+     "fin": 11.519
+    },
+    {
+     "t": "booked",
+     "ini": 11.519,
+     "fin": 11.788
+    },
+    {
+     "t": "every",
+     "ini": 11.885,
+     "fin": 12.09
+    },
+    {
+     "t": "night",
+     "ini": 12.101,
+     "fin": 12.446
+    }
+   ]
+  },
+  {
+   "voz": "And your luggage travels for you, from one stay to the next.",
+   "clave": [
+    "luggage"
+   ],
+   "ini": 12.806,
+   "fin": 16.053,
+   "palabras": [
+    {
+     "t": "And",
+     "ini": 12.822,
+     "fin": 13.037
+    },
+    {
+     "t": "your",
+     "ini": 13.037,
+     "fin": 13.145
+    },
+    {
+     "t": "luggage",
+     "ini": 13.156,
+     "fin": 13.501
+    },
+    {
+     "t": "travels",
+     "ini": 13.512,
+     "fin": 13.835
+    },
+    {
+     "t": "for",
+     "ini": 13.835,
+     "fin": 13.943
+    },
+    {
+     "t": "you",
+     "ini": 13.953,
+     "fin": 14.169
+    },
+    {
+     "t": "from",
+     "ini": 14.482,
+     "fin": 14.675
+    },
+    {
+     "t": "one",
+     "ini": 14.675,
+     "fin": 14.902
+    },
+    {
+     "t": "stay",
+     "ini": 14.912,
+     "fin": 15.15
+    },
+    {
+     "t": "to",
+     "ini": 15.16,
+     "fin": 15.247
+    },
+    {
+     "t": "the",
+     "ini": 15.247,
+     "fin": 15.322
+    },
+    {
+     "t": "next",
+     "ini": 15.322,
+     "fin": 15.753
+    }
+   ]
+  },
+  {
+   "voz": "Get your quote today. The link is in our bio.",
+   "clave": [
+    "quote"
+   ],
+   "ini": 16.113,
+   "fin": 18.671,
+   "palabras": [
+    {
+     "t": "Get",
+     "ini": 16.118,
+     "fin": 16.248
+    },
+    {
+     "t": "your",
+     "ini": 16.259,
+     "fin": 16.345
+    },
+    {
+     "t": "quote",
+     "ini": 16.356,
+     "fin": 16.582
+    },
+    {
+     "t": "today",
+     "ini": 16.593,
+     "fin": 16.97
+    },
+    {
+     "t": "The",
+     "ini": 17.315,
+     "fin": 17.401
+    },
+    {
+     "t": "link",
+     "ini": 17.412,
+     "fin": 17.616
+    },
+    {
+     "t": "is",
+     "ini": 17.627,
+     "fin": 17.735
+    },
+    {
+     "t": "in",
+     "ini": 17.735,
+     "fin": 17.821
+    },
+    {
+     "t": "our",
+     "ini": 17.832,
+     "fin": 17.929
+    },
+    {
+     "t": "bio",
+     "ini": 17.929,
+     "fin": 18.371
+    }
+   ]
+  }
+ ]
+}

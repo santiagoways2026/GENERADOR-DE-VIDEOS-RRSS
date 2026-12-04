@@ -1,0 +1,442 @@
+{
+ "duracion": 27.48,
+ "segmentos": [
+  {
+   "voz": "Walking the Camino from Sarria? These are its 5 stages.",
+   "clave": [
+    "Sarria?",
+    "5 stages."
+   ],
+   "ini": 0.05,
+   "fin": 3.527,
+   "palabras": [
+    {
+     "t": "Walking",
+     "ini": 0.045,
+     "fin": 0.325
+    },
+    {
+     "t": "the",
+     "ini": 0.336,
+     "fin": 0.4
+    },
+    {
+     "t": "Camino",
+     "ini": 0.411,
+     "fin": 0.831
+    },
+    {
+     "t": "from",
+     "ini": 0.842,
+     "fin": 1.014
+    },
+    {
+     "t": "Sarria",
+     "ini": 1.014,
+     "fin": 1.575
+    },
+    {
+     "t": "These",
+     "ini": 1.88,
+     "fin": 2.106
+    },
+    {
+     "t": "are",
+     "ini": 2.117,
+     "fin": 2.192
+    },
+    {
+     "t": "its",
+     "ini": 2.203,
+     "fin": 2.343
+    },
+    {
+     "t": "5",
+     "ini": 2.354,
+     "fin": 2.58
+    },
+    {
+     "t": "stages",
+     "ini": 2.591,
+     "fin": 3.227
+    }
+   ]
+  },
+  {
+   "voz": "Sarria to Portomarín: 14 miles of villages and country lanes.",
+   "clave": [
+    "Portomarín:"
+   ],
+   "ini": 3.587,
+   "fin": 7.739,
+   "palabras": [
+    {
+     "t": "Sarria",
+     "ini": 3.582,
+     "fin": 4.002
+    },
+    {
+     "t": "to",
+     "ini": 4.002,
+     "fin": 4.077
+    },
+    {
+     "t": "Portomarín",
+     "ini": 4.088,
+     "fin": 4.659
+    },
+    {
+     "t": "14 miles of villages",
+     "ini": 5.058,
+     "fin": 6.394
+    },
+    {
+     "t": "and",
+     "ini": 6.405,
+     "fin": 6.577
+    },
+    {
+     "t": "country",
+     "ini": 6.577,
+     "fin": 6.89
+    },
+    {
+     "t": "lanes",
+     "ini": 6.901,
+     "fin": 7.439
+    }
+   ]
+  },
+  {
+   "voz": "Portomarín to Palas de Rei, with gentle climbs and small villages.",
+   "clave": [
+    "Palas de Rei,"
+   ],
+   "ini": 7.799,
+   "fin": 11.984,
+   "palabras": [
+    {
+     "t": "Portomarín",
+     "ini": 7.794,
+     "fin": 8.301
+    },
+    {
+     "t": "to",
+     "ini": 8.301,
+     "fin": 8.376
+    },
+    {
+     "t": "Palas",
+     "ini": 8.376,
+     "fin": 8.764
+    },
+    {
+     "t": "de",
+     "ini": 8.764,
+     "fin": 8.861
+    },
+    {
+     "t": "Rei",
+     "ini": 8.861,
+     "fin": 9.173
+    },
+    {
+     "t": "with",
+     "ini": 9.551,
+     "fin": 9.701
+    },
+    {
+     "t": "gentle",
+     "ini": 9.712,
+     "fin": 10.046
+    },
+    {
+     "t": "climbs",
+     "ini": 10.057,
+     "fin": 10.563
+    },
+    {
+     "t": "and",
+     "ini": 10.574,
+     "fin": 10.801
+    },
+    {
+     "t": "small",
+     "ini": 10.801,
+     "fin": 11.102
+    },
+    {
+     "t": "villages",
+     "ini": 11.113,
+     "fin": 11.684
+    }
+   ]
+  },
+  {
+   "voz": "Palas de Rei to Arzúa, the longest. If you like, split it with a night in Melide.",
+   "clave": [
+    "Melide."
+   ],
+   "ini": 12.044,
+   "fin": 17.242,
+   "palabras": [
+    {
+     "t": "Palas",
+     "ini": 12.06,
+     "fin": 12.481
+    },
+    {
+     "t": "de",
+     "ini": 12.491,
+     "fin": 12.685
+    },
+    {
+     "t": "Rei",
+     "ini": 12.75,
+     "fin": 12.966
+    },
+    {
+     "t": "to",
+     "ini": 12.966,
+     "fin": 13.127
+    },
+    {
+     "t": "Arzúa",
+     "ini": 13.138,
+     "fin": 13.569
+    },
+    {
+     "t": "the",
+     "ini": 13.741,
+     "fin": 13.817
+    },
+    {
+     "t": "longest",
+     "ini": 13.828,
+     "fin": 14.442
+    },
+    {
+     "t": "If",
+     "ini": 14.787,
+     "fin": 14.873
+    },
+    {
+     "t": "you",
+     "ini": 14.884,
+     "fin": 14.981
+    },
+    {
+     "t": "like",
+     "ini": 14.991,
+     "fin": 15.282
+    },
+    {
+     "t": "split",
+     "ini": 15.498,
+     "fin": 15.81
+    },
+    {
+     "t": "it",
+     "ini": 15.821,
+     "fin": 15.918
+    },
+    {
+     "t": "with",
+     "ini": 15.929,
+     "fin": 16.026
+    },
+    {
+     "t": "a",
+     "ini": 16.026,
+     "fin": 16.047
+    },
+    {
+     "t": "night",
+     "ini": 16.058,
+     "fin": 16.381
+    },
+    {
+     "t": "in",
+     "ini": 16.392,
+     "fin": 16.478
+    },
+    {
+     "t": "Melide",
+     "ini": 16.489,
+     "fin": 16.942
+    }
+   ]
+  },
+  {
+   "voz": "Arzúa to A Rúa, through woods and hamlets.",
+   "clave": [
+    "A Rúa,"
+   ],
+   "ini": 17.302,
+   "fin": 20.355,
+   "palabras": [
+    {
+     "t": "Arzúa",
+     "ini": 17.318,
+     "fin": 17.749
+    },
+    {
+     "t": "to",
+     "ini": 17.76,
+     "fin": 17.9
+    },
+    {
+     "t": "A",
+     "ini": 17.9,
+     "fin": 17.954
+    },
+    {
+     "t": "Rúa",
+     "ini": 17.965,
+     "fin": 18.363
+    },
+    {
+     "t": "through",
+     "ini": 18.708,
+     "fin": 18.881
+    },
+    {
+     "t": "woods",
+     "ini": 18.891,
+     "fin": 19.279
+    },
+    {
+     "t": "and",
+     "ini": 19.29,
+     "fin": 19.419
+    },
+    {
+     "t": "hamlets",
+     "ini": 19.43,
+     "fin": 20.055
+    }
+   ]
+  },
+  {
+   "voz": "And A Rúa to Santiago, all the way to the Cathedral.",
+   "clave": [
+    "Cathedral."
+   ],
+   "ini": 20.415,
+   "fin": 23.468,
+   "palabras": [
+    {
+     "t": "And",
+     "ini": 20.388,
+     "fin": 20.614
+    },
+    {
+     "t": "A",
+     "ini": 20.668,
+     "fin": 20.701
+    },
+    {
+     "t": "Rúa",
+     "ini": 20.712,
+     "fin": 21.046
+    },
+    {
+     "t": "to",
+     "ini": 21.056,
+     "fin": 21.153
+    },
+    {
+     "t": "Santiago",
+     "ini": 21.164,
+     "fin": 21.843
+    },
+    {
+     "t": "all",
+     "ini": 22.005,
+     "fin": 22.199
+    },
+    {
+     "t": "the",
+     "ini": 22.209,
+     "fin": 22.285
+    },
+    {
+     "t": "way",
+     "ini": 22.296,
+     "fin": 22.446
+    },
+    {
+     "t": "to",
+     "ini": 22.457,
+     "fin": 22.565
+    },
+    {
+     "t": "the",
+     "ini": 22.576,
+     "fin": 22.64
+    },
+    {
+     "t": "Cathedral",
+     "ini": 22.64,
+     "fin": 23.168
+    }
+   ]
+  },
+  {
+   "voz": "69 miles and your Compostela. Save this for your Camino.",
+   "clave": [
+    "69 miles",
+    "Save"
+   ],
+   "ini": 23.528,
+   "fin": 27.455,
+   "palabras": [
+    {
+     "t": "69 miles",
+     "ini": 23.545,
+     "fin": 24.622
+    },
+    {
+     "t": "and",
+     "ini": 24.719,
+     "fin": 24.859
+    },
+    {
+     "t": "your",
+     "ini": 24.859,
+     "fin": 24.945
+    },
+    {
+     "t": "Compostela",
+     "ini": 24.956,
+     "fin": 25.646
+    },
+    {
+     "t": "Save",
+     "ini": 25.958,
+     "fin": 26.282
+    },
+    {
+     "t": "this",
+     "ini": 26.282,
+     "fin": 26.486
+    },
+    {
+     "t": "for",
+     "ini": 26.486,
+     "fin": 26.562
+    },
+    {
+     "t": "your",
+     "ini": 26.562,
+     "fin": 26.659
+    },
+    {
+     "t": "Camino",
+     "ini": 26.67,
+     "fin": 27.155
+    }
+   ]
+  }
+ ]
+}

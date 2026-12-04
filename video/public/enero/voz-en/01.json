@@ -1,0 +1,250 @@
+{
+ "duracion": 17.016,
+ "segmentos": [
+  {
+   "voz": "This door only opens in a Holy Year. And as of today, it is open.",
+   "clave": [
+    "Holy Year"
+   ],
+   "ini": 0.05,
+   "fin": 4.678,
+   "palabras": [
+    {
+     "t": "This",
+     "ini": 0.061,
+     "fin": 0.246
+    },
+    {
+     "t": "door",
+     "ini": 0.258,
+     "fin": 0.593
+    },
+    {
+     "t": "only",
+     "ini": 0.605,
+     "fin": 0.871
+    },
+    {
+     "t": "opens",
+     "ini": 0.871,
+     "fin": 1.311
+    },
+    {
+     "t": "in",
+     "ini": 1.323,
+     "fin": 1.438
+    },
+    {
+     "t": "a",
+     "ini": 1.45,
+     "fin": 1.485
+    },
+    {
+     "t": "Holy",
+     "ini": 1.496,
+     "fin": 1.843
+    },
+    {
+     "t": "Year",
+     "ini": 1.855,
+     "fin": 2.133
+    },
+    {
+     "t": "And",
+     "ini": 2.503,
+     "fin": 2.781
+    },
+    {
+     "t": "as",
+     "ini": 2.885,
+     "fin": 3.128
+    },
+    {
+     "t": "of",
+     "ini": 3.14,
+     "fin": 3.221
+    },
+    {
+     "t": "today",
+     "ini": 3.232,
+     "fin": 3.637
+    },
+    {
+     "t": "it",
+     "ini": 3.649,
+     "fin": 3.753
+    },
+    {
+     "t": "is",
+     "ini": 3.765,
+     "fin": 3.915
+    },
+    {
+     "t": "open",
+     "ini": 3.927,
+     "fin": 4.378
+    }
+   ]
+  },
+  {
+   "voz": "It happens when July 25, Saint James' Day, falls on a Sunday.",
+   "clave": [
+    "Sunday"
+   ],
+   "ini": 4.928,
+   "fin": 9.429,
+   "palabras": [
+    {
+     "t": "It",
+     "ini": 4.928,
+     "fin": 4.997
+    },
+    {
+     "t": "happens",
+     "ini": 5.009,
+     "fin": 5.448
+    },
+    {
+     "t": "when",
+     "ini": 5.46,
+     "fin": 5.61
+    },
+    {
+     "t": "July 25",
+     "ini": 5.622,
+     "fin": 6.687
+    },
+    {
+     "t": "Saint James",
+     "ini": 6.965,
+     "fin": 7.543
+    },
+    {
+     "t": "Day",
+     "ini": 7.543,
+     "fin": 7.856
+    },
+    {
+     "t": "falls",
+     "ini": 8.215,
+     "fin": 8.481
+    },
+    {
+     "t": "on",
+     "ini": 8.492,
+     "fin": 8.573
+    },
+    {
+     "t": "a",
+     "ini": 8.585,
+     "fin": 8.62
+    },
+    {
+     "t": "Sunday",
+     "ini": 8.631,
+     "fin": 9.129
+    }
+   ]
+  },
+  {
+   "voz": "In 2027, it does. Thousands of pilgrims will walk here this year.",
+   "clave": [
+    "2027"
+   ],
+   "ini": 9.679,
+   "fin": 14.342,
+   "palabras": [
+    {
+     "t": "In 2027",
+     "ini": 9.678,
+     "fin": 10.789
+    },
+    {
+     "t": "it",
+     "ini": 10.94,
+     "fin": 11.056
+    },
+    {
+     "t": "does",
+     "ini": 11.067,
+     "fin": 11.542
+    },
+    {
+     "t": "Thousands",
+     "ini": 11.958,
+     "fin": 12.34
+    },
+    {
+     "t": "of",
+     "ini": 12.34,
+     "fin": 12.433
+    },
+    {
+     "t": "pilgrims",
+     "ini": 12.433,
+     "fin": 12.908
+    },
+    {
+     "t": "will",
+     "ini": 12.919,
+     "fin": 13.058
+    },
+    {
+     "t": "walk",
+     "ini": 13.07,
+     "fin": 13.336
+    },
+    {
+     "t": "here",
+     "ini": 13.336,
+     "fin": 13.509
+    },
+    {
+     "t": "this",
+     "ini": 13.521,
+     "fin": 13.706
+    },
+    {
+     "t": "year",
+     "ini": 13.718,
+     "fin": 14.042
+    }
+   ]
+  },
+  {
+   "voz": "Is 2027 your Camino year?",
+   "clave": [
+    "Camino year?"
+   ],
+   "ini": 14.592,
+   "fin": 16.986,
+   "palabras": [
+    {
+     "t": "Is",
+     "ini": 14.603,
+     "fin": 14.938
+    },
+    {
+     "t": "2027",
+     "ini": 14.95,
+     "fin": 15.864
+    },
+    {
+     "t": "your",
+     "ini": 15.876,
+     "fin": 16.015
+    },
+    {
+     "t": "Camino",
+     "ini": 16.026,
+     "fin": 16.362
+    },
+    {
+     "t": "year",
+     "ini": 16.374,
+     "fin": 16.686
+    }
+   ]
+  }
+ ]
+}

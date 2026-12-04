@@ -1,0 +1,405 @@
+{
+ "duracion": 29.856,
+ "segmentos": [
+  {
+   "voz": "A Holy Year doesn't come every 5 years. Or every 10. Here's why it's 2027.",
+   "clave": [
+    "2027."
+   ],
+   "ini": 0.05,
+   "fin": 6.282,
+   "palabras": [
+    {
+     "t": "A",
+     "ini": 0.055,
+     "fin": 0.088
+    },
+    {
+     "t": "Holy",
+     "ini": 0.088,
+     "fin": 0.454
+    },
+    {
+     "t": "Year",
+     "ini": 0.465,
+     "fin": 0.627
+    },
+    {
+     "t": "doesn't",
+     "ini": 0.637,
+     "fin": 0.885
+    },
+    {
+     "t": "come",
+     "ini": 0.896,
+     "fin": 1.144
+    },
+    {
+     "t": "every",
+     "ini": 1.435,
+     "fin": 1.661
+    },
+    {
+     "t": "5 years",
+     "ini": 1.672,
+     "fin": 2.448
+    },
+    {
+     "t": "Or",
+     "ini": 2.753,
+     "fin": 2.99
+    },
+    {
+     "t": "every",
+     "ini": 3.184,
+     "fin": 3.41
+    },
+    {
+     "t": "10",
+     "ini": 3.421,
+     "fin": 3.809
+    },
+    {
+     "t": "Here's",
+     "ini": 4.172,
+     "fin": 4.484
+    },
+    {
+     "t": "why",
+     "ini": 4.495,
+     "fin": 4.786
+    },
+    {
+     "t": "it's",
+     "ini": 4.797,
+     "fin": 5.066
+    },
+    {
+     "t": "2027",
+     "ini": 5.077,
+     "fin": 5.982
+    }
+   ]
+  },
+  {
+   "voz": "One: it only happens when July 25 falls on a Sunday.",
+   "clave": [
+    "Sunday."
+   ],
+   "ini": 6.342,
+   "fin": 10.322,
+   "palabras": [
+    {
+     "t": "One",
+     "ini": 6.337,
+     "fin": 6.628
+    },
+    {
+     "t": "it",
+     "ini": 7.177,
+     "fin": 7.274
+    },
+    {
+     "t": "only",
+     "ini": 7.328,
+     "fin": 7.533
+    },
+    {
+     "t": "happens",
+     "ini": 7.544,
+     "fin": 7.985
+    },
+    {
+     "t": "when",
+     "ini": 7.996,
+     "fin": 8.158
+    },
+    {
+     "t": "July 25",
+     "ini": 8.158,
+     "fin": 9.052
+    },
+    {
+     "t": "falls",
+     "ini": 9.063,
+     "fin": 9.408
+    },
+    {
+     "t": "on",
+     "ini": 9.419,
+     "fin": 9.494
+    },
+    {
+     "t": "a",
+     "ini": 9.505,
+     "fin": 9.548
+    },
+    {
+     "t": "Sunday",
+     "ini": 9.559,
+     "fin": 10.022
+    }
+   ]
+  },
+  {
+   "voz": "Two: that's why it follows an odd rhythm: every 6, 5, 6 and 11 years.",
+   "clave": [
+    "6, 5, 6 and 11"
+   ],
+   "ini": 10.382,
+   "fin": 16.226,
+   "palabras": [
+    {
+     "t": "Two",
+     "ini": 10.398,
+     "fin": 10.7
+    },
+    {
+     "t": "that's",
+     "ini": 11.239,
+     "fin": 11.454
+    },
+    {
+     "t": "why",
+     "ini": 11.465,
+     "fin": 11.616
+    },
+    {
+     "t": "it",
+     "ini": 11.627,
+     "fin": 11.702
+    },
+    {
+     "t": "follows",
+     "ini": 11.713,
+     "fin": 12.036
+    },
+    {
+     "t": "an",
+     "ini": 12.047,
+     "fin": 12.155
+    },
+    {
+     "t": "odd",
+     "ini": 12.166,
+     "fin": 12.36
+    },
+    {
+     "t": "rhythm",
+     "ini": 12.37,
+     "fin": 12.672
+    },
+    {
+     "t": "every",
+     "ini": 13.125,
+     "fin": 13.329
+    },
+    {
+     "t": "6",
+     "ini": 13.34,
+     "fin": 13.728
+    },
+    {
+     "t": "5",
+     "ini": 13.868,
+     "fin": 14.235
+    },
+    {
+     "t": "6",
+     "ini": 14.558,
+     "fin": 14.957
+    },
+    {
+     "t": "and",
+     "ini": 14.967,
+     "fin": 15.161
+    },
+    {
+     "t": "11 years",
+     "ini": 15.172,
+     "fin": 15.926
+    }
+   ]
+  },
+  {
+   "voz": "Three: the last one lasted two years, 2021 and 2022, because of the pandemic.",
+   "clave": [
+    "2021 and 2022,"
+   ],
+   "ini": 16.286,
+   "fin": 22.335,
+   "palabras": [
+    {
+     "t": "Three",
+     "ini": 16.346,
+     "fin": 16.701
+    },
+    {
+     "t": "the",
+     "ini": 17.272,
+     "fin": 17.369
+    },
+    {
+     "t": "last",
+     "ini": 17.38,
+     "fin": 17.757
+    },
+    {
+     "t": "one",
+     "ini": 17.768,
+     "fin": 17.994
+    },
+    {
+     "t": "lasted",
+     "ini": 17.994,
+     "fin": 18.372
+    },
+    {
+     "t": "two",
+     "ini": 18.382,
+     "fin": 18.566
+    },
+    {
+     "t": "years",
+     "ini": 18.576,
+     "fin": 19.007
+    },
+    {
+     "t": "2021",
+     "ini": 19.201,
+     "fin": 19.956
+    },
+    {
+     "t": "and",
+     "ini": 19.956,
+     "fin": 20.063
+    },
+    {
+     "t": "2022",
+     "ini": 20.074,
+     "fin": 20.872
+    },
+    {
+     "t": "because",
+     "ini": 21.044,
+     "fin": 21.303
+    },
+    {
+     "t": "of",
+     "ini": 21.303,
+     "fin": 21.346
+    },
+    {
+     "t": "the",
+     "ini": 21.356,
+     "fin": 21.421
+    },
+    {
+     "t": "pandemic",
+     "ini": 21.432,
+     "fin": 22.035
+    }
+   ]
+  },
+  {
+   "voz": "Four: after 2027, the next one isn't until 2032.",
+   "clave": [
+    "2032."
+   ],
+   "ini": 22.395,
+   "fin": 26.903,
+   "palabras": [
+    {
+     "t": "Four",
+     "ini": 22.487,
+     "fin": 22.853
+    },
+    {
+     "t": "after 2027",
+     "ini": 23.058,
+     "fin": 24.146
+    },
+    {
+     "t": "the",
+     "ini": 24.373,
+     "fin": 24.448
+    },
+    {
+     "t": "next",
+     "ini": 24.448,
+     "fin": 24.75
+    },
+    {
+     "t": "one",
+     "ini": 24.761,
+     "fin": 24.955
+    },
+    {
+     "t": "isn't",
+     "ini": 25.019,
+     "fin": 25.386
+    },
+    {
+     "t": "until 2032",
+     "ini": 25.44,
+     "fin": 26.603
+    }
+   ]
+  },
+  {
+   "voz": "Which one surprised you? Tell me in the comments.",
+   "clave": [
+    "comments."
+   ],
+   "ini": 26.963,
+   "fin": 29.812,
+   "palabras": [
+    {
+     "t": "Which",
+     "ini": 26.969,
+     "fin": 27.173
+    },
+    {
+     "t": "one",
+     "ini": 27.173,
+     "fin": 27.443
+    },
+    {
+     "t": "surprised",
+     "ini": 27.454,
+     "fin": 27.895
+    },
+    {
+     "t": "you",
+     "ini": 27.906,
+     "fin": 28.154
+    },
+    {
+     "t": "Tell",
+     "ini": 28.477,
+     "fin": 28.661
+    },
+    {
+     "t": "me",
+     "ini": 28.671,
+     "fin": 28.79
+    },
+    {
+     "t": "in",
+     "ini": 28.801,
+     "fin": 28.865
+    },
+    {
+     "t": "the",
+     "ini": 28.865,
+     "fin": 28.93
+    },
+    {
+     "t": "comments",
+     "ini": 28.93,
+     "fin": 29.512
+    }
+   ]
+  }
+ ]
+}
