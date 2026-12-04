@@ -9,6 +9,7 @@ import d08 from "../../public/webinar/08.json";
 import d10 from "../../public/webinar/10.json";
 import d15 from "../../public/webinar/15.json";
 import { type DatosWebinar, Webinar } from "./Webinar";
+import { DURACION_CIERRE } from "./Cierre";
 
 const SHORTS = [
   { ...d01, id: "01" },
@@ -28,7 +29,7 @@ export const ComposicionesWebinar: React.FC = () => (
         id={`Webinar${d.id}`}
         component={Webinar}
         defaultProps={{ datos: d }}
-        durationInFrames={Math.round(d.duracion * FPS)}
+        durationInFrames={Math.round(d.duracion * FPS) + DURACION_CIERRE}
         fps={FPS}
         width={1080}
         height={1920}

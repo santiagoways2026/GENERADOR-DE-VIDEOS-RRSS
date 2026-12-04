@@ -12,6 +12,7 @@ import "../fuentes";
 import { curva, fuente, s2f } from "../enero/marca";
 import { Montaje, Velo } from "../enero/Montaje";
 import { Audio } from "@remotion/media";
+import { Cierre } from "./Cierre";
 import { CartelaEntrada, Etiqueta, SubtitulosKaraoke } from "./Estilo";
 import type { Voz } from "../enero/subtitulos";
 
@@ -120,6 +121,12 @@ export const Webinar: React.FC<{ datos: DatosWebinar }> = ({ datos }) => {
           </Sequence>
         ))}
       <SubtitulosKaraoke voz={datos.voz} arriba={1180} />
+      <Sequence from={s2f(datos.duracion)} name="Cierre YouTube">
+        <Cierre
+          fondo={`webinar/fin-${datos.id}.jpg`}
+          miniatura="webinar/miniatura.jpg"
+        />
+      </Sequence>
     </AbsoluteFill>
   );
 };
