@@ -56,7 +56,7 @@ rec(t('collect two stamps'), 2.0, B + 'credencial/sellando-credencial-2.mp4', 0.
 rec(t('receive the compostela'), 2.3, N + 'senor-ensenando-compostela-sellada.mp4', 0.0)
 # Oporto y primeras etapas por la costa
 # Oporto: el plano de la ribera, a cámara lenta, de "begins in Porto" a "a night in Porto"
-rec(t('officially begins in porto'), t('a night in porto') + 1.2 - t('officially begins in porto'), N + '6644883-porto-autumn-river-boats-historic-architecture-by-chelsea-abbott-artlist-4k.mp4', 0.0, 0.41)
+rec(t('officially begins in porto'), t('old trams') - t('officially begins in porto'), N + '6644883-porto-autumn-river-boats-historic-architecture-by-chelsea-abbott-artlist-4k.mp4', 0.0, 0.8)   # corto: antes duraba casi 10 s
 rec(t('the atlantic walks with you'), 4.0, N + 'perosna-con-mochila-cmaianndo-por-playa-arnea.mp4', 3.0)
 rec(t('beaches and wooden boardwalks'), 3.5, N + 'playas-de-protugal.mp4', 10.0)
 rec(t('wooden boardwalks small coastal paths'), 4.5, N + 'portugal-cmaino-costa.mp4', 7.0)
