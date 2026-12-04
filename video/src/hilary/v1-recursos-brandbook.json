@@ -9,6 +9,13 @@
  ],
  "piezas": [
   {
+   "tipo": "sonido",
+   "en": 0,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "rotulo",
    "en": 0.05,
    "dur": 5.5,
@@ -78,6 +85,13 @@
    "mapa": true
   },
   {
+   "tipo": "sonido",
+   "en": 52.68,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "dos",
    "en": 52.78,
    "dur": 5.75,
@@ -102,10 +116,10 @@
   },
   {
    "tipo": "sonido",
-   "en": 52.78,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
+   "en": 56.92,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "banda",
@@ -130,6 +144,13 @@
    "desde": 0.0
   },
   {
+   "tipo": "sonido",
+   "en": 74.07,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "dato",
    "en": 74.17,
    "dur": 7.4,
@@ -137,13 +158,6 @@
    "cifra": "100 km",
    "texto": "the minimum to receive the Compostela, with two stamps a day",
    "lado": "izq"
-  },
-  {
-   "tipo": "sonido",
-   "en": 74.17,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -176,6 +190,13 @@
    "velocidad": 0.8
   },
   {
+   "tipo": "sonido",
+   "en": 88.96,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "banda",
    "en": 89.06,
    "dur": 9.0,
@@ -189,6 +210,13 @@
    "dur": 4.0,
    "src": "hilary1/b/nuevos/perosna-con-mochila-cmaianndo-por-playa-arnea.mp4",
    "desde": 3.0
+  },
+  {
+   "tipo": "sonido",
+   "en": 101.57,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "etapa",
@@ -210,18 +238,18 @@
    ]
   },
   {
-   "tipo": "sonido",
-   "en": 101.67,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
-  },
-  {
    "tipo": "recurso",
    "en": 106.61,
    "dur": 3.5,
    "src": "hilary1/b/nuevos/playas-de-protugal.mp4",
    "desde": 10.0
+  },
+  {
+   "tipo": "sonido",
+   "en": 111.91,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "etapa",
@@ -243,18 +271,18 @@
    ]
   },
   {
-   "tipo": "sonido",
-   "en": 112.01,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
-  },
-  {
    "tipo": "recurso",
    "en": 117.63,
    "dur": 4.5,
    "src": "hilary1/b/nuevos/portugal-cmaino-costa.mp4",
    "desde": 7.0
+  },
+  {
+   "tipo": "sonido",
+   "en": 122.98,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "etapa",
@@ -276,13 +304,6 @@
    ]
   },
   {
-   "tipo": "sonido",
-   "en": 123.08,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
-  },
-  {
    "tipo": "recurso",
    "en": 128.48,
    "dur": 3.71,
@@ -295,6 +316,13 @@
    "dur": 4.0,
    "src": "hilary1/b/nuevos/basilics-santa-lucia.jpg",
    "desde": 0.0
+  },
+  {
+   "tipo": "sonido",
+   "en": 139.5,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "etapa",
@@ -314,13 +342,6 @@
      "Sea and pine forest"
     ]
    ]
-  },
-  {
-   "tipo": "sonido",
-   "en": 139.6,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -347,6 +368,13 @@
    "desde": 72.75
   },
   {
+   "tipo": "sonido",
+   "en": 150.44,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "etapa",
    "en": 150.54,
    "dur": 6.5,
@@ -367,10 +395,10 @@
   },
   {
    "tipo": "sonido",
-   "en": 150.54,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
+   "en": 162.24,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "consejo",
@@ -382,10 +410,10 @@
   },
   {
    "tipo": "sonido",
-   "en": 162.34,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
+   "en": 167.12,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "etapa",
@@ -405,13 +433,6 @@
      "Monastery of Oia"
     ]
    ]
-  },
-  {
-   "tipo": "sonido",
-   "en": 167.22,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
   },
   {
    "tipo": "sonido",
@@ -444,6 +465,13 @@
    "desde": 0.0
   },
   {
+   "tipo": "sonido",
+   "en": 179.76,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "consejo",
    "en": 179.86,
    "dur": 4.4,
@@ -453,10 +481,10 @@
   },
   {
    "tipo": "sonido",
-   "en": 179.86,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
+   "en": 184.09,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "recurso",
@@ -471,6 +499,13 @@
    "dur": 5.3,
    "antetitulo": "Baiona",
    "titulo": "The short route starts here"
+  },
+  {
+   "tipo": "sonido",
+   "en": 189.95,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "etapa",
@@ -492,18 +527,18 @@
    ]
   },
   {
-   "tipo": "sonido",
-   "en": 190.05,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
-  },
-  {
    "tipo": "recurso",
    "en": 193.99,
    "dur": 3.5,
    "src": "hilary1/b/nuevos/perosn-con-mocihila-en-plata-portugal.mp4",
    "desde": 0.0
+  },
+  {
+   "tipo": "sonido",
+   "en": 199.73,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "etapa",
@@ -525,13 +560,6 @@
    ]
   },
   {
-   "tipo": "sonido",
-   "en": 199.83,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
-  },
-  {
    "tipo": "recurso",
    "en": 209.76,
    "dur": 2.71,
@@ -545,6 +573,13 @@
    "dur": 3.3,
    "src": "hilary1/b/nuevos/perosna-spro-el-cmaino-sonriendo.mp4",
    "desde": 0.0
+  },
+  {
+   "tipo": "sonido",
+   "en": 214.71,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "etapa",
@@ -566,19 +601,19 @@
    ]
   },
   {
-   "tipo": "sonido",
-   "en": 214.81,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
-  },
-  {
    "tipo": "recurso",
    "en": 219.17,
    "dur": 3.39,
    "src": "hilary1/b/servicios/PLANOS-RECURSO-2.mp4",
    "desde": 0.0,
    "velocidad": 0.8
+  },
+  {
+   "tipo": "sonido",
+   "en": 224.22,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "etapa",
@@ -598,13 +633,6 @@
      "Thermal town"
     ]
    ]
-  },
-  {
-   "tipo": "sonido",
-   "en": 224.32,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -628,6 +656,13 @@
    "desde": 0.0
   },
   {
+   "tipo": "sonido",
+   "en": 237.99,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "etapa",
    "en": 238.09,
    "dur": 6.5,
@@ -648,10 +683,10 @@
   },
   {
    "tipo": "sonido",
-   "en": 238.09,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
+   "en": 253.36,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "etapa",
@@ -671,13 +706,6 @@
      "Praza do Obradoiro"
     ]
    ]
-  },
-  {
-   "tipo": "sonido",
-   "en": 253.46,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -710,6 +738,13 @@
    "desde": 0.0
   },
   {
+   "tipo": "sonido",
+   "en": 272.74,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "banda",
    "en": 272.84,
    "dur": 5.6,
@@ -724,19 +759,19 @@
    "desde": 0.0
   },
   {
+   "tipo": "sonido",
+   "en": 287.49,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "aviso",
    "en": 287.59,
    "dur": 8.0,
    "antetitulo": "Notice",
    "titulo": "First come, first served",
    "texto": "Most public albergues don't take bookings"
-  },
-  {
-   "tipo": "sonido",
-   "en": 287.59,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -747,6 +782,13 @@
    "velocidad": 0.52
   },
   {
+   "tipo": "sonido",
+   "en": 308.07,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "servicio",
    "en": 308.17,
    "dur": 6.6,
@@ -754,13 +796,6 @@
    "antetitulo": "The other way",
    "titulo": "Hotels and guesthouses",
    "texto": "Your own room and your own bathroom"
-  },
-  {
-   "tipo": "sonido",
-   "en": 308.17,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -808,6 +843,13 @@
    "completo": true
   },
   {
+   "tipo": "sonido",
+   "en": 328.64,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "servicio",
    "en": 328.74,
    "dur": 6.2,
@@ -815,13 +857,6 @@
    "antetitulo": "Included",
    "titulo": "Luggage transfer",
    "texto": "Your suitcase travels to the next hotel"
-  },
-  {
-   "tipo": "sonido",
-   "en": 328.74,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -837,6 +872,13 @@
    "dur": 3.6,
    "src": "hilary1/b/peregrinos/sendero-peregrinos.mp4",
    "desde": 0.0
+  },
+  {
+   "tipo": "sonido",
+   "en": 344.44,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "recurso",
@@ -867,13 +909,6 @@
    ]
   },
   {
-   "tipo": "sonido",
-   "en": 344.54,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
-  },
-  {
    "tipo": "recurso",
    "en": 346.1,
    "dur": 5.0,
@@ -881,11 +916,11 @@
    "desde": 1.0
   },
   {
-   "tipo": "recurso",
-   "en": 355.44,
-   "dur": 3.4,
-   "src": "hilary1/b/hoteles/jardin-alojamiento.mp4",
-   "desde": 0.0
+   "tipo": "sonido",
+   "en": 356.89,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "banda",
@@ -894,6 +929,13 @@
    "antetitulo": "Free quote",
    "titulo": "Ask for yours: link below",
    "texto": "It takes two minutes and it's completely free"
+  },
+  {
+   "tipo": "sonido",
+   "en": 367.35,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "lista",
@@ -924,13 +966,6 @@
    ]
   },
   {
-   "tipo": "sonido",
-   "en": 367.45,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
-  },
-  {
    "tipo": "recurso",
    "en": 370.12,
    "dur": 4.0,
@@ -959,6 +994,13 @@
    "desde": 0.0
   },
   {
+   "tipo": "sonido",
+   "en": 403.4,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "lista",
    "en": 403.5,
    "dur": 26.0,
@@ -983,13 +1025,6 @@
    ]
   },
   {
-   "tipo": "sonido",
-   "en": 403.5,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
-  },
-  {
    "tipo": "recurso",
    "en": 429.65,
    "dur": 1.88,
@@ -1012,6 +1047,13 @@
    "desde": 0.0
   },
   {
+   "tipo": "sonido",
+   "en": 442.71,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "recurso",
    "en": 442.77,
    "dur": 3.0,
@@ -1027,10 +1069,10 @@
   },
   {
    "tipo": "sonido",
-   "en": 442.81,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
+   "en": 446.09,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "lista",
@@ -1061,13 +1103,6 @@
    ]
   },
   {
-   "tipo": "sonido",
-   "en": 446.19,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
-  },
-  {
    "tipo": "recurso",
    "en": 459.37,
    "dur": 2.3,
@@ -1080,6 +1115,13 @@
    "dur": 2.4,
    "src": "hilary1/b/nuevos/santiago-plaza-obradoiro-gente-abrazandose.mp4",
    "desde": 0.0
+  },
+  {
+   "tipo": "sonido",
+   "en": 470.08,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "banda",
@@ -1105,12 +1147,26 @@
    "desde": 12.5
   },
   {
+   "tipo": "sonido",
+   "en": 476.06,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "banda",
    "en": 476.16,
    "dur": 5.6,
    "antetitulo": "June to September",
    "titulo": "Summer",
    "texto": "Long days and sunsets over the Atlantic"
+  },
+  {
+   "tipo": "sonido",
+   "en": 482.36,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "recurso",
@@ -1126,6 +1182,13 @@
    "antetitulo": "September and October",
    "titulo": "Autumn",
    "texto": "Quieter and more authentic"
+  },
+  {
+   "tipo": "sonido",
+   "en": 485.3,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "recurso",
@@ -1164,6 +1227,13 @@
    "fijo": true
   },
   {
+   "tipo": "sonido",
+   "en": 508.02,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "banda",
    "en": 508.12,
    "dur": 6.4,
@@ -1182,18 +1252,18 @@
    "fijo": true
   },
   {
+   "tipo": "sonido",
+   "en": 514.94,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "pregunta",
    "en": 515.04,
    "dur": 5.0,
    "titulo": "Will I get lost?",
    "texto": "Honestly, it's very hard"
-  },
-  {
-   "tipo": "sonido",
-   "en": 515.04,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -1219,18 +1289,18 @@
    "velocidad": 0.5
   },
   {
+   "tipo": "sonido",
+   "en": 532.0,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "pregunta",
    "en": 532.1,
    "dur": 5.0,
    "titulo": "Is it safe?",
    "texto": "Very safe, and rarely lonely"
-  },
-  {
-   "tipo": "sonido",
-   "en": 532.1,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -1280,6 +1350,13 @@
    "fijo": true
   },
   {
+   "tipo": "sonido",
+   "en": 557.09,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
+  },
+  {
    "tipo": "pregunta",
    "en": 557.19,
    "dur": 7.8,
@@ -1288,17 +1365,17 @@
   },
   {
    "tipo": "sonido",
-   "en": 557.19,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
-  },
-  {
-   "tipo": "sonido",
    "en": 558.51,
    "dur": 1.3,
    "src": "sfx/ding.wav",
    "vol": 0.3
+  },
+  {
+   "tipo": "sonido",
+   "en": 565.49,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "pregunta",
@@ -1309,17 +1386,17 @@
   },
   {
    "tipo": "sonido",
-   "en": 565.59,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
-  },
-  {
-   "tipo": "sonido",
    "en": 566.25,
    "dur": 1.3,
    "src": "sfx/caja.wav",
    "vol": 0.4
+  },
+  {
+   "tipo": "sonido",
+   "en": 572.08,
+   "dur": 1.0,
+   "src": "sfx/whoosh-corto.wav",
+   "vol": 0.35
   },
   {
    "tipo": "pregunta",
@@ -1328,13 +1405,6 @@
    "antetitulo": "Your turn",
    "titulo": "Porto or Baiona?",
    "texto": "Tell us in the comments"
-  },
-  {
-   "tipo": "sonido",
-   "en": 572.18,
-   "dur": 0.8,
-   "src": "sfx/pop.wav",
-   "vol": 0.3
   },
   {
    "tipo": "sonido",

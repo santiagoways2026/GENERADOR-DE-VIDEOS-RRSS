@@ -119,7 +119,6 @@ rec(t('the coast has more of it'), 3.2, N + 'portugal-cmaino-costa.mp4', 11.5)
 rec(t('aguada de bayona is around'), 2.95, PR, 112.5)
 rec(t('a good rain jacket and a positive'), 2.8, B + 'peregrinos/horreo-peregrinos.mp4', 0.0)
 rec(t('you dont need to be a great athlete'), 1.95, PR, 120.5)
-rec(t('last minute stress'), 3.4, B + 'hoteles/jardin-alojamiento.mp4', 0.0)   # tapa el salto de toma del 5:59
 # comida: solo los tres clips que mandó Paula (pulpo, pimientos, caldo), en
 # pequeño a la izquierda como las ventanas de la intro, cada uno cuando lo nombra.
 _cv = B + 'comida/'
@@ -265,7 +264,7 @@ SFX = []
 for p in piezas:
     if p.get('mapa'): SFX.append({'tipo': 'sonido', 'en': round(max(0, p['en'] - 0.15), 2), 'dur': 1.5, 'src': 'sfx/whoosh.wav', 'vol': 0.6})
     # (sin whoosh en las bandas: sonaba encima de la voz)
-    elif p['tipo'] in ('etapa', 'pregunta', 'consejo', 'aviso', 'servicio', 'dato', 'dos', 'lista'): SFX.append({'tipo': 'sonido', 'en': round(p['en'], 2), 'dur': 0.8, 'src': 'sfx/pop.wav', 'vol': 0.3})
+    elif p['tipo'] in ('etapa', 'pregunta', 'consejo', 'aviso', 'servicio', 'dato', 'dos', 'lista', 'banda', 'rotulo'): SFX.append({'tipo': 'sonido', 'en': round(max(0, p['en'] - 0.1), 2), 'dur': 1.0, 'src': 'sfx/whoosh-corto.wav', 'vol': 0.35})   # whoosh suave al entrar cada elemento
     elif p['tipo'] == 'cierre': SFX.append({'tipo': 'sonido', 'en': round(p['en'], 2), 'dur': 1.5, 'src': 'sfx/rise.wav', 'vol': 0.5})
 # Acompañar algunas frases, pocas: error en "mistake", caja al pagar con tarjeta, algún ding
 def _sfx(en, src, vol, d=1.3): SFX.append({'tipo': 'sonido', 'en': round(en, 2), 'dur': d, 'src': 'sfx/' + src, 'vol': vol})

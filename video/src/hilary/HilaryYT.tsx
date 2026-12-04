@@ -463,7 +463,8 @@ const Portada: React.FC<{ titulo: [string, string]; dur: number }> = ({ titulo, 
     <AbsoluteFill style={{ backgroundColor: paleta.blanco, opacity: s, alignItems: "center", justifyContent: "center", fontFamily }}>
       <div style={{ display: "flex", alignItems: "center", gap: 56 }}>
         <Img src={staticFile("logo/santiago-ways-verde.png")} style={{ height: 170, opacity: e }} />
-        <div style={{ width: 5, height: 300 * e, background: paleta.verdeWays, borderRadius: 4 }} />
+        {/* la barra crece con scaleY dentro de una caja de alto fijo: si crece su alto, el bloque se recentra cada fotograma y el logo tiembla */}
+        <div style={{ width: 5, height: 300, background: paleta.verdeWays, borderRadius: 4, transform: `scaleY(${e})` }} />
         <div style={{ fontSize: 76, fontWeight: 800, color: paleta.sendero, lineHeight: 1.1, whiteSpace: "nowrap", opacity: e, transform: `translateX(${(1 - e) * -30}px)` }}>
           {titulo[0]}
           <br />
