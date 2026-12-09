@@ -30,14 +30,20 @@ import sys
 
 import numpy as np
 
-PAUSA_FRASE = 0.5
+PAUSA_FRASE = 0.9
 PAUSA_DEJA = 0.35
 UMBRAL = -42.0
 VOZ = "highpass=f=100:poles=2,afftdn=nr=12:nf=-40:tn=1,loudnorm=I=-16:TP=-1.5:LRA=9,aresample=48000"
 
 
+NUMEROS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8", "nine": "9",
+           "ten": "10", "eleven": "11", "twelve": "12", "fifty": "50", "first": "1st", "kilometers": "km", "kilometres": "km",
+           "kilometer": "km", "kilometre": "km", "meters": "m", "metres": "m", "per": "per"}
+
+
 def norm(w):
-    return re.sub(r"[^\w']", "", w.lower())
+    t = re.sub(r"[^\w']", "", w.lower())
+    return NUMEROS.get(t, t)
 
 
 def energia(f):
@@ -66,7 +72,8 @@ def borde_fin(r, t, extra):
 def frases(W):
     out, cur = [], [0]
     for i in range(1, len(W)):
-        if W[i][0] - W[i - 1][1] > PAUSA_FRASE:
+        prev = W[i - 1][2].strip()
+        if W[i][0] - W[i - 1][1] > PAUSA_FRASE or (prev[-1:] in ".?!" and prev.lower() not in ("st.", "mr.", "mrs.", "dr.")):
             out.append(cur)
             cur = [i]
         else:
@@ -112,7 +119,7 @@ def limpiar_clip(W, vocab):
         while hecho:
             hecho = False
             for i in range(len(t) - 3):
-                for j in range(i + 1, len(t) - 2):
+                for j in range(i + 1, min(len(t) - 2, i + 12)):
                     if t[i:i + 3] == t[j:j + 3]:
                         idx, t = idx[:i] + idx[j:], t[:i] + t[j:]
                         hecho = True
@@ -123,17 +130,110 @@ def limpiar_clip(W, vocab):
     return quedan
 
 
+def guion_tokens(ruta):
+    """Texto hablado del guion (sin rótulos 'On screen', títulos ni marcas de tiempo)."""
+    txt = open(ruta).read()
+    parrafos = re.split(r"\n\s*\n", txt)
+    hablado = []
+    for p in parrafos:
+        lineas = [l for l in p.strip().split("\n") if l.strip() and not re.match(r"^\s*\d+:\d{2}\s", l)]
+        if not lineas or lineas[0].strip().startswith(("On screen", "Title:", "Video ")):
+            continue
+        t = " ".join(lineas)
+        if len(t.split()) >= 6:
+            hablado.append(t)
+    todo = [l for l in txt.split("\n") if l.strip() and not re.match(r"^\s*\d+:\d{2}\s", l)]
+    if len(" ".join(hablado).split()) < 0.4 * len(" ".join(todo).split()):
+        # guion sin líneas en blanco entre rótulos y texto: se usa todo (los rótulos no estorban)
+        hablado = todo
+    return [norm(w) for w in " ".join(hablado).split() if norm(w)]
+
+
+def situar(P, S):
+    """Mejor posición de la frase P (tokens) en el guion S: (inicio, fin, parecido)."""
+    from difflib import SequenceMatcher
+    mejor = (-1, -1, 0.0)
+    cand = {j for j, t in enumerate(S) if t in P[:3]}
+    for j0 in cand:
+        j = max(0, j0 - 2)
+        ven = S[j:j + len(P) + 6]
+        sm = SequenceMatcher(None, P, ven, autojunk=False)
+        r = sum(bk.size for bk in sm.get_matching_blocks()) / max(1, len(P))
+        # Topónimos mal transcritos ("Ponte de Me" por "Pontedeume"): parecido por letras
+        pc, vc = "".join(P), "".join(ven)
+        sc = SequenceMatcher(None, pc, vc, autojunk=False)
+        r = max(r, sum(bk.size for bk in sc.get_matching_blocks() if bk.size >= 3) / max(1, len(pc)))
+        if r > mejor[2]:
+            bl = [b for b in sm.get_matching_blocks() if b.size]
+            if bl:
+                mejor = (j + bl[0].b, j + bl[-1].b + bl[-1].size, r)
+    return mejor
+
+
+def seleccionar(todas, S):
+    """todas: [(clip, W, idx)] en orden de grabación. Devuelve las frases buenas en orden de guion."""
+    sit = []
+    for orden, (c, W, idx) in enumerate(todas):
+        P = [norm(W[i][2]) for i in idx]
+        P = [t for t in P if t]
+        if len(P) < 2:
+            continue
+        a, b, r = situar(P, S)
+        if r < 0.55 or (len(P) <= 4 and r < 0.9):
+            continue   # no es guion (comentarios, "okay", tropiezos)
+        if len(P) <= 4 and sit and sit[-1][4] == c and W[idx[0]][0] - W[sit[-1][6][-1]][1] < 3:
+            # frase corta ("Not at all."): va justo detrás de lo que se grabó antes
+            a, b = sit[-1][2], sit[-1][2] + len(P)
+        sit.append([orden, a, b, r, c, W, idx])
+    quedan = []
+    for x in sit:
+        pisada = False
+        for y in sit:
+            if y[0] <= x[0]:
+                continue
+            ini, fin = max(x[1], y[1]), min(x[2], y[2])
+            solape = max(0, fin - ini) / max(1, min(x[2] - x[1], y[2] - y[1]))
+            if solape > 0.5 or abs(x[1] - y[1]) <= 2:
+                pisada = True   # hay una toma posterior de lo mismo: se queda esa
+                break
+        if not pisada:
+            quedan.append(x)
+    quedan.sort(key=lambda x: (x[1], x[0]))
+    return [(x[4], x[5], x[6]) for x in quedan]
+
+
 def main():
     carpeta, salida = sys.argv[1], sys.argv[2]
     alto = int(sys.argv[3]) if len(sys.argv) > 3 else 360
     vocab = {norm(w) for w in open(os.path.join(carpeta, "guion.txt")).read().split()}
+    S = guion_tokens(os.path.join(carpeta, "guion.txt"))
     clips = sorted([f for f in os.listdir(carpeta) if re.match(r"c\d+\.mov$", f)], key=lambda f: int(f[1:-4]))
-    piezas, texto = [], []
+    todas, R = [], {}
     for c in clips:
         f = os.path.join(carpeta, c)
         W = json.load(open(f[:-4] + ".json"))
-        r = energia(f)
-        for idx in limpiar_clip(W, vocab):
+        R[f] = energia(f)
+        todas += [(f, W, idx) for idx in limpiar_clip(W, vocab)]
+    piezas, texto = [], []
+    elegidas = seleccionar(todas, S)
+    for k in range(len(elegidas) - 1):
+        fa, Wa, ia = elegidas[k]
+        fb, Wb, ib = elegidas[k + 1]
+        ta = [norm(Wa[i][2]) for i in ia]
+        tb = [norm(Wb[i][2]) for i in ib]
+        for n in range(min(10, len(ta) - 1, len(tb)), 2, -1):
+            if ta[-n:] == tb[:n]:
+                elegidas[k] = (fa, Wa, ia[:-n])   # la toma se cortó y se repitió: fuera la cola
+                break
+    sel = []
+    for f, W, idx in elegidas:
+        if sel and sel[-1][0] == f and idx[0] == sel[-1][2][-1] + 1:
+            sel[-1] = (f, W, sel[-1][2] + idx)
+        else:
+            sel.append((f, W, list(idx)))
+    for f, W, idx in sel:
+        r = R[f]
+        if True:
             # trozos dentro de la frase separados por cortes o por pausas largas
             grupos, g = [], [idx[0]]
             for p, i in zip(idx, idx[1:]):
@@ -152,6 +252,9 @@ def main():
                     piezas.append((f, a, b))
             texto.append(" ".join(W[i][2].strip() for i in idx))
     open(salida + ".txt", "w").write("\n".join(texto) + "\n")
+    if os.environ.get("SOLO_TEXTO") == "1":
+        print(f"{len(piezas)} trozos, {sum(b - a for _, a, b in piezas):.0f} s")
+        return
     tmp = salida + ".trozos"
     os.makedirs(tmp, exist_ok=True)
     lista = []
