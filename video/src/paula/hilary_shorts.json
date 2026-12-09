@@ -1196,8 +1196,9 @@
    "[You can do this]"
   ],
   "tituloCentrado": true,
-  "duracion": 20.467,
+  "duracion": 23.467,
   "finVoz": 20.467,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h03-compostela.mp4",
