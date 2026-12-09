@@ -5025,5 +5025,379 @@
   },
   "sinCierre": true,
   "cartelasTop": 230
+ },
+ {
+  "id": "h15-costa-o-central",
+  "titulo": [
+   "Coastal or Central?",
+   "Porto or Baiona?"
+  ],
+  "tituloCaja": [
+   "Coastal or Central?",
+   "[Porto or Baiona?]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 26.767,
+  "finVoz": 26.767,
+  "planos": [
+   {
+    "src": "hshorts2/h15-costa-o-central.mp4",
+    "desde": 0,
+    "dur": 26.767,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 4.36,
+    "dur": 2.1,
+    "src": "cesar-v/Vertical/v144.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 10.1,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v111.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "coastal",
+    "en": 0.45,
+    "fin": 1.43
+   },
+   {
+    "t": "or",
+    "en": 1.43,
+    "fin": 1.89
+   },
+   {
+    "t": "central.",
+    "en": 1.89,
+    "fin": 2.43
+   },
+   {
+    "t": "Choose",
+    "en": 2.95,
+    "fin": 3.17
+   },
+   {
+    "t": "the",
+    "en": 3.17,
+    "fin": 3.41
+   },
+   {
+    "t": "coast",
+    "en": 3.41,
+    "fin": 3.67
+   },
+   {
+    "t": "if",
+    "en": 3.67,
+    "fin": 3.87
+   },
+   {
+    "t": "you",
+    "en": 3.87,
+    "fin": 4.03
+   },
+   {
+    "t": "love",
+    "en": 4.03,
+    "fin": 4.29
+   },
+   {
+    "t": "the",
+    "en": 4.29,
+    "fin": 4.51
+   },
+   {
+    "t": "sea",
+    "en": 4.51,
+    "fin": 4.83
+   },
+   {
+    "t": "and",
+    "en": 4.83,
+    "fin": 5.33
+   },
+   {
+    "t": "don't",
+    "en": 5.33,
+    "fin": 5.69
+   },
+   {
+    "t": "mind",
+    "en": 5.69,
+    "fin": 5.99
+   },
+   {
+    "t": "a",
+    "en": 5.99,
+    "fin": 6.25
+   },
+   {
+    "t": "bit",
+    "en": 6.25,
+    "fin": 6.43
+   },
+   {
+    "t": "more",
+    "en": 6.43,
+    "fin": 6.65
+   },
+   {
+    "t": "wind.",
+    "en": 6.65,
+    "fin": 7.07
+   },
+   {
+    "t": "Choose",
+    "en": 7.19,
+    "fin": 7.71
+   },
+   {
+    "t": "the",
+    "en": 7.71,
+    "fin": 7.95
+   },
+   {
+    "t": "central",
+    "en": 7.95,
+    "fin": 8.25
+   },
+   {
+    "t": "route",
+    "en": 8.25,
+    "fin": 8.61
+   },
+   {
+    "t": "from",
+    "en": 8.61,
+    "fin": 9.05
+   },
+   {
+    "t": "Tui",
+    "en": 9.05,
+    "fin": 9.45
+   },
+   {
+    "t": "if",
+    "en": 9.45,
+    "fin": 9.79
+   },
+   {
+    "t": "you",
+    "en": 9.79,
+    "fin": 9.95
+   },
+   {
+    "t": "prefer",
+    "en": 9.95,
+    "fin": 10.25
+   },
+   {
+    "t": "forests,",
+    "en": 10.25,
+    "fin": 10.87
+   },
+   {
+    "t": "villages",
+    "en": 10.87,
+    "fin": 11.51
+   },
+   {
+    "t": "and",
+    "en": 11.51,
+    "fin": 11.99
+   },
+   {
+    "t": "shorter",
+    "en": 11.99,
+    "fin": 12.39
+   },
+   {
+    "t": "distance.",
+    "en": 12.39,
+    "fin": 13.05
+   },
+   {
+    "t": "Both",
+    "en": 13.4,
+    "fin": 13.5
+   },
+   {
+    "t": "meet",
+    "en": 13.5,
+    "fin": 13.78
+   },
+   {
+    "t": "in",
+    "en": 13.78,
+    "fin": 14.22
+   },
+   {
+    "t": "Redondela.",
+    "en": 14.22,
+    "fin": 15.06
+   },
+   {
+    "t": "so",
+    "en": 15.48,
+    "fin": 15.67
+   },
+   {
+    "t": "Porto",
+    "en": 15.95,
+    "fin": 16.57
+   },
+   {
+    "t": "or",
+    "en": 16.57,
+    "fin": 16.83
+   },
+   {
+    "t": "Baiona",
+    "en": 16.83,
+    "fin": 17.37
+   },
+   {
+    "t": "tell",
+    "en": 17.37,
+    "fin": 18.03
+   },
+   {
+    "t": "us",
+    "en": 18.03,
+    "fin": 18.19
+   },
+   {
+    "t": "in",
+    "en": 18.19,
+    "fin": 18.29
+   },
+   {
+    "t": "the",
+    "en": 18.29,
+    "fin": 18.45
+   },
+   {
+    "t": "comments",
+    "en": 18.45,
+    "fin": 18.85
+   },
+   {
+    "t": "where",
+    "en": 18.85,
+    "fin": 19.21
+   },
+   {
+    "t": "you're",
+    "en": 19.21,
+    "fin": 19.59
+   },
+   {
+    "t": "from",
+    "en": 19.59,
+    "fin": 19.95
+   },
+   {
+    "t": "which",
+    "en": 19.95,
+    "fin": 20.55
+   },
+   {
+    "t": "one",
+    "en": 20.55,
+    "fin": 20.81
+   },
+   {
+    "t": "you",
+    "en": 20.81,
+    "fin": 21.01
+   },
+   {
+    "t": "choose",
+    "en": 21.01,
+    "fin": 21.53
+   },
+   {
+    "t": "and",
+    "en": 21.53,
+    "fin": 21.91
+   },
+   {
+    "t": "when",
+    "en": 21.91,
+    "fin": 22.19
+   },
+   {
+    "t": "you're",
+    "en": 22.19,
+    "fin": 22.45
+   },
+   {
+    "t": "thinking",
+    "en": 22.45,
+    "fin": 22.75
+   },
+   {
+    "t": "of",
+    "en": 22.75,
+    "fin": 23.11
+   },
+   {
+    "t": "going",
+    "en": 23.11,
+    "fin": 23.51
+   },
+   {
+    "t": "we",
+    "en": 23.51,
+    "fin": 24.37
+   },
+   {
+    "t": "answer",
+    "en": 24.37,
+    "fin": 24.65
+   },
+   {
+    "t": "every",
+    "en": 24.65,
+    "fin": 25.11
+   },
+   {
+    "t": "single",
+    "en": 25.11,
+    "fin": 25.41
+   },
+   {
+    "t": "one",
+    "en": 25.41,
+    "fin": 25.71
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 4.51,
+    "dur": 4.0,
+    "principal": "Sea views, a bit more wind",
+    "secundaria": "The coast"
+   },
+   {
+    "en": 10.25,
+    "dur": 4.0,
+    "principal": "Forests, villages, shorter",
+    "secundaria": "The central route"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
  }
 ]
