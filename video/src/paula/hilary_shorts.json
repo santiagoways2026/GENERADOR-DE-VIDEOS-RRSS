@@ -15,7 +15,7 @@
   "ctaFinal": 3.0,
   "planos": [
    {
-    "src": "hshorts2/h01-error-albergue.mp4",
+    "src": "cesar-v/Vertical/v104.mp4",
     "desde": 0,
     "dur": 52.333,
     "en": 0.0,
@@ -24,15 +24,45 @@
   ],
   "recursos": [
    {
+    "en": 6.59,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v193.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 13.48,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v21.mp4",
+    "desde": 0.0
+   },
+   {
     "en": 20.95,
     "dur": 2.6,
     "src": "cesar-v/Vertical/v115.mp4",
     "desde": 0.0
    },
    {
+    "en": 26.56,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v06.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 33.7,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v16.mp4",
+    "desde": 0.0
+   },
+   {
     "en": 35.75,
     "dur": 2.6,
     "src": "cesar-v/Vertical/v09.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 41.14,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v104.mp4",
     "desde": 0.0
    },
    {
@@ -3507,8 +3537,9 @@
    "on the Camino?"
   ],
   "tituloCentrado": true,
-  "duracion": 43.0,
+  "duracion": 46.0,
   "finVoz": 43.0,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h09-dudas.mp4",
@@ -3667,18 +3698,8 @@
     "fin": 7.73
    },
    {
-    "t": "and",
+    "t": "and in Galicia.",
     "en": 7.73,
-    "fin": 8.27
-   },
-   {
-    "t": "a",
-    "en": 8.27,
-    "fin": 8.43
-   },
-   {
-    "t": "Galicia.",
-    "en": 8.43,
     "fin": 8.93
    },
    {
@@ -10158,8 +10179,9 @@
    "[to walk alone?]"
   ],
   "tituloCentrado": true,
-  "duracion": 10.667,
+  "duracion": 13.667,
   "finVoz": 10.667,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h19-es-seguro.mp4",
@@ -10319,7 +10341,14 @@
     "fin": 10.36
    }
   ],
-  "cartelas": [],
+  "cartelas": [
+   {
+    "en": 7.64,
+    "dur": 2.73,
+    "principal": "Very safe, rarely lonely",
+    "secundaria": "Walking alone?"
+   }
+  ],
   "musica": {
    "src": "musica/chill_Backbay_Lounge.mp3",
    "vol": 0

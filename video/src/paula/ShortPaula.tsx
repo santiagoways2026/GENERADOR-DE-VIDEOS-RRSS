@@ -125,9 +125,17 @@ export const ShortPaula: React.FC<{ id?: string }> = ({ id }) => {
       <Audio src={staticFile("sfx/impacto.wav")} volume={0.4 * EFECTOS} />
       {datos.recursos.map((r, i) => (
         <Sequence key={`s${i}`} from={Math.max(0, f(r.en) - 6)} durationInFrames={f(1.5)}>
-          <Audio src={staticFile("sfx/whoosh-corto.wav")} volume={0.18 * EFECTOS} />
+          <Audio src={staticFile("sfx/whoosh-corto.wav")} volume={((datos as { ctaFinal?: number }).ctaFinal ? 0.45 : 0.18) * EFECTOS} />
         </Sequence>
       ))}
+      {/* Pop al entrar cada cartela (shorts de Hilary 1). */}
+      {(datos as { ctaFinal?: number }).ctaFinal
+        ? datos.cartelas.map((c, i) => (
+            <Sequence key={`sc${i}`} from={f(c.en)} durationInFrames={f(1)}>
+              <Audio src={staticFile("sfx/pop.wav")} volume={0.4 * EFECTOS} />
+            </Sequence>
+          ))
+        : null}
     </AbsoluteFill>
   );
 };

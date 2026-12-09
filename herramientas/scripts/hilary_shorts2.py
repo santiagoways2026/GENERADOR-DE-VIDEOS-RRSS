@@ -40,6 +40,8 @@ RECORTE = "crop=608:1080:736:0,scale=1080:1920:flags=lanczos,setsar=1"
 VOZ = "highpass=f=100:poles=2,afftdn=nr=12:nf=-40:tn=1,anlmdn=s=4:p=0.002:r=0.006,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000"
 PAUSA_MAX, PAUSA_DEJA = 0.7, 0.35
 CTA = 3.0   # cartela final blanca con el logo y "Follow us"
+# Clips del Camino para cubrir los tramos largos de Hilary a cámara.
+RELLENO = ["112", "v106", "v111", "v113", "v115", "v116", "v135", "v136", "v138", "v142", "v144", "v174", "v183", "v193", "v21", "v06", "v09", "v16", "v104", "v22", "v190"]
 
 ARREGLOS = [
     ("we're the most popular", "Or the most popular"),
@@ -160,6 +162,7 @@ SHORTS = {
     "h16-etapa-12": dict(
         tramos=[("stage 12 padron to santiago", "stay there for a while", 197, [("the first glimpse of the cathedral", "the first glimpse of the cathedral", 201)])],
         titulo=["The last day", "[into Santiago]"],
+        cartelas=[("emotional", 4.0, "Stage 12", "The most emotional day")],
         recursos=[("tired", "v183", 2.4), ("towers", "v190", 2.6), ("old", "v24", 2.4), ("finally", "v22", 2.4), ("stones", "v191", 2.8)]),
     "h17-que-incluye": dict(
         tramos=[("your pilgrims credential", "completely free", 288, [("if you like us to organize every", "if you like us to organize everything", 288)])],
@@ -169,10 +172,12 @@ SHORTS = {
     "h18-oporto": dict(
         tramos=[("the coastal camino officially begins in porto", "walks with you for days", 727)],
         titulo=["Porto: where the", "[Coastal Camino] begins"],
+        cartelas=[("cobbled", 4.5, "Porto", "Cobbled streets, the Douro, port wine")],
         recursos=[("atlantic", "v106", 2.4)]),
     "h19-es-seguro": dict(
         tramos=[("it's also a very safe route", "very few of them feel lonely", 541)],
         titulo=["Is the Camino safe", "[to walk alone?]"],
+        cartelas=[("alone", 4.0, "Walking alone?", "Very safe, rarely lonely")],
         recursos=[("pilgrims", "v135", 2.2), ("alone", "v174", 2.4)]),
 }
 
@@ -372,6 +377,29 @@ def construir(sid):
         d = round(min(dur, dmax, total - t0 - 0.4), 2)
         if d >= 1.2:
             recursos.append({"en": round(t0, 2), "dur": d, "src": csrc, "desde": 0.0})
+    # Relleno: que Hilary no esté más de ~5 s seguidos a cámara. Clips del
+    # Camino que no se repitan dentro del short, en el inicio de una frase.
+    usados = {r["src"] for r in recursos}
+    pool = [V + c + ".mp4" for c in RELLENO if V + c + ".mp4" not in usados]
+    k = (sum(map(ord, sid)) % len(pool)) if pool else 0
+    pool = pool[k:] + pool[:k]
+    inicio_frase = [p["en"] for i, p in enumerate(pal) if i == 0 or p["en"] - pal[i - 1]["fin"] > 0.15 or pal[i - 1]["t"][-1:] in ".,?!"]
+    t = 4.0
+    while t < total - 3.5 and pool:
+        cubre = [r for r in recursos if r["en"] < t + 5.0 and r["en"] + r["dur"] > t]
+        if cubre:
+            t = max(r["en"] + r["dur"] for r in cubre) + 0.1
+            continue
+        cand = [x for x in inicio_frase if t + 2.5 <= x <= t + 5.0]
+        t0 = cand[0] - 0.1 if cand else t + 4.0
+        if t0 > total - 3.0:
+            break
+        src = pool.pop(0)
+        d = round(min(2.4, duracion(src) - 0.1, total - t0 - 1.2), 2)
+        if d >= 1.4:
+            recursos.append({"en": round(t0, 2), "dur": d, "src": src, "desde": 0.0})
+        t = t0 + d + 0.1
+    recursos.sort(key=lambda r: r["en"])
     cartelas = []
     if s.get("etapas"):
         for i, p in enumerate(pal):
