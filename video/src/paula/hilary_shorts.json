@@ -1209,278 +1209,271 @@
    "[You can do this]"
   ],
   "tituloCentrado": true,
-  "duracion": 20.567,
-  "finVoz": 20.567,
+  "duracion": 20.467,
+  "finVoz": 20.467,
   "planos": [
    {
-    "src": "hshorts/h03-compostela-0.mp4",
+    "src": "hshorts2/h03-compostela.mp4",
     "desde": 0,
-    "dur": 15.867,
+    "dur": 20.467,
     "en": 0.0,
     "zoom": 1.0
-   },
-   {
-    "src": "hshorts/h03-compostela-1.mp4",
-    "desde": 0,
-    "dur": 4.7,
-    "en": 15.867,
-    "zoom": 1.06
    }
   ],
   "recursos": [
    {
-    "en": 4.67,
+    "en": 5.78,
+    "dur": 2.54,
+    "src": "cesar-v/Vertical/v138.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 11.3,
+    "dur": 2.34,
+    "src": "cesar-v/Vertical/v186.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 17.46,
     "dur": 2.6,
-    "src": "hilary1/b/nuevos/pareja-mayor-encima-de-mojon.mp4",
+    "src": "cesar-v/Vertical/v113.mp4",
     "desde": 0.0
-   },
-   {
-    "en": 14.45,
-    "dur": 1.42,
-    "src": "hilary1/b/nuevos/senor-ensenando-compostela-sellada.mp4",
-    "desde": 0.0
-   },
-   {
-    "en": 16.187,
-    "dur": 2.71,
-    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-    "desde": 115.5
    }
   ],
   "palabras": [
    {
     "t": "New",
-    "en": 0.15,
-    "fin": 0.29
+    "en": 0.05,
+    "fin": 0.33
    },
    {
     "t": "to",
-    "en": 0.29,
-    "fin": 0.47
+    "en": 0.33,
+    "fin": 0.53
    },
    {
     "t": "the",
-    "en": 0.47,
-    "fin": 0.65
+    "en": 0.53,
+    "fin": 0.69
    },
    {
     "t": "Camino,",
-    "en": 0.65,
+    "en": 0.69,
     "fin": 1.07
    },
    {
     "t": "you",
-    "en": 1.29,
-    "fin": 1.57
+    "en": 1.53,
+    "fin": 1.63
    },
    {
     "t": "don't",
-    "en": 1.57,
-    "fin": 1.95
+    "en": 1.63,
+    "fin": 1.99
    },
    {
     "t": "need",
-    "en": 1.95,
+    "en": 1.99,
     "fin": 2.17
    },
    {
     "t": "to",
     "en": 2.17,
-    "fin": 2.33
+    "fin": 2.37
    },
    {
     "t": "be",
-    "en": 2.33,
-    "fin": 2.59
+    "en": 2.37,
+    "fin": 2.69
    },
    {
     "t": "religious",
-    "en": 2.59,
-    "fin": 3.21
+    "en": 2.69,
+    "fin": 3.29
    },
    {
     "t": "or",
-    "en": 3.21,
-    "fin": 3.73
+    "en": 3.29,
+    "fin": 3.77
    },
    {
     "t": "an",
-    "en": 3.73,
-    "fin": 3.91
+    "en": 3.77,
+    "fin": 3.99
    },
    {
     "t": "athlete",
-    "en": 3.91,
-    "fin": 4.29
+    "en": 3.99,
+    "fin": 4.39
    },
    {
     "t": "and",
-    "en": 4.29,
-    "fin": 4.67
+    "en": 4.39,
+    "fin": 4.73
    },
    {
     "t": "many",
-    "en": 4.67,
+    "en": 4.73,
     "fin": 4.99
    },
    {
     "t": "pilgrims",
     "en": 4.99,
-    "fin": 5.31
+    "fin": 5.39
    },
    {
     "t": "are",
-    "en": 5.31,
-    "fin": 5.65
+    "en": 5.39,
+    "fin": 5.63
    },
    {
     "t": "over",
-    "en": 5.65,
-    "fin": 5.87
+    "en": 5.63,
+    "fin": 5.93
    },
    {
     "t": "50,",
-    "en": 5.87,
-    "fin": 6.41
+    "en": 5.93,
+    "fin": 6.45
    },
    {
     "t": "walking",
-    "en": 6.67,
-    "fin": 7.01
+    "en": 6.71,
+    "fin": 7.05
    },
    {
     "t": "it",
-    "en": 7.01,
-    "fin": 7.19
+    "en": 7.05,
+    "fin": 7.25
    },
    {
     "t": "for",
-    "en": 7.19,
-    "fin": 7.33
+    "en": 7.25,
+    "fin": 7.37
    },
    {
     "t": "the",
-    "en": 7.33,
-    "fin": 7.43
+    "en": 7.37,
+    "fin": 7.47
    },
    {
     "t": "first",
-    "en": 7.43,
-    "fin": 7.59
+    "en": 7.47,
+    "fin": 7.67
    },
    {
     "t": "time.",
-    "en": 7.59,
-    "fin": 7.97
+    "en": 7.67,
+    "fin": 8.13
    },
    {
     "t": "Walk",
     "en": 8.59,
-    "fin": 8.71
+    "fin": 8.75
    },
    {
     "t": "at",
-    "en": 8.71,
-    "fin": 8.89
+    "en": 8.75,
+    "fin": 8.95
    },
    {
     "t": "least",
-    "en": 8.89,
-    "fin": 9.23
+    "en": 8.95,
+    "fin": 9.27
    },
    {
     "t": "the",
-    "en": 9.23,
-    "fin": 9.49
+    "en": 9.27,
+    "fin": 9.53
    },
    {
     "t": "last",
-    "en": 9.49,
-    "fin": 9.73
+    "en": 9.53,
+    "fin": 9.77
    },
    {
     "t": "100",
-    "en": 9.73,
-    "fin": 10.05
+    "en": 9.77,
+    "fin": 10.13
    },
    {
     "t": "kilometers,",
-    "en": 10.05,
-    "fin": 10.49
+    "en": 10.13,
+    "fin": 10.53
    },
    {
     "t": "collect",
-    "en": 10.95,
-    "fin": 11.13
+    "en": 10.99,
+    "fin": 11.19
    },
    {
     "t": "two",
-    "en": 11.13,
-    "fin": 11.39
+    "en": 11.19,
+    "fin": 11.45
    },
    {
     "t": "stamps",
-    "en": 11.39,
-    "fin": 11.73
+    "en": 11.45,
+    "fin": 11.79
    },
    {
     "t": "a",
-    "en": 11.73,
-    "fin": 11.95
+    "en": 11.79,
+    "fin": 11.99
    },
    {
     "t": "day",
-    "en": 11.95,
-    "fin": 12.23
+    "en": 11.99,
+    "fin": 12.29
    },
    {
     "t": "in",
-    "en": 12.23,
-    "fin": 12.67
+    "en": 12.29,
+    "fin": 12.71
    },
    {
     "t": "your",
-    "en": 12.67,
-    "fin": 12.85
+    "en": 12.71,
+    "fin": 12.91
    },
    {
     "t": "pilgrim's",
-    "en": 12.85,
-    "fin": 13.29
+    "en": 12.91,
+    "fin": 13.35
    },
    {
-    "t": "credential",
-    "en": 13.29,
-    "fin": 13.71
+    "t": "credential,",
+    "en": 13.35,
+    "fin": 13.75
    },
    {
     "t": "and",
-    "en": 13.71,
-    "fin": 14.07
+    "en": 13.91,
+    "fin": 14.17
    },
    {
     "t": "you'll",
-    "en": 14.07,
-    "fin": 14.45
+    "en": 14.17,
+    "fin": 14.49
    },
    {
     "t": "receive",
-    "en": 14.45,
-    "fin": 14.83
+    "en": 14.49,
+    "fin": 14.89
    },
    {
     "t": "the",
-    "en": 14.83,
-    "fin": 15.11
+    "en": 14.89,
+    "fin": 15.13
    },
    {
     "t": "Compostela.",
-    "en": 15.11,
-    "fin": 15.67
+    "en": 15.13,
+    "fin": 15.77
    },
    {
     "t": "If",
-    "en": 16.19,
+    "en": 16.17,
     "fin": 16.27
    },
    {
@@ -1491,46 +1484,46 @@
    {
     "t": "can",
     "en": 16.39,
-    "fin": 16.59
+    "fin": 16.57
    },
    {
     "t": "walk",
-    "en": 16.59,
-    "fin": 16.91
+    "en": 16.57,
+    "fin": 16.89
    },
    {
     "t": "four",
-    "en": 16.91,
-    "fin": 17.21
+    "en": 16.89,
+    "fin": 17.19
    },
    {
     "t": "or",
-    "en": 17.21,
-    "fin": 17.41
+    "en": 17.19,
+    "fin": 17.39
    },
    {
     "t": "five",
-    "en": 17.41,
-    "fin": 17.63
+    "en": 17.39,
+    "fin": 17.61
    },
    {
     "t": "hours",
-    "en": 17.63,
-    "fin": 18.19
+    "en": 17.61,
+    "fin": 18.15
    },
    {
     "t": "with",
-    "en": 18.19,
-    "fin": 18.57
+    "en": 18.15,
+    "fin": 18.55
    },
    {
-    "t": "breaks,",
-    "en": 18.57,
+    "t": "breaks",
+    "en": 18.55,
     "fin": 19.03
    },
    {
     "t": "you",
-    "en": 19.29,
+    "en": 19.03,
     "fin": 19.43
    },
    {
@@ -1546,12 +1539,12 @@
    {
     "t": "this.",
     "en": 19.79,
-    "fin": 20.21
+    "fin": 20.23
    }
   ],
   "cartelas": [
    {
-    "en": 9.73,
+    "en": 9.77,
     "dur": 4.5,
     "principal": "Last 100 km, 2 stamps a day",
     "secundaria": "To get the Compostela"
