@@ -2847,331 +2847,319 @@
    "walk [the Camino]"
   ],
   "tituloCentrado": true,
-  "duracion": 22.5,
-  "finVoz": 22.5,
+  "duracion": 28.867,
+  "finVoz": 28.867,
   "planos": [
    {
-    "src": "hshorts/h07-mejor-epoca-0.mp4",
+    "src": "hshorts2/h07-mejor-epoca.mp4",
     "desde": 0,
-    "dur": 22.5,
+    "dur": 28.867,
     "en": 0.0,
     "zoom": 1.0
    }
   ],
   "recursos": [
    {
-    "en": 0.0,
-    "dur": 1.54,
-    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-    "desde": 70.77
+    "en": 15.2,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v104.mp4",
+    "desde": 0.0
    },
    {
-    "en": 1.54,
-    "dur": 3.88,
-    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-    "desde": 102.75
+    "en": 20.8,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v193.mp4",
+    "desde": 0.0
    },
    {
-    "en": 5.42,
-    "dur": 2.53,
-    "src": "hilary1/b/servicios/PLANOS-RECURSO-1.mp4",
-    "desde": 12.5
-   },
-   {
-    "en": 12.78,
-    "dur": 1.71,
-    "src": "hilary1/b/servicios/PLANOS-RECURSO.mp4",
-    "desde": 3.0
-   },
-   {
-    "en": 15.8,
-    "dur": 4.0,
-    "src": "hilary1/b/nuevos/encendiendo-fuego-chimenea.mp4",
-    "desde": 0.5
+    "en": 24.2,
+    "dur": 2.6,
+    "src": "cesar-v/Vertical/v118.mp4",
+    "desde": 0.0
    }
   ],
   "palabras": [
    {
     "t": "Spring",
-    "en": 0.34,
-    "fin": 0.54
+    "en": 0.05,
+    "fin": 0.71
    },
    {
     "t": "is",
-    "en": 0.54,
-    "fin": 1.0
+    "en": 0.71,
+    "fin": 1.01
    },
    {
     "t": "the",
-    "en": 1.0,
-    "fin": 1.2
+    "en": 1.01,
+    "fin": 1.17
    },
    {
     "t": "most",
-    "en": 1.2,
-    "fin": 1.42
+    "en": 1.17,
+    "fin": 1.41
    },
    {
-    "t": "beautiful.",
-    "en": 1.42,
-    "fin": 1.82
+    "t": "beautiful,",
+    "en": 1.41,
+    "fin": 1.87
    },
    {
-    "t": "Everything",
-    "en": 2.06,
-    "fin": 2.4
+    "t": "everything",
+    "en": 2.37,
+    "fin": 2.65
    },
    {
     "t": "green,",
-    "en": 2.4,
-    "fin": 3.0
+    "en": 2.65,
+    "fin": 3.49
    },
    {
     "t": "mild",
-    "en": 3.26,
-    "fin": 3.64
+    "en": 3.85,
+    "fin": 4.11
    },
    {
     "t": "temperatures,",
-    "en": 3.64,
-    "fin": 4.36
+    "en": 4.11,
+    "fin": 4.95
    },
    {
     "t": "fewer",
-    "en": 4.84,
-    "fin": 5.06
+    "en": 5.3,
+    "fin": 8.18
    },
    {
     "t": "people.",
-    "en": 5.06,
-    "fin": 5.54
+    "en": 8.18,
+    "fin": 12.4
    },
    {
     "t": "Summer",
-    "en": 6.34,
-    "fin": 6.52
+    "en": 12.65,
+    "fin": 12.83
    },
    {
     "t": "is",
-    "en": 6.52,
-    "fin": 6.82
+    "en": 12.83,
+    "fin": 13.11
    },
    {
     "t": "the",
-    "en": 6.82,
-    "fin": 7.08
+    "en": 13.11,
+    "fin": 13.39
    },
    {
     "t": "liveliest",
-    "en": 7.08,
-    "fin": 7.6
+    "en": 13.39,
+    "fin": 13.91
    },
    {
     "t": "with",
-    "en": 7.6,
-    "fin": 7.9
+    "en": 13.91,
+    "fin": 14.21
    },
    {
     "t": "long",
-    "en": 7.9,
-    "fin": 8.28
+    "en": 14.21,
+    "fin": 14.57
    },
    {
     "t": "days",
-    "en": 8.28,
-    "fin": 8.7
+    "en": 14.57,
+    "fin": 15.01
    },
    {
     "t": "and",
-    "en": 8.7,
-    "fin": 9.0
+    "en": 15.01,
+    "fin": 15.35
    },
    {
     "t": "sunsets",
-    "en": 9.0,
-    "fin": 9.54
+    "en": 15.35,
+    "fin": 15.83
    },
    {
     "t": "over",
-    "en": 9.54,
-    "fin": 9.76
+    "en": 15.83,
+    "fin": 16.07
    },
    {
     "t": "the",
-    "en": 9.76,
-    "fin": 9.92
+    "en": 16.07,
+    "fin": 16.23
    },
    {
-    "t": "atlantic",
-    "en": 9.92,
-    "fin": 10.48
+    "t": "Atlantic,",
+    "en": 16.23,
+    "fin": 16.65
    },
    {
     "t": "but",
-    "en": 10.48,
-    "fin": 11.26
+    "en": 16.97,
+    "fin": 17.55
    },
    {
     "t": "it's",
-    "en": 11.26,
-    "fin": 11.62
+    "en": 17.55,
+    "fin": 17.91
    },
    {
     "t": "busier.",
-    "en": 11.62,
-    "fin": 12.52
+    "en": 17.91,
+    "fin": 18.39
    },
    {
     "t": "Autumn",
-    "en": 12.78,
-    "fin": 12.82
+    "en": 19.03,
+    "fin": 19.11
    },
    {
     "t": "is",
-    "en": 12.82,
-    "fin": 13.1
+    "en": 19.11,
+    "fin": 19.39
    },
    {
     "t": "quieter,",
-    "en": 13.1,
-    "fin": 13.54
+    "en": 19.39,
+    "fin": 19.81
    },
    {
     "t": "softer,",
-    "en": 13.78,
-    "fin": 14.18
+    "en": 20.07,
+    "fin": 20.45
    },
    {
     "t": "and",
-    "en": 14.24,
-    "fin": 14.48
+    "en": 20.67,
+    "fin": 20.79
    },
    {
     "t": "more",
-    "en": 14.48,
-    "fin": 14.64
+    "en": 20.79,
+    "fin": 20.95
    },
    {
     "t": "authentic.",
-    "en": 14.64,
-    "fin": 15.2
+    "en": 20.95,
+    "fin": 21.49
    },
    {
     "t": "Winter",
-    "en": 15.8,
-    "fin": 15.92
+    "en": 21.97,
+    "fin": 22.23
    },
    {
     "t": "brings",
-    "en": 15.92,
-    "fin": 16.24
+    "en": 22.23,
+    "fin": 22.53
    },
    {
     "t": "rain",
-    "en": 16.24,
-    "fin": 16.52
+    "en": 22.53,
+    "fin": 22.81
    },
    {
     "t": "and",
-    "en": 16.52,
-    "fin": 16.72
+    "en": 22.81,
+    "fin": 23.03
    },
    {
-    "t": "wind",
-    "en": 16.72,
-    "fin": 17.02
+    "t": "wind,",
+    "en": 23.03,
+    "fin": 23.31
    },
    {
     "t": "but",
-    "en": 17.02,
-    "fin": 17.24
+    "en": 23.31,
+    "fin": 23.59
    },
    {
     "t": "also",
-    "en": 17.24,
-    "fin": 17.6
+    "en": 23.59,
+    "fin": 23.91
    },
    {
     "t": "real",
-    "en": 17.6,
-    "fin": 18.04
+    "en": 23.91,
+    "fin": 24.35
    },
    {
     "t": "peace.",
-    "en": 18.04,
-    "fin": 18.56
+    "en": 24.35,
+    "fin": 24.83
    },
    {
     "t": "There's",
-    "en": 18.72,
-    "fin": 19.32
+    "en": 25.35,
+    "fin": 25.69
    },
    {
     "t": "no",
-    "en": 19.32,
-    "fin": 19.58
+    "en": 25.69,
+    "fin": 25.87
    },
    {
     "t": "single",
-    "en": 19.58,
-    "fin": 19.96
+    "en": 25.87,
+    "fin": 26.25
    },
    {
     "t": "best",
-    "en": 19.96,
-    "fin": 20.18
+    "en": 26.25,
+    "fin": 26.47
    },
    {
     "t": "time,",
-    "en": 20.18,
-    "fin": 20.56
+    "en": 26.47,
+    "fin": 26.85
    },
    {
     "t": "only",
-    "en": 20.64,
-    "fin": 20.94
+    "en": 26.99,
+    "fin": 27.23
    },
    {
     "t": "the",
-    "en": 20.94,
-    "fin": 21.18
+    "en": 27.23,
+    "fin": 27.49
    },
    {
     "t": "time",
-    "en": 21.18,
-    "fin": 21.46
+    "en": 27.49,
+    "fin": 27.75
    },
    {
     "t": "that",
-    "en": 21.46,
-    "fin": 21.64
+    "en": 27.75,
+    "fin": 27.95
    },
    {
     "t": "fits",
-    "en": 21.64,
-    "fin": 21.86
+    "en": 27.95,
+    "fin": 28.17
    },
    {
     "t": "you.",
-    "en": 21.86,
-    "fin": 22.24
+    "en": 28.17,
+    "fin": 28.51
    }
   ],
   "cartelas": [
    {
-    "en": 6.34,
+    "en": 12.65,
     "dur": 3.0,
     "principal": "Lively, long days",
     "secundaria": "Summer"
    },
    {
-    "en": 12.78,
+    "en": 19.03,
     "dur": 3.0,
     "principal": "Quieter, softer",
     "secundaria": "Autumn"
    },
    {
-    "en": 15.8,
+    "en": 22.13,
     "dur": 3.0,
     "principal": "Real peace",
     "secundaria": "Winter"
@@ -3195,308 +3183,302 @@
    "[Portuguese Camino]"
   ],
   "tituloCentrado": true,
-  "duracion": 24.0,
-  "finVoz": 24.0,
+  "duracion": 23.2,
+  "finVoz": 23.2,
   "planos": [
    {
-    "src": "hshorts/h08-comida-0.mp4",
+    "src": "hshorts2/h08-comida.mp4",
     "desde": 0,
-    "dur": 24.0,
+    "dur": 23.2,
     "en": 0.0,
     "zoom": 1.0
    }
   ],
   "recursos": [
    {
-    "en": 0.25,
-    "dur": 3.7,
-    "src": "hilary1/b/nuevos/pan.mp4",
+    "en": 4.48,
+    "dur": 1.58,
+    "src": "cesar-v/Vertical/v125.mp4",
     "desde": 0.0
    },
    {
-    "en": 8.91,
-    "dur": 1.7,
-    "src": "hilary1/b/nuevos/pulpo.mp4",
+    "en": 8.96,
+    "dur": 2.2,
+    "src": "cesar-v/Vertical/v185.mp4",
     "desde": 0.0
    },
    {
-    "en": 10.61,
-    "dur": 3.2,
-    "src": "hilary1/b/nuevos/pimientos-d-epadron.mp4",
-    "desde": 0.0
-   },
-   {
-    "en": 16.97,
-    "dur": 3.3,
-    "src": "hilary1/b/nuevos/caldo-gallego.mp4",
+    "en": 17.62,
+    "dur": 2.6,
+    "src": "cesar-v/Vertical/v146.mp4",
     "desde": 0.0
    }
   ],
   "palabras": [
    {
     "t": "As",
-    "en": 0.25,
-    "fin": 0.45
+    "en": 0.09,
+    "fin": 0.19
    },
    {
     "t": "for",
-    "en": 0.45,
-    "fin": 0.69
+    "en": 0.19,
+    "fin": 0.43
    },
    {
     "t": "food,",
-    "en": 0.69,
-    "fin": 1.01
+    "en": 0.43,
+    "fin": 0.77
    },
    {
     "t": "in",
-    "en": 1.21,
-    "fin": 1.33
+    "en": 0.93,
+    "fin": 1.07
    },
    {
     "t": "Portugal,",
-    "en": 1.33,
-    "fin": 1.73
+    "en": 1.07,
+    "fin": 1.49
    },
    {
     "t": "bacalhau,",
-    "en": 2.37,
-    "fin": 2.95
+    "en": 2.11,
+    "fin": 2.69
    },
    {
     "t": "grilled",
-    "en": 3.41,
-    "fin": 3.69
+    "en": 3.15,
+    "fin": 3.43
    },
    {
     "t": "sardines,",
-    "en": 3.69,
-    "fin": 4.43
+    "en": 3.43,
+    "fin": 4.15
    },
    {
     "t": "seafood",
-    "en": 4.59,
-    "fin": 4.89
+    "en": 4.35,
+    "fin": 4.63
    },
    {
     "t": "rice,",
-    "en": 4.89,
-    "fin": 5.37
+    "en": 4.63,
+    "fin": 5.11
    },
    {
     "t": "and",
-    "en": 5.63,
-    "fin": 5.93
+    "en": 5.41,
+    "fin": 5.65
    },
    {
     "t": "pastel",
-    "en": 5.93,
-    "fin": 6.59
+    "en": 5.65,
+    "fin": 6.35
    },
    {
     "t": "de",
-    "en": 6.59,
-    "fin": 6.79
+    "en": 6.35,
+    "fin": 6.55
    },
    {
     "t": "nata",
-    "en": 6.79,
-    "fin": 7.05
+    "en": 6.55,
+    "fin": 6.81
    },
    {
     "t": "with",
-    "en": 7.05,
-    "fin": 7.47
+    "en": 6.81,
+    "fin": 7.25
    },
    {
     "t": "your",
-    "en": 7.47,
-    "fin": 7.65
+    "en": 7.25,
+    "fin": 7.41
    },
    {
     "t": "morning",
-    "en": 7.65,
-    "fin": 7.91
+    "en": 7.41,
+    "fin": 7.67
    },
    {
-    "t": "coffee,",
-    "en": 7.91,
-    "fin": 8.39
+    "t": "coffee.",
+    "en": 7.67,
+    "fin": 8.13
    },
    {
-    "t": "in",
-    "en": 8.73,
-    "fin": 8.85
+    "t": "In",
+    "en": 8.47,
+    "fin": 8.61
    },
    {
-    "t": "Galicia",
-    "en": 8.85,
-    "fin": 9.21
+    "t": "Galicia,",
+    "en": 8.61,
+    "fin": 8.97
    },
    {
     "t": "octopus,",
-    "en": 9.21,
-    "fin": 9.91
+    "en": 9.11,
+    "fin": 9.65
    },
    {
     "t": "empanada,",
-    "en": 10.09,
-    "fin": 10.61
+    "en": 9.87,
+    "fin": 10.31
    },
    {
     "t": "Padrón",
-    "en": 10.85,
-    "fin": 11.17
+    "en": 10.63,
+    "fin": 10.91
    },
    {
     "t": "peppers,",
-    "en": 11.17,
-    "fin": 11.57
+    "en": 10.91,
+    "fin": 11.31
    },
    {
     "t": "a",
-    "en": 12.21,
-    "fin": 12.33
+    "en": 11.95,
+    "fin": 12.11
    },
    {
     "t": "glass",
-    "en": 12.33,
-    "fin": 12.65
+    "en": 12.11,
+    "fin": 12.41
    },
    {
     "t": "of",
-    "en": 12.65,
-    "fin": 12.87
+    "en": 12.41,
+    "fin": 12.71
    },
    {
-    "t": "Albariño",
-    "en": 12.87,
-    "fin": 13.67
+    "t": "Albariño,",
+    "en": 12.71,
+    "fin": 13.41
    },
    {
     "t": "and",
-    "en": 13.67,
-    "fin": 14.47
+    "en": 13.99,
+    "fin": 14.23
    },
    {
     "t": "of",
-    "en": 14.47,
-    "fin": 14.67
+    "en": 14.23,
+    "fin": 14.43
    },
    {
-    "t": "course",
-    "en": 14.67,
-    "fin": 14.95
+    "t": "course,",
+    "en": 14.43,
+    "fin": 14.71
    },
    {
     "t": "tarta",
-    "en": 14.95,
-    "fin": 15.33
+    "en": 14.87,
+    "fin": 15.19
    },
    {
     "t": "de",
-    "en": 15.33,
-    "fin": 15.63
+    "en": 15.19,
+    "fin": 15.35
    },
    {
-    "t": "Santiago",
-    "en": 15.63,
-    "fin": 16.17
+    "t": "Santiago.",
+    "en": 15.35,
+    "fin": 15.87
    },
    {
-    "t": "and",
-    "en": 16.17,
-    "fin": 16.97
+    "t": "And",
+    "en": 16.55,
+    "fin": 16.75
    },
    {
     "t": "look",
-    "en": 16.97,
-    "fin": 17.19
+    "en": 16.75,
+    "fin": 16.93
    },
    {
     "t": "out",
-    "en": 17.19,
-    "fin": 17.43
+    "en": 16.93,
+    "fin": 17.19
    },
    {
     "t": "for",
-    "en": 17.43,
-    "fin": 17.61
+    "en": 17.19,
+    "fin": 17.37
    },
    {
     "t": "the",
-    "en": 17.61,
-    "fin": 17.75
+    "en": 17.37,
+    "fin": 17.53
    },
    {
     "t": "pilgrims",
-    "en": 17.75,
-    "fin": 18.05
+    "en": 17.53,
+    "fin": 17.77
    },
    {
-    "t": "menu",
-    "en": 18.05,
-    "fin": 18.53
+    "t": "menu.",
+    "en": 17.77,
+    "fin": 18.27
    },
    {
-    "t": "starter",
-    "en": 18.53,
-    "fin": 19.15
+    "t": "Starter,",
+    "en": 18.63,
+    "fin": 18.87
    },
    {
     "t": "main",
-    "en": 19.15,
-    "fin": 19.63
+    "en": 19.23,
+    "fin": 19.39
    },
    {
-    "t": "course",
-    "en": 19.63,
-    "fin": 20.05
+    "t": "course,",
+    "en": 19.39,
+    "fin": 19.71
    },
    {
-    "t": "dessert",
-    "en": 20.05,
-    "fin": 20.49
+    "t": "dessert,",
+    "en": 20.01,
+    "fin": 20.25
    },
    {
     "t": "and",
     "en": 20.49,
-    "fin": 20.87
+    "fin": 20.63
    },
    {
     "t": "wine",
-    "en": 20.87,
-    "fin": 21.15
+    "en": 20.63,
+    "fin": 20.91
    },
    {
     "t": "at",
-    "en": 21.15,
-    "fin": 21.67
+    "en": 20.91,
+    "fin": 21.41
    },
    {
     "t": "a",
-    "en": 21.67,
-    "fin": 21.99
+    "en": 21.41,
+    "fin": 21.77
    },
    {
     "t": "very",
-    "en": 21.99,
-    "fin": 22.29
+    "en": 21.77,
+    "fin": 22.03
    },
    {
     "t": "fair",
-    "en": 22.29,
-    "fin": 22.59
+    "en": 22.03,
+    "fin": 22.33
    },
    {
-    "t": "price",
-    "en": 22.59,
-    "fin": 23.11
+    "t": "price.",
+    "en": 22.33,
+    "fin": 22.77
    }
   ],
   "cartelas": [
    {
-    "en": 8.85,
+    "en": 8.61,
     "dur": 4.0,
     "principal": "Octopus, empanada, Albariño",
     "secundaria": "Galicia"

@@ -105,7 +105,7 @@ SHORTS = {
         cartelas=[("reception", 4.5, "Luggage transfer", "Hotel to hotel")],
         recursos=[("backpack", "v178", 2.2), ("suitcase", "v01", 2.4), ("waiting", "v02", 2.4), ("snack", "v142", 2.4)]),
     "h07-mejor-epoca": dict(
-        tramos=[("spring is the most beautiful", "the time that fits you", 450)],
+        tramos=[("spring is the most beautiful", "the time that fits you", 457)],
         titulo=["The best time to", "walk [the Camino]"],
         cartelas=[("spring", 3.0, "Spring", "Green and mild"), ("summer", 3.0, "Summer", "Lively, long days"), ("autumn", 3.0, "Autumn", "Quieter, softer"), ("winter", 3.0, "Winter", "Real peace")],
         recursos=[("green", "v111", 2.4), ("sunsets", "v104", 2.4), ("authentic", "v193", 2.4), ("peace", "v118", 2.6)]),
@@ -252,7 +252,28 @@ def trozos_de(tramo):
         if out and ini < out[-1][1]:
             ini = out[-1][1]
         out.append((ini, fin, g))
-    return out
+    # Silencios largos medidos en el audio (Whisper a veces estira una palabra
+    # por encima de la pausa y no se ve en los tiempos de palabra).
+    r, um = energia(), -42.0
+    final = []
+    for ini, fin, g in out:
+        cortes, i, top = [], int(ini * 100) + 5, int(fin * 100) - 5
+        while i < top:
+            if r[i] < um:
+                j = i
+                while j < top and r[j] < um:
+                    j += 1
+                if (j - i) / 100 > PAUSA_MAX:
+                    cortes.append((i / 100 + PAUSA_DEJA / 2, j / 100 - PAUSA_DEJA / 2))
+                i = j
+            else:
+                i += 1
+        a = ini
+        for c0, c1 in cortes:
+            final.append((a, c0, [w for w in g if a - 0.05 <= W[w][0] < c0]))
+            a = c1
+        final.append((a, fin, [w for w in g if a - 0.05 <= W[w][0] < fin]))
+    return [t for t in final if t[2]]
 
 
 def arreglar(pal):
@@ -361,11 +382,11 @@ def construir(sid):
         for a, b in zip(cartelas, cartelas[1:]):
             a["dur"] = round(min(a["dur"], b["en"] - a["en"] - 0.1), 2)
     for clave, dur, ante, principal in s.get("cartelas", []):
-        m = [p for p in pal if clave.lower() in p["t"].lower() and p["en"] >= 3.8]
+        m = [p for p in pal if clave.lower() in p["t"].lower()]
         if not m:
             print(f"  ! {sid}: cartela sin palabra '{clave}'")
             continue
-        t0 = m[0]["en"]
+        t0 = max(m[0]["en"], 3.8)   # si lo dice durante el titular, entra cuando este se va
         if cartelas and t0 < cartelas[-1]["en"] + cartelas[-1]["dur"]:
             t0 = cartelas[-1]["en"] + cartelas[-1]["dur"] + 0.1
         cartelas.append({"en": round(t0, 2), "dur": round(min(dur, total - t0 - 0.3), 2), "principal": principal, "secundaria": ante})
