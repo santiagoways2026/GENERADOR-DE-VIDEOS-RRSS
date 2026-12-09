@@ -3,6 +3,7 @@ import { MyComposition } from "./Composition";
 import { PruebaGrafico } from "./PruebaGrafico";
 import { ComposicionesShorts } from "./shorts/Composiciones";
 import { ComposicionPaula } from "./paula/ShortPaula";
+import { ComposicionCierreV } from "./paula/CierreBrandbookV";
 import { ComposicionesXacobeo } from "./xacobeo/Composiciones";
 import { ComposicionesWebinar } from "./webinar/Webinar";
 import { ComposicionesYtWebinar } from "./ytweb/Ventanas";
@@ -16,6 +17,7 @@ export const RemotionRoot: React.FC = () => {
       <PruebaGrafico />
       <ComposicionesShorts />
       <ComposicionPaula />
+      <ComposicionCierreV />
       <ComposicionesXacobeo />
       <ComposicionesWebinar />
       <ComposicionesYtWebinar />
