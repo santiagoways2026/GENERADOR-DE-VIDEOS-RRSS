@@ -9605,8 +9605,9 @@
    "[into Santiago]"
   ],
   "tituloCentrado": true,
-  "duracion": 20.967,
+  "duracion": 23.967,
   "finVoz": 20.967,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h16-etapa-12.mp4",
@@ -9883,7 +9884,14 @@
     "fin": 20.7
    }
   ],
-  "cartelas": [],
+  "cartelas": [
+   {
+    "en": 4.71,
+    "dur": 4.0,
+    "principal": "The most emotional day",
+    "secundaria": "Stage 12"
+   }
+  ],
   "musica": {
    "src": "musica/chill_Backbay_Lounge.mp3",
    "vol": 0
