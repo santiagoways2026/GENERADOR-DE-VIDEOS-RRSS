@@ -6877,8 +6877,9 @@
    "[the last 120 km]"
   ],
   "tituloCentrado": true,
-  "duracion": 93.133,
+  "duracion": 96.133,
   "finVoz": 93.133,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h12-baiona-santiago.mp4",
@@ -6890,9 +6891,33 @@
   ],
   "recursos": [
    {
+    "en": 8.0,
+    "dur": 2.34,
+    "src": "cesar-v/Vertical/v136.mp4",
+    "desde": 0.0
+   },
+   {
     "en": 11.16,
     "dur": 2.1,
     "src": "cesar-v/Vertical/v144.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 14.12,
+    "dur": 2.2,
+    "src": "cesar-v/Vertical/v24.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 20.42,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v138.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 26.92,
+    "dur": 2.1,
+    "src": "cesar-v/Vertical/v142.mp4",
     "desde": 0.0
    },
    {
@@ -6902,9 +6927,21 @@
     "desde": 0.0
    },
    {
+    "en": 35.44,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v174.mp4",
+    "desde": 0.0
+   },
+   {
     "en": 39.89,
     "dur": 2.6,
     "src": "cesar-v/Vertical/v06.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 46.04,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v183.mp4",
     "desde": 0.0
    },
    {
@@ -6914,9 +6951,39 @@
     "desde": 0.0
    },
    {
+    "en": 53.82,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v193.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 59.42,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v21.mp4",
+    "desde": 0.0
+   },
+   {
     "en": 61.61,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v122.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 68.11,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v09.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 74.52,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v16.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 81.36,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v104.mp4",
     "desde": 0.0
    },
    {
