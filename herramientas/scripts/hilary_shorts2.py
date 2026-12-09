@@ -394,10 +394,10 @@ def construir(sid):
         t0 = cand[0] - 0.1 if cand else t + 4.0
         if t0 > total - 3.0:
             break
-        src = pool.pop(0)
-        d = round(min(2.4, duracion(src) - 0.1, total - t0 - 1.2), 2)
+        relleno = pool.pop(0)
+        d = round(min(2.4, duracion(relleno) - 0.1, total - t0 - 1.2), 2)
         if d >= 1.4:
-            recursos.append({"en": round(t0, 2), "dur": d, "src": src, "desde": 0.0})
+            recursos.append({"en": round(t0, 2), "dur": d, "src": relleno, "desde": 0.0})
         t = t0 + d + 0.1
     recursos.sort(key=lambda r: r["en"])
     cartelas = []
