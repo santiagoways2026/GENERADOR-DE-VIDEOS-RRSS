@@ -10,8 +10,9 @@
    "the [Coastal Camino]"
   ],
   "tituloCentrado": true,
-  "duracion": 52.333,
+  "duracion": 55.333,
   "finVoz": 52.333,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h01-error-albergue.mp4",
