@@ -4725,8 +4725,9 @@
    "of the Coastal Camino"
   ],
   "tituloCentrado": true,
-  "duracion": 180.467,
+  "duracion": 183.467,
   "finVoz": 180.467,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h11-las-12-etapas.mp4",
@@ -4744,9 +4745,45 @@
     "desde": 0.0
    },
    {
+    "en": 13.08,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v183.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 18.94,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v193.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 24.35,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v09.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 29.99,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v16.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 35.93,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v104.mp4",
+    "desde": 0.0
+   },
+   {
     "en": 39.7,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v19.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 45.79,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v22.mp4",
     "desde": 0.0
    },
    {
@@ -4756,15 +4793,69 @@
     "desde": 0.0
    },
    {
+    "en": 52.71,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/112.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 57.87,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v113.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 63.19,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v115.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 69.25,
+    "dur": 2.06,
+    "src": "cesar-v/Vertical/v135.mp4",
+    "desde": 0.0
+   },
+   {
     "en": 75.85,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v21.mp4",
     "desde": 0.0
    },
    {
+    "en": 82.79,
+    "dur": 2.34,
+    "src": "cesar-v/Vertical/v136.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 89.66,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v138.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 96.16,
+    "dur": 2.1,
+    "src": "cesar-v/Vertical/v142.mp4",
+    "desde": 0.0
+   },
+   {
     "en": 98.49,
     "dur": 2.1,
     "src": "cesar-v/Vertical/v144.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 101.45,
+    "dur": 2.2,
+    "src": "cesar-v/Vertical/v24.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 107.75,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v174.mp4",
     "desde": 0.0
    },
    {
