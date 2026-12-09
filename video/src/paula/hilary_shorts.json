@@ -8077,8 +8077,9 @@
    "[stage by stage]"
   ],
   "tituloCentrado": true,
-  "duracion": 71.1,
+  "duracion": 74.1,
   "finVoz": 71.1,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h13-12-etapas-60s.mp4",
@@ -8089,6 +8090,66 @@
    }
   ],
   "recursos": [
+   {
+    "en": 8.0,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v193.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 14.5,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v21.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 20.64,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v06.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 26.76,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v09.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 32.8,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v16.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 40.05,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v104.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 45.23,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v22.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 52.01,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/112.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 57.58,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v106.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 62.72,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v111.mp4",
+    "desde": 0.0
+   },
    {
     "en": 68.96,
     "dur": 1.74,
