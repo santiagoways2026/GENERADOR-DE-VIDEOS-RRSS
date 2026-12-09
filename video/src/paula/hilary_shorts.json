@@ -5399,5 +5399,302 @@
   },
   "sinCierre": true,
   "cartelasTop": 230
+ },
+ {
+  "id": "h16-etapa-12",
+  "titulo": [
+   "The last day",
+   "into Santiago"
+  ],
+  "tituloCaja": [
+   "The last day",
+   "[into Santiago]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 20.967,
+  "finVoz": 20.967,
+  "planos": [
+   {
+    "src": "hshorts2/h16-etapa-12.mp4",
+    "desde": 0,
+    "dur": 20.967,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 5.94,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v183.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 10.82,
+    "dur": 2.6,
+    "src": "cesar-v/Vertical/v190.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 18.45,
+    "dur": 1.7,
+    "src": "cesar-v/Vertical/v191.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Stage",
+    "en": 0.19,
+    "fin": 0.47
+   },
+   {
+    "t": "12",
+    "en": 0.47,
+    "fin": 0.87
+   },
+   {
+    "t": "Padrón",
+    "en": 0.87,
+    "fin": 1.43
+   },
+   {
+    "t": "to",
+    "en": 1.43,
+    "fin": 1.69
+   },
+   {
+    "t": "Santiago,",
+    "en": 1.69,
+    "fin": 2.27
+   },
+   {
+    "t": "around",
+    "en": 2.45,
+    "fin": 2.67
+   },
+   {
+    "t": "25",
+    "en": 2.67,
+    "fin": 3.17
+   },
+   {
+    "t": "kilometers,",
+    "en": 3.17,
+    "fin": 3.69
+   },
+   {
+    "t": "the",
+    "en": 4.21,
+    "fin": 4.35
+   },
+   {
+    "t": "most",
+    "en": 4.35,
+    "fin": 4.71
+   },
+   {
+    "t": "emotional",
+    "en": 4.71,
+    "fin": 5.27
+   },
+   {
+    "t": "day.",
+    "en": 5.27,
+    "fin": 5.65
+   },
+   {
+    "t": "You're",
+    "en": 5.75,
+    "fin": 6.09
+   },
+   {
+    "t": "tired,",
+    "en": 6.09,
+    "fin": 6.45
+   },
+   {
+    "t": "you",
+    "en": 6.67,
+    "fin": 6.81
+   },
+   {
+    "t": "can",
+    "en": 6.81,
+    "fin": 6.99
+   },
+   {
+    "t": "feel",
+    "en": 6.99,
+    "fin": 7.33
+   },
+   {
+    "t": "the",
+    "en": 7.33,
+    "fin": 7.57
+   },
+   {
+    "t": "city",
+    "en": 7.57,
+    "fin": 7.91
+   },
+   {
+    "t": "getting",
+    "en": 7.91,
+    "fin": 8.19
+   },
+   {
+    "t": "closer.",
+    "en": 8.19,
+    "fin": 8.73
+   },
+   {
+    "t": "The",
+    "en": 9.29,
+    "fin": 9.51
+   },
+   {
+    "t": "first",
+    "en": 9.51,
+    "fin": 9.77
+   },
+   {
+    "t": "glimpse",
+    "en": 9.77,
+    "fin": 10.17
+   },
+   {
+    "t": "of",
+    "en": 10.17,
+    "fin": 10.41
+   },
+   {
+    "t": "the",
+    "en": 10.41,
+    "fin": 10.57
+   },
+   {
+    "t": "cathedral",
+    "en": 10.57,
+    "fin": 10.97
+   },
+   {
+    "t": "towers,",
+    "en": 10.97,
+    "fin": 11.47
+   },
+   {
+    "t": "the",
+    "en": 11.71,
+    "fin": 11.89
+   },
+   {
+    "t": "old",
+    "en": 11.89,
+    "fin": 12.13
+   },
+   {
+    "t": "town,",
+    "en": 12.13,
+    "fin": 12.77
+   },
+   {
+    "t": "and",
+    "en": 12.79,
+    "fin": 13.09
+   },
+   {
+    "t": "finally",
+    "en": 13.09,
+    "fin": 13.53
+   },
+   {
+    "t": "the",
+    "en": 13.53,
+    "fin": 13.85
+   },
+   {
+    "t": "Praza do Obradoiro.",
+    "en": 13.85,
+    "fin": 15.61
+   },
+   {
+    "t": "Most",
+    "en": 16.2,
+    "fin": 16.8
+   },
+   {
+    "t": "people",
+    "en": 16.8,
+    "fin": 17.28
+   },
+   {
+    "t": "just",
+    "en": 17.28,
+    "fin": 17.72
+   },
+   {
+    "t": "sit",
+    "en": 17.72,
+    "fin": 17.9
+   },
+   {
+    "t": "down",
+    "en": 17.9,
+    "fin": 18.26
+   },
+   {
+    "t": "on",
+    "en": 18.26,
+    "fin": 18.48
+   },
+   {
+    "t": "the",
+    "en": 18.48,
+    "fin": 18.6
+   },
+   {
+    "t": "stones",
+    "en": 18.6,
+    "fin": 18.98
+   },
+   {
+    "t": "and",
+    "en": 18.98,
+    "fin": 19.28
+   },
+   {
+    "t": "stay",
+    "en": 19.28,
+    "fin": 19.58
+   },
+   {
+    "t": "there",
+    "en": 19.58,
+    "fin": 19.82
+   },
+   {
+    "t": "for",
+    "en": 19.82,
+    "fin": 20.14
+   },
+   {
+    "t": "a",
+    "en": 20.14,
+    "fin": 20.36
+   },
+   {
+    "t": "while.",
+    "en": 20.36,
+    "fin": 20.7
+   }
+  ],
+  "cartelas": [],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
  }
 ]
