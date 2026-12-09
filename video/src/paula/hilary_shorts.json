@@ -691,8 +691,9 @@
    "[Two ways] to walk it"
   ],
   "tituloCentrado": true,
-  "duracion": 34.367,
+  "duracion": 37.367,
   "finVoz": 34.367,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h02-porto-o-baiona.mp4",
@@ -843,23 +844,8 @@
     "fin": 9.13
    },
    {
-    "t": "We're",
+    "t": "Or the most popular",
     "en": 9.25,
-    "fin": 9.79
-   },
-   {
-    "t": "the",
-    "en": 9.79,
-    "fin": 9.89
-   },
-   {
-    "t": "most",
-    "en": 9.89,
-    "fin": 10.11
-   },
-   {
-    "t": "popular",
-    "en": 10.11,
     "fin": 10.61
    },
    {
