@@ -5696,5 +5696,363 @@
   },
   "sinCierre": true,
   "cartelasTop": 230
+ },
+ {
+  "id": "h17-que-incluye",
+  "titulo": [
+   "What's included",
+   "when you walk with us"
+  ],
+  "tituloCaja": [
+   "What's included",
+   "[when you walk with us]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 24.067,
+  "finVoz": 24.067,
+  "planos": [
+   {
+    "src": "hshorts2/h17-que-incluye.mp4",
+    "desde": 0,
+    "dur": 24.067,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 10.54,
+    "dur": 2.2,
+    "src": "cesar-v/Vertical/v04.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 16.7,
+    "dur": 2.2,
+    "src": "cesar-v/Vertical/v01.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Your",
+    "en": 0.13,
+    "fin": 0.85
+   },
+   {
+    "t": "pilgrims",
+    "en": 0.85,
+    "fin": 1.33
+   },
+   {
+    "t": "credential",
+    "en": 1.33,
+    "fin": 1.93
+   },
+   {
+    "t": "24",
+    "en": 1.93,
+    "fin": 2.61
+   },
+   {
+    "t": "-hour",
+    "en": 2.61,
+    "fin": 2.91
+   },
+   {
+    "t": "phone",
+    "en": 2.91,
+    "fin": 3.33
+   },
+   {
+    "t": "help",
+    "en": 3.33,
+    "fin": 3.69
+   },
+   {
+    "t": "and",
+    "en": 3.69,
+    "fin": 4.23
+   },
+   {
+    "t": "an",
+    "en": 4.23,
+    "fin": 4.53
+   },
+   {
+    "t": "emergency",
+    "en": 4.53,
+    "fin": 5.25
+   },
+   {
+    "t": "Assistance",
+    "en": 5.25,
+    "fin": 5.97
+   },
+   {
+    "t": "vehicle",
+    "en": 5.97,
+    "fin": 6.55
+   },
+   {
+    "t": "if",
+    "en": 6.55,
+    "fin": 7.17
+   },
+   {
+    "t": "you",
+    "en": 7.17,
+    "fin": 7.33
+   },
+   {
+    "t": "need",
+    "en": 7.33,
+    "fin": 7.59
+   },
+   {
+    "t": "one",
+    "en": 7.59,
+    "fin": 7.85
+   },
+   {
+    "t": "are",
+    "en": 7.85,
+    "fin": 8.07
+   },
+   {
+    "t": "all",
+    "en": 8.07,
+    "fin": 8.47
+   },
+   {
+    "t": "included",
+    "en": 8.47,
+    "fin": 9.01
+   },
+   {
+    "t": "No",
+    "en": 9.01,
+    "fin": 9.95
+   },
+   {
+    "t": "racing",
+    "en": 9.95,
+    "fin": 10.33
+   },
+   {
+    "t": "for",
+    "en": 10.33,
+    "fin": 10.55
+   },
+   {
+    "t": "a",
+    "en": 10.55,
+    "fin": 10.69
+   },
+   {
+    "t": "bed.",
+    "en": 10.69,
+    "fin": 10.91
+   },
+   {
+    "t": "No",
+    "en": 11.05,
+    "fin": 11.57
+   },
+   {
+    "t": "last",
+    "en": 11.57,
+    "fin": 11.89
+   },
+   {
+    "t": "-minute",
+    "en": 11.89,
+    "fin": 12.09
+   },
+   {
+    "t": "stress.",
+    "en": 12.09,
+    "fin": 12.57
+   },
+   {
+    "t": "if",
+    "en": 13.29,
+    "fin": 13.49
+   },
+   {
+    "t": "you",
+    "en": 13.49,
+    "fin": 13.57
+   },
+   {
+    "t": "like",
+    "en": 13.57,
+    "fin": 13.73
+   },
+   {
+    "t": "us",
+    "en": 13.73,
+    "fin": 13.91
+   },
+   {
+    "t": "to",
+    "en": 13.91,
+    "fin": 14.09
+   },
+   {
+    "t": "organize",
+    "en": 14.09,
+    "fin": 14.45
+   },
+   {
+    "t": "everything",
+    "en": 14.45,
+    "fin": 14.91
+   },
+   {
+    "t": "for",
+    "en": 14.91,
+    "fin": 15.21
+   },
+   {
+    "t": "you,",
+    "en": 15.21,
+    "fin": 15.49
+   },
+   {
+    "t": "the",
+    "en": 15.59,
+    "fin": 15.87
+   },
+   {
+    "t": "hotels,",
+    "en": 15.87,
+    "fin": 16.39
+   },
+   {
+    "t": "the",
+    "en": 16.63,
+    "fin": 16.85
+   },
+   {
+    "t": "luggage,",
+    "en": 16.85,
+    "fin": 17.13
+   },
+   {
+    "t": "the",
+    "en": 17.39,
+    "fin": 17.45
+   },
+   {
+    "t": "stages,",
+    "en": 17.45,
+    "fin": 18.07
+   },
+   {
+    "t": "click",
+    "en": 18.07,
+    "fin": 18.61
+   },
+   {
+    "t": "the",
+    "en": 18.61,
+    "fin": 18.83
+   },
+   {
+    "t": "link",
+    "en": 18.83,
+    "fin": 18.97
+   },
+   {
+    "t": "below",
+    "en": 18.97,
+    "fin": 19.39
+   },
+   {
+    "t": "and",
+    "en": 19.39,
+    "fin": 19.73
+   },
+   {
+    "t": "ask",
+    "en": 19.73,
+    "fin": 20.01
+   },
+   {
+    "t": "for",
+    "en": 20.01,
+    "fin": 20.19
+   },
+   {
+    "t": "your",
+    "en": 20.19,
+    "fin": 20.33
+   },
+   {
+    "t": "free",
+    "en": 20.33,
+    "fin": 20.57
+   },
+   {
+    "t": "quote.",
+    "en": 20.57,
+    "fin": 20.91
+   },
+   {
+    "t": "It",
+    "en": 21.05,
+    "fin": 21.17
+   },
+   {
+    "t": "takes",
+    "en": 21.17,
+    "fin": 21.41
+   },
+   {
+    "t": "two",
+    "en": 21.41,
+    "fin": 21.67
+   },
+   {
+    "t": "minutes",
+    "en": 21.67,
+    "fin": 21.97
+   },
+   {
+    "t": "and",
+    "en": 21.97,
+    "fin": 22.25
+   },
+   {
+    "t": "it's",
+    "en": 22.25,
+    "fin": 22.85
+   },
+   {
+    "t": "completely",
+    "en": 22.85,
+    "fin": 23.09
+   },
+   {
+    "t": "free.",
+    "en": 23.09,
+    "fin": 23.81
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 4.5,
+    "principal": "Credential, 24h help, assistance vehicle",
+    "secundaria": "Included"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
  }
 ]
