@@ -46,6 +46,7 @@ RELLENO = ["112", "v106", "v111", "v113", "v115", "v116", "v135", "v136", "v138"
 ARREGLOS = [
     ("we're the most popular", "Or the most popular"),
     ("and a galicia", "and in Galicia"),
+    ("bayano", "Baiona"),
     ("pavua de verzime", "Póvoa de Varzim"), ("esposand", "Esposende"), ("viana de castello", "Viana do Castelo"),
     ("viana do castello", "Viana do Castelo"), ("villa pria da ancora", "Vila Praia de Âncora"), ("via praia da ancora", "Vila Praia de Âncora"),
     ("aguarda", "A Guarda"), ("aguada de bayona", "A Guarda to Baiona"), ("aguada", "A Guarda"), ("camina", "Caminha"), ("camino depends", "Caminha depends"),
