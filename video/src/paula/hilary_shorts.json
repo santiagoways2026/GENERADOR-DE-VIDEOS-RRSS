@@ -6054,5 +6054,260 @@
   },
   "sinCierre": true,
   "cartelasTop": 230
+ },
+ {
+  "id": "h18-oporto",
+  "titulo": [
+   "Porto: where the",
+   "Coastal Camino begins"
+  ],
+  "tituloCaja": [
+   "Porto: where the",
+   "[Coastal Camino] begins"
+  ],
+  "tituloCentrado": true,
+  "duracion": 16.733,
+  "finVoz": 16.733,
+  "planos": [
+   {
+    "src": "hshorts2/h18-oporto.mp4",
+    "desde": 0,
+    "dur": 16.733,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 14.41,
+    "dur": 1.92,
+    "src": "cesar-v/Vertical/v106.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "The",
+    "en": 0.33,
+    "fin": 0.93
+   },
+   {
+    "t": "coastal",
+    "en": 0.93,
+    "fin": 1.27
+   },
+   {
+    "t": "Camino",
+    "en": 1.27,
+    "fin": 1.69
+   },
+   {
+    "t": "officially",
+    "en": 1.69,
+    "fin": 2.25
+   },
+   {
+    "t": "begins",
+    "en": 2.25,
+    "fin": 2.69
+   },
+   {
+    "t": "in",
+    "en": 2.69,
+    "fin": 3.01
+   },
+   {
+    "t": "Porto.",
+    "en": 3.01,
+    "fin": 3.53
+   },
+   {
+    "t": "Cobbled",
+    "en": 4.07,
+    "fin": 4.25
+   },
+   {
+    "t": "streets,",
+    "en": 4.25,
+    "fin": 4.63
+   },
+   {
+    "t": "the Douro River,",
+    "en": 5.23,
+    "fin": 5.75
+   },
+   {
+    "t": "old",
+    "en": 6.15,
+    "fin": 6.37
+   },
+   {
+    "t": "trams,",
+    "en": 6.37,
+    "fin": 6.87
+   },
+   {
+    "t": "and",
+    "en": 7.03,
+    "fin": 7.17
+   },
+   {
+    "t": "port",
+    "en": 7.17,
+    "fin": 7.31
+   },
+   {
+    "t": "wine",
+    "en": 7.31,
+    "fin": 7.57
+   },
+   {
+    "t": "cellars.",
+    "en": 7.57,
+    "fin": 8.11
+   },
+   {
+    "t": "With",
+    "en": 8.43,
+    "fin": 8.63
+   },
+   {
+    "t": "us,",
+    "en": 8.63,
+    "fin": 8.91
+   },
+   {
+    "t": "your",
+    "en": 9.01,
+    "fin": 9.23
+   },
+   {
+    "t": "Camino",
+    "en": 9.23,
+    "fin": 9.53
+   },
+   {
+    "t": "starts",
+    "en": 9.53,
+    "fin": 9.89
+   },
+   {
+    "t": "with",
+    "en": 9.89,
+    "fin": 10.07
+   },
+   {
+    "t": "a",
+    "en": 10.07,
+    "fin": 10.25
+   },
+   {
+    "t": "in",
+    "en": 10.25,
+    "fin": 10.57
+   },
+   {
+    "t": "Porto",
+    "en": 10.57,
+    "fin": 11.01
+   },
+   {
+    "t": "and",
+    "en": 11.01,
+    "fin": 11.59
+   },
+   {
+    "t": "you",
+    "en": 11.59,
+    "fin": 11.71
+   },
+   {
+    "t": "can",
+    "en": 11.71,
+    "fin": 11.89
+   },
+   {
+    "t": "add",
+    "en": 11.89,
+    "fin": 12.17
+   },
+   {
+    "t": "more",
+    "en": 12.17,
+    "fin": 12.49
+   },
+   {
+    "t": "to",
+    "en": 12.49,
+    "fin": 12.91
+   },
+   {
+    "t": "enjoy",
+    "en": 12.91,
+    "fin": 13.27
+   },
+   {
+    "t": "it.",
+    "en": 13.27,
+    "fin": 13.53
+   },
+   {
+    "t": "And",
+    "en": 13.78,
+    "fin": 13.84
+   },
+   {
+    "t": "from",
+    "en": 13.84,
+    "fin": 13.98
+   },
+   {
+    "t": "here",
+    "en": 13.98,
+    "fin": 14.26
+   },
+   {
+    "t": "the",
+    "en": 14.26,
+    "fin": 14.56
+   },
+   {
+    "t": "Atlantic",
+    "en": 14.56,
+    "fin": 14.96
+   },
+   {
+    "t": "walks",
+    "en": 14.96,
+    "fin": 15.24
+   },
+   {
+    "t": "with",
+    "en": 15.24,
+    "fin": 15.5
+   },
+   {
+    "t": "you",
+    "en": 15.5,
+    "fin": 15.7
+   },
+   {
+    "t": "for",
+    "en": 15.7,
+    "fin": 15.96
+   },
+   {
+    "t": "days.",
+    "en": 15.96,
+    "fin": 16.48
+   }
+  ],
+  "cartelas": [],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
  }
 ]
