@@ -4596,5 +4596,434 @@
   },
   "sinCierre": true,
   "cartelasTop": 230
+ },
+ {
+  "id": "h14-llegar-al-inicio",
+  "titulo": [
+   "How to get to",
+   "the start of the Camino"
+  ],
+  "tituloCaja": [
+   "How to get to",
+   "the [start of the Camino]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 25.767,
+  "finVoz": 25.767,
+  "planos": [
+   {
+    "src": "hshorts2/h14-llegar-al-inicio.mp4",
+    "desde": 0,
+    "dur": 25.767,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 18.56,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v24.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 21.42,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v02.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Getting",
+    "en": 0.05,
+    "fin": 0.37
+   },
+   {
+    "t": "to",
+    "en": 0.37,
+    "fin": 0.63
+   },
+   {
+    "t": "the",
+    "en": 0.63,
+    "fin": 0.81
+   },
+   {
+    "t": "start",
+    "en": 0.81,
+    "fin": 1.01
+   },
+   {
+    "t": "is",
+    "en": 1.01,
+    "fin": 1.25
+   },
+   {
+    "t": "easy.",
+    "en": 1.25,
+    "fin": 1.65
+   },
+   {
+    "t": "For",
+    "en": 1.89,
+    "fin": 2.05
+   },
+   {
+    "t": "Porto,",
+    "en": 2.05,
+    "fin": 2.45
+   },
+   {
+    "t": "fly",
+    "en": 2.67,
+    "fin": 2.79
+   },
+   {
+    "t": "into",
+    "en": 2.79,
+    "fin": 3.05
+   },
+   {
+    "t": "Porto",
+    "en": 3.05,
+    "fin": 3.47
+   },
+   {
+    "t": "Airport,",
+    "en": 3.47,
+    "fin": 3.81
+   },
+   {
+    "t": "just",
+    "en": 4.11,
+    "fin": 4.29
+   },
+   {
+    "t": "a",
+    "en": 4.29,
+    "fin": 4.45
+   },
+   {
+    "t": "short",
+    "en": 4.45,
+    "fin": 4.75
+   },
+   {
+    "t": "metro",
+    "en": 4.75,
+    "fin": 5.03
+   },
+   {
+    "t": "ride",
+    "en": 5.03,
+    "fin": 5.37
+   },
+   {
+    "t": "from",
+    "en": 5.37,
+    "fin": 5.63
+   },
+   {
+    "t": "the",
+    "en": 5.63,
+    "fin": 5.79
+   },
+   {
+    "t": "city",
+    "en": 5.79,
+    "fin": 5.95
+   },
+   {
+    "t": "center.",
+    "en": 5.95,
+    "fin": 6.33
+   },
+   {
+    "t": "For",
+    "en": 6.93,
+    "fin": 7.17
+   },
+   {
+    "t": "Baiona,",
+    "en": 7.17,
+    "fin": 7.57
+   },
+   {
+    "t": "the",
+    "en": 7.95,
+    "fin": 8.05
+   },
+   {
+    "t": "closest",
+    "en": 8.05,
+    "fin": 8.33
+   },
+   {
+    "t": "airport",
+    "en": 8.33,
+    "fin": 8.77
+   },
+   {
+    "t": "is",
+    "en": 8.77,
+    "fin": 9.13
+   },
+   {
+    "t": "Vigo,",
+    "en": 9.13,
+    "fin": 9.47
+   },
+   {
+    "t": "about",
+    "en": 9.67,
+    "fin": 9.81
+   },
+   {
+    "t": "40",
+    "en": 9.81,
+    "fin": 10.17
+   },
+   {
+    "t": "minutes",
+    "en": 10.17,
+    "fin": 10.41
+   },
+   {
+    "t": "away,",
+    "en": 10.41,
+    "fin": 10.85
+   },
+   {
+    "t": "or",
+    "en": 11.09,
+    "fin": 11.43
+   },
+   {
+    "t": "Porto",
+    "en": 11.43,
+    "fin": 11.99
+   },
+   {
+    "t": "around",
+    "en": 11.99,
+    "fin": 12.47
+   },
+   {
+    "t": "an",
+    "en": 12.47,
+    "fin": 12.73
+   },
+   {
+    "t": "hour",
+    "en": 12.73,
+    "fin": 12.93
+   },
+   {
+    "t": "and",
+    "en": 12.93,
+    "fin": 13.09
+   },
+   {
+    "t": "a",
+    "en": 13.09,
+    "fin": 13.21
+   },
+   {
+    "t": "half",
+    "en": 13.21,
+    "fin": 13.35
+   },
+   {
+    "t": "by",
+    "en": 13.35,
+    "fin": 13.65
+   },
+   {
+    "t": "car.",
+    "en": 13.65,
+    "fin": 14.05
+   },
+   {
+    "t": "And",
+    "en": 14.31,
+    "fin": 14.57
+   },
+   {
+    "t": "at",
+    "en": 14.57,
+    "fin": 14.95
+   },
+   {
+    "t": "the",
+    "en": 14.95,
+    "fin": 15.19
+   },
+   {
+    "t": "end,",
+    "en": 15.19,
+    "fin": 15.53
+   },
+   {
+    "t": "Santiago",
+    "en": 15.75,
+    "fin": 16.05
+   },
+   {
+    "t": "has",
+    "en": 16.05,
+    "fin": 16.43
+   },
+   {
+    "t": "its",
+    "en": 16.43,
+    "fin": 16.61
+   },
+   {
+    "t": "own",
+    "en": 16.61,
+    "fin": 16.85
+   },
+   {
+    "t": "airport",
+    "en": 16.85,
+    "fin": 17.25
+   },
+   {
+    "t": "with",
+    "en": 17.25,
+    "fin": 17.53
+   },
+   {
+    "t": "connections",
+    "en": 17.53,
+    "fin": 18.09
+   },
+   {
+    "t": "across",
+    "en": 18.09,
+    "fin": 18.71
+   },
+   {
+    "t": "Europe.",
+    "en": 18.71,
+    "fin": 19.15
+   },
+   {
+    "t": "If",
+    "en": 19.59,
+    "fin": 19.69
+   },
+   {
+    "t": "you",
+    "en": 19.69,
+    "fin": 19.83
+   },
+   {
+    "t": "want",
+    "en": 19.83,
+    "fin": 20.05
+   },
+   {
+    "t": "we",
+    "en": 20.05,
+    "fin": 20.21
+   },
+   {
+    "t": "can",
+    "en": 20.21,
+    "fin": 20.39
+   },
+   {
+    "t": "also",
+    "en": 20.39,
+    "fin": 20.69
+   },
+   {
+    "t": "organize",
+    "en": 20.69,
+    "fin": 21.13
+   },
+   {
+    "t": "private",
+    "en": 21.13,
+    "fin": 21.57
+   },
+   {
+    "t": "transfers",
+    "en": 21.57,
+    "fin": 22.11
+   },
+   {
+    "t": "so",
+    "en": 22.11,
+    "fin": 22.85
+   },
+   {
+    "t": "you",
+    "en": 22.85,
+    "fin": 22.95
+   },
+   {
+    "t": "don't",
+    "en": 22.95,
+    "fin": 23.11
+   },
+   {
+    "t": "have",
+    "en": 23.11,
+    "fin": 23.27
+   },
+   {
+    "t": "to",
+    "en": 23.27,
+    "fin": 23.43
+   },
+   {
+    "t": "think",
+    "en": 23.43,
+    "fin": 23.61
+   },
+   {
+    "t": "about",
+    "en": 23.61,
+    "fin": 24.01
+   },
+   {
+    "t": "buses",
+    "en": 24.01,
+    "fin": 24.53
+   },
+   {
+    "t": "or",
+    "en": 24.53,
+    "fin": 24.91
+   },
+   {
+    "t": "trains.",
+    "en": 24.91,
+    "fin": 25.51
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 4.5,
+    "principal": "Porto Airport, then the metro",
+    "secundaria": "Starting in Porto"
+   },
+   {
+    "en": 9.13,
+    "dur": 4.5,
+    "principal": "Vigo Airport, 40 min away",
+    "secundaria": "Starting in Baiona"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
  }
 ]
