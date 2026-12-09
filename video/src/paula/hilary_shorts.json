@@ -4598,6 +4598,644 @@
   "cartelasTop": 230
  },
  {
+  "id": "h13-12-etapas-60s",
+  "titulo": [
+   "The Coastal Camino,",
+   "stage by stage"
+  ],
+  "tituloCaja": [
+   "The Coastal Camino,",
+   "[stage by stage]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 71.1,
+  "finVoz": 71.1,
+  "planos": [
+   {
+    "src": "hshorts2/h13-12-etapas-60s.mp4",
+    "desde": 0,
+    "dur": 71.1,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 68.96,
+    "dur": 1.74,
+    "src": "cesar-v/Vertical/v190.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "This",
+    "en": 0.05,
+    "fin": 0.41
+   },
+   {
+    "t": "is",
+    "en": 0.41,
+    "fin": 0.59
+   },
+   {
+    "t": "the",
+    "en": 0.59,
+    "fin": 0.77
+   },
+   {
+    "t": "Portuguese",
+    "en": 0.77,
+    "fin": 1.27
+   },
+   {
+    "t": "coastal",
+    "en": 1.27,
+    "fin": 1.79
+   },
+   {
+    "t": "Camino",
+    "en": 1.79,
+    "fin": 2.33
+   },
+   {
+    "t": "Stage",
+    "en": 2.78,
+    "fin": 5.18
+   },
+   {
+    "t": "1",
+    "en": 5.18,
+    "fin": 5.5
+   },
+   {
+    "t": "Porto",
+    "en": 5.5,
+    "fin": 6.2
+   },
+   {
+    "t": "to",
+    "en": 6.2,
+    "fin": 6.38
+   },
+   {
+    "t": "Póvoa de Varzim",
+    "en": 6.38,
+    "fin": 8.04
+   },
+   {
+    "t": "around",
+    "en": 8.04,
+    "fin": 8.56
+   },
+   {
+    "t": "31",
+    "en": 8.56,
+    "fin": 9.06
+   },
+   {
+    "t": "kilometers.",
+    "en": 9.06,
+    "fin": 9.62
+   },
+   {
+    "t": "Stage",
+    "en": 10.72,
+    "fin": 11.56
+   },
+   {
+    "t": "two",
+    "en": 11.56,
+    "fin": 12.16
+   },
+   {
+    "t": "of",
+    "en": 12.16,
+    "fin": 12.4
+   },
+   {
+    "t": "to",
+    "en": 12.4,
+    "fin": 13.06
+   },
+   {
+    "t": "around",
+    "en": 13.06,
+    "fin": 14.54
+   },
+   {
+    "t": "20",
+    "en": 14.54,
+    "fin": 15.68
+   },
+   {
+    "t": "kilometers,",
+    "en": 15.68,
+    "fin": 16.18
+   },
+   {
+    "t": "Stage",
+    "en": 16.68,
+    "fin": 17.14
+   },
+   {
+    "t": "three,",
+    "en": 17.14,
+    "fin": 17.52
+   },
+   {
+    "t": "Esposende",
+    "en": 17.7,
+    "fin": 18.58
+   },
+   {
+    "t": "to",
+    "en": 18.58,
+    "fin": 19.0
+   },
+   {
+    "t": "Viana do Castelo,",
+    "en": 19.0,
+    "fin": 20.42
+   },
+   {
+    "t": "around",
+    "en": 20.74,
+    "fin": 20.98
+   },
+   {
+    "t": "25",
+    "en": 20.98,
+    "fin": 21.42
+   },
+   {
+    "t": "kilometers.",
+    "en": 21.42,
+    "fin": 21.92
+   },
+   {
+    "t": "Stage",
+    "en": 22.42,
+    "fin": 22.9
+   },
+   {
+    "t": "four,",
+    "en": 22.9,
+    "fin": 23.16
+   },
+   {
+    "t": "Viana do Castelo",
+    "en": 23.36,
+    "fin": 24.62
+   },
+   {
+    "t": "to",
+    "en": 24.62,
+    "fin": 24.88
+   },
+   {
+    "t": "Vila Praia de Âncora,",
+    "en": 24.88,
+    "fin": 26.5
+   },
+   {
+    "t": "around",
+    "en": 26.86,
+    "fin": 27.06
+   },
+   {
+    "t": "18",
+    "en": 27.06,
+    "fin": 27.48
+   },
+   {
+    "t": "kilometers.",
+    "en": 27.48,
+    "fin": 27.96
+   },
+   {
+    "t": "Stage",
+    "en": 28.38,
+    "fin": 29.32
+   },
+   {
+    "t": "5",
+    "en": 29.32,
+    "fin": 29.76
+   },
+   {
+    "t": "Vila Praia de Âncora",
+    "en": 29.76,
+    "fin": 31.36
+   },
+   {
+    "t": "to",
+    "en": 31.36,
+    "fin": 31.84
+   },
+   {
+    "t": "A Guarda.",
+    "en": 31.84,
+    "fin": 32.82
+   },
+   {
+    "t": "Around",
+    "en": 32.9,
+    "fin": 33.1
+   },
+   {
+    "t": "13",
+    "en": 33.1,
+    "fin": 33.52
+   },
+   {
+    "t": "kilometers.",
+    "en": 33.52,
+    "fin": 33.94
+   },
+   {
+    "t": "Stage",
+    "en": 34.38,
+    "fin": 34.94
+   },
+   {
+    "t": "6,",
+    "en": 34.94,
+    "fin": 35.34
+   },
+   {
+    "t": "A Guarda",
+    "en": 35.7,
+    "fin": 36.52
+   },
+   {
+    "t": "to",
+    "en": 36.52,
+    "fin": 36.76
+   },
+   {
+    "t": "Baiona.",
+    "en": 36.76,
+    "fin": 37.26
+   },
+   {
+    "t": "Around",
+    "en": 37.62,
+    "fin": 37.84
+   },
+   {
+    "t": "31",
+    "en": 37.84,
+    "fin": 38.48
+   },
+   {
+    "t": "kilometers.",
+    "en": 38.48,
+    "fin": 39.06
+   },
+   {
+    "t": "Stage",
+    "en": 40.15,
+    "fin": 40.35
+   },
+   {
+    "t": "7",
+    "en": 40.35,
+    "fin": 40.71
+   },
+   {
+    "t": "Baiona",
+    "en": 40.71,
+    "fin": 41.37
+   },
+   {
+    "t": "to",
+    "en": 41.37,
+    "fin": 41.77
+   },
+   {
+    "t": "Vigo",
+    "en": 41.77,
+    "fin": 42.09
+   },
+   {
+    "t": "around",
+    "en": 42.09,
+    "fin": 42.43
+   },
+   {
+    "t": "25",
+    "en": 42.43,
+    "fin": 43.13
+   },
+   {
+    "t": "kilometers",
+    "en": 43.13,
+    "fin": 43.67
+   },
+   {
+    "t": "stage",
+    "en": 44.08,
+    "fin": 44.27
+   },
+   {
+    "t": "8",
+    "en": 45.33,
+    "fin": 45.83
+   },
+   {
+    "t": "Vigo",
+    "en": 45.83,
+    "fin": 46.27
+   },
+   {
+    "t": "to",
+    "en": 46.27,
+    "fin": 46.59
+   },
+   {
+    "t": "Arcade",
+    "en": 46.59,
+    "fin": 47.19
+   },
+   {
+    "t": "around",
+    "en": 47.19,
+    "fin": 47.47
+   },
+   {
+    "t": "23",
+    "en": 47.47,
+    "fin": 47.99
+   },
+   {
+    "t": "kilometers",
+    "en": 47.99,
+    "fin": 48.49
+   },
+   {
+    "t": "Stage",
+    "en": 49.07,
+    "fin": 49.23
+   },
+   {
+    "t": "9,",
+    "en": 49.23,
+    "fin": 49.81
+   },
+   {
+    "t": "Arcade",
+    "en": 50.19,
+    "fin": 50.63
+   },
+   {
+    "t": "to",
+    "en": 50.63,
+    "fin": 50.91
+   },
+   {
+    "t": "Pontevedra,",
+    "en": 50.91,
+    "fin": 51.77
+   },
+   {
+    "t": "around",
+    "en": 52.11,
+    "fin": 52.29
+   },
+   {
+    "t": "12",
+    "en": 52.29,
+    "fin": 52.61
+   },
+   {
+    "t": "kilometers.",
+    "en": 52.61,
+    "fin": 52.99
+   },
+   {
+    "t": "Stage",
+    "en": 53.62,
+    "fin": 53.96
+   },
+   {
+    "t": "10,",
+    "en": 53.96,
+    "fin": 54.34
+   },
+   {
+    "t": "Pontevedra",
+    "en": 54.46,
+    "fin": 55.42
+   },
+   {
+    "t": "to",
+    "en": 55.42,
+    "fin": 55.72
+   },
+   {
+    "t": "Caldas de Reis,",
+    "en": 55.72,
+    "fin": 57.2
+   },
+   {
+    "t": "around",
+    "en": 57.68,
+    "fin": 57.9
+   },
+   {
+    "t": "22",
+    "en": 57.9,
+    "fin": 58.44
+   },
+   {
+    "t": "kilometers.",
+    "en": 58.44,
+    "fin": 59.08
+   },
+   {
+    "t": "Stage",
+    "en": 59.52,
+    "fin": 60.12
+   },
+   {
+    "t": "11,",
+    "en": 60.12,
+    "fin": 60.52
+   },
+   {
+    "t": "Caldas de Reis",
+    "en": 60.8,
+    "fin": 61.94
+   },
+   {
+    "t": "to",
+    "en": 61.94,
+    "fin": 62.2
+   },
+   {
+    "t": "Padrón,",
+    "en": 62.2,
+    "fin": 62.74
+   },
+   {
+    "t": "around",
+    "en": 62.82,
+    "fin": 63.06
+   },
+   {
+    "t": "19",
+    "en": 63.06,
+    "fin": 63.42
+   },
+   {
+    "t": "kilometers.",
+    "en": 63.42,
+    "fin": 63.92
+   },
+   {
+    "t": "Stage",
+    "en": 64.59,
+    "fin": 64.87
+   },
+   {
+    "t": "12",
+    "en": 64.87,
+    "fin": 65.27
+   },
+   {
+    "t": "Padrón",
+    "en": 65.27,
+    "fin": 65.83
+   },
+   {
+    "t": "to",
+    "en": 65.83,
+    "fin": 66.09
+   },
+   {
+    "t": "Santiago,",
+    "en": 66.09,
+    "fin": 66.67
+   },
+   {
+    "t": "around",
+    "en": 66.85,
+    "fin": 67.07
+   },
+   {
+    "t": "25",
+    "en": 67.07,
+    "fin": 67.57
+   },
+   {
+    "t": "kilometers,",
+    "en": 67.57,
+    "fin": 68.09
+   },
+   {
+    "t": "the",
+    "en": 68.61,
+    "fin": 68.75
+   },
+   {
+    "t": "most",
+    "en": 68.75,
+    "fin": 69.11
+   },
+   {
+    "t": "emotional",
+    "en": 69.11,
+    "fin": 69.67
+   },
+   {
+    "t": "day.",
+    "en": 69.67,
+    "fin": 70.05
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 3.2,
+    "principal": "Porto → Póvoa de Varzim",
+    "secundaria": "Stage 1 · 31 km"
+   },
+   {
+    "en": 10.72,
+    "dur": 3.2,
+    "principal": "Póvoa de Varzim → Esposende",
+    "secundaria": "Stage 2 · 20 km"
+   },
+   {
+    "en": 16.68,
+    "dur": 3.2,
+    "principal": "Esposende → Viana do Castelo",
+    "secundaria": "Stage 3 · 25 km"
+   },
+   {
+    "en": 22.42,
+    "dur": 3.2,
+    "principal": "Viana do Castelo → Vila Praia de Âncora",
+    "secundaria": "Stage 4 · 18 km"
+   },
+   {
+    "en": 28.38,
+    "dur": 3.2,
+    "principal": "Vila Praia de Âncora → A Guarda",
+    "secundaria": "Stage 5 · 13 km"
+   },
+   {
+    "en": 34.38,
+    "dur": 3.2,
+    "principal": "A Guarda → Baiona",
+    "secundaria": "Stage 6 · 31 km"
+   },
+   {
+    "en": 40.15,
+    "dur": 3.2,
+    "principal": "Baiona → Vigo",
+    "secundaria": "Stage 7 · 25 km"
+   },
+   {
+    "en": 44.08,
+    "dur": 3.2,
+    "principal": "Vigo → Arcade",
+    "secundaria": "Stage 8 · 23 km"
+   },
+   {
+    "en": 49.07,
+    "dur": 3.2,
+    "principal": "Arcade → Pontevedra",
+    "secundaria": "Stage 9 · 12 km"
+   },
+   {
+    "en": 53.62,
+    "dur": 3.2,
+    "principal": "Pontevedra → Caldas de Reis",
+    "secundaria": "Stage 10 · 22 km"
+   },
+   {
+    "en": 59.52,
+    "dur": 3.2,
+    "principal": "Caldas de Reis → Padrón",
+    "secundaria": "Stage 11 · 19 km"
+   },
+   {
+    "en": 64.59,
+    "dur": 3.2,
+    "principal": "Padrón → Santiago",
+    "secundaria": "Stage 12 · 25 km"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "h14-llegar-al-inicio",
   "titulo": [
    "How to get to",
