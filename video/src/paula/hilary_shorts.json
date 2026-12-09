@@ -9218,8 +9218,9 @@
    "[Porto or Baiona?]"
   ],
   "tituloCentrado": true,
-  "duracion": 26.767,
+  "duracion": 29.767,
   "finVoz": 26.767,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h15-costa-o-central.mp4",
@@ -9240,6 +9241,18 @@
     "en": 10.1,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v111.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 15.38,
+    "dur": 2.34,
+    "src": "cesar-v/Vertical/v136.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 21.82,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v138.mp4",
     "desde": 0.0
    }
   ],
