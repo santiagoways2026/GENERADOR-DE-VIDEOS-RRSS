@@ -1618,6 +1618,30 @@
   ],
   "recursos": [
    {
+    "en": 7.18,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v138.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 13.68,
+    "dur": 2.1,
+    "src": "cesar-v/Vertical/v142.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 19.5,
+    "dur": 2.1,
+    "src": "cesar-v/Vertical/v144.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 25.7,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v174.mp4",
+    "desde": 0.0
+   },
+   {
     "en": 31.38,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v188.mp4",
