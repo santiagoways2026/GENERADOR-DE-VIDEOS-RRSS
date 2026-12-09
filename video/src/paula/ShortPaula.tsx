@@ -15,6 +15,7 @@ import "../fuentes";
 import { brand, easeOut, fontFamily, format, fps, paleta, EFECTOS } from "../brand/theme";
 import { Dato } from "../shorts/Graficos";
 import { Cierre } from "../escenas/Cierre";
+import { CierreBrandbookV } from "./CierreBrandbookV";
 import { Subtitulos } from "../shorts/Subtitulos";
 import datosPaula from "./paula.json";
 import equipoPaula from "./equipo.json";
@@ -106,6 +107,13 @@ export const ShortPaula: React.FC<{ id?: string }> = ({ id }) => {
           <Cierre duracion={total - finVoz} fondo={paleta.verdeWays} />
         </Sequence>
       )}
+
+      {/* Cartela final blanca con el logo y "Follow us" (shorts de Hilary 1). */}
+      {(datos as { ctaFinal?: number }).ctaFinal ? (
+        <Sequence from={finVoz - 12} name="CTA final">
+          <CierreBrandbookV dur={(datos as { ctaFinal?: number }).ctaFinal! + 0.2} />
+        </Sequence>
+      ) : null}
 
       {/* Sin música si el volumen es 0: solo voz y efectos. */}
       {datos.musica.vol > 0 ? (

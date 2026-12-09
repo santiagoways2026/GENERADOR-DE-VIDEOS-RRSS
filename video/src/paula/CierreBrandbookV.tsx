@@ -1,4 +1,4 @@
-import { AbsoluteFill, Audio, Composition, Easing, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Composition, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
 import "../fuentes";
 import { fontFamily, format, fps, paleta, EFECTOS } from "../brand/theme";
 
@@ -7,9 +7,9 @@ const curva = Easing.bezier(0.22, 0.61, 0.36, 1);
 
 /**
  * Cierre del vídeo horizontal de YouTube (brandbook) llevado a vertical para
- * los shorts: fundido a blanco, logo verde, un único CTA "Subscribe" y la web.
+ * los shorts: fundido a blanco, logo verde, un único CTA "Follow us" (con ding) y la web.
  */
-export const CierreBrandbookV: React.FC<{ dur: number; sonido?: boolean }> = ({ dur, sonido = true }) => {
+export const CierreBrandbookV: React.FC<{ dur: number; sonido?: boolean; texto?: string }> = ({ dur, sonido = true, texto = "Follow us" }) => {
   const f = useCurrentFrame();
   const n = Math.round(dur * fps);
   const fondo = interpolate(f, [0, 12], [0, 1], { ...clamp, easing: curva });
@@ -27,11 +27,12 @@ export const CierreBrandbookV: React.FC<{ dur: number; sonido?: boolean }> = ({ 
               <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
             </svg>
           </div>
-          <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1 }}>Subscribe</div>
+          <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1 }}>{texto}</div>
         </div>
         <div style={{ fontSize: 42, fontWeight: 600, color: paleta.grafito, opacity: e2 }}>santiagoways.com</div>
       </div>
-      {sonido ? <Audio src={staticFile("sfx/rise.wav")} volume={EFECTOS * 0.5} /> : null}
+      {/* ding cuando entra el botón */}
+      {sonido ? <Sequence from={20}><Audio src={staticFile("sfx/ding.wav")} volume={EFECTOS * 0.6} /></Sequence> : null}
     </AbsoluteFill>
   );
 };
@@ -41,8 +42,8 @@ export const ComposicionCierreV: React.FC = () => (
   <Composition
     id="CierreShortHilary"
     component={CierreBrandbookV}
-    defaultProps={{ dur: 3.5 }}
-    durationInFrames={Math.round(3.5 * fps)}
+    defaultProps={{ dur: 3 }}
+    durationInFrames={Math.round(3 * fps)}
     fps={fps}
     width={format.reels.width}
     height={format.reels.height}

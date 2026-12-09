@@ -39,6 +39,7 @@ V = "cesar-v/Vertical/"
 RECORTE = "crop=608:1080:736:0,scale=1080:1920:flags=lanczos,setsar=1"
 VOZ = "highpass=f=100:poles=2,afftdn=nr=12:nf=-40:tn=1,anlmdn=s=4:p=0.002:r=0.006,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000"
 PAUSA_MAX, PAUSA_DEJA = 0.7, 0.35
+CTA = 3.0   # cartela final blanca con el logo y "Follow us"
 
 ARREGLOS = [
     ("we're the most popular", "Or the most popular"),
@@ -397,8 +398,9 @@ def construir(sid):
         "titulo": [l.replace("[", "").replace("]", "") for l in s["titulo"]],
         "tituloCaja": s["titulo"],
         "tituloCentrado": True,
-        "duracion": total,
+        "duracion": round(total + CTA, 3),
         "finVoz": total,
+        "ctaFinal": CTA,
         "planos": [{"src": src, "desde": 0, "dur": total, "en": 0.0, "zoom": 1.0}],
         "recursos": recursos,
         "palabras": pal,
