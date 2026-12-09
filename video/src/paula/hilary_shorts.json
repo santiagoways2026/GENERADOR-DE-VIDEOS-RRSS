@@ -8776,8 +8776,9 @@
    "the [start of the Camino]"
   ],
   "tituloCentrado": true,
-  "duracion": 25.767,
+  "duracion": 28.767,
   "finVoz": 25.767,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h14-llegar-al-inicio.mp4",
@@ -8788,6 +8789,18 @@
    }
   ],
   "recursos": [
+   {
+    "en": 6.83,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v116.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 14.21,
+    "dur": 2.06,
+    "src": "cesar-v/Vertical/v135.mp4",
+    "desde": 0.0
+   },
    {
     "en": 18.56,
     "dur": 2.4,
