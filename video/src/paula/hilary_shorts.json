@@ -10275,8 +10275,9 @@
    "[Coastal Camino] begins"
   ],
   "tituloCentrado": true,
-  "duracion": 16.733,
+  "duracion": 19.733,
   "finVoz": 16.733,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h18-oporto.mp4",
@@ -10287,6 +10288,18 @@
    }
   ],
   "recursos": [
+   {
+    "en": 6.93,
+    "dur": 2.1,
+    "src": "cesar-v/Vertical/v144.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 13.68,
+    "dur": 1.85,
+    "src": "cesar-v/Vertical/v174.mp4",
+    "desde": 0.0
+   },
    {
     "en": 14.41,
     "dur": 1.92,
@@ -10511,7 +10524,14 @@
     "fin": 16.48
    }
   ],
-  "cartelas": [],
+  "cartelas": [
+   {
+    "en": 4.07,
+    "dur": 4.5,
+    "principal": "Cobbled streets, the Douro, port wine",
+    "secundaria": "Porto"
+   }
+  ],
   "musica": {
    "src": "musica/chill_Backbay_Lounge.mp3",
    "vol": 0
