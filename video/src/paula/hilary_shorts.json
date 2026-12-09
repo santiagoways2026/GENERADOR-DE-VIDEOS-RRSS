@@ -2118,8 +2118,9 @@
    "in [brand new shoes]"
   ],
   "tituloCentrado": true,
-  "duracion": 26.567,
+  "duracion": 29.567,
   "finVoz": 26.567,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h05-zapatillas-nuevas.mp4",
