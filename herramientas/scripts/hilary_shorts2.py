@@ -117,6 +117,7 @@ SHORTS = {
     "h08-comida": dict(
         tramos=[("as for food", "very fair price", 450)],
         titulo=["What to eat on the", "[Portuguese Camino]"],
+        sinRelleno=True,   # en la comida, solo planos de comida
         cartelas=[("portugal", 4.0, "Portugal", "Bacalhau, sardines, pastel de nata"), ("galicia", 4.0, "Galicia", "Octopus, empanada, Albariño")],
         recursos=[("sardines", "v127", 2.2), ("rice", "v125", 2.0), ("octopus", "v185", 2.2), ("empanada", "v12", 2.0), ("menu", "v146", 2.6)]),
     "h09-dudas": dict(
@@ -381,7 +382,7 @@ def construir(sid):
     # Relleno: que Hilary no esté más de ~5 s seguidos a cámara. Clips del
     # Camino que no se repitan dentro del short, en el inicio de una frase.
     usados = {r["src"] for r in recursos}
-    pool = [V + c + ".mp4" for c in RELLENO if V + c + ".mp4" not in usados]
+    pool = [] if s.get("sinRelleno") else [V + c + ".mp4" for c in RELLENO if V + c + ".mp4" not in usados]
     k = (sum(map(ord, sid)) % len(pool)) if pool else 0
     pool = pool[k:] + pool[:k]
     inicio_frase = [p["en"] for i, p in enumerate(pal) if i == 0 or p["en"] - pal[i - 1]["fin"] > 0.15 or pal[i - 1]["t"][-1:] in ".,?!"]

@@ -3617,6 +3617,12 @@
     "desde": 0.0
    },
    {
+    "en": 16.76,
+    "dur": 2.1,
+    "src": "cesar-v/Vertical/v144.mp4",
+    "desde": 0.0
+   },
+   {
     "en": 18.53,
     "dur": 2.06,
     "src": "cesar-v/Vertical/v135.mp4",
@@ -3632,6 +3638,12 @@
     "en": 29.56,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v198.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 36.15,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v183.mp4",
     "desde": 0.0
    }
   ],
