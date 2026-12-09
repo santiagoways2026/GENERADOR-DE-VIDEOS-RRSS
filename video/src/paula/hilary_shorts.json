@@ -2838,32 +2838,33 @@
    "walk [the Camino]"
   ],
   "tituloCentrado": true,
-  "duracion": 28.867,
-  "finVoz": 28.867,
+  "duracion": 24.833,
+  "finVoz": 21.833,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h07-mejor-epoca.mp4",
     "desde": 0,
-    "dur": 28.867,
+    "dur": 21.833,
     "en": 0.0,
     "zoom": 1.0
    }
   ],
   "recursos": [
    {
-    "en": 15.2,
+    "en": 8.17,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v104.mp4",
     "desde": 0.0
    },
    {
-    "en": 20.8,
+    "en": 13.77,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v193.mp4",
     "desde": 0.0
    },
    {
-    "en": 24.2,
+    "en": 17.17,
     "dur": 2.6,
     "src": "cesar-v/Vertical/v118.mp4",
     "desde": 0.0
@@ -2872,285 +2873,291 @@
   "palabras": [
    {
     "t": "Spring",
-    "en": 0.05,
-    "fin": 0.71
+    "en": 0.15,
+    "fin": 0.21
    },
    {
     "t": "is",
-    "en": 0.71,
-    "fin": 1.01
+    "en": 0.21,
+    "fin": 0.77
    },
    {
     "t": "the",
-    "en": 1.01,
-    "fin": 1.17
+    "en": 0.77,
+    "fin": 0.95
    },
    {
     "t": "most",
-    "en": 1.17,
-    "fin": 1.41
+    "en": 0.95,
+    "fin": 1.19
    },
    {
     "t": "beautiful,",
-    "en": 1.41,
-    "fin": 1.87
+    "en": 1.19,
+    "fin": 1.69
    },
    {
     "t": "everything",
-    "en": 2.37,
-    "fin": 2.65
+    "en": 1.83,
+    "fin": 2.17
    },
    {
     "t": "green,",
-    "en": 2.65,
-    "fin": 3.49
+    "en": 2.17,
+    "fin": 2.89
    },
    {
     "t": "mild",
-    "en": 3.85,
-    "fin": 4.11
+    "en": 3.09,
+    "fin": 3.41
    },
    {
     "t": "temperatures,",
-    "en": 4.11,
-    "fin": 4.95
+    "en": 3.41,
+    "fin": 4.29
    },
    {
     "t": "fewer",
-    "en": 5.3,
-    "fin": 8.18
+    "en": 4.61,
+    "fin": 4.81
    },
    {
     "t": "people.",
-    "en": 8.18,
-    "fin": 12.4
+    "en": 4.81,
+    "fin": 5.37
    },
    {
     "t": "Summer",
-    "en": 12.65,
-    "fin": 12.83
+    "en": 5.62,
+    "fin": 5.8
    },
    {
     "t": "is",
-    "en": 12.83,
-    "fin": 13.11
+    "en": 5.8,
+    "fin": 6.08
    },
    {
     "t": "the",
-    "en": 13.11,
-    "fin": 13.39
+    "en": 6.08,
+    "fin": 6.36
    },
    {
     "t": "liveliest",
-    "en": 13.39,
-    "fin": 13.91
+    "en": 6.36,
+    "fin": 6.88
    },
    {
     "t": "with",
-    "en": 13.91,
-    "fin": 14.21
+    "en": 6.88,
+    "fin": 7.18
    },
    {
     "t": "long",
-    "en": 14.21,
-    "fin": 14.57
+    "en": 7.18,
+    "fin": 7.54
    },
    {
     "t": "days",
-    "en": 14.57,
-    "fin": 15.01
+    "en": 7.54,
+    "fin": 7.98
    },
    {
     "t": "and",
-    "en": 15.01,
-    "fin": 15.35
+    "en": 7.98,
+    "fin": 8.32
    },
    {
     "t": "sunsets",
-    "en": 15.35,
-    "fin": 15.83
+    "en": 8.32,
+    "fin": 8.8
    },
    {
     "t": "over",
-    "en": 15.83,
-    "fin": 16.07
+    "en": 8.8,
+    "fin": 9.04
    },
    {
     "t": "the",
-    "en": 16.07,
-    "fin": 16.23
+    "en": 9.04,
+    "fin": 9.2
    },
    {
     "t": "Atlantic,",
-    "en": 16.23,
-    "fin": 16.65
+    "en": 9.2,
+    "fin": 9.62
    },
    {
     "t": "but",
-    "en": 16.97,
-    "fin": 17.55
+    "en": 9.94,
+    "fin": 10.52
    },
    {
     "t": "it's",
-    "en": 17.55,
-    "fin": 17.91
+    "en": 10.52,
+    "fin": 10.88
    },
    {
     "t": "busier.",
-    "en": 17.91,
-    "fin": 18.39
+    "en": 10.88,
+    "fin": 11.36
    },
    {
     "t": "Autumn",
-    "en": 19.03,
-    "fin": 19.11
+    "en": 12.0,
+    "fin": 12.08
    },
    {
     "t": "is",
-    "en": 19.11,
-    "fin": 19.39
+    "en": 12.08,
+    "fin": 12.36
    },
    {
     "t": "quieter,",
-    "en": 19.39,
-    "fin": 19.81
+    "en": 12.36,
+    "fin": 12.78
    },
    {
     "t": "softer,",
-    "en": 20.07,
-    "fin": 20.45
+    "en": 13.04,
+    "fin": 13.42
    },
    {
     "t": "and",
-    "en": 20.67,
-    "fin": 20.79
+    "en": 13.64,
+    "fin": 13.76
    },
    {
     "t": "more",
-    "en": 20.79,
-    "fin": 20.95
+    "en": 13.76,
+    "fin": 13.92
    },
    {
     "t": "authentic.",
-    "en": 20.95,
-    "fin": 21.49
+    "en": 13.92,
+    "fin": 14.46
    },
    {
     "t": "Winter",
-    "en": 21.97,
-    "fin": 22.23
+    "en": 14.94,
+    "fin": 15.2
    },
    {
     "t": "brings",
-    "en": 22.23,
-    "fin": 22.53
+    "en": 15.2,
+    "fin": 15.5
    },
    {
     "t": "rain",
-    "en": 22.53,
-    "fin": 22.81
+    "en": 15.5,
+    "fin": 15.78
    },
    {
     "t": "and",
-    "en": 22.81,
-    "fin": 23.03
+    "en": 15.78,
+    "fin": 16.0
    },
    {
     "t": "wind,",
-    "en": 23.03,
-    "fin": 23.31
+    "en": 16.0,
+    "fin": 16.28
    },
    {
     "t": "but",
-    "en": 23.31,
-    "fin": 23.59
+    "en": 16.28,
+    "fin": 16.56
    },
    {
     "t": "also",
-    "en": 23.59,
-    "fin": 23.91
+    "en": 16.56,
+    "fin": 16.88
    },
    {
     "t": "real",
-    "en": 23.91,
-    "fin": 24.35
+    "en": 16.88,
+    "fin": 17.32
    },
    {
     "t": "peace.",
-    "en": 24.35,
-    "fin": 24.83
+    "en": 17.32,
+    "fin": 17.8
    },
    {
     "t": "There's",
-    "en": 25.35,
-    "fin": 25.69
+    "en": 18.32,
+    "fin": 18.66
    },
    {
     "t": "no",
-    "en": 25.69,
-    "fin": 25.87
+    "en": 18.66,
+    "fin": 18.84
    },
    {
     "t": "single",
-    "en": 25.87,
-    "fin": 26.25
+    "en": 18.84,
+    "fin": 19.22
    },
    {
     "t": "best",
-    "en": 26.25,
-    "fin": 26.47
+    "en": 19.22,
+    "fin": 19.44
    },
    {
     "t": "time,",
-    "en": 26.47,
-    "fin": 26.85
+    "en": 19.44,
+    "fin": 19.82
    },
    {
     "t": "only",
-    "en": 26.99,
-    "fin": 27.23
+    "en": 19.96,
+    "fin": 20.2
    },
    {
     "t": "the",
-    "en": 27.23,
-    "fin": 27.49
+    "en": 20.2,
+    "fin": 20.46
    },
    {
     "t": "time",
-    "en": 27.49,
-    "fin": 27.75
+    "en": 20.46,
+    "fin": 20.72
    },
    {
     "t": "that",
-    "en": 27.75,
-    "fin": 27.95
+    "en": 20.72,
+    "fin": 20.92
    },
    {
     "t": "fits",
-    "en": 27.95,
-    "fin": 28.17
+    "en": 20.92,
+    "fin": 21.14
    },
    {
     "t": "you.",
-    "en": 28.17,
-    "fin": 28.51
+    "en": 21.14,
+    "fin": 21.48
    }
   ],
   "cartelas": [
    {
-    "en": 12.65,
+    "en": 3.8,
+    "dur": 3.0,
+    "principal": "Green and mild",
+    "secundaria": "Spring"
+   },
+   {
+    "en": 6.9,
     "dur": 3.0,
     "principal": "Lively, long days",
     "secundaria": "Summer"
    },
    {
-    "en": 19.03,
+    "en": 12.0,
     "dur": 3.0,
     "principal": "Quieter, softer",
     "secundaria": "Autumn"
    },
    {
-    "en": 22.13,
+    "en": 15.1,
     "dur": 3.0,
     "principal": "Real peace",
     "secundaria": "Winter"
@@ -3174,8 +3181,9 @@
    "[Portuguese Camino]"
   ],
   "tituloCentrado": true,
-  "duracion": 23.2,
+  "duracion": 26.2,
   "finVoz": 23.2,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h08-comida.mp4",
@@ -3468,6 +3476,12 @@
    }
   ],
   "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 4.0,
+    "principal": "Bacalhau, sardines, pastel de nata",
+    "secundaria": "Portugal"
+   },
    {
     "en": 8.61,
     "dur": 4.0,
