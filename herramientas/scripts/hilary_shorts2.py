@@ -1,0 +1,397 @@
+#!/usr/bin/env python3
+"""Shorts verticales de Hilary 1 (Portuguese Coastal Camino), cortados del BRUTO.
+
+Uso: hilary_shorts2.py <id> [<id> ...]   (o "todos")
+
+Diferencias con hilary_shorts.py (que cortaba del limpio horizontal):
+  - Se corta directamente del bruto (Script 1 - Raw.MOV): cada trozo con su
+    imagen y su voz en el mismo trim, y todos los trozos en un solo ffmpeg con
+    el filtro concat, así la voz no puede desincronizarse (ver CLAUDE.md).
+  - Las tomas buenas se eligen por frase y segundo del bruto (`desde`), y las
+    repeticiones dentro de un tramo se quitan con `quitar`.
+  - Las pausas largas dentro de un tramo se acortan a 0,35 s.
+  - Color: el tono de la cara se lleva al de las tomas neutras (R/B 1,50).
+  - Voz: paso alto, reducción de ruido y viento, -14 LUFS.
+  - Recursos: clips verticales propios (carpeta "Vertical"), elegidos por
+    palabra clave en cada short.
+
+Necesita (fuera del repositorio):
+  /home/user/trabajo/hil1/rawdl/raw.mov         Drive 1bKZss39H84pN83q-x1RViYt-U02Rabh3
+  /home/user/trabajo/hil1/palabras_raw.json     faster-whisper medium.en del bruto
+  video/public/cesar-v/Vertical/                Drive 1dGy2sBgYdsvf68Ho4k8KJiAx5ctOUggn
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+
+import numpy as np
+
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+PUBLIC = os.path.join(RAIZ, "video/public")
+BRUTO = "/home/user/trabajo/hil1/rawdl/raw.mov"
+PALABRAS = "/home/user/trabajo/hil1/palabras_raw.json"
+SALIDA_JSON = os.path.join(RAIZ, "video/src/paula/hilary_shorts.json")
+FPS = 30
+V = "cesar-v/Vertical/"
+# Hilary está hacia x = 1040 en el plano 1920x1080.
+RECORTE = "crop=608:1080:736:0,scale=1080:1920:flags=lanczos,setsar=1"
+VOZ = "highpass=f=100:poles=2,afftdn=nr=12:nf=-40:tn=1,anlmdn=s=4:p=0.002:r=0.006,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000"
+PAUSA_MAX, PAUSA_DEJA = 0.7, 0.35
+
+ARREGLOS = [
+    ("pavua de verzime", "Póvoa de Varzim"), ("esposand", "Esposende"), ("viana de castello", "Viana do Castelo"),
+    ("viana do castello", "Viana do Castelo"), ("villa pria da ancora", "Vila Praia de Âncora"), ("via praia da ancora", "Vila Praia de Âncora"),
+    ("aguarda", "A Guarda"), ("aguada de bayona", "A Guarda to Baiona"), ("aguada", "A Guarda"), ("camina", "Caminha"), ("camino depends", "Caminha depends"),
+    ("oya", "Oia"), ("cabo cie rho", "Cabo Silleiro"), ("theas", "Cíes"), ("biona", "Baiona"), ("bayona", "Baiona"), ("vio", "Vigo"), ("vo", "Vigo"),
+    ("arca day", "Arcade"), ("arcadé", "Arcade"), ("redon de la", "Redondela"), ("redondella", "Redondela"), ("ponte sempayo", "Ponte Sampaio"),
+    ("calda de rey", "Caldas de Reis"), ("calle de re", "Caldas de Reis"), ("calda", "Caldas"), ("padron", "Padrón"), ("prada do obra dara", "Praza do Obradoiro"),
+    ("preta do obra d'orva", "Praza do Obradoiro"), ("santa luizia", "Santa Luzia"), ("mino", "Miño"), ("minho", "Miño"), ("balacao", "bacalhau"),
+    ("tartar", "tarta"), ("albarino", "Albariño"), ("albert", "albergues"), ("waze", "Ways"), ("tui", "Tui"), ("buen cominos", "Buen Caminos"),
+    ("one camino", "Buen Camino"), ("center of river", "the Douro River"), ("sieges", "stages"), ("daypack", "day pack"),
+]
+
+ETAPAS = [
+    ("1", "Porto → Póvoa de Varzim", "31 km"), ("2", "Póvoa de Varzim → Esposende", "20 km"),
+    ("3", "Esposende → Viana do Castelo", "25 km"), ("4", "Viana do Castelo → Vila Praia de Âncora", "18 km"),
+    ("5", "Vila Praia de Âncora → A Guarda", "13 km"), ("6", "A Guarda → Baiona", "31 km"),
+    ("7", "Baiona → Vigo", "25 km"), ("8", "Vigo → Arcade", "23 km"), ("9", "Arcade → Pontevedra", "12 km"),
+    ("10", "Pontevedra → Caldas de Reis", "22 km"), ("11", "Caldas de Reis → Padrón", "19 km"), ("12", "Padrón → Santiago", "25 km"),
+]
+NUM = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8", "nine": "9", "ten": "10", "eleven": "11", "twelve": "12"}
+
+# Tramos de las etapas, con las tomas buenas y las repeticiones quitadas.
+ETAPA_1_2 = [("stage 1 porto to pavua", "flat and easy to follow", 740, [("stage 1 porto to pavua", "stage 1 porto to pavua", 740)]), ("stage two of to around", "right next to the ocean", 764)]
+ETAPAS_3_6 = ("stage three esposand", "split it in two for you", 0,
+              [("spectacular the monastery of oya cabo cie", "spectacular the monastery", 49), ("it's long so if you'd like you can split", "it's long so if you'd like we can", 63)])
+ETAPAS_7_12 = ("and this is where the short route begins", "stay there for a while", 83,
+               [("stage 8 vio to our", "stage 8 vo to arca day around 23", 99), ("stage 11 calle de re", "stage 11 calle de re", 150),
+                ("the first glimpse of the cathedral", "the first glimpse of the cathedral", 201)])
+
+# Cada short: tramos = [(frase inicio, frase fin, segundo del bruto desde el que buscar, [quitar])],
+# recursos = [(palabra clave, clip, duración)], cartelas = [(clave, dur, antetítulo, texto)].
+SHORTS = {
+    "h01-error-albergue": dict(
+        tramos=[("a lot of people think", "really feel looked after", 227)],
+        titulo=["The #1 mistake on", "the [Coastal Camino]"],
+        cartelas=[("served", 4.5, "Public albergues", "First come, first served"), ("advance", 4.5, "The other way", "Hotels booked in advance")],
+        recursos=[("25", "v115", 2.6), ("bed", "v104", 2.6), ("rural", "v09", 2.6), ("own", "v04", 2.4), ("family", "v27", 2.2), ("backpack", "v178", 2.4)]),
+    "h02-porto-o-baiona": dict(
+        tramos=[("so you really have two options", "not a race", 668)],
+        titulo=["Porto or Baiona?", "[Two ways] to walk it"],
+        cartelas=[("260", 4.5, "From Porto", "260 km · 12 walking days"), ("120", 4.5, "From Baiona", "120 km · 6 walking days")],
+        recursos=[("coastal", "v106", 2.6), ("santiago", "v190", 2.6), ("compostela", "v186", 2.4), ("rest", "112", 2.6)]),
+    "h03-compostela": dict(
+        tramos=[("new to the camino", "receive the compostela", 705), ("if you can walk four", "you can do this", 406)],
+        titulo=["Your first Camino?", "[You can do this]"],
+        cartelas=[("100", 4.5, "To get the Compostela", "Last 100 km, 2 stamps a day")],
+        recursos=[("50", "v138", 2.6), ("stamps", "v186", 2.4), ("hours", "v113", 2.6)]),
+    "h04-lo-que-nadie-cuenta": dict(
+        tramos=[("now the honest part", "part of the story", 334, [("fourth aguada de bayona", "fourth aguada to bayano", 334)])],
+        titulo=["5 honest things about", "the [Coastal Camino]"],
+        cartelas=[("stronger", 2.2, "First", "The sun"), ("second", 3.0, "Second", "The wind"), ("boat", 3.5, "Third", "The boat at Caminha"),
+                  ("31", 3.5, "Fourth", "A Guarda to Baiona, 31 km"), ("rain", 3.0, "Fifth", "The rain")],
+        recursos=[("jacket", "v188", 2.4)]),
+    "h05-zapatillas-nuevas": dict(
+        tramos=[("walk a little in the weeks", "adapted to your pace", 406)],
+        titulo=["Never walk the Camino", "in [brand new shoes]"],
+        cartelas=[("socks", 5.0, "Pack", "Socks, blister kit, rain jacket")],
+        recursos=[("shoes", "179", 2.4), ("boots", "v187", 2.4), ("jacket", "v188", 2.2), ("adapted", "v183", 2.4)]),
+    "h06-sin-mochila": dict(
+        tramos=[("you don't need to carry a heavy backpack", "knees will thank you", 288)],
+        titulo=["Walk the Camino", "[without the backpack]"],
+        cartelas=[("reception", 4.5, "Luggage transfer", "Hotel to hotel")],
+        recursos=[("backpack", "v178", 2.2), ("suitcase", "v01", 2.4), ("waiting", "v02", 2.4), ("snack", "v142", 2.4)]),
+    "h07-mejor-epoca": dict(
+        tramos=[("spring is the most beautiful", "the time that fits you", 450)],
+        titulo=["The best time to", "walk [the Camino]"],
+        cartelas=[("spring", 3.0, "Spring", "Green and mild"), ("summer", 3.0, "Summer", "Lively, long days"), ("autumn", 3.0, "Autumn", "Quieter, softer"), ("winter", 3.0, "Winter", "Real peace")],
+        recursos=[("green", "v111", 2.4), ("sunsets", "v104", 2.4), ("authentic", "v193", 2.4), ("peace", "v118", 2.6)]),
+    "h08-comida": dict(
+        tramos=[("as for food", "very fair price", 450)],
+        titulo=["What to eat on the", "[Portuguese Camino]"],
+        cartelas=[("portugal", 4.0, "Portugal", "Bacalhau, sardines, pastel de nata"), ("galicia", 4.0, "Galicia", "Octopus, empanada, Albariño")],
+        recursos=[("sardines", "v127", 2.2), ("rice", "v125", 2.0), ("octopus", "v185", 2.2), ("empanada", "v12", 2.0), ("menu", "v146", 2.6)]),
+    "h09-dudas": dict(
+        tramos=[("will i get lost", "very few of them feel lonely", 541, [("and watching that number and", "watching that number go", 541)]),
+                ("do i need spanish", "go a long way", 587), ("and in portugal people will love", "village bars", 602)],
+        titulo=["Will I get [lost]", "on the Camino?"],
+        cartelas=[("yellow", 4.5, "Follow", "Yellow arrows and markers"), ("card", 4.0, "Card or cash?", "Card almost everywhere")],
+        recursos=[("scallop", "v140", 2.4), ("kilometers", "v16", 2.4), ("pilgrims", "v135", 2.4), ("alone", "v174", 2.4), ("hola", "v198", 2.4)]),
+    "h10-barco-a-espana": dict(
+        tramos=[("stage 5 via praia", "split it in two for you", 19, ETAPAS_3_6[3])],
+        titulo=["Crossing into Spain", "[by boat]"],
+        cartelas=[("tide", 4.5, "Tip", "Check the boat times the day before")],
+        recursos=[("oia", "v21", 2.4), ("views", "v189", 2.4), ("split", "v113", 2.4)]),
+    "h11-las-12-etapas": dict(
+        tramos=ETAPA_1_2 + [ETAPAS_3_6, ETAPAS_7_12],
+        titulo=["All [12 stages]", "of the Coastal Camino"], etapas=True,
+        recursos=[("boardwalks", "v106", 2.4), ("basilica", "v19", 2.4), ("pine", "v116", 2.4), ("monastery", "v21", 2.4), ("promenades", "v144", 2.4),
+                  ("pilgrims", "v135", 2.4), ("bridge", "v06", 2.6), ("villages", "v111", 2.4), ("legend", "v122", 2.4), ("towers", "v190", 2.6),
+                  ("stones", "v191", 2.8)]),
+    "h12-baiona-santiago": dict(
+        tramos=[ETAPAS_7_12],
+        titulo=["Baiona to Santiago:", "[the last 120 km]"], etapas=True,
+        recursos=[("promenades", "v144", 2.4), ("pilgrims", "v135", 2.4), ("bridge", "v06", 2.6), ("villages", "v111", 2.4), ("legend", "v122", 2.4),
+                  ("towers", "v190", 2.6), ("stones", "v191", 2.8)]),
+    "h13-12-etapas-60s": dict(
+        tramos=[("this is the portuguese coastal camino", "portuguese coastal camino", 640),
+                ("stage 1 porto to pavua", "around 31 kilometers", 740, [("stage 1 porto to pavua", "stage 1 porto to pavua", 740)]), ("stage two of to", "around 20 kilometers", 764),
+                ("stage three esposand", "around 25 kilometers", 0), ("stage four", "around 18 kilometers", 19), ("stage 5", "around 13 kilometers", 19),
+                ("stage 6", "around 31 kilometers", 49), ("stage 7", "around 25 kilometers", 83), ("stage 8 vo to arca day", "around 23 kilometers", 120),
+                ("stage 9", "around 12 kilometers", 138), ("stage 10", "around 22 kilometers", 149), ("stage 11", "around 19 kilometers", 181),
+                ("stage 12", "the most emotional day", 197)],
+        titulo=["The Coastal Camino,", "[stage by stage]"], etapas=True, cortas=True,
+        recursos=[("emotional", "v190", 2.4)]),
+    "h14-llegar-al-inicio": dict(
+        tramos=[("getting to the start is easy", "buses or trains", 378)],
+        titulo=["How to get to", "the [start of the Camino]"],
+        cartelas=[("airport", 4.5, "Starting in Porto", "Porto Airport, then the metro"), ("vigo", 4.5, "Starting in Baiona", "Vigo Airport, 40 min away")],
+        recursos=[("europe", "v24", 2.4), ("transfers", "v02", 2.4)]),
+    "h15-costa-o-central": dict(
+        tramos=[("coastal or central choose the coast", "both meet in redondella", 567), ("so porto or bayona", "every single one", 602)],
+        titulo=["Coastal or Central?", "[Porto or Baiona?]"],
+        cartelas=[("sea", 4.0, "The coast", "Sea views, a bit more wind"), ("forests", 4.0, "The central route", "Forests, villages, shorter")],
+        recursos=[("sea", "v144", 2.4), ("forests", "v111", 2.4), ("redondella", "v135", 2.2)]),
+    "h16-etapa-12": dict(
+        tramos=[("stage 12 padron to santiago", "stay there for a while", 197, [("the first glimpse of the cathedral", "the first glimpse of the cathedral", 201)])],
+        titulo=["The last day", "[into Santiago]"],
+        recursos=[("tired", "v183", 2.4), ("towers", "v190", 2.6), ("old", "v24", 2.4), ("finally", "v22", 2.4), ("stones", "v191", 2.8)]),
+    "h17-que-incluye": dict(
+        tramos=[("your pilgrims credential", "completely free", 288, [("if you like us to organize every", "if you like us to organize everything", 288)])],
+        titulo=["What's included", "[when you walk with us]"],
+        cartelas=[("credential", 4.5, "Included", "Credential, 24h help, assistance vehicle")],
+        recursos=[("credential", "v186", 2.2), ("phone", "v117", 2.2), ("bed", "v04", 2.2), ("luggage", "v01", 2.2)]),
+    "h18-oporto": dict(
+        tramos=[("the coastal camino officially begins in porto", "walks with you for days", 727)],
+        titulo=["Porto: where the", "[Coastal Camino] begins"],
+        recursos=[("atlantic", "v106", 2.4)]),
+    "h19-es-seguro": dict(
+        tramos=[("it's also a very safe route", "very few of them feel lonely", 541)],
+        titulo=["Is the Camino safe", "[to walk alone?]"],
+        recursos=[("pilgrims", "v135", 2.2), ("alone", "v174", 2.4)]),
+}
+
+
+def sh(*a, **k):
+    return subprocess.run(["nice", "-n", "19", *a], check=True, **k)
+
+
+W = json.load(open(PALABRAS))
+NORM = [re.sub(r"[^\w']", "", w[2].lower()) for w in W]
+
+
+def buscar(frase, desde_t=0.0, desde_i=0):
+    p = [re.sub(r"[^\w']", "", x) for x in frase.lower().split()]
+    for i in range(desde_i, len(W) - len(p) + 1):
+        if W[i][0] >= desde_t - 0.05 and NORM[i:i + len(p)] == p:
+            return i
+    raise SystemExit(f"no encuentro '{frase}' desde {desde_t}")
+
+
+_R = None
+
+
+def energia():
+    """Energía del bruto cada 10 ms (dB)."""
+    global _R
+    if _R is None:
+        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", BRUTO, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True, check=True).stdout
+        x = np.frombuffer(pcm, np.int16).astype(float) / 32768
+        n = len(x) // 160
+        _R = 20 * np.log10(np.sqrt((x[: n * 160].reshape(n, 160) ** 2).mean(1)) + 1e-9)
+    return _R
+
+
+def borde_ini(t):
+    r, um = energia(), -42.0
+    i = int(t * 100)
+    lim = max(0, i - 40)
+    while i > lim and not (r[max(0, i - 6):i] < um).all():
+        i -= 1
+    return max(0.0, i / 100 - 0.05)
+
+
+def borde_fin(t, extra):
+    r, um = energia(), -42.0
+    j = int(t * 100)
+    lim = min(len(r) - 10, j + 80)
+    while j < lim and not (r[j:j + 10] < um).all():
+        j += 1
+    return j / 100 + extra
+
+
+def trozos_de(tramo):
+    """Lista de (ini, fin, [índices de palabra]) en segundos del bruto."""
+    fa, fb, desde = tramo[0], tramo[1], tramo[2]
+    quitar = tramo[3] if len(tramo) > 3 else []
+    ia = buscar(fa, desde)
+    ib = buscar(fb, 0, ia) + len(fb.split()) - 1
+    fuera = set()
+    for qa, qb, qd in quitar:
+        a = buscar(qa, max(qd, W[ia][0]))
+        b = buscar(qb, 0, a + 1)
+        if a < ia or b > ib:
+            continue
+        fuera.update(range(a, b))
+    idx = [i for i in range(ia, ib + 1) if i not in fuera]
+    grupos, g = [], [idx[0]]
+    for prev, i in zip(idx, idx[1:]):
+        if i != prev + 1 or W[i][0] - W[prev][1] > PAUSA_MAX:
+            grupos.append(g)
+            g = [i]
+        else:
+            g.append(i)
+    grupos.append(g)
+    out = []
+    for k, g in enumerate(grupos):
+        ini = borde_ini(W[g[0]][0])
+        fin = borde_fin(W[g[-1]][1], 0.25 if k == len(grupos) - 1 else PAUSA_DEJA / 2)
+        if out and ini < out[-1][1]:
+            ini = out[-1][1]
+        out.append((ini, fin, g))
+    return out
+
+
+def arreglar(pal):
+    out, i = [], 0
+    while i < len(pal):
+        hecho = False
+        for mal, bien in ARREGLOS:
+            m = mal.split()
+            seq = [re.sub(r"[^\w'é]", "", p["t"].lower()) for p in pal[i:i + len(m)]]
+            if seq == m:
+                cola = re.sub(r"^.*?([.,?!:;]*)$", r"\1", pal[i + len(m) - 1]["t"])
+                out.append({"t": bien + cola, "en": pal[i]["en"], "fin": pal[i + len(m) - 1]["fin"]})
+                i += len(m)
+                hecho = True
+                break
+        if not hecho:
+            out.append(pal[i])
+            i += 1
+    for p in out:
+        if re.sub(r"[^\w]", "", p["t"].lower()) == "camino":
+            p["t"] = "C" + p["t"][1:]
+    return out
+
+
+def color(trozos):
+    """Ganancias R, G, B para llevar el tono de la cara al de las tomas neutras."""
+    vals = []
+    for ini, fin, _ in trozos[:6]:
+        t = (ini + fin) / 2
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", BRUTO, "-frames:v", "1", "-vf", "crop=160:200:880:330,scale=40:50",
+                              "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+        if raw:
+            vals.append(np.frombuffer(raw, np.uint8).reshape(-1, 3).astype(float).mean(0))
+    R, G, B = np.mean(vals, 0)
+    if R / B < 1.58:
+        return None
+    k = 0.75
+    gG = 1 + k * ((R / 1.39) / G - 1)
+    gB = 1 + k * ((R / 1.50) / B - 1)
+    L0 = 0.299 * R + 0.587 * G + 0.114 * B
+    s = L0 / (0.299 * R + 0.587 * G * gG + 0.114 * B * gB)
+    return s, gG * s, gB * s
+
+
+def duracion(src):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", os.path.join(PUBLIC, src)],
+                                capture_output=True, text=True).stdout)
+
+
+def construir(sid):
+    s = SHORTS[sid]
+    trozos = []
+    for tr in s["tramos"]:
+        trozos += trozos_de(tr)
+    # Cada trozo, en fotogramas enteros: la voz y las palabras caen en su sitio.
+    partes, pal, en = [], [], 0.0
+    for ini, fin, g in trozos:
+        n = max(1, round((fin - ini) * FPS))
+        d = n / FPS
+        partes.append((ini, d))
+        pal += [{"t": W[i][2].strip(), "en": round(W[i][0] - ini + en, 2), "fin": round(min(W[i][1], ini + d) - ini + en, 2)} for i in g]
+        en += d
+    total = round(en, 3)
+    os.makedirs(os.path.join(PUBLIC, "hshorts2"), exist_ok=True)
+    src = f"hshorts2/{sid}.mp4"
+    dst = os.path.join(PUBLIC, src)
+    if not os.path.exists(dst) or os.environ.get("RECORTAR") == "1":
+        c = color(trozos)
+        mezcla = f",colorchannelmixer=rr={c[0]:.3f}:gg={c[1]:.3f}:bb={c[2]:.3f}" if c else ""
+        fc, entradas = [], []
+        for k, (ini, d) in enumerate(partes):
+            # Una entrada por trozo con -ss (búsqueda exacta): imagen y voz del mismo punto.
+            entradas += ["-ss", f"{ini:.3f}", "-t", f"{d + 0.2:.3f}", "-i", BRUTO]
+            fc.append(f"[{k}:v]trim=duration={d:.4f},setpts=PTS-STARTPTS,fps={FPS}[v{k}]")
+            fc.append(f"[{k}:a]atrim=duration={d:.4f},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={max(0, d - 0.02):.4f}:d=0.02[a{k}]")
+        fc.append("".join(f"[v{k}][a{k}]" for k in range(len(partes))) + f"concat=n={len(partes)}:v=1:a=1[vc][ac]")
+        fc.append(f"[vc]{RECORTE}{mezcla},format=yuv420p[v]")
+        fc.append(f"[ac]{VOZ}[a]")
+        sh("ffmpeg", "-v", "error", "-y", *entradas, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-c:a", "aac", "-b:a", "192k", "-threads", "3", "-movflags", "+faststart", dst)
+    pal = arreglar(pal)
+    # Recursos: en la primera aparición de la palabra clave tras el titular, sin pisarse.
+    recursos = []
+    for clave, clip, dur in s.get("recursos", []):
+        csrc = V + clip + ".mp4"
+        dmax = duracion(csrc) - 0.1
+        m = [p for p in pal if re.sub(r"[^\w']", "", p["t"].lower()).startswith(clave.lower()) and p["en"] >= 3.8]
+        if not m:
+            print(f"  ! {sid}: recurso sin palabra '{clave}'")
+            continue
+        t0 = m[0]["en"] - 0.15
+        if recursos and t0 < recursos[-1]["en"] + recursos[-1]["dur"] + 0.3:
+            continue
+        d = round(min(dur, dmax, total - t0 - 0.4), 2)
+        if d >= 1.2:
+            recursos.append({"en": round(t0, 2), "dur": d, "src": csrc, "desde": 0.0})
+    cartelas = []
+    if s.get("etapas"):
+        for i, p in enumerate(pal):
+            if re.sub(r"[^\w]", "", p["t"].lower()) == "stage" and i + 1 < len(pal):
+                num = re.sub(r"[^\w]", "", pal[i + 1]["t"].lower())
+                num = NUM.get(num, num)
+                e = next((x for x in ETAPAS if x[0] == num), None)
+                if e and not any(c["secundaria"].startswith(f"Stage {num} ") for c in cartelas):
+                    cartelas.append({"en": round(max(p["en"], 3.8), 2), "dur": 3.2 if s.get("cortas") else 4.5, "principal": e[1], "secundaria": f"Stage {e[0]} · {e[2]}"})
+        for a, b in zip(cartelas, cartelas[1:]):
+            a["dur"] = round(min(a["dur"], b["en"] - a["en"] - 0.1), 2)
+    for clave, dur, ante, principal in s.get("cartelas", []):
+        m = [p for p in pal if clave.lower() in p["t"].lower() and p["en"] >= 3.8]
+        if not m:
+            print(f"  ! {sid}: cartela sin palabra '{clave}'")
+            continue
+        t0 = m[0]["en"]
+        if cartelas and t0 < cartelas[-1]["en"] + cartelas[-1]["dur"]:
+            t0 = cartelas[-1]["en"] + cartelas[-1]["dur"] + 0.1
+        cartelas.append({"en": round(t0, 2), "dur": round(min(dur, total - t0 - 0.3), 2), "principal": principal, "secundaria": ante})
+    cartelas = [c for c in cartelas if c["dur"] > 1.5]
+    entrada = {
+        "id": sid,
+        "titulo": [l.replace("[", "").replace("]", "") for l in s["titulo"]],
+        "tituloCaja": s["titulo"],
+        "tituloCentrado": True,
+        "duracion": total,
+        "finVoz": total,
+        "planos": [{"src": src, "desde": 0, "dur": total, "en": 0.0, "zoom": 1.0}],
+        "recursos": recursos,
+        "palabras": pal,
+        "cartelas": cartelas,
+        "musica": {"src": "musica/chill_Backbay_Lounge.mp3", "vol": 0},
+        "sinCierre": True,
+        "cartelasTop": 230,
+    }
+    datos = json.load(open(SALIDA_JSON)) if os.path.exists(SALIDA_JSON) else []
+    datos = [e for e in datos if e["id"] != sid] + [entrada]
+    datos.sort(key=lambda e: e["id"])
+    json.dump(datos, open(SALIDA_JSON, "w"), ensure_ascii=False, indent=1)
+    print(f"{sid}: {total:.1f} s, {len(trozos)} trozos, {len(recursos)} recursos, {len(cartelas)} cartelas")
+
+
+if __name__ == "__main__":
+    ids = list(SHORTS) if sys.argv[1:] == ["todos"] else sys.argv[1:]
+    for i in ids:
+        construir(i)
