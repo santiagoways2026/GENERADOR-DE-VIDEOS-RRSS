@@ -9910,8 +9910,9 @@
    "[when you walk with us]"
   ],
   "tituloCentrado": true,
-  "duracion": 24.067,
+  "duracion": 27.067,
   "finVoz": 24.067,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h17-que-incluye.mp4",
@@ -9922,6 +9923,12 @@
    }
   ],
   "recursos": [
+   {
+    "en": 8.0,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v115.mp4",
+    "desde": 0.0
+   },
    {
     "en": 10.54,
     "dur": 2.2,
