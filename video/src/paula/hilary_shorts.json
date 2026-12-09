@@ -15,7 +15,7 @@
   "ctaFinal": 3.0,
   "planos": [
    {
-    "src": "cesar-v/Vertical/v104.mp4",
+    "src": "hshorts2/h01-error-albergue.mp4",
     "desde": 0,
     "dur": 52.333,
     "en": 0.0,
@@ -726,7 +726,7 @@
   "ctaFinal": 3.0,
   "planos": [
    {
-    "src": "hshorts2/h02-porto-o-baiona.mp4",
+    "src": "cesar-v/Vertical/v104.mp4",
     "desde": 0,
     "dur": 34.367,
     "en": 0.0,
@@ -735,9 +735,27 @@
   ],
   "recursos": [
    {
+    "en": 8.0,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v09.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 14.5,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v16.mp4",
+    "desde": 0.0
+   },
+   {
     "en": 21.18,
     "dur": 2.6,
     "src": "cesar-v/Vertical/v190.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 27.88,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v104.mp4",
     "desde": 0.0
    },
    {
