@@ -2528,8 +2528,9 @@
    "[without the backpack]"
   ],
   "tituloCentrado": true,
-  "duracion": 18.467,
+  "duracion": 21.467,
   "finVoz": 18.467,
+  "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h06-sin-mochila.mp4",
