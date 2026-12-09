@@ -129,13 +129,13 @@ SHORTS = {
     "h11-las-12-etapas": dict(
         tramos=ETAPA_1_2 + [ETAPAS_3_6, ETAPAS_7_12],
         titulo=["All [12 stages]", "of the Coastal Camino"], etapas=True,
-        recursos=[("boardwalks", "v106", 2.4), ("basilica", "v19", 2.4), ("pine", "v116", 2.4), ("monastery", "v21", 2.4), ("promenades", "v144", 2.4),
+        recursos=[("boardwalks", "v106", 2.4), ("basilica", "v19", 2.4), ("pine", "v116", 2.4), ("monastery", "v21", 2.4), ("promenades", "v144", 2.4), ("galicia\'s", "v24", 2.2),
                   ("pilgrims", "v135", 2.4), ("bridge", "v06", 2.6), ("villages", "v111", 2.4), ("legend", "v122", 2.4), ("towers", "v190", 2.6),
                   ("stones", "v191", 2.8)]),
     "h12-baiona-santiago": dict(
         tramos=[ETAPAS_7_12],
         titulo=["Baiona to Santiago:", "[the last 120 km]"], etapas=True,
-        recursos=[("promenades", "v144", 2.4), ("pilgrims", "v135", 2.4), ("bridge", "v06", 2.6), ("villages", "v111", 2.4), ("legend", "v122", 2.4),
+        recursos=[("promenades", "v144", 2.4), ("galicia's", "v24", 2.2), ("pilgrims", "v135", 2.4), ("bridge", "v06", 2.6), ("villages", "v111", 2.4), ("legend", "v122", 2.4),
                   ("towers", "v190", 2.6), ("stones", "v191", 2.8)]),
     "h13-12-etapas-60s": dict(
         tramos=[("this is the portuguese coastal camino", "portuguese coastal camino", 640),
