@@ -1110,6 +1110,14 @@
   },
   {
    "tipo": "recurso",
+   "en": 476.25,
+   "dur": 3.14,
+   "src": "s2/b/francesinha.jpg",
+   "desde": 0.0,
+   "encuadre": "50% 55%"
+  },
+  {
+   "tipo": "recurso",
    "en": 483.01,
    "dur": 2.2,
    "src": "s2/b/pulpo.mp4",

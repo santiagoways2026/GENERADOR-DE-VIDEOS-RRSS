@@ -117,6 +117,7 @@ rec(t('never walk in new shoes'), 3.0, B + 'botas.mp4', 0.0)
 rec(t('spring and autumn are ideal'), 3.0, B + '219.mp4', 0.0)
 rec(t('winter is quiet'), 4.0, B + 'fuego.mp4', 0.5)
 # Comida: plato a plato, cortes secos
+rec(t('try a') - 0.2, t('balacao') - t('try a'), B + 'francesinha.jpg', encuadre='50% 55%')
 rec(t('octopus'), 2.2, B + 'pulpo.mp4', 0.0)
 rec(t('look for the pilgrims menu'), 3.2, B + 'caldo-gallego.mp4', 0.0)
 # Para quién
