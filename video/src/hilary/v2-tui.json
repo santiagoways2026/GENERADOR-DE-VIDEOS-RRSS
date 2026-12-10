@@ -308,14 +308,20 @@
    "dur": 3.86,
    "src": "s2/b/ponte-sampaio.jpg",
    "desde": 0.0,
-   "sinSalida": true
+   "ventana": "h",
+   "sinSalida": true,
+   "lado": "der",
+   "tamano": 0.68
   },
   {
    "tipo": "recurso",
    "en": 141.76,
    "dur": 4.5,
    "src": "s2/b/pontevedra.jpg",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h",
+   "lado": "der",
+   "tamano": 0.68
   },
   {
    "tipo": "etapa",
@@ -353,15 +359,15 @@
    "dur": 3.0,
    "src": "s2/b/pareja-sendero.mp4",
    "desde": 0.0,
-   "velocidad": 0.75,
-   "sinSalida": true
+   "velocidad": 0.75
   },
   {
    "tipo": "recurso",
-   "en": 155.68,
+   "en": 156.88,
    "dur": 4.0,
    "src": "s2/b/fuentes-caldas.jpg",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h"
   },
   {
    "tipo": "etapa",
@@ -567,7 +573,10 @@
    "dur": 5.5,
    "src": "s2/b/gallo-barcelos.jpg",
    "desde": 0.0,
-   "encuadre": "50% 18%"
+   "ventana": "h",
+   "encuadre": "50% 18%",
+   "lado": "der",
+   "tamano": 0.68
   },
   {
    "tipo": "etapa",
@@ -600,7 +609,8 @@
    "en": 239.06,
    "dur": 5.32,
    "src": "s2/b/ponte-de-lima.jpg",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h"
   },
   {
    "tipo": "etapa",
@@ -662,7 +672,8 @@
    "en": 266.4,
    "dur": 4.0,
    "src": "s2/b/tui-2.jpeg",
-   "desde": 0.0
+   "desde": 0.0,
+   "ventana": "h"
   },
   {
    "tipo": "consejo",
@@ -1114,7 +1125,10 @@
    "dur": 3.14,
    "src": "s2/b/francesinha.jpg",
    "desde": 0.0,
-   "encuadre": "50% 55%"
+   "ventana": "h",
+   "encuadre": "50% 55%",
+   "lado": "der",
+   "tamano": 0.68
   },
   {
    "tipo": "recurso",

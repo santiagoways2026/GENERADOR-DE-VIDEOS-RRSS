@@ -48,6 +48,8 @@ def rec(en, d, src, desde=0.0, vel=1.0, ventana=False, mapa=False, **kw):
         vel = round(max(0.65, (dur(src) - desde - 0.05) / d), 3)
         d = min(d, (dur(src) - desde - 0.05) / vel)
         print('AJUSTE', src.split('/')[-1], 'vel', vel, 'dur', round(d, 2))
+    if src.lower().endswith(('.jpg', '.jpeg', '.png')) and not ventana:
+        ventana = 'h'   # las fotos, siempre en pequeño en una esquina (como en Hilary 1)
     p = {'tipo': 'recurso', 'en': round(en, 2), 'dur': round(d, 2), 'src': src, 'desde': desde}
     if vel != 1.0: p['velocidad'] = vel
     if ventana: p['ventana'] = ventana
@@ -249,6 +251,20 @@ for a, b in zip(CART, CART[1:]):
     if a['en'] + a['dur'] > b['en'] - 0.2:
         a['dur'] = round(b['en'] - 0.2 - a['en'], 2)
         print('CARTELA RECORTADA', a['tipo'], a.get('titulo', a.get('tramo', '')), a['dur'])
+# Foto en esquina con una cartela a la izquierda: la foto pasa a la esquina derecha
+for p in limpias:
+    if p.get('ventana') == 'h' and p['src'].lower().endswith(('.jpg', '.jpeg', '.png')):
+        cs = [c for c in CART if c['tipo'] in IZQ and choca(p, c)]
+        if cs:
+            p['lado'] = 'der'
+            if any(c['tipo'] == 'dos' for c in cs): print('OJO foto con cartela doble', p['src'].split('/')[-1], p['en'])
+# Dos fotos encadenadas, en la misma esquina
+fotos = [p for p in limpias if p.get('ventana') == 'h']
+for a, b in zip(fotos, fotos[1:]):
+    if a.get('sinSalida') and a.get('lado') != b.get('lado'): a['lado'] = b['lado'] = 'der'
+# A la derecha la ventana es más pequeña: Hilary está algo a la derecha del centro y no se le puede tocar el pelo
+for p in fotos:
+    if p.get('lado') == 'der': p['tamano'] = min(p.get('tamano', 1), 0.68)
 piezas = limpias + CART
 # Efectos: whoosh solo al entrar un mapa; pop suave (30 %) al entrar cada cartela
 SFX = []
@@ -273,4 +289,4 @@ json.dump(ed, open('/home/user/GENERADOR-DE-VIDEOS-RRSS/video/src/hilary/v2-tui.
 print(len(piezas), 'piezas,', len(CART), 'cartelas,', len(SFX), 'efectos')
 for p in piezas:
     if p['tipo'] != 'sonido':
-        print(f"{int(p['en']//60)}:{p['en']%60:04.1f} {p['dur']:5.2f} {p['tipo']:8} {p.get('src', p.get('titulo', p.get('tramo', ''))).split('/')[-1]} {p.get('ventana', '')}")
+        print(f"{int(p['en']//60)}:{p['en']%60:04.1f} {p['dur']:5.2f} {p['tipo']:8} {p.get('src', p.get('titulo', p.get('tramo', ''))).split('/')[-1]} {p.get('ventana', '')} {p.get('lado', '')}")

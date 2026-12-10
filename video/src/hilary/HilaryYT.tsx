@@ -418,12 +418,14 @@ const Recurso: React.FC<{ p: Pieza }> = ({ p }) => {
     const k = (p.tamano as number) ?? 1;
     // Alta, para no comerse el hombro: las pequeñas se pegan arriba.
     const base = h ? { left: 60, top: 110, width: 780, height: 439 } : { left: 72, top: 120, width: 470, height: 836 };
-    const caja = { left: base.left, top: base.top, width: base.width * k, height: base.height * k };
+    // `lado: "der"`: la misma ventana en la esquina derecha, cuando a la izquierda hay una cartela.
+    const der = p.lado === "der";
+    const caja = { left: der ? 1920 - base.left - base.width * k : base.left, top: base.top, width: base.width * k, height: base.height * k };
     const e = p.sinEntrada ? 1 : interpolate(f, [0, 12], [0, 1], { ...clamp, easing: curva });
     const s = p.sinSalida ? 1 : interpolate(f, [n - 12, n], [1, 0], { ...clamp, easing: curva });
     return (
       <AbsoluteFill>
-        <div style={{ position: "absolute", ...caja, overflow: "hidden", ...BORDE_DIFUMINADO, opacity: Math.min(e, s), transform: `translateX(${p.sinEntrada ? 0 : (1 - e) * -30}px)` }}>
+        <div style={{ position: "absolute", ...caja, overflow: "hidden", ...BORDE_DIFUMINADO, opacity: Math.min(e, s), transform: `translateX(${p.sinEntrada ? 0 : (1 - e) * (der ? 30 : -30)}px)` }}>
           {esFoto ? (
             <Img src={staticFile(p.src as string)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: (p.encuadre as string) ?? "50% 50%", transform: `scale(${interpolate(f, [0, n], [1, 1.06])})` }} />
           ) : (
