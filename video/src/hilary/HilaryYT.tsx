@@ -4,6 +4,7 @@ import { easeOut, fontFamily, paleta } from "../brand/theme";
 import v1 from "./v1-edicion.json";
 import v1r from "./v1-recursos.json";
 import v1rb from "./v1-recursos-brandbook.json";
+import v1p from "./v1-parches.json";
 
 /**
  * Vídeos horizontales de YouTube de Hilary (1920x1080).
@@ -537,6 +538,22 @@ const CierreBrandbook: React.FC<{ dur: number }> = ({ dur }) => {
 /** Efecto de sonido (whoosh, pop...). Volumen de la marca: EFECTOS (0,65) por el factor de la pieza. */
 const Sonido: React.FC<{ p: Pieza }> = ({ p }) => <Audio src={staticFile(p.src as string)} volume={0.65 * ((p.vol as number) ?? 1)} />;
 
+/** Aviso de enlace bajo una cartela ("Link in the description"): etiqueta plana, sin sombra. */
+const Enlace: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur);
+  return (
+    <div style={{ position: "absolute", left: M, top: (p.top as number) ?? 306, fontFamily, display: "flex", alignItems: "center", gap: 16, background: paleta.blanco, color: paleta.grafito, borderRadius: 999, padding: "12px 30px 12px 12px", fontSize: 28, fontWeight: 700, opacity: a.opacity, transform: a.transform }}>
+      <div style={{ width: 46, height: 46, borderRadius: 999, background: "linear-gradient(135deg, #7AA606, #628A04)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" />
+          <path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" />
+        </svg>
+      </div>
+      <Palabras t={(p.texto as string) ?? "Link in the description"} desde={4} />
+    </div>
+  );
+};
+
 const PIEZAS: Record<string, React.FC<{ p: Pieza }>> = {
   rotulo: Rotulo,
   chip: Chip,
@@ -546,6 +563,7 @@ const PIEZAS: Record<string, React.FC<{ p: Pieza }>> = {
   aviso: Aviso,
   consejo: Consejo,
   lista: Lista,
+  enlace: Enlace,
   banda: Banda,
   pregunta: Pregunta,
   cita: Cita,
@@ -594,7 +612,7 @@ export const CapasHilary: React.FC<{ e: Edicion }> = ({ e }) => {
   );
 };
 
-const EDICIONES = [v1 as unknown as Edicion, v1r as unknown as Edicion, v1rb as unknown as Edicion];
+const EDICIONES = [v1 as unknown as Edicion, v1r as unknown as Edicion, v1rb as unknown as Edicion, v1p as unknown as Edicion];
 
 export const ComposicionesHilaryYT: React.FC = () => (
   <>

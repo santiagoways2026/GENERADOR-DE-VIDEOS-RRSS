@@ -1,0 +1,61 @@
+{
+ "id": "v1-parches",
+ "intro": 0,
+ "total": 191,
+ "titulo": [
+  "Portuguese",
+  "Coastal Camino"
+ ],
+ "_nota": "Capas sueltas (fondo transparente) para parchear el final de Hilary 1 con ffmpeg. Tiempos del vídeo ya recortado (sin el tramo del viento).",
+ "piezas": [
+  {
+   "tipo": "lista",
+   "en": 88.9,
+   "dur": 5.35,
+   "titulo": "Porto, where it starts",
+   "items": [
+    [
+     "Cobbled streets",
+     0.9
+    ],
+    [
+     "The Douro River",
+     1.5
+    ],
+    [
+     "Old trams",
+     2.1
+    ],
+    [
+     "Port wine cellars",
+     2.7
+    ]
+   ]
+  },
+  {
+   "tipo": "enlace",
+   "en": 155.4,
+   "dur": 4.7,
+   "texto": "Link in the description"
+  },
+  {
+   "tipo": "etapa",
+   "en": 182.85,
+   "dur": 6.5,
+   "ruta": "Coastal Way",
+   "num": "07 / 12",
+   "antetitulo": "Stage 07",
+   "tramo": "Baiona → Vigo",
+   "datos": [
+    [
+     "Distance",
+     "25 km"
+    ],
+    [
+     "Highlight",
+     "Beaches and promenades"
+    ]
+   ]
+  }
+ ]
+}
