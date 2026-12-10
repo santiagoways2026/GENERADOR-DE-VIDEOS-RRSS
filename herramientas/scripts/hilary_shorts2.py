@@ -40,6 +40,8 @@ RECORTE = "crop=608:1080:736:0,scale=1080:1920:flags=lanczos,setsar=1"
 VOZ = "highpass=f=100:poles=2,afftdn=nr=12:nf=-40:tn=1,anlmdn=s=4:p=0.002:r=0.006,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000"
 PAUSA_MAX, PAUSA_DEJA = 0.7, 0.35
 CTA = 3.0   # cartela final blanca con el logo y "Follow us"
+# Mapas verticales (configurador, en español; los que hay en el Drive de Script 1).
+MAPAS = {"costa": "hilary1/mapas-v/costa-porto.mp4", "baiona": "hilary1/mapas-v/costa-baiona.mp4", "central": "hilary1/mapas-v/central-porto.mp4"}
 # Clips del Camino para cubrir los tramos largos de Hilary a cámara.
 RELLENO = ["112", "v106", "v111", "v113", "v115", "v116", "v135", "v136", "v138", "v142", "v144", "v174", "v183", "v193", "v21", "v06", "v09", "v16", "v104", "v22", "v190"]
 
@@ -86,7 +88,8 @@ SHORTS = {
     "h02-porto-o-baiona": dict(
         tramos=[("so you really have two options", "not a race", 668)],
         titulo=["Porto or Baiona?", "[Two ways] to walk it"],
-        cartelas=[("260", 4.5, "From Porto", "260 km · 12 walking days"), ("120", 4.5, "From Baiona", "120 km · 6 walking days")],
+        mapas=[("260", "costa", 5.0), ("120", "baiona", 5.0)],
+        cartelas=[],   # los mapas ya dan la ruta y los km
         recursos=[("coastal", "v106", 2.6), ("santiago", "v190", 2.6), ("compostela", "v186", 2.4), ("rest", "112", 2.6)]),
     "h03-compostela": dict(
         tramos=[("new to the camino", "receive the compostela", 705), ("if you can walk four", "you can do this", 406)],
@@ -134,12 +137,14 @@ SHORTS = {
     "h11-las-12-etapas": dict(
         tramos=ETAPA_1_2 + [ETAPAS_3_6, ETAPAS_7_12],
         titulo=["All [12 stages]", "of the Coastal Camino"], etapas=True,
+        mapas=[("beaches", "costa", 5.0)],
         recursos=[("boardwalks", "v106", 2.4), ("basilica", "v19", 2.4), ("pine", "v116", 2.4), ("monastery", "v21", 2.4), ("promenades", "v144", 2.4), ("galicia's", "v24", 2.2),
                   ("pilgrims", "v135", 2.4), ("bridge", "v06", 2.6), ("villages", "v111", 2.4), ("legend", "v122", 2.4), ("towers", "v190", 2.6),
                   ("stones", "v191", 2.8)]),
     "h12-baiona-santiago": dict(
         tramos=[ETAPAS_7_12],
         titulo=["Baiona to Santiago:", "[the last 120 km]"], etapas=True,
+        mapas=[("here", "baiona", 5.0)],
         recursos=[("promenades", "v144", 2.4), ("galicia's", "v24", 2.2), ("pilgrims", "v135", 2.4), ("bridge", "v06", 2.6), ("villages", "v111", 2.4), ("legend", "v122", 2.4),
                   ("towers", "v190", 2.6), ("stones", "v191", 2.8)]),
     "h13-12-etapas-60s": dict(
@@ -150,6 +155,7 @@ SHORTS = {
                 ("stage 9", "around 12 kilometers", 138), ("stage 10", "around 22 kilometers", 149), ("stage 11", "around 19 kilometers", 181),
                 ("stage 12", "the most emotional day", 197)],
         titulo=["The Coastal Camino,", "[stage by stage]"], etapas=True, cortas=True,
+        mapas=[("around", "costa", 4.5)],
         recursos=[("emotional", "v190", 2.4)]),
     "h14-llegar-al-inicio": dict(
         tramos=[("getting to the start is easy", "buses or trains", 378)],
@@ -159,6 +165,7 @@ SHORTS = {
     "h15-costa-o-central": dict(
         tramos=[("coastal or central choose the coast", "both meet in redondella", 567), ("so porto or bayona", "every single one", 602)],
         titulo=["Coastal or Central?", "[Porto or Baiona?]"],
+        mapas=[("central", "central", 5.0)],
         cartelas=[("sea", 4.0, "The coast", "Sea views, a bit more wind"), ("forests", 4.0, "The central route", "Forests, villages, shorter")],
         recursos=[("sea", "v144", 2.4), ("forests", "v111", 2.4), ("redondella", "v135", 2.2)]),
     "h16-etapa-12": dict(
@@ -174,6 +181,7 @@ SHORTS = {
     "h18-oporto": dict(
         tramos=[("the coastal camino officially begins in porto", "walks with you for days", 727)],
         titulo=["Porto: where the", "[Coastal Camino] begins"],
+        mapas=[("atlantic", "costa", 4.5)],
         cartelas=[("cobbled", 4.5, "Porto", "Cobbled streets, the Douro, port wine")],
         recursos=[("atlantic", "v106", 2.4)]),
     "h19-es-seguro": dict(
@@ -366,6 +374,18 @@ def construir(sid):
     pal = arreglar(pal)
     # Recursos: en la primera aparición de la palabra clave tras el titular, sin pisarse.
     recursos = []
+    # Primero los mapas (mandan), luego los clips por palabra clave.
+    for clave, mapa, dur in s.get("mapas", []):
+        csrc = MAPAS[mapa]
+        m = [p for p in pal if re.sub(r"[^\w']", "", p["t"].lower()).startswith(clave.lower()) and p["en"] >= 3.8]
+        if not m:
+            print(f"  ! {sid}: mapa sin palabra '{clave}'")
+            continue
+        t0 = m[0]["en"] - 0.15
+        desde = 2.5   # la ruta dibujándose y el final con los km
+        d = round(min(dur, duracion(csrc) - desde - 0.1, total - t0 - 0.4), 2)
+        recursos.append({"en": round(t0, 2), "dur": d, "src": csrc, "desde": desde, "mapa": True})
+    mapas = list(recursos)
     for clave, clip, dur in s.get("recursos", []):
         csrc = V + clip + ".mp4"
         dmax = duracion(csrc) - 0.1
@@ -374,11 +394,12 @@ def construir(sid):
             print(f"  ! {sid}: recurso sin palabra '{clave}'")
             continue
         t0 = m[0]["en"] - 0.15
-        if recursos and t0 < recursos[-1]["en"] + recursos[-1]["dur"] + 0.3:
-            continue
         d = round(min(dur, dmax, total - t0 - 0.4), 2)
+        if any(t0 < r["en"] + r["dur"] + 0.3 and r["en"] < t0 + d + 0.3 for r in recursos):
+            continue
         if d >= 1.2:
             recursos.append({"en": round(t0, 2), "dur": d, "src": csrc, "desde": 0.0})
+    recursos.sort(key=lambda r: r["en"])
     # Relleno: que Hilary no esté más de ~5 s seguidos a cámara. Clips del
     # Camino que no se repitan dentro del short, en el inicio de una frase.
     usados = {r["src"] for r in recursos}
@@ -435,6 +456,15 @@ def construir(sid):
         if cartelas and t0 < cartelas[-1]["en"] + cartelas[-1]["dur"]:
             t0 = cartelas[-1]["en"] + cartelas[-1]["dur"] + 0.1
         cartelas.append({"en": round(t0, 2), "dur": round(min(dur, total - t0 - 0.3), 2), "principal": principal, "secundaria": ante})
+    for c in cartelas:
+        for mp in mapas:
+            if c["en"] < mp["en"] + mp["dur"] and mp["en"] < c["en"] + c["dur"]:
+                if c["en"] < mp["en"]:
+                    c["dur"] = round(mp["en"] - 0.1 - c["en"], 2)   # empezó antes: se retira al entrar el mapa
+                else:
+                    fin = c["en"] + c["dur"]
+                    c["en"] = round(mp["en"] + mp["dur"] + 0.1, 2)   # entra al acabar el mapa
+                    c["dur"] = round(min(max(fin - c["en"], 2.5), total - c["en"] - 0.3), 2)
     cartelas = [c for c in cartelas if c["dur"] > 1.5]
     entrada = {
         "id": sid,

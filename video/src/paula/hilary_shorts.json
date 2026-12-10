@@ -735,16 +735,24 @@
   ],
   "recursos": [
    {
-    "en": 8.0,
+    "en": 4.44,
+    "dur": 5.0,
+    "src": "hilary1/mapas-v/costa-porto.mp4",
+    "desde": 2.5,
+    "mapa": true
+   },
+   {
+    "en": 13.54,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v09.mp4",
     "desde": 0.0
    },
    {
-    "en": 14.5,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v16.mp4",
-    "desde": 0.0
+    "en": 15.36,
+    "dur": 5.0,
+    "src": "hilary1/mapas-v/costa-baiona.mp4",
+    "desde": 2.5,
+    "mapa": true
    },
    {
     "en": 21.18,
@@ -755,8 +763,9 @@
    {
     "en": 27.88,
     "dur": 3.08,
-    "src": "cesar-v/Vertical/v104.mp4",
-    "desde": 0.0
+    "src": "cesar-v/Vertical/v16.mp4",
+    "desde": 0.0,
+    "velocidad": 0.958
    },
    {
     "en": 30.91,
@@ -1212,20 +1221,7 @@
     "fin": 34.1
    }
   ],
-  "cartelas": [
-   {
-    "en": 4.59,
-    "dur": 4.5,
-    "principal": "260 km · 12 walking days",
-    "secundaria": "From Porto"
-   },
-   {
-    "en": 15.51,
-    "dur": 4.5,
-    "principal": "120 km · 6 walking days",
-    "secundaria": "From Baiona"
-   }
-  ],
+  "cartelas": [],
   "musica": {
    "src": "musica/chill_Backbay_Lounge.mp3",
    "vol": 0
@@ -4733,39 +4729,40 @@
   ],
   "recursos": [
    {
-    "en": 7.98,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v106.mp4",
-    "desde": 0.0
+    "en": 7.24,
+    "dur": 5.0,
+    "src": "hilary1/mapas-v/costa-porto.mp4",
+    "desde": 2.5,
+    "mapa": true
    },
    {
-    "en": 13.08,
+    "en": 16.34,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v183.mp4",
     "desde": 0.0
    },
    {
-    "en": 18.94,
+    "en": 22.84,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v193.mp4",
     "desde": 0.0
    },
    {
-    "en": 24.35,
+    "en": 28.41,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v09.mp4",
     "desde": 0.0
    },
    {
-    "en": 29.99,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v16.mp4",
+    "en": 32.16,
+    "dur": 2.06,
+    "src": "cesar-v/Vertical/v135.mp4",
     "desde": 0.0
    },
    {
-    "en": 35.93,
+    "en": 38.32,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v104.mp4",
+    "src": "cesar-v/Vertical/v16.mp4",
     "desde": 0.0
    },
    {
@@ -4777,7 +4774,7 @@
    {
     "en": 45.79,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v22.mp4",
+    "src": "cesar-v/Vertical/v104.mp4",
     "desde": 0.0
    },
    {
@@ -4789,25 +4786,25 @@
    {
     "en": 52.71,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/112.mp4",
+    "src": "cesar-v/Vertical/v22.mp4",
     "desde": 0.0
    },
    {
     "en": 57.87,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v113.mp4",
+    "src": "cesar-v/Vertical/112.mp4",
     "desde": 0.0
    },
    {
     "en": 63.19,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v115.mp4",
+    "src": "cesar-v/Vertical/v106.mp4",
     "desde": 0.0
    },
    {
     "en": 69.25,
-    "dur": 2.06,
-    "src": "cesar-v/Vertical/v135.mp4",
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v113.mp4",
     "desde": 0.0
    },
    {
@@ -4818,22 +4815,21 @@
    },
    {
     "en": 82.79,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v115.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 89.66,
     "dur": 2.34,
     "src": "cesar-v/Vertical/v136.mp4",
     "desde": 0.0
    },
    {
-    "en": 89.66,
+    "en": 96.1,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v138.mp4",
     "desde": 0.0
-   },
-   {
-    "en": 96.16,
-    "dur": 2.38,
-    "src": "cesar-v/Vertical/v142.mp4",
-    "desde": 0.0,
-    "velocidad": 0.903
    },
    {
     "en": 98.49,
@@ -4849,6 +4845,12 @@
    },
    {
     "en": 107.75,
+    "dur": 2.1,
+    "src": "cesar-v/Vertical/v142.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 113.95,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v174.mp4",
     "desde": 0.0
@@ -6790,7 +6792,7 @@
   "cartelas": [
    {
     "en": 3.8,
-    "dur": 4.5,
+    "dur": 3.34,
     "principal": "Porto → Póvoa de Varzim",
     "secundaria": "Stage 1 · 31 km"
    },
@@ -6887,10 +6889,11 @@
   ],
   "recursos": [
    {
-    "en": 8.0,
-    "dur": 2.34,
-    "src": "cesar-v/Vertical/v136.mp4",
-    "desde": 0.0
+    "en": 5.14,
+    "dur": 5.0,
+    "src": "hilary1/mapas-v/costa-baiona.mp4",
+    "desde": 2.5,
+    "mapa": true
    },
    {
     "en": 11.16,
@@ -6906,16 +6909,15 @@
    },
    {
     "en": 20.42,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v138.mp4",
+    "dur": 2.34,
+    "src": "cesar-v/Vertical/v136.mp4",
     "desde": 0.0
    },
    {
-    "en": 26.92,
-    "dur": 2.46,
-    "src": "cesar-v/Vertical/v142.mp4",
-    "desde": 0.0,
-    "velocidad": 0.874
+    "en": 26.86,
+    "dur": 2.52,
+    "src": "cesar-v/Vertical/v138.mp4",
+    "desde": 0.0
    },
    {
     "en": 29.33,
@@ -6925,8 +6927,8 @@
    },
    {
     "en": 35.44,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v174.mp4",
+    "dur": 2.1,
+    "src": "cesar-v/Vertical/v142.mp4",
     "desde": 0.0
    },
    {
@@ -6938,7 +6940,7 @@
    {
     "en": 46.04,
     "dur": 2.72,
-    "src": "cesar-v/Vertical/v183.mp4",
+    "src": "cesar-v/Vertical/v174.mp4",
     "desde": 0.0
    },
    {
@@ -6950,13 +6952,13 @@
    {
     "en": 53.82,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v193.mp4",
+    "src": "cesar-v/Vertical/v183.mp4",
     "desde": 0.0
    },
    {
     "en": 59.42,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v21.mp4",
+    "src": "cesar-v/Vertical/v193.mp4",
     "desde": 0.0
    },
    {
@@ -6968,19 +6970,19 @@
    {
     "en": 68.11,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v09.mp4",
+    "src": "cesar-v/Vertical/v21.mp4",
     "desde": 0.0
    },
    {
     "en": 74.52,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v16.mp4",
+    "src": "cesar-v/Vertical/v09.mp4",
     "desde": 0.0
    },
    {
     "en": 81.36,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v104.mp4",
+    "src": "cesar-v/Vertical/v16.mp4",
     "desde": 0.0
    },
    {
@@ -8021,8 +8023,8 @@
   ],
   "cartelas": [
    {
-    "en": 6.29,
-    "dur": 4.5,
+    "en": 10.24,
+    "dur": 2.5,
     "principal": "Baiona → Vigo",
     "secundaria": "Stage 7 · 25 km"
    },
@@ -8089,63 +8091,64 @@
   ],
   "recursos": [
    {
-    "en": 8.0,
+    "en": 7.89,
+    "dur": 4.5,
+    "src": "hilary1/mapas-v/costa-porto.mp4",
+    "desde": 2.5,
+    "mapa": true
+   },
+   {
+    "en": 16.58,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v193.mp4",
     "desde": 0.0
    },
    {
-    "en": 14.5,
+    "en": 22.32,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v21.mp4",
     "desde": 0.0
    },
    {
-    "en": 20.64,
+    "en": 28.28,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v06.mp4",
     "desde": 0.0
    },
    {
-    "en": 26.76,
+    "en": 34.28,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v09.mp4",
     "desde": 0.0
    },
    {
-    "en": 32.8,
+    "en": 40.05,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v16.mp4",
     "desde": 0.0
    },
    {
-    "en": 40.05,
+    "en": 45.23,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v104.mp4",
     "desde": 0.0
    },
    {
-    "en": 45.23,
+    "en": 52.01,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v22.mp4",
     "desde": 0.0
    },
    {
-    "en": 52.01,
+    "en": 57.58,
     "dur": 2.4,
     "src": "cesar-v/Vertical/112.mp4",
     "desde": 0.0
    },
    {
-    "en": 57.58,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v106.mp4",
-    "desde": 0.0
-   },
-   {
     "en": 62.72,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v111.mp4",
+    "src": "cesar-v/Vertical/v106.mp4",
     "desde": 0.0
    },
    {
@@ -8690,8 +8693,8 @@
     "secundaria": "Stage 1 · 31 km"
    },
    {
-    "en": 10.72,
-    "dur": 3.2,
+    "en": 12.49,
+    "dur": 2.5,
     "principal": "Póvoa de Varzim → Esposende",
     "secundaria": "Stage 2 · 20 km"
    },
@@ -9236,21 +9239,22 @@
     "desde": 0.0
    },
    {
-    "en": 10.1,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v111.mp4",
-    "desde": 0.0
+    "en": 7.8,
+    "dur": 5.0,
+    "src": "hilary1/mapas-v/central-porto.mp4",
+    "desde": 2.5,
+    "mapa": true
    },
    {
     "en": 15.38,
-    "dur": 2.34,
-    "src": "cesar-v/Vertical/v136.mp4",
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v09.mp4",
     "desde": 0.0
    },
    {
-    "en": 21.82,
+    "en": 21.88,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v138.mp4",
+    "src": "cesar-v/Vertical/v16.mp4",
     "desde": 0.0
    }
   ],
@@ -9574,13 +9578,13 @@
   "cartelas": [
    {
     "en": 4.51,
-    "dur": 4.0,
+    "dur": 3.19,
     "principal": "Sea views, a bit more wind",
     "secundaria": "The coast"
    },
    {
-    "en": 10.25,
-    "dur": 4.0,
+    "en": 12.9,
+    "dur": 2.5,
     "principal": "Forests, villages, shorter",
     "secundaria": "The central route"
    }
@@ -10289,21 +10293,16 @@
   "recursos": [
    {
     "en": 6.93,
-    "dur": 2.1,
-    "src": "cesar-v/Vertical/v144.mp4",
-    "desde": 0.0
-   },
-   {
-    "en": 13.68,
-    "dur": 1.85,
-    "src": "cesar-v/Vertical/v174.mp4",
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v116.mp4",
     "desde": 0.0
    },
    {
     "en": 14.41,
     "dur": 2.42,
-    "src": "cesar-v/Vertical/v106.mp4",
-    "desde": 0.0
+    "src": "hilary1/mapas-v/costa-porto.mp4",
+    "desde": 2.5,
+    "mapa": true
    }
   ],
   "palabras": [
