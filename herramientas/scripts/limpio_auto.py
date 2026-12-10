@@ -277,7 +277,7 @@ def main():
     for p in lista:
         args += ["-i", p]
     subprocess.run(["nice", "-n", "10", "ffmpeg", "-v", "error", "-y", *args, "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
-                    "-c:v", "libx264", "-preset", "medium", "-crf", "30", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", salida], check=True)
+                    "-c:v", "libx264", "-preset", "medium", "-crf", "18" if alto >= 1080 else "30", "-c:a", "aac", "-b:a", "192k" if alto >= 1080 else "96k", "-movflags", "+faststart", salida], check=True)
     for p in lista:
         os.remove(p)
     os.remove(os.path.join(tmp, "entradas.txt"))
