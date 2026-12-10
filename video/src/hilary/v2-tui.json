@@ -562,6 +562,14 @@
    "vol": 0.3
   },
   {
+   "tipo": "recurso",
+   "en": 221.64,
+   "dur": 5.5,
+   "src": "s2/b/gallo-barcelos.jpg",
+   "desde": 0.0,
+   "encuadre": "50% 18%"
+  },
+  {
    "tipo": "etapa",
    "ruta": "From Porto",
    "num": "03 / 05",
