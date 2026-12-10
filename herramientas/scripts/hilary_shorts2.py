@@ -477,7 +477,7 @@ def construir(sid):
         "planos": [{"src": src, "desde": 0, "dur": total, "en": 0.0, "zoom": 1.0}],
         "recursos": recursos,
         # Sin subtítulos mientras está un mapa en pantalla.
-        "palabras": [p for p in pal if not any(mp["en"] - 0.1 < p["en"] < mp["en"] + mp["dur"] for mp in mapas)],
+        "palabras": [p for p in pal if not any(p["fin"] > mp["en"] - 0.3 and p["en"] < mp["en"] + mp["dur"] for mp in mapas)],
         "cartelas": cartelas,
         "musica": {"src": "musica/chill_Backbay_Lounge.mp3", "vol": 0},
         "sinCierre": True,
