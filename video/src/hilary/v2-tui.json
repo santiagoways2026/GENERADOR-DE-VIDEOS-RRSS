@@ -304,7 +304,15 @@
   },
   {
    "tipo": "recurso",
-   "en": 142.16,
+   "en": 138.3,
+   "dur": 3.86,
+   "src": "s2/b/ponte-sampaio.jpg",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 141.76,
    "dur": 4.5,
    "src": "s2/b/pontevedra.jpg",
    "desde": 0.0
