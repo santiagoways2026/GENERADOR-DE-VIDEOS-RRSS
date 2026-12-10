@@ -82,6 +82,7 @@ rec(t('you cross the historic'), t('its a short day') + 0.3 - t('you cross the h
 rec(t('its a short day') + 0.3, 4.5, B + 'pontevedra.jpg')
 # Etapa 4: viñedos y bosques
 rec(t('vineyards forests'), 3.0, B + 'pareja-sendero.mp4', 0.0)
+rec(t('famous for its hot'), 4.0, B + 'fuentes-caldas.jpg')   # las fuentes termales de Caldas
 # Etapa 5: pimientos de Padrón (comida solo cuando habla de comida)
 rec(t('famous padron peppers'), 3.0, B + 'pimientos-d-epadron.mp4', 0.0)
 # Etapa 6: la llegada a la plaza del Obradoiro

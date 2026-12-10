@@ -353,7 +353,15 @@
    "dur": 3.0,
    "src": "s2/b/pareja-sendero.mp4",
    "desde": 0.0,
-   "velocidad": 0.75
+   "velocidad": 0.75,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 155.68,
+   "dur": 4.0,
+   "src": "s2/b/fuentes-caldas.jpg",
+   "desde": 0.0
   },
   {
    "tipo": "etapa",
