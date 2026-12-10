@@ -554,6 +554,35 @@ const Enlace: React.FC<{ p: Pieza }> = ({ p }) => {
   );
 };
 
+/** CTA de la web sobre vídeo (brandbook: sobre foto, blanco con letra verde): entra, se escribe letra a letra y cruza un brillo. */
+const Web: React.FC<{ p: Pieza }> = ({ p }) => {
+  const a = useAnim(p.dur);
+  const f = useCurrentFrame();
+  const url = (p.texto as string) ?? "santiagoways.com";
+  const letras = Math.round(interpolate(f, [10, 10 + url.length * 1.6], [0, url.length], clamp));
+  const ancho = interpolate(f, [0, 14], [0, 1], { ...clamp, easing: curva });
+  const icono = interpolate(f, [4, 18], [0.4, 1], { ...clamp, easing: curva });
+  return (
+    <div style={{ position: "absolute", left: M, top: 64, fontFamily, opacity: a.opacity, transform: a.transform }}>
+      {p.antetitulo ? <div style={{ marginBottom: 12, marginLeft: 8, textShadow: "0 2px 10px rgba(46,46,45,0.45)" }}><Antetitulo color={paleta.blanco}>{p.antetitulo as string}</Antetitulo></div> : null}
+      <div style={{ position: "relative", display: "flex", alignItems: "center", gap: 20, background: paleta.blanco, borderRadius: 999, padding: "14px 40px 14px 14px", boxShadow: SOMBRA, clipPath: `inset(0 ${(1 - ancho) * 100}% 0 0 round 999px)` }}>
+        <div style={{ width: 66, height: 66, borderRadius: 999, background: "linear-gradient(135deg, #7AA606, #628A04)", display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${icono})` }}>
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+            <circle cx="12" cy="12" r="9.5" />
+            <path d="M2.5 12h19" />
+            <path d="M12 2.5a14.5 14.5 0 0 1 0 19a14.5 14.5 0 0 1 0-19z" />
+          </svg>
+        </div>
+        <div style={{ fontSize: 46, fontWeight: 800, color: paleta.sendero, letterSpacing: 0.5, whiteSpace: "pre" }}>
+          {url.slice(0, letras)}
+          <span style={{ opacity: 0 }}>{url.slice(letras)}</span>
+        </div>
+        <Destello desde={10 + Math.round(url.length * 1.6)} />
+      </div>
+    </div>
+  );
+};
+
 const PIEZAS: Record<string, React.FC<{ p: Pieza }>> = {
   rotulo: Rotulo,
   chip: Chip,
@@ -564,6 +593,7 @@ const PIEZAS: Record<string, React.FC<{ p: Pieza }>> = {
   consejo: Consejo,
   lista: Lista,
   enlace: Enlace,
+  web: Web,
   banda: Banda,
   pregunta: Pregunta,
   cita: Cita,

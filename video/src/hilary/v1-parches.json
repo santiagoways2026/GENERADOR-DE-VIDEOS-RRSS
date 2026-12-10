@@ -1,7 +1,7 @@
 {
  "id": "v1-parches",
  "intro": 0,
- "total": 191,
+ "total": 320,
  "titulo": [
   "Portuguese",
   "Coastal Camino"
@@ -56,6 +56,13 @@
      "Beaches and promenades"
     ]
    ]
+  },
+  {
+   "tipo": "web",
+   "en": 309.2,
+   "dur": 5.0,
+   "antetitulo": "Plan your Camino",
+   "texto": "santiagoways.com"
   }
  ]
 }
