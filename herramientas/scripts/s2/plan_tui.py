@@ -60,8 +60,10 @@ def mapa(en, src, desde, hasta, vel):
 
 # ---------------------------------------------------------------- recursos
 # Gancho: tres cosas seguidas (el río, Santiago): ventanas pequeñas a la izquierda
-rec(0.0, t('and around 120') + 0.2, B + 'tui-1.jpeg', ventana='h', tamano=0.8, fijo=True, sinSalida=True)
+rec(0.0, t('and around 120') + 0.2, B + 'puente-mino.jpg', ventana='h', tamano=0.8, fijo=True, sinSalida=True)
 rec(t('and around 120') - 0.1, t('this is the portuguese') - t('and around 120') + 0.1, B + 'basilica-obradoiro.mp4', 0.0, 0.74, ventana='h', tamano=0.8, fijo=True)
+# Tui, uno de los inicios más populares: la villa sobre el Miño, también en pequeño
+rec(t('and tui is one of') - 0.1, t('ill take you through') - t('and tui is one of') + 0.2, B + 'tui-1.jpeg', ventana='h', tamano=0.8, fijo=True)
 # Tui u Oporto: el mapa del Camino Portugués desde Lisboa
 mapa(t('actually begins in lisbon') - 0.3, B + 'mapa-portugues.mp4', 0.3, 17.0, 2.2)
 # Nuevo en el Camino y credencial
