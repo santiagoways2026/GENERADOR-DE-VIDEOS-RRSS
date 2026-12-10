@@ -41,7 +41,7 @@ VOZ = "highpass=f=100:poles=2,afftdn=nr=12:nf=-40:tn=1,anlmdn=s=4:p=0.002:r=0.00
 PAUSA_MAX, PAUSA_DEJA = 0.7, 0.35
 CTA = 3.0   # cartela final blanca con el logo y "Follow us"
 # Mapas verticales (configurador, en español; los que hay en el Drive de Script 1).
-MAPAS = {"costa": "hilary1/mapas-v/costa-porto.mp4", "baiona": "hilary1/mapas-v/costa-baiona.mp4", "central": "hilary1/mapas-v/central-porto.mp4"}
+MAPAS = {"costa": "hilary1/mapas-v/costa-porto-limpio.mp4", "baiona": "hilary1/mapas-v/costa-baiona-limpio.mp4", "central": "hilary1/mapas-v/central-porto-limpio.mp4"}   # sin el crédito de imágenes de abajo
 # Clips del Camino para cubrir los tramos largos de Hilary a cámara.
 RELLENO = ["112", "v106", "v111", "v113", "v115", "v116", "v135", "v136", "v138", "v142", "v144", "v174", "v183", "v193", "v21", "v06", "v09", "v16", "v104", "v22", "v190"]
 
@@ -382,8 +382,9 @@ def construir(sid):
             print(f"  ! {sid}: mapa sin palabra '{clave}'")
             continue
         t0 = m[0]["en"] - 0.15
-        desde = 2.5   # la ruta dibujándose y el final con los km
-        d = round(min(dur, duracion(csrc) - desde - 0.1, total - t0 - 0.4), 2)
+        # Se ve el tramo final del mapa: la ruta terminando y el título con los km, que se lea
+        d = round(min(dur, duracion(csrc) - 0.3, total - t0 - 0.4), 2)
+        desde = round(max(0.0, duracion(csrc) - d - 0.05), 2)
         recursos.append({"en": round(t0, 2), "dur": d, "src": csrc, "desde": desde, "mapa": True})
     mapas = list(recursos)
     for clave, clip, dur in s.get("recursos", []):

@@ -737,8 +737,8 @@
    {
     "en": 4.44,
     "dur": 5.0,
-    "src": "hilary1/mapas-v/costa-porto.mp4",
-    "desde": 2.5,
+    "src": "hilary1/mapas-v/costa-porto-limpio.mp4",
+    "desde": 3.45,
     "mapa": true
    },
    {
@@ -750,8 +750,8 @@
    {
     "en": 15.36,
     "dur": 5.0,
-    "src": "hilary1/mapas-v/costa-baiona.mp4",
-    "desde": 2.5,
+    "src": "hilary1/mapas-v/costa-baiona-limpio.mp4",
+    "desde": 3.45,
     "mapa": true
    },
    {
@@ -4581,8 +4581,8 @@
    {
     "en": 7.24,
     "dur": 5.0,
-    "src": "hilary1/mapas-v/costa-porto.mp4",
-    "desde": 2.5,
+    "src": "hilary1/mapas-v/costa-porto-limpio.mp4",
+    "desde": 3.45,
     "mapa": true
    },
    {
@@ -6666,8 +6666,8 @@
    {
     "en": 5.14,
     "dur": 5.0,
-    "src": "hilary1/mapas-v/costa-baiona.mp4",
-    "desde": 2.5,
+    "src": "hilary1/mapas-v/costa-baiona-limpio.mp4",
+    "desde": 3.45,
     "mapa": true
    },
    {
@@ -7808,8 +7808,8 @@
    {
     "en": 7.89,
     "dur": 4.5,
-    "src": "hilary1/mapas-v/costa-porto.mp4",
-    "desde": 2.5,
+    "src": "hilary1/mapas-v/costa-porto-limpio.mp4",
+    "desde": 3.95,
     "mapa": true
    },
    {
@@ -8921,8 +8921,8 @@
    {
     "en": 7.8,
     "dur": 5.0,
-    "src": "hilary1/mapas-v/central-porto.mp4",
-    "desde": 2.5,
+    "src": "hilary1/mapas-v/central-porto-limpio.mp4",
+    "desde": 3.45,
     "mapa": true
    },
    {
@@ -9910,9 +9910,10 @@
    {
     "en": 14.41,
     "dur": 2.42,
-    "src": "hilary1/mapas-v/costa-porto.mp4",
-    "desde": 2.5,
-    "mapa": true
+    "src": "hilary1/mapas-v/costa-porto-limpio.mp4",
+    "desde": 6.53,
+    "mapa": true,
+    "velocidad": 0.793
    }
   ],
   "palabras": [
