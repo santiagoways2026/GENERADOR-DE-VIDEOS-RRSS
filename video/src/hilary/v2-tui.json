@@ -1,0 +1,1232 @@
+{
+ "id": "v2-tui",
+ "base": "s2/base.mp4",
+ "intro": 3,
+ "total": 585.6667,
+ "cola": 5.0,
+ "titulo": [
+  "Portuguese Camino",
+  "from Tui"
+ ],
+ "piezas": [
+  {
+   "tipo": "recurso",
+   "en": 0.0,
+   "dur": 4.82,
+   "src": "s2/b/tui-1.jpeg",
+   "desde": 0.0,
+   "ventana": "h",
+   "tamano": 0.8,
+   "fijo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 4.52,
+   "dur": 5.34,
+   "src": "s2/b/basilica-obradoiro.mp4",
+   "desde": 0.0,
+   "velocidad": 0.74,
+   "ventana": "h",
+   "tamano": 0.8,
+   "fijo": true
+  },
+  {
+   "tipo": "sonido",
+   "en": 34.93,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 35.08,
+   "dur": 7.59,
+   "src": "s2/b/mapa-portugues.mp4",
+   "desde": 0.3,
+   "velocidad": 2.2,
+   "mapa": true
+  },
+  {
+   "tipo": "dos",
+   "en": 42.82,
+   "dur": 15.96,
+   "opciones": [
+    {
+     "titulo": "Tui",
+     "lineas": [
+      "Around 120 km",
+      "6 walking days",
+      "8 days / 7 nights"
+     ]
+    },
+    {
+     "titulo": "Porto",
+     "lineas": [
+      "Around 240 km",
+      "11 to 12 walking days",
+      "About two weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 42.87,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 73.32,
+   "dur": 2.9,
+   "src": "s2/b/209.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "dato",
+   "en": 77.94,
+   "dur": 7.0,
+   "antetitulo": "Good to know",
+   "cifra": "100 km",
+   "texto": "the minimum for the Compostela, with two stamps a day",
+   "lado": "izq"
+  },
+  {
+   "tipo": "sonido",
+   "en": 77.99,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 80.32,
+   "dur": 2.0,
+   "src": "s2/b/sellando-credencial.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 85.1,
+   "dur": 2.3,
+   "src": "s2/b/compostela-sellada.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "servicio",
+   "en": 91.4,
+   "dur": 3.58,
+   "icono": "casa",
+   "antetitulo": "Included",
+   "titulo": "Pilgrim's credential",
+   "texto": "Your Camino passport"
+  },
+  {
+   "tipo": "sonido",
+   "en": 91.45,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 92.7,
+   "dur": 2.78,
+   "src": "s2/b/planos-recurso-4.mp4",
+   "desde": 0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "sonido",
+   "en": 94.93,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 95.08,
+   "dur": 6.3,
+   "src": "s2/b/camino-portuguestui-bb27-h-en.mp4",
+   "desde": 0.3,
+   "mapa": true
+  },
+  {
+   "tipo": "etapa",
+   "ruta": "From Tui",
+   "num": "01 / 06",
+   "antetitulo": "Stage 01",
+   "tramo": "Tui → O Porriño",
+   "datos": [
+    [
+     "Distance",
+     "16 km"
+    ],
+    [
+     "Level",
+     "Easy"
+    ],
+    [
+     "Climb",
+     "+150 m"
+    ]
+   ],
+   "en": 101.53,
+   "dur": 3.59
+  },
+  {
+   "tipo": "sonido",
+   "en": 101.58,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 104.54,
+   "dur": 3.0,
+   "src": "s2/b/panel-camino.mp4",
+   "desde": 0.0,
+   "velocidad": 0.794
+  },
+  {
+   "tipo": "dos",
+   "en": 107.4,
+   "dur": 13.2,
+   "opciones": [
+    {
+     "titulo": "Straight on",
+     "lineas": [
+      "Industrial estate"
+     ]
+    },
+    {
+     "titulo": "To the left",
+     "lineas": [
+      "River Louro path",
+      "500 m longer, much nicer"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 107.45,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 112.76,
+   "dur": 3.96,
+   "src": "s2/b/planos-recurso-3.mp4",
+   "desde": 10
+  },
+  {
+   "tipo": "etapa",
+   "ruta": "From Tui",
+   "num": "02 / 06",
+   "antetitulo": "Stage 02",
+   "tramo": "O Porriño → Arcade",
+   "datos": [
+    [
+     "Distance",
+     "22 km"
+    ],
+    [
+     "Level",
+     "Moderate"
+    ],
+    [
+     "Climb",
+     "+300 m"
+    ]
+   ],
+   "en": 120.8,
+   "dur": 6.5
+  },
+  {
+   "tipo": "sonido",
+   "en": 120.85,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 128.3,
+   "dur": 2.21,
+   "src": "s2/b/planos-recurso-3.mp4",
+   "desde": 3.75
+  },
+  {
+   "tipo": "etapa",
+   "ruta": "From Tui",
+   "num": "03 / 06",
+   "antetitulo": "Stage 03",
+   "tramo": "Arcade → Pontevedra",
+   "datos": [
+    [
+     "Distance",
+     "12 km"
+    ],
+    [
+     "Level",
+     "Easy"
+    ],
+    [
+     "Climb",
+     "+150 m"
+    ]
+   ],
+   "en": 133.66,
+   "dur": 6.5
+  },
+  {
+   "tipo": "sonido",
+   "en": 133.71,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "etapa",
+   "ruta": "From Tui",
+   "num": "04 / 06",
+   "antetitulo": "Stage 04",
+   "tramo": "Pontevedra → Caldas de Reis",
+   "datos": [
+    [
+     "Distance",
+     "21 km"
+    ],
+    [
+     "Level",
+     "Moderate"
+    ],
+    [
+     "Climb",
+     "+218 m"
+    ]
+   ],
+   "en": 148.26,
+   "dur": 6.5
+  },
+  {
+   "tipo": "sonido",
+   "en": 148.31,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 153.08,
+   "dur": 3.0,
+   "src": "s2/b/pareja-sendero.mp4",
+   "desde": 0.0,
+   "velocidad": 0.75
+  },
+  {
+   "tipo": "etapa",
+   "ruta": "From Tui",
+   "num": "05 / 06",
+   "antetitulo": "Stage 05",
+   "tramo": "Caldas de Reis → Padrón",
+   "datos": [
+    [
+     "Distance",
+     "19 km"
+    ],
+    [
+     "Level",
+     "Moderate"
+    ],
+    [
+     "Climb",
+     "+260 m"
+    ]
+   ],
+   "en": 162.82,
+   "dur": 6.5
+  },
+  {
+   "tipo": "sonido",
+   "en": 162.87,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 172.54,
+   "dur": 3.0,
+   "src": "s2/b/pimientos-d-epadron.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "etapa",
+   "ruta": "From Tui",
+   "num": "06 / 06",
+   "antetitulo": "Stage 06",
+   "tramo": "Padrón → Santiago",
+   "datos": [
+    [
+     "Distance",
+     "24 km"
+    ],
+    [
+     "Level",
+     "Moderate"
+    ],
+    [
+     "Climb",
+     "+300 m"
+    ]
+   ],
+   "en": 176.22,
+   "dur": 3.9
+  },
+  {
+   "tipo": "sonido",
+   "en": 176.27,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "consejo",
+   "en": 180.32,
+   "dur": 3.8,
+   "antetitulo": "Stage 06",
+   "titulo": "Split it in Parada de Francos"
+  },
+  {
+   "tipo": "sonido",
+   "en": 180.37,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 184.12,
+   "dur": 3.8,
+   "src": "s2/b/llegada-a-santiago.mp4",
+   "desde": 2.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 187.52,
+   "dur": 3.0,
+   "src": "s2/b/santiago-plaza-obradoiro-gente-abrazandose.mp4",
+   "desde": 0.0,
+   "velocidad": 0.797
+  },
+  {
+   "tipo": "lista",
+   "en": 187.92,
+   "dur": 8.0,
+   "titulo": "What we organise",
+   "items": [
+    [
+     "Hotels booked",
+     2.3
+    ],
+    [
+     "Your bag moved every day",
+     3.6
+    ],
+    [
+     "Someone there for you 24/7",
+     5.6
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 187.97,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "sonido",
+   "en": 195.87,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 196.02,
+   "dur": 5.44,
+   "src": "s2/b/mapa-oporto.mp4",
+   "desde": 0.3,
+   "velocidad": 1.6,
+   "mapa": true
+  },
+  {
+   "tipo": "etapa",
+   "ruta": "From Porto",
+   "num": "01 / 05",
+   "antetitulo": "Day 01",
+   "tramo": "Porto → Vilarinho",
+   "datos": [
+    [
+     "Distance",
+     "27 km"
+    ]
+   ],
+   "en": 201.61,
+   "dur": 6.23
+  },
+  {
+   "tipo": "sonido",
+   "en": 201.66,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 209.72,
+   "dur": 2.6,
+   "src": "s2/b/218.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 213.96,
+   "dur": 3.0,
+   "src": "s2/b/perosna-spro-el-cmaino-sonriendo.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "etapa",
+   "ruta": "From Porto",
+   "num": "02 / 05",
+   "antetitulo": "Day 02",
+   "tramo": "Vilarinho → Barcelos",
+   "datos": [
+    [
+     "Distance",
+     "28 km"
+    ]
+   ],
+   "en": 217.32,
+   "dur": 6.5
+  },
+  {
+   "tipo": "sonido",
+   "en": 217.37,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "etapa",
+   "ruta": "From Porto",
+   "num": "03 / 05",
+   "antetitulo": "Day 03",
+   "tramo": "Barcelos → Ponte de Lima",
+   "datos": [
+    [
+     "Distance",
+     "33 km"
+    ],
+    [
+     "Level",
+     "The longest day"
+    ]
+   ],
+   "en": 232.34,
+   "dur": 6.5
+  },
+  {
+   "tipo": "sonido",
+   "en": 232.39,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "etapa",
+   "ruta": "From Porto",
+   "num": "04 / 05",
+   "antetitulo": "Day 04",
+   "tramo": "Ponte de Lima → Rubiães",
+   "datos": [
+    [
+     "Distance",
+     "18 km"
+    ],
+    [
+     "Climb",
+     "+315 m in 4.2 km"
+    ]
+   ],
+   "en": 244.58,
+   "dur": 8.0
+  },
+  {
+   "tipo": "sonido",
+   "en": 244.63,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 260.32,
+   "dur": 3.0,
+   "src": "s2/b/caminando-llegada.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "etapa",
+   "ruta": "From Porto",
+   "num": "05 / 05",
+   "antetitulo": "Day 05",
+   "tramo": "Rubiães → Tui",
+   "datos": [
+    [
+     "Distance",
+     "20 km"
+    ]
+   ],
+   "en": 261.88,
+   "dur": 4.4
+  },
+  {
+   "tipo": "sonido",
+   "en": 261.93,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 266.4,
+   "dur": 4.0,
+   "src": "s2/b/tui-2.jpeg",
+   "desde": 0.0
+  },
+  {
+   "tipo": "consejo",
+   "en": 270.68,
+   "dur": 5.0,
+   "antetitulo": "Good to know",
+   "titulo": "Spain is one hour ahead",
+   "texto": "Don't miss your dinner reservation"
+  },
+  {
+   "tipo": "sonido",
+   "en": 270.73,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "aviso",
+   "en": 288.7,
+   "dur": 7.0,
+   "antetitulo": "Albergues",
+   "titulo": "First come, first served",
+   "texto": "In spring and summer the beds go quickly"
+  },
+  {
+   "tipo": "sonido",
+   "en": 288.75,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "servicio",
+   "en": 305.82,
+   "dur": 6.5,
+   "icono": "casa",
+   "antetitulo": "Book ahead",
+   "titulo": "Hotels and rural houses",
+   "texto": "Your own room and bathroom every night"
+  },
+  {
+   "tipo": "sonido",
+   "en": 305.87,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 306.66,
+   "dur": 1.86,
+   "src": "s2/b/hotel.mp4",
+   "desde": 0.0,
+   "completo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 308.12,
+   "dur": 3.0,
+   "src": "s2/b/35.mp4",
+   "desde": 0.0,
+   "completo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 310.72,
+   "dur": 2.92,
+   "src": "s2/b/185.mp4",
+   "desde": 0.0,
+   "completo": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 315.12,
+   "dur": 2.4,
+   "src": "s2/b/188.mp4",
+   "desde": 0.0,
+   "velocidad": 0.929,
+   "sinSalida": true
+  },
+  {
+   "tipo": "servicio",
+   "en": 315.12,
+   "dur": 5.5,
+   "icono": "maleta",
+   "antetitulo": "Included",
+   "titulo": "Luggage transfer",
+   "texto": "Your suitcase waits at the next hotel"
+  },
+  {
+   "tipo": "sonido",
+   "en": 315.17,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 317.12,
+   "dur": 2.3,
+   "src": "s2/b/186.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 320.72,
+   "dur": 3.6,
+   "src": "s2/b/chciha-poneidno-mochila-con-logo-snatiagoways.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 326.12,
+   "dur": 3.0,
+   "src": "s2/b/212.mp4",
+   "desde": 0.0,
+   "velocidad": 0.703
+  },
+  {
+   "tipo": "lista",
+   "en": 329.58,
+   "dur": 3.86,
+   "titulo": "Also included",
+   "items": [
+    [
+     "Pilgrim's credential",
+     0.3
+    ],
+    [
+     "24/7 support",
+     1.2
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 329.63,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "banda",
+   "en": 333.64,
+   "dur": 7.5,
+   "antetitulo": "Free quote",
+   "titulo": "Ask for yours: link below",
+   "texto": "It only takes a couple of minutes"
+  },
+  {
+   "tipo": "sonido",
+   "en": 333.69,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "lista",
+   "en": 341.62,
+   "dur": 22.0,
+   "titulo": "The honest part",
+   "items": [
+    [
+     "33 km to Ponte de Lima",
+     1.76
+    ],
+    [
+     "The Labruja climb",
+     8.6
+    ],
+    [
+     "Busy from Redondela",
+     10.16
+    ],
+    [
+     "24 km on the last day",
+     16.31
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 341.67,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "lista",
+   "en": 365.59,
+   "dur": 8.0,
+   "titulo": "8 days from Tui",
+   "items": [
+    [
+     "Day 1: arrive",
+     2.4
+    ],
+    [
+     "Days 2 to 7: walk",
+     3.62
+    ],
+    [
+     "Day 8: Santiago",
+     4.58
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 365.64,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "consejo",
+   "en": 385.17,
+   "dur": 4.0,
+   "antetitulo": "Tip",
+   "titulo": "Leave one day free at the end"
+  },
+  {
+   "tipo": "sonido",
+   "en": 385.22,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 387.07,
+   "dur": 1.96,
+   "src": "s2/b/planos-recurso-4.mp4",
+   "desde": 3.25
+  },
+  {
+   "tipo": "recurso",
+   "en": 390.61,
+   "dur": 1.96,
+   "src": "s2/b/planos-recurso-4.mp4",
+   "desde": 7.25
+  },
+  {
+   "tipo": "lista",
+   "en": 406.03,
+   "dur": 20.0,
+   "titulo": "Getting there",
+   "items": [
+    [
+     "Porto airport",
+     0.3
+    ],
+    [
+     "Vigo airport, 30 min from Tui",
+     5.68
+    ],
+    [
+     "Santiago airport",
+     12.86
+    ],
+    [
+     "Private transfers",
+     18.92
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 406.08,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "banda",
+   "en": 427.45,
+   "dur": 6.0,
+   "antetitulo": "From Tui",
+   "titulo": "Moderate",
+   "texto": "No big mountains, just gentle ups and downs"
+  },
+  {
+   "tipo": "sonido",
+   "en": 427.5,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 431.93,
+   "dur": 2.21,
+   "src": "s2/b/planos-recurso-3.mp4",
+   "desde": 0
+  },
+  {
+   "tipo": "recurso",
+   "en": 440.05,
+   "dur": 3.9,
+   "src": "s2/b/atando-botas.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 445.33,
+   "dur": 3.0,
+   "src": "s2/b/botas.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "lista",
+   "en": 446.95,
+   "dur": 15.0,
+   "titulo": "The essentials",
+   "items": [
+    [
+     "Broken-in trail shoes, never new",
+     0.2
+    ],
+    [
+     "2 or 3 pairs of walking socks",
+     3.36
+    ],
+    [
+     "Blister plasters",
+     6.44
+    ],
+    [
+     "Light rain jacket",
+     8.04
+    ],
+    [
+     "Hat and sunscreen",
+     9.16
+    ],
+    [
+     "Small daypack",
+     10.36
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 447.0,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 462.61,
+   "dur": 3.0,
+   "src": "s2/b/219.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "banda",
+   "en": 462.61,
+   "dur": 4.3,
+   "antetitulo": "Spring and autumn",
+   "titulo": "Ideal",
+   "texto": "Mild temperatures and green landscapes"
+  },
+  {
+   "tipo": "sonido",
+   "en": 462.66,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "banda",
+   "en": 467.11,
+   "dur": 2.98,
+   "antetitulo": "Summer",
+   "titulo": "Lively",
+   "texto": "But hotter and busier"
+  },
+  {
+   "tipo": "sonido",
+   "en": 467.16,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 470.29,
+   "dur": 4.0,
+   "src": "s2/b/fuego.mp4",
+   "desde": 0.5
+  },
+  {
+   "tipo": "banda",
+   "en": 470.29,
+   "dur": 4.6,
+   "antetitulo": "Winter",
+   "titulo": "Quiet",
+   "texto": "Beautiful, but rainy: pack well"
+  },
+  {
+   "tipo": "sonido",
+   "en": 470.34,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "lista",
+   "en": 475.13,
+   "dur": 12.0,
+   "titulo": "What to eat",
+   "items": [
+    [
+     "Francesinha in Porto",
+     1.32
+    ],
+    [
+     "Bacalhau and vinho verde",
+     4.46
+    ],
+    [
+     "Octopus and empanada",
+     7.88
+    ],
+    [
+     "Padrón peppers",
+     9.18
+    ],
+    [
+     "Tarta de Santiago",
+     10.72
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 475.18,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 483.01,
+   "dur": 2.2,
+   "src": "s2/b/pulpo.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 487.51,
+   "dur": 3.2,
+   "src": "s2/b/caldo-gallego.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "banda",
+   "en": 487.51,
+   "dur": 5.5,
+   "antetitulo": "Look out for",
+   "titulo": "The pilgrim's menu",
+   "texto": "Three courses and wine"
+  },
+  {
+   "tipo": "sonido",
+   "en": 487.56,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 499.01,
+   "dur": 3.0,
+   "src": "s2/b/213.mp4",
+   "desde": 0.0,
+   "velocidad": 0.917
+  },
+  {
+   "tipo": "recurso",
+   "en": 506.85,
+   "dur": 1.8,
+   "src": "s2/b/v69.mp4",
+   "desde": 0.0,
+   "ventana": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 508.25,
+   "dur": 2.6,
+   "src": "s2/b/201.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 510.65,
+   "dur": 3.5,
+   "src": "s2/b/v68.mp4",
+   "desde": 0.0,
+   "velocidad": 0.831,
+   "ventana": true
+  },
+  {
+   "tipo": "pregunta",
+   "en": 514.77,
+   "dur": 5.0,
+   "titulo": "Will I get lost?",
+   "texto": "Honestly, it's very hard"
+  },
+  {
+   "tipo": "sonido",
+   "en": 514.82,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 518.85,
+   "dur": 3.0,
+   "src": "s2/b/pareja-mayor-mojon.mp4",
+   "desde": 0.0,
+   "velocidad": 0.863
+  },
+  {
+   "tipo": "pregunta",
+   "en": 529.11,
+   "dur": 7.06,
+   "titulo": "Is it safe to walk alone?",
+   "texto": "Yes, a very safe route"
+  },
+  {
+   "tipo": "sonido",
+   "en": 529.16,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 533.55,
+   "dur": 3.0,
+   "src": "s2/b/211.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "pregunta",
+   "en": 536.37,
+   "dur": 5.6,
+   "titulo": "Do I need Spanish?",
+   "texto": "No, you'll manage in English"
+  },
+  {
+   "tipo": "sonido",
+   "en": 536.42,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "pregunta",
+   "en": 542.31,
+   "dur": 6.2,
+   "titulo": "Can I take a rest day?",
+   "texto": "Pontevedra is perfect for it"
+  },
+  {
+   "tipo": "sonido",
+   "en": 542.36,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "consejo",
+   "en": 548.73,
+   "dur": 4.0,
+   "antetitulo": "My best tip",
+   "titulo": "Start early"
+  },
+  {
+   "tipo": "sonido",
+   "en": 548.78,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 557.77,
+   "dur": 2.59,
+   "src": "s2/b/plaza-peregrinos.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "pregunta",
+   "en": 565.33,
+   "dur": 7.5,
+   "titulo": "Tui or Porto?",
+   "texto": "Tell us in the comments"
+  },
+  {
+   "tipo": "sonido",
+   "en": 565.38,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  }
+ ]
+}
