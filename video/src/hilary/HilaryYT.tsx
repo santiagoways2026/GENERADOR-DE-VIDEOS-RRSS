@@ -464,7 +464,7 @@ const Portada: React.FC<{ titulo: [string, string]; dur: number }> = ({ titulo, 
   return (
     <AbsoluteFill style={{ backgroundColor: paleta.blanco, opacity: s, alignItems: "center", justifyContent: "center", fontFamily }}>
       <div style={{ display: "flex", alignItems: "center", gap: 56 }}>
-        <Img src={staticFile("logo/santiago-ways-verde.png")} style={{ height: 170, opacity: e }} />
+        <Img src={staticFile("logo/santiago-ways-verde.png")} style={{ height: 150, opacity: e }} />
         {/* la barra crece con scaleY dentro de una caja de alto fijo: si crece su alto, el bloque se recentra cada fotograma y el logo tiembla */}
         <div style={{ width: 5, height: 300, background: paleta.verdeWays, borderRadius: 4, transform: `scaleY(${e})` }} />
         <div style={{ fontSize: 76, fontWeight: 800, color: paleta.sendero, lineHeight: 1.1, whiteSpace: "nowrap", opacity: e, transform: `translateX(${(1 - e) * -30}px)` }}>
@@ -520,7 +520,7 @@ const CierreBrandbook: React.FC<{ dur: number }> = ({ dur }) => {
   return (
     <AbsoluteFill style={{ backgroundColor: paleta.blanco, opacity: fondo, alignItems: "center", justifyContent: "center", fontFamily }}>
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 64, opacity: s }}>
-        <Img src={staticFile("logo/santiago-ways-verde.png")} style={{ height: 190, opacity: e1, transform: `translateY(${(1 - e1) * 30}px)` }} />
+        <Img src={staticFile("logo/santiago-ways-verde.png")} style={{ height: 168, opacity: e1, transform: `translateY(${(1 - e1) * 30}px)` }} />
         <div style={{ opacity: e2, transform: `translateY(${(1 - e2) * 30}px)`, display: "flex", alignItems: "center", gap: 24, background: paleta.verdeWays, color: paleta.blanco, borderRadius: 999, padding: "20px 56px 20px 22px" }}>
           <div style={{ width: 80, height: 80, borderRadius: 999, background: paleta.blanco, display: "flex", alignItems: "center", justifyContent: "center" }}>
             <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#7AA606" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
@@ -550,7 +550,7 @@ const Enlace: React.FC<{ p: Pieza }> = ({ p }) => {
           <path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" />
         </svg>
       </div>
-      <Palabras t={(p.texto as string) ?? "Link in the description"} desde={4} />
+      <span><Palabras t={(p.texto as string) ?? "Link in the description"} desde={4} /></span>
     </div>
   );
 };
