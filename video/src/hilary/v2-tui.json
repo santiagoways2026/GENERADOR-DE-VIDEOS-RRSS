@@ -596,6 +596,13 @@
    "vol": 0.3
   },
   {
+   "tipo": "recurso",
+   "en": 239.06,
+   "dur": 5.32,
+   "src": "s2/b/ponte-de-lima.jpg",
+   "desde": 0.0
+  },
+  {
    "tipo": "etapa",
    "ruta": "From Porto",
    "num": "04 / 05",

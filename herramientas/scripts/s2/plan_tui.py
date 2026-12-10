@@ -93,6 +93,7 @@ mapa(t('starting in porto') - 0.2, B + 'mapa-oporto.mp4', 0.3, 9.0, 1.6)
 rec(t('you leave the city'), 2.6, B + '218.mp4', 0.0)
 rec(t('green countryside'), 3.0, B + 'perosna-spro-el-cmaino-sonriendo.mp4', 0.0)
 rec(t('barcelos is the home'), 5.5, B + 'gallo-barcelos.jpg', encuadre='50% 18%')   # foto cuadrada: arriba, para no cortar la cresta
+rec(t('with its part'), min(6.0, t('day four') - 0.2 - t('with its part')), B + 'ponte-de-lima.jpg')   # el puente medio romano
 rec(t('enjoy the views'), 3.0, B + 'caminando-llegada.mp4', 0.0)
 rec(t('you cross the bridge over'), 4.0, B + 'tui-2.jpeg', 0.0)
 # Dónde dormir
