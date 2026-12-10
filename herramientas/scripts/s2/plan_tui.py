@@ -77,6 +77,8 @@ rec(t('a sign on the left'), 3.0, B + 'panel-camino.mp4', 0.0)
 rec(t('a quiet path follows'), 7.0, PR3, 10.0)                  # sendero junto al río
 # Etapa 2: Redondela, muchos más peregrinos
 rec(t('and from here youll meet'), 2.2, PR3, 3.75)
+# Etapa 3: Pontevedra, cuando la nombra
+rec(t('its a short day') + 0.3, 4.5, B + 'pontevedra.jpg')
 # Etapa 4: viñedos y bosques
 rec(t('vineyards forests'), 3.0, B + 'pareja-sendero.mp4', 0.0)
 # Etapa 5: pimientos de Padrón (comida solo cuando habla de comida)

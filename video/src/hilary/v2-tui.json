@@ -303,6 +303,13 @@
    "vol": 0.3
   },
   {
+   "tipo": "recurso",
+   "en": 142.16,
+   "dur": 4.5,
+   "src": "s2/b/pontevedra.jpg",
+   "desde": 0.0
+  },
+  {
    "tipo": "etapa",
    "ruta": "From Tui",
    "num": "04 / 06",
