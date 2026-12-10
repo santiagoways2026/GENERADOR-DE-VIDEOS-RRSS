@@ -754,13 +754,13 @@
    },
    {
     "en": 27.88,
-    "dur": 2.4,
+    "dur": 3.08,
     "src": "cesar-v/Vertical/v104.mp4",
     "desde": 0.0
    },
    {
     "en": 30.91,
-    "dur": 2.6,
+    "dur": 3.56,
     "src": "cesar-v/Vertical/112.mp4",
     "desde": 0.0
    }
@@ -1271,7 +1271,7 @@
    },
    {
     "en": 17.46,
-    "dur": 2.6,
+    "dur": 3.11,
     "src": "cesar-v/Vertical/v113.mp4",
     "desde": 0.0
    }
@@ -2223,7 +2223,7 @@
    },
    {
     "en": 24.62,
-    "dur": 1.55,
+    "dur": 2.05,
     "src": "cesar-v/Vertical/v183.mp4",
     "desde": 0.0
    }
@@ -4299,7 +4299,7 @@
    },
    {
     "en": 24.89,
-    "dur": 2.4,
+    "dur": 2.77,
     "src": "cesar-v/Vertical/v21.mp4",
     "desde": 0.0
    },
@@ -4311,7 +4311,7 @@
    },
    {
     "en": 33.5,
-    "dur": 1.63,
+    "dur": 2.13,
     "src": "cesar-v/Vertical/v113.mp4",
     "desde": 0.0
    }
@@ -4830,9 +4830,10 @@
    },
    {
     "en": 96.16,
-    "dur": 2.1,
+    "dur": 2.38,
     "src": "cesar-v/Vertical/v142.mp4",
-    "desde": 0.0
+    "desde": 0.0,
+    "velocidad": 0.903
    },
    {
     "en": 98.49,
@@ -4878,9 +4879,10 @@
    },
    {
     "en": 177.95,
-    "dur": 1.7,
+    "dur": 2.62,
     "src": "cesar-v/Vertical/v191.mp4",
-    "desde": 0.0
+    "desde": 0.0,
+    "velocidad": 0.668
    }
   ],
   "palabras": [
@@ -6910,9 +6912,10 @@
    },
    {
     "en": 26.92,
-    "dur": 2.1,
+    "dur": 2.46,
     "src": "cesar-v/Vertical/v142.mp4",
-    "desde": 0.0
+    "desde": 0.0,
+    "velocidad": 0.874
    },
    {
     "en": 29.33,
@@ -6934,7 +6937,7 @@
    },
    {
     "en": 46.04,
-    "dur": 2.4,
+    "dur": 2.72,
     "src": "cesar-v/Vertical/v183.mp4",
     "desde": 0.0
    },
@@ -6988,9 +6991,10 @@
    },
    {
     "en": 90.62,
-    "dur": 1.7,
+    "dur": 2.61,
     "src": "cesar-v/Vertical/v191.mp4",
-    "desde": 0.0
+    "desde": 0.0,
+    "velocidad": 0.67
    }
   ],
   "palabras": [
@@ -8146,7 +8150,7 @@
    },
    {
     "en": 68.96,
-    "dur": 1.74,
+    "dur": 2.24,
     "src": "cesar-v/Vertical/v190.mp4",
     "desde": 0.0
    }
@@ -8797,7 +8801,7 @@
    },
    {
     "en": 18.56,
-    "dur": 2.4,
+    "dur": 2.91,
     "src": "cesar-v/Vertical/v24.mp4",
     "desde": 0.0
    },
@@ -9626,9 +9630,10 @@
    },
    {
     "en": 18.45,
-    "dur": 1.7,
+    "dur": 2.62,
     "src": "cesar-v/Vertical/v191.mp4",
-    "desde": 0.0
+    "desde": 0.0,
+    "velocidad": 0.668
    }
   ],
   "palabras": [
@@ -9919,7 +9924,7 @@
   "recursos": [
    {
     "en": 8.0,
-    "dur": 2.4,
+    "dur": 2.59,
     "src": "cesar-v/Vertical/v115.mp4",
     "desde": 0.0
    },
@@ -10296,7 +10301,7 @@
    },
    {
     "en": 14.41,
-    "dur": 1.92,
+    "dur": 2.42,
     "src": "cesar-v/Vertical/v106.mp4",
     "desde": 0.0
    }
@@ -10559,7 +10564,7 @@
   "recursos": [
    {
     "en": 7.49,
-    "dur": 2.4,
+    "dur": 3.28,
     "src": "cesar-v/Vertical/v174.mp4",
     "desde": 0.0
    }

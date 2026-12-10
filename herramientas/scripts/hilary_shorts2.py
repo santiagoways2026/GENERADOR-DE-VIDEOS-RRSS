@@ -402,6 +402,19 @@ def construir(sid):
             recursos.append({"en": round(t0, 2), "dur": d, "src": relleno, "desde": 0.0})
         t = t0 + d + 0.1
     recursos.sort(key=lambda r: r["en"])
+    # Sin fogonazos de Hilary de medio segundo: entre dos recursos casi pegados,
+    # el primero se alarga hasta el siguiente; y el último, si acaba poco antes
+    # de la cartela final, se alarga hasta ella (frenándolo si el clip no da más).
+    for k, r in enumerate(recursos):
+        hasta = recursos[k + 1]["en"] if k + 1 < len(recursos) else total + 0.1
+        hueco = hasta - (r["en"] + r["dur"])
+        limite = 0.7 if k + 1 < len(recursos) else 1.5
+        if 0 < hueco < limite:
+            nueva = round(hasta - r["en"] + (0.05 if k + 1 < len(recursos) else 0), 2)
+            disp = duracion(r["src"]) - r.get("desde", 0) - 0.05
+            if nueva > disp:
+                r["velocidad"] = round(max(0.6, disp / nueva), 3)
+            r["dur"] = nueva
     cartelas = []
     if s.get("etapas"):
         for i, p in enumerate(pal):
