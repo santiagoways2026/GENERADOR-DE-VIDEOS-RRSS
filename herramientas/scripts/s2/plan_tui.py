@@ -5,10 +5,10 @@ transcripción (/home/user/trabajo/s2/palabras.json). Genera
 video/src/hilary/v2-tui.json (composición HilaryYT-v2-tui).
 """
 import json, re, subprocess
-W = json.load(open('/home/user/trabajo/s2/palabras.json'))
+W = json.load(open('/home/user/trabajo/s2/palabras_v2.json'))   # v2: base sin el tropiezo de 0:36 ni el 'Porto de...' de 3:27
 # Whisper se inventó una lista de nombres (el prompt) entre 59,4 y 60,0: fuera
 W = [w for w in W if not (59.3 <= w[0] < 60.0)]
-TOTAL = 585.6667
+TOTAL = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', '/home/user/GENERADOR-DE-VIDEOS-RRSS/video/public/s2/base.mp4'], capture_output=True, text=True).stdout)
 P = '/home/user/GENERADOR-DE-VIDEOS-RRSS/video/public/'
 toks = [re.sub(r"[^a-z0-9]", "", w[2].lower()) for w in W]
 
@@ -74,8 +74,10 @@ rec(t('collect two stamps'), 2.0, B + 'sellando-credencial.mp4', 0.0)
 rec(t('receive the compostela'), 2.3, B + 'compostela-sellada.mp4', 0.0)
 rec(t('the credential is included'), 2.4, PR4, 0.0)            # credencial llena de sellos
 # Etapa 1: el mapa de Tui hasta O Porriño
-mapa(t('stage one tui') - 0.2, B + 'camino-portuguestui-bb27-h-en.mp4', 0.3, 6.6, 1.0)
-rec(t('a sign on the left'), 3.0, B + 'panel-camino.mp4', 0.0)
+# Entero y desde el principio (nota de la persona): título, ruta completa y título final, a 1,8
+mapa(t('stage one tui') - 0.2, B + 'camino-portuguestui-bb27-h-en.mp4', 0.0, 20.55, 1.8)
+FIN_TUI = t('stage one tui') - 0.2 + 20.55 / 1.8
+rec(max(t('a sign on the left'), FIN_TUI + 0.1), 2.6, B + 'panel-camino.mp4', 0.0)
 rec(t('a quiet path follows'), 7.0, PR3, 10.0)                  # sendero junto al río
 # Etapa 2: Redondela, muchos más peregrinos
 rec(t('and from here youll meet'), 2.2, PR3, 3.75)
