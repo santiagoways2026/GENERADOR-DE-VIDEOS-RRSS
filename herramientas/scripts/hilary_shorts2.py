@@ -43,7 +43,18 @@ CTA = 3.0   # cartela final blanca con el logo y "Follow us"
 # Mapas verticales (configurador, en español; los que hay en el Drive de Script 1).
 MAPAS = {"costa": "hilary1/mapas-v/costa-porto-limpio.mp4", "baiona": "hilary1/mapas-v/costa-baiona-limpio.mp4", "central": "hilary1/mapas-v/central-porto-limpio.mp4"}   # sin el crédito de imágenes de abajo
 # Clips del Camino para cubrir los tramos largos de Hilary a cámara.
-RELLENO = ["112", "v106", "v111", "v113", "v115", "v116", "v135", "v136", "v138", "v142", "v144", "v174", "v183", "v193", "v21", "v06", "v09", "v16", "v104", "v22", "v190"]
+# Solo peregrinos caminando, sin ningún sitio reconocible: un relleno no puede
+# contradecir lo que se dice (antes salían la capilla, la Puerta Santa, el mojón
+# de 53,8 km o la casa rural en frases que hablaban de otra cosa).
+RELLENO = ["112", "v113", "v100", "v101", "v183", "v174", "v182", "v192", "v193", "v135", "v136", "v137", "v141", "v142", "v184",
+           "v196", "v40", "v42", "v44", "v46", "v47", "v48", "v49", "v50", "v58", "v67", "v68", "v69", "v70", "v120", "v121", "v107"]
+# Palabras que el relleno no puede tapar: nombran algo concreto que un clip de
+# gente andando contradice (el barco, el viento, el mar, una ciudad, el vino...).
+BLOQUEO = ["boat", "tide", "river", "miño", "wind", "beach", "beaches", "ocean", "sea", "atlantic", "sunset", "sunsets", "coast", "port", "wine",
+           "cellars", "douro", "vigo", "city", "europe", "airport", "airports", "remains", "james", "legend", "monastery", "oia", "silleiro",
+           "cíes", "santa", "luzia", "basilica", "funicular", "cathedral", "towers", "porto", "baiona", "redondela", "bridge", "food", "funicular"]
+# Clips propios en horizontal pasados a vertical (video/public/hilary1v, Drive del vídeo largo).
+H1V = "hilary1v/"
 
 ARREGLOS = [
     ("we're the most popular", "Or the most popular"),
@@ -84,13 +95,13 @@ SHORTS = {
         tramos=[("a lot of people think", "really feel looked after", 227)],
         titulo=["The #1 mistake on", "the [Coastal Camino]"],
         cartelas=[("served", 4.5, "Public albergues", "First come, first served"), ("advance", 4.5, "The other way", "Hotels booked in advance")],
-        recursos=[("25", "v115", 2.6), ("bed", "v104", 2.6), ("rural", "v09", 2.6), ("own", "v04", 2.4), ("family", "v27", 2.2), ("backpack", "v178", 2.4)]),
+        recursos=[("25", "v183", 2.6), ("bunk", "v03", 2.4), ("rural", "v09", 2.6), ("own", "v04", 2.4), ("family", "v27", 2.2), ("backpack", "v178", 2.4)]),
     "h02-porto-o-baiona": dict(
         tramos=[("so you really have two options", "not a race", 668)],
         titulo=["Porto or Baiona?", "[Two ways] to walk it"],
         mapas=[("260", "costa", 5.0), ("120", "baiona", 5.0)],
         cartelas=[],   # los mapas ya dan la ruta y los km
-        recursos=[("coastal", "v106", 2.6), ("santiago", "v190", 2.6), ("compostela", "v186", 2.4), ("rest", "112", 2.6)]),
+        recursos=[("coastal", H1V + "costa-dron", 2.6), ("santiago", "v190", 2.6), ("compostela", "v186", 2.4), ("rest", "112", 2.6)]),
     "h03-compostela": dict(
         tramos=[("new to the camino", "receive the compostela", 705), ("if you can walk four", "you can do this", 406)],
         titulo=["Your first Camino?", "[You can do this]"],
@@ -101,7 +112,7 @@ SHORTS = {
         titulo=["5 honest things about", "the [Coastal Camino]"],
         cartelas=[("stronger", 2.2, "First", "The sun"), ("second", 3.0, "Second", "The wind"), ("boat", 3.5, "Third", "The boat at Caminha"),
                   ("31", 3.5, "Fourth", "A Guarda to Baiona, 31 km"), ("rain", 3.0, "Fifth", "The rain")],
-        recursos=[("jacket", "v188", 2.4)]),
+        recursos=[("wind", H1V + "peregrino-olas", 2.6), ("jacket", "v188", 2.4)]),
     "h05-zapatillas-nuevas": dict(
         tramos=[("walk a little in the weeks", "adapted to your pace", 406)],
         titulo=["Never walk the Camino", "in [brand new shoes]"],
@@ -116,7 +127,7 @@ SHORTS = {
         tramos=[("spring is the most beautiful", "the time that fits you", 457)],
         titulo=["The best time to", "walk [the Camino]"],
         cartelas=[("spring", 3.0, "Spring", "Green and mild"), ("summer", 3.0, "Summer", "Lively, long days"), ("autumn", 3.0, "Autumn", "Quieter, softer"), ("winter", 3.0, "Winter", "Real peace")],
-        recursos=[("green", "v111", 2.4), ("sunsets", "v104", 2.4), ("authentic", "v193", 2.4), ("peace", "v118", 2.6)]),
+        recursos=[("green", "v111", 2.4), ("sunsets", H1V + "playas-acantilados", 2.6), ("authentic", "v193", 2.4), ("peace", "v118", 2.6)]),
     "h08-comida": dict(
         tramos=[("as for food", "very fair price", 450)],
         titulo=["What to eat on the", "[Portuguese Camino]"],
@@ -133,19 +144,20 @@ SHORTS = {
         tramos=[("stage 5 via praia", "split it in two for you", 19, ETAPAS_3_6[3])],
         titulo=["Crossing into Spain", "[by boat]"],
         cartelas=[("tide", 4.5, "Tip", "Check the boat times the day before")],
-        recursos=[("oia", "v21", 2.4), ("views", "v189", 2.4), ("split", "v113", 2.4)]),
+        recursos=[("monastery", H1V + "monasterio-oia", 1.7), ("cabo", H1V + "cabo-silleiro", 1.8), ("cíes", H1V + "playas-acantilados", 2.4), ("split", "v113", 2.4)]),
     "h11-las-12-etapas": dict(
         tramos=ETAPA_1_2 + [ETAPAS_3_6, ETAPAS_7_12],
         titulo=["All [12 stages]", "of the Coastal Camino"], etapas=True,
         mapas=[("beaches", "costa", 5.0)],
-        recursos=[("boardwalks", "v106", 2.4), ("basilica", "v19", 2.4), ("pine", "v116", 2.4), ("monastery", "v21", 2.4), ("promenades", "v144", 2.4), ("galicia's", "v24", 2.2),
-                  ("pilgrims", "v135", 2.4), ("bridge", "v06", 2.6), ("villages", "v111", 2.4), ("legend", "v122", 2.4), ("towers", "v190", 2.6),
+        recursos=[("boardwalks", H1V + "costa-dron", 2.4), ("ocean", H1V + "playas-acantilados", 2.4), ("santa", H1V + "santa-luzia", 2.6), ("pine", "v116", 2.4),
+                  ("monastery", H1V + "monasterio-oia", 1.7), ("cabo", H1V + "cabo-silleiro", 1.8), ("beaches", H1V + "playas-acantilados", 2.4),
+                  ("promenades", H1V + "costa-dron", 2.4), ("pilgrims", "v135", 2.4), ("villages", "v111", 2.4), ("towers", "v190", 2.6),
                   ("stones", "v191", 2.8)]),
     "h12-baiona-santiago": dict(
         tramos=[ETAPAS_7_12],
         titulo=["Baiona to Santiago:", "[the last 120 km]"], etapas=True,
         mapas=[("here", "baiona", 5.0)],
-        recursos=[("promenades", "v144", 2.4), ("galicia's", "v24", 2.2), ("pilgrims", "v135", 2.4), ("bridge", "v06", 2.6), ("villages", "v111", 2.4), ("legend", "v122", 2.4),
+        recursos=[("beaches", H1V + "playas-acantilados", 2.4), ("promenades", H1V + "costa-dron", 2.4), ("pilgrims", "v135", 2.4), ("villages", "v111", 2.4),
                   ("towers", "v190", 2.6), ("stones", "v191", 2.8)]),
     "h13-12-etapas-60s": dict(
         tramos=[("this is the portuguese coastal camino", "portuguese coastal camino", 640),
@@ -154,20 +166,20 @@ SHORTS = {
                 ("stage 6", "around 31 kilometers", 49), ("stage 7", "around 25 kilometers", 83), ("stage 8 vo to arca day", "around 23 kilometers", 120),
                 ("stage 9", "around 12 kilometers", 138), ("stage 10", "around 22 kilometers", 149), ("stage 11", "around 19 kilometers", 181),
                 ("stage 12", "the most emotional day", 197)],
-        titulo=["The Coastal Camino,", "[stage by stage]"], etapas=True, cortas=True,
+        titulo=["12 stages of the Coastal Camino", "[in under 2 minutes]"], etapas=True, cortas=True,
         mapas=[("around", "costa", 4.5)],
         recursos=[("emotional", "v190", 2.4)]),
     "h14-llegar-al-inicio": dict(
         tramos=[("getting to the start is easy", "buses or trains", 378)],
         titulo=["How to get to", "the [start of the Camino]"],
         cartelas=[("airport", 4.5, "Starting in Porto", "Porto Airport, then the metro"), ("vigo", 4.5, "Starting in Baiona", "Vigo Airport, 40 min away")],
-        recursos=[("europe", "v24", 2.4), ("transfers", "v02", 2.4)]),
+        recursos=[("transfers", "v02", 2.4)]),
     "h15-costa-o-central": dict(
         tramos=[("coastal or central choose the coast", "both meet in redondella", 567), ("so porto or bayona", "every single one", 602)],
         titulo=["Coastal or Central?", "[Porto or Baiona?]"],
         mapas=[("central", "central", 5.0)],
         cartelas=[("sea", 4.0, "The coast", "Sea views, a bit more wind"), ("forests", 4.0, "The central route", "Forests, villages, shorter")],
-        recursos=[("sea", "v144", 2.4), ("forests", "v111", 2.4), ("redondella", "v135", 2.2)]),
+        recursos=[("sea", H1V + "playas-acantilados", 2.4), ("forests", "v111", 2.4)]),
     "h16-etapa-12": dict(
         tramos=[("stage 12 padron to santiago", "stay there for a while", 197, [("the first glimpse of the cathedral", "the first glimpse of the cathedral", 201)])],
         titulo=["The last day", "[into Santiago]"],
@@ -181,14 +193,13 @@ SHORTS = {
     "h18-oporto": dict(
         tramos=[("the coastal camino officially begins in porto", "walks with you for days", 727)],
         titulo=["Porto: where the", "[Coastal Camino] begins"],
-        mapas=[("atlantic", "costa", 4.5)],
         cartelas=[("cobbled", 4.5, "Porto", "Cobbled streets, the Douro, port wine")],
-        recursos=[("atlantic", "v106", 2.4)]),
+        recursos=[("cobbled", H1V + "oporto-ribeira", 3.9), ("atlantic", H1V + "peregrino-olas", 2.6)]),
     "h19-es-seguro": dict(
-        tramos=[("it's also a very safe route", "very few of them feel lonely", 541)],
+        tramos=[("will i get lost", "very few of them feel lonely", 541, [("and watching that number and", "watching that number go", 541)])],
         titulo=["Is the Camino safe", "[to walk alone?]"],
         cartelas=[("alone", 4.0, "Walking alone?", "Very safe, rarely lonely")],
-        recursos=[("pilgrims", "v135", 2.2), ("alone", "v174", 2.4)]),
+        recursos=[("scallop", "v140", 2.4), ("kilometers", "v16", 2.4), ("pilgrims", "v135", 2.2), ("alone", "v174", 2.4)]),
 }
 
 
@@ -197,6 +208,10 @@ def sh(*a, **k):
 
 
 W = json.load(open(PALABRAS))
+# En 747,1 Whisper pega "Stage" a un balbuceo; el "Stage 1" bueno empieza en 749,3 (short 11 y 13).
+for _w in W:
+    if abs(_w[0] - 747.1) < 0.15 and _w[2].strip().lower() == "stage":
+        _w[0], _w[1] = 749.3, 749.5
 NORM = [re.sub(r"[^\w']", "", w[2].lower()) for w in W]
 
 
@@ -309,6 +324,18 @@ def arreglar(pal):
         if not hecho:
             out.append(pal[i])
             i += 1
+    # Whisper separa los compuestos ("family -run", "last -minute"): se juntan.
+    junto = []
+    for p in out:
+        if junto and p["t"].startswith("-"):
+            junto[-1] = {"t": junto[-1]["t"] + p["t"], "en": junto[-1]["en"], "fin": p["fin"]}
+        else:
+            junto.append(dict(p))
+    out = junto
+    # Palabra repetida al cambiar de frase ("waiting for you You just"): le falta el punto.
+    for a, b in zip(out, out[1:]):
+        if a["t"].lower() == b["t"].lower() and b["t"][:1].isupper() and a["t"][-1:].isalpha():
+            a["t"] += "."
     for p in out:
         if re.sub(r"[^\w]", "", p["t"].lower()) == "camino":
             p["t"] = "C" + p["t"][1:]
@@ -388,7 +415,7 @@ def construir(sid):
         recursos.append({"en": round(t0, 2), "dur": d, "src": csrc, "desde": desde, "mapa": True})
     mapas = list(recursos)
     for clave, clip, dur in s.get("recursos", []):
-        csrc = V + clip + ".mp4"
+        csrc = (clip if "/" in clip else V + clip) + ".mp4"
         dmax = duracion(csrc) - 0.1
         m = [p for p in pal if re.sub(r"[^\w']", "", p["t"].lower()).startswith(clave.lower()) and p["en"] >= 3.8]
         if not m:
@@ -396,7 +423,11 @@ def construir(sid):
             continue
         t0 = m[0]["en"] - 0.15
         d = round(min(dur, dmax, total - t0 - 0.4), 2)
-        if any(t0 < r["en"] + r["dur"] + 0.3 and r["en"] < t0 + d + 0.3 for r in recursos):
+        choca = [r for r in recursos if t0 < r["en"] + r["dur"] + 0.3 and r["en"] < t0 + d + 0.3]
+        # Dos sitios seguidos ("the monastery of Oia, Cabo Silleiro"): el anterior se corta donde se nombra el siguiente.
+        if len(choca) == 1 and not choca[0].get("mapa") and t0 - choca[0]["en"] >= 0.6:
+            choca[0]["dur"] = round(t0 - choca[0]["en"], 2)
+        elif choca:
             continue
         if d >= 1.2:
             recursos.append({"en": round(t0, 2), "dur": d, "src": csrc, "desde": 0.0})
@@ -420,6 +451,11 @@ def construir(sid):
             break
         relleno = pool.pop(0)
         d = round(min(2.4, duracion(relleno) - 0.1, total - t0 - 1.2), 2)
+        tapa = [p for p in pal if p["en"] < t0 + d + 0.2 and p["fin"] > t0 - 0.2 and re.sub(r"[^\wíñ]", "", p["t"].lower()) in BLOQUEO]
+        if tapa:
+            pool.insert(0, relleno)
+            t = tapa[-1]["fin"] + 0.3
+            continue
         if d >= 1.4:
             recursos.append({"en": round(t0, 2), "dur": d, "src": relleno, "desde": 0.0})
         t = t0 + d + 0.1
