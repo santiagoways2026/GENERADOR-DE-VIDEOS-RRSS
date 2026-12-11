@@ -5,7 +5,7 @@ transcripción (/home/user/trabajo/s2/palabras.json). Genera
 video/src/hilary/v2-tui.json (composición HilaryYT-v2-tui).
 """
 import json, re, subprocess
-W = json.load(open('/home/user/trabajo/s2/palabras_v4.json'))   # v2: base sin el tropiezo de 0:36, el golpe de 2:44, el 'Porto de...' de 3:27 ni el primer plano mudo de 4:42; con la frase de 5:44 entera
+W = json.load(open('/home/user/trabajo/s2/palabras_v5.json'))   # v3: base sin el tropiezo de 0:36, el golpe de 2:44, el 'Porto de...' ni el 'Day one' repetido de 3:25 ni el primer plano mudo de 4:42; con la frase de 5:44 entera
 # Whisper se inventó una lista de nombres (el prompt) entre 59,4 y 60,0: fuera
 W = [w for w in W if not (59.3 <= w[0] < 60.0)]
 TOTAL = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', '/home/user/GENERADOR-DE-VIDEOS-RRSS/video/public/s2/base.mp4'], capture_output=True, text=True).stdout)
