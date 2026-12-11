@@ -90,8 +90,10 @@ rec(t('famous for its hot'), 4.0, B + 'fuentes-caldas.jpg')   # las fuentes term
 # Etapa 5: pimientos de Padrón (comida solo cuando habla de comida)
 rec(t('famous padron peppers'), 3.0, B + 'pimientos-d-epadron.mp4', 0.0)
 # Etapa 6: la llegada a la plaza del Obradoiro
-rec(t('and then finally'), 3.8, B + 'llegada-a-santiago.mp4', 2.0)
-rec(t('and then finally') + 3.8, 3.0, B + 'santiago-plaza-obradoiro-gente-abrazandose.mp4', 0.0)
+# Las estatuas solo hasta que nombra la plaza; en "Praza do Obradoiro", las chicas abrazándose (nota de la persona)
+PLAZA = t('the prazza') + 0.3   # el fundido (0,4 s) empieza justo en "the"
+rec(t('and then finally'), PLAZA - t('and then finally'), B + 'llegada-a-santiago.mp4', 2.0)
+rec(PLAZA, t('these six stages') + 0.1 - PLAZA, B + 'santiago-plaza-obradoiro-gente-abrazandose.mp4', 0.0)
 # Desde Oporto: mapa de Oporto hasta Tui
 mapa(t('starting in porto') - 0.2, B + 'mapa-oporto.mp4', 0.3, 9.0, 1.6)
 rec(t('you leave the city'), 2.6, B + '218.mp4', 0.0)

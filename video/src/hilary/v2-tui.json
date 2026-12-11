@@ -425,18 +425,17 @@
   {
    "tipo": "recurso",
    "en": 183.39,
-   "dur": 3.8,
+   "dur": 1.7,
    "src": "s2/b/llegada-a-santiago.mp4",
    "desde": 2.0,
    "sinSalida": true
   },
   {
    "tipo": "recurso",
-   "en": 186.79,
-   "dur": 3.0,
+   "en": 184.69,
+   "dur": 2.2,
    "src": "s2/b/santiago-plaza-obradoiro-gente-abrazandose.mp4",
-   "desde": 0.0,
-   "velocidad": 0.797
+   "desde": 0.0
   },
   {
    "tipo": "lista",
