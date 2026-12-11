@@ -2,7 +2,7 @@
  "id": "v2-tui",
  "base": "s2/base.mp4",
  "intro": 3,
- "total": 579.201,
+ "total": 578.474,
  "cola": 5.0,
  "titulo": [
   "Portuguese Camino",
@@ -515,7 +515,7 @@
     ]
    ],
    "en": 200.48,
-   "dur": 6.23
+   "dur": 6.17
   },
   {
    "tipo": "sonido",
@@ -526,14 +526,14 @@
   },
   {
    "tipo": "recurso",
-   "en": 204.42,
+   "en": 203.79,
    "dur": 2.6,
    "src": "s2/b/218.mp4",
    "desde": 0.0
   },
   {
    "tipo": "recurso",
-   "en": 208.66,
+   "en": 208.03,
    "dur": 3.0,
    "src": "s2/b/perosna-spro-el-cmaino-sonriendo.mp4",
    "desde": 0.0
@@ -550,19 +550,19 @@
      "28 km"
     ]
    ],
-   "en": 212.02,
+   "en": 211.39,
    "dur": 6.5
   },
   {
    "tipo": "sonido",
-   "en": 212.07,
+   "en": 211.44,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 216.34,
+   "en": 215.71,
    "dur": 5.5,
    "src": "s2/b/gallo-barcelos.jpg",
    "desde": 0.0,
@@ -587,19 +587,19 @@
      "The longest day"
     ]
    ],
-   "en": 227.04,
+   "en": 226.41,
    "dur": 6.5
   },
   {
    "tipo": "sonido",
-   "en": 227.09,
+   "en": 226.46,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 233.76,
+   "en": 233.13,
    "dur": 5.32,
    "src": "s2/b/ponte-de-lima.jpg",
    "desde": 0.0,
@@ -621,19 +621,19 @@
      "+315 m in 4.2 km"
     ]
    ],
-   "en": 239.28,
+   "en": 238.65,
    "dur": 8.0
   },
   {
    "tipo": "sonido",
-   "en": 239.33,
+   "en": 238.7,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 255.02,
+   "en": 254.39,
    "dur": 3.0,
    "src": "s2/b/caminando-llegada.mp4",
    "desde": 0.0
@@ -650,19 +650,19 @@
      "20 km"
     ]
    ],
-   "en": 256.58,
+   "en": 255.95,
    "dur": 4.4
   },
   {
    "tipo": "sonido",
-   "en": 256.63,
+   "en": 256.0,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 261.1,
+   "en": 260.47,
    "dur": 4.0,
    "src": "s2/b/tui-2.jpeg",
    "desde": 0.0,
@@ -670,7 +670,7 @@
   },
   {
    "tipo": "consejo",
-   "en": 265.38,
+   "en": 264.75,
    "dur": 5.0,
    "antetitulo": "Good to know",
    "titulo": "Spain is one hour ahead",
@@ -678,14 +678,14 @@
   },
   {
    "tipo": "sonido",
-   "en": 265.43,
+   "en": 264.8,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "aviso",
-   "en": 281.37,
+   "en": 280.73,
    "dur": 7.0,
    "antetitulo": "Albergues",
    "titulo": "First come, first served",
@@ -693,14 +693,14 @@
   },
   {
    "tipo": "sonido",
-   "en": 281.42,
+   "en": 280.78,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "servicio",
-   "en": 298.49,
+   "en": 297.85,
    "dur": 6.5,
    "icono": "casa",
    "antetitulo": "Book ahead",
@@ -709,14 +709,14 @@
   },
   {
    "tipo": "sonido",
-   "en": 298.54,
+   "en": 297.9,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 299.33,
+   "en": 298.69,
    "dur": 1.86,
    "src": "s2/b/hotel.mp4",
    "desde": 0.0,
@@ -725,7 +725,7 @@
   },
   {
    "tipo": "recurso",
-   "en": 300.79,
+   "en": 300.15,
    "dur": 3.0,
    "src": "s2/b/35.mp4",
    "desde": 0.0,
@@ -734,7 +734,7 @@
   },
   {
    "tipo": "recurso",
-   "en": 303.39,
+   "en": 302.75,
    "dur": 2.92,
    "src": "s2/b/185.mp4",
    "desde": 0.0,
@@ -742,7 +742,7 @@
   },
   {
    "tipo": "recurso",
-   "en": 307.79,
+   "en": 307.15,
    "dur": 2.4,
    "src": "s2/b/188.mp4",
    "desde": 0.0,
@@ -751,7 +751,7 @@
   },
   {
    "tipo": "servicio",
-   "en": 307.79,
+   "en": 307.15,
    "dur": 5.5,
    "icono": "maleta",
    "antetitulo": "Included",
@@ -760,29 +760,28 @@
   },
   {
    "tipo": "sonido",
-   "en": 307.84,
+   "en": 307.2,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 309.79,
+   "en": 309.15,
    "dur": 2.3,
    "src": "s2/b/186.mp4",
-   "desde": 0.0,
-   "sinSalida": true
+   "desde": 0.0
   },
   {
    "tipo": "recurso",
-   "en": 311.69,
+   "en": 312.75,
    "dur": 3.6,
    "src": "s2/b/chciha-poneidno-mochila-con-logo-snatiagoways.mp4",
    "desde": 0.0
   },
   {
    "tipo": "recurso",
-   "en": 318.79,
+   "en": 318.15,
    "dur": 3.0,
    "src": "s2/b/212.mp4",
    "desde": 0.0,
@@ -790,7 +789,7 @@
   },
   {
    "tipo": "lista",
-   "en": 322.25,
+   "en": 321.61,
    "dur": 3.86,
    "titulo": "Also included",
    "items": [
@@ -806,14 +805,14 @@
   },
   {
    "tipo": "sonido",
-   "en": 322.3,
+   "en": 321.66,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "banda",
-   "en": 326.31,
+   "en": 325.67,
    "dur": 7.5,
    "antetitulo": "Free quote",
    "titulo": "Ask for yours: link below",
@@ -821,14 +820,14 @@
   },
   {
    "tipo": "sonido",
-   "en": 326.36,
+   "en": 325.72,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "lista",
-   "en": 335.09,
+   "en": 334.39,
    "dur": 22.0,
    "titulo": "The honest part",
    "items": [
@@ -852,14 +851,14 @@
   },
   {
    "tipo": "sonido",
-   "en": 335.14,
+   "en": 334.44,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "lista",
-   "en": 359.06,
+   "en": 358.36,
    "dur": 8.0,
    "titulo": "8 days from Tui",
    "items": [
@@ -879,42 +878,42 @@
   },
   {
    "tipo": "sonido",
-   "en": 359.11,
+   "en": 358.41,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "consejo",
-   "en": 378.64,
+   "en": 377.94,
    "dur": 4.0,
    "antetitulo": "Tip",
    "titulo": "Leave one day free at the end"
   },
   {
    "tipo": "sonido",
-   "en": 378.69,
+   "en": 377.99,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 380.54,
+   "en": 379.84,
    "dur": 1.96,
    "src": "s2/b/planos-recurso-4.mp4",
    "desde": 3.25
   },
   {
    "tipo": "recurso",
-   "en": 384.08,
+   "en": 383.38,
    "dur": 1.96,
    "src": "s2/b/planos-recurso-4.mp4",
    "desde": 7.25
   },
   {
    "tipo": "lista",
-   "en": 399.5,
+   "en": 398.8,
    "dur": 20.0,
    "titulo": "Getting there",
    "items": [
@@ -938,14 +937,14 @@
   },
   {
    "tipo": "sonido",
-   "en": 399.55,
+   "en": 398.85,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "banda",
-   "en": 420.92,
+   "en": 420.22,
    "dur": 6.0,
    "antetitulo": "From Tui",
    "titulo": "Moderate",
@@ -953,35 +952,35 @@
   },
   {
    "tipo": "sonido",
-   "en": 420.97,
+   "en": 420.27,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 425.4,
+   "en": 424.7,
    "dur": 2.21,
    "src": "s2/b/planos-recurso-3.mp4",
    "desde": 0
   },
   {
    "tipo": "recurso",
-   "en": 433.52,
+   "en": 432.82,
    "dur": 3.9,
    "src": "s2/b/atando-botas.mp4",
    "desde": 0.0
   },
   {
    "tipo": "recurso",
-   "en": 438.8,
+   "en": 438.1,
    "dur": 3.0,
    "src": "s2/b/botas.mp4",
    "desde": 0.0
   },
   {
    "tipo": "lista",
-   "en": 440.42,
+   "en": 439.72,
    "dur": 15.0,
    "titulo": "The essentials",
    "items": [
@@ -1013,14 +1012,14 @@
   },
   {
    "tipo": "sonido",
-   "en": 440.47,
+   "en": 439.77,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 456.08,
+   "en": 455.38,
    "dur": 3.0,
    "src": "s2/b/219.mp4",
    "desde": 0.0,
@@ -1028,7 +1027,7 @@
   },
   {
    "tipo": "banda",
-   "en": 456.08,
+   "en": 455.38,
    "dur": 4.3,
    "antetitulo": "Spring and autumn",
    "titulo": "Ideal",
@@ -1036,14 +1035,14 @@
   },
   {
    "tipo": "sonido",
-   "en": 456.13,
+   "en": 455.43,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "banda",
-   "en": 460.58,
+   "en": 459.88,
    "dur": 2.98,
    "antetitulo": "Summer",
    "titulo": "Lively",
@@ -1051,21 +1050,21 @@
   },
   {
    "tipo": "sonido",
-   "en": 460.63,
+   "en": 459.93,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 463.76,
+   "en": 463.06,
    "dur": 4.0,
    "src": "s2/b/fuego.mp4",
    "desde": 0.5
   },
   {
    "tipo": "banda",
-   "en": 463.76,
+   "en": 463.06,
    "dur": 4.6,
    "antetitulo": "Winter",
    "titulo": "Quiet",
@@ -1073,14 +1072,14 @@
   },
   {
    "tipo": "sonido",
-   "en": 463.81,
+   "en": 463.11,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "lista",
-   "en": 468.6,
+   "en": 467.9,
    "dur": 12.0,
    "titulo": "What to eat",
    "items": [
@@ -1108,14 +1107,14 @@
   },
   {
    "tipo": "sonido",
-   "en": 468.65,
+   "en": 467.95,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 469.72,
+   "en": 469.02,
    "dur": 3.14,
    "src": "s2/b/francesinha.jpg",
    "desde": 0.0,
@@ -1126,21 +1125,21 @@
   },
   {
    "tipo": "recurso",
-   "en": 476.48,
+   "en": 475.78,
    "dur": 2.2,
    "src": "s2/b/pulpo.mp4",
    "desde": 0.0
   },
   {
    "tipo": "recurso",
-   "en": 480.98,
+   "en": 480.28,
    "dur": 3.2,
    "src": "s2/b/caldo-gallego.mp4",
    "desde": 0.0
   },
   {
    "tipo": "banda",
-   "en": 480.98,
+   "en": 480.28,
    "dur": 5.5,
    "antetitulo": "Look out for",
    "titulo": "The pilgrim's menu",
@@ -1148,14 +1147,14 @@
   },
   {
    "tipo": "sonido",
-   "en": 481.03,
+   "en": 480.33,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 492.48,
+   "en": 491.78,
    "dur": 3.0,
    "src": "s2/b/213.mp4",
    "desde": 0.0,
@@ -1163,7 +1162,7 @@
   },
   {
    "tipo": "recurso",
-   "en": 500.32,
+   "en": 499.62,
    "dur": 1.8,
    "src": "s2/b/v69.mp4",
    "desde": 0.0,
@@ -1171,14 +1170,14 @@
   },
   {
    "tipo": "recurso",
-   "en": 501.72,
+   "en": 501.02,
    "dur": 2.6,
    "src": "s2/b/201.mp4",
    "desde": 0.0
   },
   {
    "tipo": "recurso",
-   "en": 504.12,
+   "en": 503.42,
    "dur": 3.5,
    "src": "s2/b/v68.mp4",
    "desde": 0.0,
@@ -1187,21 +1186,21 @@
   },
   {
    "tipo": "pregunta",
-   "en": 508.24,
+   "en": 507.54,
    "dur": 5.0,
    "titulo": "Will I get lost?",
    "texto": "Honestly, it's very hard"
   },
   {
    "tipo": "sonido",
-   "en": 508.29,
+   "en": 507.59,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 512.32,
+   "en": 511.62,
    "dur": 3.0,
    "src": "s2/b/pareja-mayor-mojon.mp4",
    "desde": 0.0,
@@ -1209,70 +1208,70 @@
   },
   {
    "tipo": "pregunta",
-   "en": 522.58,
+   "en": 521.88,
    "dur": 7.06,
    "titulo": "Is it safe to walk alone?",
    "texto": "Yes, a very safe route"
   },
   {
    "tipo": "sonido",
-   "en": 522.63,
+   "en": 521.93,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 527.02,
+   "en": 526.32,
    "dur": 3.0,
    "src": "s2/b/211.mp4",
    "desde": 0.0
   },
   {
    "tipo": "pregunta",
-   "en": 529.84,
+   "en": 529.14,
    "dur": 5.6,
    "titulo": "Do I need Spanish?",
    "texto": "No, you'll manage in English"
   },
   {
    "tipo": "sonido",
-   "en": 529.89,
+   "en": 529.19,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "pregunta",
-   "en": 535.78,
+   "en": 535.08,
    "dur": 6.2,
    "titulo": "Can I take a rest day?",
    "texto": "Pontevedra is perfect for it"
   },
   {
    "tipo": "sonido",
-   "en": 535.83,
+   "en": 535.13,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "consejo",
-   "en": 542.2,
+   "en": 541.5,
    "dur": 4.0,
    "antetitulo": "My best tip",
    "titulo": "Start early"
   },
   {
    "tipo": "sonido",
-   "en": 542.25,
+   "en": 541.55,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
   },
   {
    "tipo": "recurso",
-   "en": 551.24,
+   "en": 550.54,
    "dur": 2.59,
    "src": "s2/b/plaza-peregrinos.mp4",
    "desde": 0.0,
@@ -1280,14 +1279,14 @@
   },
   {
    "tipo": "pregunta",
-   "en": 558.8,
+   "en": 558.1,
    "dur": 7.5,
    "titulo": "Tui or Porto?",
    "texto": "Tell us in the comments"
   },
   {
    "tipo": "sonido",
-   "en": 558.85,
+   "en": 558.15,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
