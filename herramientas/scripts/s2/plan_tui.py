@@ -167,7 +167,7 @@ CART = [
     {'tipo': 'lista', 'en': t('and if anything comes up'), 'dur': 4.0, 'titulo': 'Also included', 'items': [["Pilgrim's credential", 0.3], ['24/7 support', 1.2]]},
     {'tipo': 'banda', 'en': t('if youd like us to plan'), 'dur': 7.5, 'antetitulo': 'Free quote', 'titulo': 'Ask for yours: link below', 'texto': 'It only takes a couple of minutes'},
     {'tipo': 'lista', 'en': t('the honest part'), 'dur': 22.0, 'titulo': 'The honest part', 'items': [
-        ['33 km to Ponte de Lima', t('barcelos to ponte de lima', 340) - t('the honest part')],
+        ['33 km to Ponte de Lima', t('barcelos to ponte de lima', 330) - t('the honest part')],
         ['The Labruja climb', t('toughest climb of the route') - t('the honest part')],
         ['Busy from Redondela', t('from tui and especially') - t('the honest part')],
         ['24 km on the last day', t('and the last day') - t('the honest part')]]},
@@ -196,7 +196,7 @@ CART = [
         ['Francesinha in Porto', t('try a') - t('as for food')],
         ['Bacalhau and vinho verde', t('balacao') - t('as for food')],
         ['Octopus and empanada', t('octopus') - t('as for food')],
-        ['Padrón peppers', t('padron peppers', 470) - t('as for food')],
+        ['Padrón peppers', t('padron peppers', 460) - t('as for food')],
         ['Tarta de Santiago', t('tarte de santiago') - t('as for food')]]},
     {'tipo': 'banda', 'en': t('look for the pilgrims menu'), 'dur': 5.5, 'antetitulo': 'Look out for', 'titulo': "The pilgrim's menu", 'texto': 'Three courses and wine'},
     {'tipo': 'pregunta', 'en': t('honestly its very hard'), 'dur': 5.0, 'titulo': 'Will I get lost?', 'texto': "Honestly, it's very hard"},
@@ -253,6 +253,8 @@ for a, b in zip(CART, CART[1:]):
     if a['en'] + a['dur'] > b['en'] - 0.2:
         a['dur'] = round(b['en'] - 0.2 - a['en'], 2)
         print('CARTELA RECORTADA', a['tipo'], a.get('titulo', a.get('tramo', '')), a['dur'])
+        if a['dur'] < 2.5: a['quitar'] = True   # un fogonazo no se deja
+CART = [c for c in CART if not c.get('quitar')]
 # Foto en esquina con una cartela a la izquierda: la foto pasa a la esquina derecha
 for p in limpias:
     if p.get('ventana') == 'h' and p['src'].lower().endswith(('.jpg', '.jpeg', '.png')):
