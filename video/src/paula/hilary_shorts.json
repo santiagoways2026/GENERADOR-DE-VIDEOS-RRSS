@@ -4580,8 +4580,14 @@
     "desde": 0.0
    },
    {
-    "en": 42.48,
-    "dur": 2.88,
+    "en": 36.11,
+    "dur": 2.6,
+    "src": "hilary1v/santa-luzia.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 43.52,
+    "dur": 2.4,
     "src": "cesar-v/Vertical/v113.mp4",
     "desde": 0.0
    },
@@ -4598,8 +4604,8 @@
     "desde": 0.0
    },
    {
-    "en": 74.42,
-    "dur": 0.62,
+    "en": 73.58,
+    "dur": 1.51,
     "src": "hilary1v/monasterio-oia.mp4",
     "desde": 0.0
    },
@@ -7682,90 +7688,72 @@
  {
   "id": "h13-12-etapas-60s",
   "titulo": [
-   "The Coastal Camino,",
-   "stage by stage"
+   "12 stages of the Coastal Camino",
+   "in under 2 minutes"
   ],
   "tituloCaja": [
-   "The Coastal Camino,",
-   "[stage by stage]"
+   "12 stages of the Coastal Camino",
+   "[in under 2 minutes]"
   ],
   "tituloCentrado": true,
-  "duracion": 74.1,
-  "finVoz": 71.1,
+  "duracion": 71.867,
+  "finVoz": 68.867,
   "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h13-12-etapas-60s.mp4",
     "desde": 0,
-    "dur": 71.1,
+    "dur": 68.867,
     "en": 0.0,
     "zoom": 1.0
    }
   ],
   "recursos": [
    {
-    "en": 7.89,
+    "en": 5.65,
     "dur": 4.5,
     "src": "hilary1/mapas-v/costa-porto-limpio.mp4",
     "desde": 3.95,
     "mapa": true
    },
    {
-    "en": 16.58,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v193.mp4",
+    "en": 14.35,
+    "dur": 2.1,
+    "src": "cesar-v/Vertical/v142.mp4",
     "desde": 0.0
    },
    {
-    "en": 22.32,
+    "en": 20.08,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v21.mp4",
+    "src": "cesar-v/Vertical/v184.mp4",
     "desde": 0.0
    },
    {
-    "en": 28.28,
+    "en": 26.05,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v06.mp4",
+    "src": "cesar-v/Vertical/v196.mp4",
     "desde": 0.0
    },
    {
-    "en": 34.28,
+    "en": 47.85,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v09.mp4",
+    "src": "cesar-v/Vertical/v40.mp4",
     "desde": 0.0
    },
    {
-    "en": 40.05,
+    "en": 54.35,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v16.mp4",
+    "src": "cesar-v/Vertical/v42.mp4",
     "desde": 0.0
    },
    {
-    "en": 45.23,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v104.mp4",
+    "en": 60.49,
+    "dur": 2.18,
+    "src": "cesar-v/Vertical/v44.mp4",
     "desde": 0.0
    },
    {
-    "en": 52.01,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v22.mp4",
-    "desde": 0.0
-   },
-   {
-    "en": 57.58,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/112.mp4",
-    "desde": 0.0
-   },
-   {
-    "en": 62.72,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v106.mp4",
-    "desde": 0.0
-   },
-   {
-    "en": 68.96,
+    "en": 66.73,
     "dur": 2.24,
     "src": "cesar-v/Vertical/v190.mp4",
     "desde": 0.0
@@ -7804,534 +7792,534 @@
    },
    {
     "t": "Stage",
-    "en": 2.78,
-    "fin": 5.18
+    "en": 2.72,
+    "fin": 2.92
    },
    {
     "t": "1",
-    "en": 5.18,
-    "fin": 5.5
+    "en": 2.94,
+    "fin": 3.26
    },
    {
     "t": "Porto",
-    "en": 5.5,
-    "fin": 6.2
+    "en": 3.26,
+    "fin": 3.96
    },
    {
     "t": "to",
-    "en": 6.2,
-    "fin": 6.38
+    "en": 3.96,
+    "fin": 4.14
    },
    {
     "t": "to",
-    "en": 12.4,
-    "fin": 13.06
+    "en": 10.16,
+    "fin": 10.82
    },
    {
     "t": "around",
-    "en": 13.06,
-    "fin": 14.54
+    "en": 10.82,
+    "fin": 12.3
    },
    {
     "t": "20",
-    "en": 14.54,
-    "fin": 15.68
+    "en": 12.3,
+    "fin": 13.44
    },
    {
     "t": "kilometers,",
-    "en": 15.68,
-    "fin": 16.18
+    "en": 13.44,
+    "fin": 13.94
    },
    {
     "t": "Stage",
-    "en": 16.68,
-    "fin": 17.14
+    "en": 14.45,
+    "fin": 14.91
    },
    {
     "t": "three,",
-    "en": 17.14,
-    "fin": 17.52
+    "en": 14.91,
+    "fin": 15.29
    },
    {
     "t": "Esposende",
-    "en": 17.7,
-    "fin": 18.58
+    "en": 15.47,
+    "fin": 16.35
    },
    {
     "t": "to",
-    "en": 18.58,
-    "fin": 19.0
+    "en": 16.35,
+    "fin": 16.77
    },
    {
     "t": "Viana do Castelo,",
-    "en": 19.0,
-    "fin": 20.42
+    "en": 16.77,
+    "fin": 18.19
    },
    {
     "t": "around",
-    "en": 20.74,
-    "fin": 20.98
+    "en": 18.51,
+    "fin": 18.75
    },
    {
     "t": "25",
-    "en": 20.98,
-    "fin": 21.42
+    "en": 18.75,
+    "fin": 19.19
    },
    {
     "t": "kilometers.",
-    "en": 21.42,
-    "fin": 21.92
+    "en": 19.19,
+    "fin": 19.69
    },
    {
     "t": "Stage",
-    "en": 22.42,
-    "fin": 22.9
+    "en": 20.18,
+    "fin": 20.66
    },
    {
     "t": "four,",
-    "en": 22.9,
-    "fin": 23.16
+    "en": 20.66,
+    "fin": 20.92
    },
    {
     "t": "Viana do Castelo",
-    "en": 23.36,
-    "fin": 24.62
+    "en": 21.12,
+    "fin": 22.38
    },
    {
     "t": "to",
-    "en": 24.62,
-    "fin": 24.88
+    "en": 22.38,
+    "fin": 22.64
    },
    {
     "t": "Vila Praia de Âncora,",
-    "en": 24.88,
-    "fin": 26.5
+    "en": 22.64,
+    "fin": 24.26
    },
    {
     "t": "around",
-    "en": 26.86,
-    "fin": 27.06
+    "en": 24.62,
+    "fin": 24.82
    },
    {
     "t": "18",
-    "en": 27.06,
-    "fin": 27.48
+    "en": 24.82,
+    "fin": 25.24
    },
    {
     "t": "kilometers.",
-    "en": 27.48,
-    "fin": 27.96
+    "en": 25.24,
+    "fin": 25.72
    },
    {
     "t": "Stage",
-    "en": 28.38,
-    "fin": 29.32
+    "en": 26.15,
+    "fin": 27.09
    },
    {
     "t": "5",
-    "en": 29.32,
-    "fin": 29.76
+    "en": 27.09,
+    "fin": 27.53
    },
    {
     "t": "Vila Praia de Âncora",
-    "en": 29.76,
-    "fin": 31.36
+    "en": 27.53,
+    "fin": 29.13
    },
    {
     "t": "to",
-    "en": 31.36,
-    "fin": 31.84
+    "en": 29.13,
+    "fin": 29.61
    },
    {
     "t": "A Guarda.",
-    "en": 31.84,
-    "fin": 32.82
+    "en": 29.61,
+    "fin": 30.59
    },
    {
     "t": "Around",
-    "en": 32.9,
-    "fin": 33.1
+    "en": 30.67,
+    "fin": 30.87
    },
    {
     "t": "13",
-    "en": 33.1,
-    "fin": 33.52
+    "en": 30.87,
+    "fin": 31.29
    },
    {
     "t": "kilometers.",
-    "en": 33.52,
-    "fin": 33.94
+    "en": 31.29,
+    "fin": 31.71
    },
    {
     "t": "Stage",
-    "en": 34.38,
-    "fin": 34.94
+    "en": 32.15,
+    "fin": 32.71
    },
    {
     "t": "6,",
-    "en": 34.94,
-    "fin": 35.34
+    "en": 32.71,
+    "fin": 33.11
    },
    {
     "t": "A Guarda",
-    "en": 35.7,
-    "fin": 36.52
+    "en": 33.47,
+    "fin": 34.29
    },
    {
     "t": "to",
-    "en": 36.52,
-    "fin": 36.76
+    "en": 34.29,
+    "fin": 34.53
    },
    {
     "t": "Baiona.",
-    "en": 36.76,
-    "fin": 37.26
+    "en": 34.53,
+    "fin": 35.03
    },
    {
     "t": "Around",
-    "en": 37.62,
-    "fin": 37.84
+    "en": 35.39,
+    "fin": 35.61
    },
    {
     "t": "31",
-    "en": 37.84,
-    "fin": 38.48
+    "en": 35.61,
+    "fin": 36.25
    },
    {
     "t": "kilometers.",
-    "en": 38.48,
-    "fin": 39.06
+    "en": 36.25,
+    "fin": 36.83
    },
    {
     "t": "Stage",
-    "en": 40.15,
-    "fin": 40.35
+    "en": 37.92,
+    "fin": 38.12
    },
    {
     "t": "7",
-    "en": 40.35,
-    "fin": 40.71
+    "en": 38.12,
+    "fin": 38.48
    },
    {
     "t": "Baiona",
-    "en": 40.71,
-    "fin": 41.37
+    "en": 38.48,
+    "fin": 39.14
    },
    {
     "t": "to",
-    "en": 41.37,
-    "fin": 41.77
+    "en": 39.14,
+    "fin": 39.54
    },
    {
     "t": "Vigo",
-    "en": 41.77,
-    "fin": 42.09
+    "en": 39.54,
+    "fin": 39.86
    },
    {
     "t": "around",
-    "en": 42.09,
-    "fin": 42.43
+    "en": 39.86,
+    "fin": 40.2
    },
    {
     "t": "25",
-    "en": 42.43,
-    "fin": 43.13
+    "en": 40.2,
+    "fin": 40.9
    },
    {
     "t": "kilometers",
-    "en": 43.13,
-    "fin": 43.67
+    "en": 40.9,
+    "fin": 41.44
    },
    {
     "t": "stage",
-    "en": 44.08,
-    "fin": 44.27
+    "en": 41.85,
+    "fin": 42.03
    },
    {
     "t": "8",
-    "en": 45.33,
-    "fin": 45.83
+    "en": 43.1,
+    "fin": 43.6
    },
    {
     "t": "Vigo",
-    "en": 45.83,
-    "fin": 46.27
+    "en": 43.6,
+    "fin": 44.04
    },
    {
     "t": "to",
-    "en": 46.27,
-    "fin": 46.59
+    "en": 44.04,
+    "fin": 44.36
    },
    {
     "t": "Arcade",
-    "en": 46.59,
-    "fin": 47.19
+    "en": 44.36,
+    "fin": 44.96
    },
    {
     "t": "around",
-    "en": 47.19,
-    "fin": 47.47
+    "en": 44.96,
+    "fin": 45.24
    },
    {
     "t": "23",
-    "en": 47.47,
-    "fin": 47.99
+    "en": 45.24,
+    "fin": 45.76
    },
    {
     "t": "kilometers",
-    "en": 47.99,
-    "fin": 48.49
+    "en": 45.76,
+    "fin": 46.26
    },
    {
     "t": "Stage",
-    "en": 49.07,
-    "fin": 49.23
+    "en": 46.83,
+    "fin": 46.99
    },
    {
     "t": "9,",
-    "en": 49.23,
-    "fin": 49.81
+    "en": 46.99,
+    "fin": 47.57
    },
    {
     "t": "Arcade",
-    "en": 50.19,
-    "fin": 50.63
+    "en": 47.95,
+    "fin": 48.39
    },
    {
     "t": "to",
-    "en": 50.63,
-    "fin": 50.91
+    "en": 48.39,
+    "fin": 48.67
    },
    {
     "t": "Pontevedra,",
-    "en": 50.91,
-    "fin": 51.77
+    "en": 48.67,
+    "fin": 49.53
    },
    {
     "t": "around",
-    "en": 52.11,
-    "fin": 52.29
+    "en": 49.87,
+    "fin": 50.05
    },
    {
     "t": "12",
-    "en": 52.29,
-    "fin": 52.61
+    "en": 50.05,
+    "fin": 50.37
    },
    {
     "t": "kilometers.",
-    "en": 52.61,
-    "fin": 52.99
+    "en": 50.37,
+    "fin": 50.75
    },
    {
     "t": "Stage",
-    "en": 53.62,
-    "fin": 53.96
+    "en": 51.38,
+    "fin": 51.72
    },
    {
     "t": "10,",
-    "en": 53.96,
-    "fin": 54.34
+    "en": 51.72,
+    "fin": 52.1
    },
    {
     "t": "Pontevedra",
-    "en": 54.46,
-    "fin": 55.42
+    "en": 52.22,
+    "fin": 53.18
    },
    {
     "t": "to",
-    "en": 55.42,
-    "fin": 55.72
+    "en": 53.18,
+    "fin": 53.48
    },
    {
     "t": "Caldas de Reis,",
-    "en": 55.72,
-    "fin": 57.2
+    "en": 53.48,
+    "fin": 54.96
    },
    {
     "t": "around",
-    "en": 57.68,
-    "fin": 57.9
+    "en": 55.44,
+    "fin": 55.66
    },
    {
     "t": "22",
-    "en": 57.9,
-    "fin": 58.44
+    "en": 55.66,
+    "fin": 56.2
    },
    {
     "t": "kilometers.",
-    "en": 58.44,
-    "fin": 59.08
+    "en": 56.2,
+    "fin": 56.84
    },
    {
     "t": "Stage",
-    "en": 59.52,
-    "fin": 60.12
+    "en": 57.29,
+    "fin": 57.89
    },
    {
     "t": "11,",
-    "en": 60.12,
-    "fin": 60.52
+    "en": 57.89,
+    "fin": 58.29
    },
    {
     "t": "Caldas de Reis",
-    "en": 60.8,
-    "fin": 61.94
+    "en": 58.57,
+    "fin": 59.71
    },
    {
     "t": "to",
-    "en": 61.94,
-    "fin": 62.2
+    "en": 59.71,
+    "fin": 59.97
    },
    {
     "t": "Padrón,",
-    "en": 62.2,
-    "fin": 62.74
+    "en": 59.97,
+    "fin": 60.51
    },
    {
     "t": "around",
-    "en": 62.82,
-    "fin": 63.06
+    "en": 60.59,
+    "fin": 60.83
    },
    {
     "t": "19",
-    "en": 63.06,
-    "fin": 63.42
+    "en": 60.83,
+    "fin": 61.19
    },
    {
     "t": "kilometers.",
-    "en": 63.42,
-    "fin": 63.92
+    "en": 61.19,
+    "fin": 61.69
    },
    {
     "t": "Stage",
-    "en": 64.59,
-    "fin": 64.87
+    "en": 62.36,
+    "fin": 62.64
    },
    {
     "t": "12",
-    "en": 64.87,
-    "fin": 65.27
+    "en": 62.64,
+    "fin": 63.04
    },
    {
     "t": "Padrón",
-    "en": 65.27,
-    "fin": 65.83
+    "en": 63.04,
+    "fin": 63.6
    },
    {
     "t": "to",
-    "en": 65.83,
-    "fin": 66.09
+    "en": 63.6,
+    "fin": 63.86
    },
    {
     "t": "Santiago,",
-    "en": 66.09,
-    "fin": 66.67
+    "en": 63.86,
+    "fin": 64.44
    },
    {
     "t": "around",
-    "en": 66.85,
-    "fin": 67.07
+    "en": 64.62,
+    "fin": 64.84
    },
    {
     "t": "25",
-    "en": 67.07,
-    "fin": 67.57
+    "en": 64.84,
+    "fin": 65.34
    },
    {
     "t": "kilometers,",
-    "en": 67.57,
-    "fin": 68.09
+    "en": 65.34,
+    "fin": 65.86
    },
    {
     "t": "the",
-    "en": 68.61,
-    "fin": 68.75
+    "en": 66.38,
+    "fin": 66.52
    },
    {
     "t": "most",
-    "en": 68.75,
-    "fin": 69.11
+    "en": 66.52,
+    "fin": 66.88
    },
    {
     "t": "emotional",
-    "en": 69.11,
-    "fin": 69.67
+    "en": 66.88,
+    "fin": 67.44
    },
    {
     "t": "day.",
-    "en": 69.67,
-    "fin": 70.05
+    "en": 67.44,
+    "fin": 67.82
    }
   ],
   "cartelas": [
    {
     "en": 3.8,
-    "dur": 3.2,
+    "dur": 1.75,
     "principal": "Porto → Póvoa de Varzim",
     "secundaria": "Stage 1 · 31 km"
    },
    {
-    "en": 12.49,
+    "en": 10.25,
     "dur": 2.5,
     "principal": "Póvoa de Varzim → Esposende",
     "secundaria": "Stage 2 · 20 km"
    },
    {
-    "en": 16.68,
+    "en": 14.45,
     "dur": 3.2,
     "principal": "Esposende → Viana do Castelo",
     "secundaria": "Stage 3 · 25 km"
    },
    {
-    "en": 22.42,
+    "en": 20.18,
     "dur": 3.2,
     "principal": "Viana do Castelo → Vila Praia de Âncora",
     "secundaria": "Stage 4 · 18 km"
    },
    {
-    "en": 28.38,
+    "en": 26.15,
     "dur": 3.2,
     "principal": "Vila Praia de Âncora → A Guarda",
     "secundaria": "Stage 5 · 13 km"
    },
    {
-    "en": 34.38,
+    "en": 32.15,
     "dur": 3.2,
     "principal": "A Guarda → Baiona",
     "secundaria": "Stage 6 · 31 km"
    },
    {
-    "en": 40.15,
+    "en": 37.92,
     "dur": 3.2,
     "principal": "Baiona → Vigo",
     "secundaria": "Stage 7 · 25 km"
    },
    {
-    "en": 44.08,
+    "en": 41.85,
     "dur": 3.2,
     "principal": "Vigo → Arcade",
     "secundaria": "Stage 8 · 23 km"
    },
    {
-    "en": 49.07,
+    "en": 46.83,
     "dur": 3.2,
     "principal": "Arcade → Pontevedra",
     "secundaria": "Stage 9 · 12 km"
    },
    {
-    "en": 53.62,
+    "en": 51.38,
     "dur": 3.2,
     "principal": "Pontevedra → Caldas de Reis",
     "secundaria": "Stage 10 · 22 km"
    },
    {
-    "en": 59.52,
+    "en": 57.29,
     "dur": 3.2,
     "principal": "Caldas de Reis → Padrón",
     "secundaria": "Stage 11 · 19 km"
    },
    {
-    "en": 64.59,
+    "en": 62.36,
     "dur": 3.2,
     "principal": "Padrón → Santiago",
     "secundaria": "Stage 12 · 25 km"
@@ -10033,21 +10021,45 @@
    "[to walk alone?]"
   ],
   "tituloCentrado": true,
-  "duracion": 13.667,
-  "finVoz": 10.667,
+  "duracion": 30.4,
+  "finVoz": 27.4,
   "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h19-es-seguro.mp4",
     "desde": 0,
-    "dur": 10.667,
+    "dur": 27.4,
     "en": 0.0,
     "zoom": 1.0
    }
   ],
   "recursos": [
    {
-    "en": 7.49,
+    "en": 6.68,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v140.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 10.98,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v16.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 16.76,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v193.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 18.53,
+    "dur": 2.06,
+    "src": "cesar-v/Vertical/v135.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 24.22,
     "dur": 3.28,
     "src": "cesar-v/Vertical/v174.mp4",
     "desde": 0.0
@@ -10055,149 +10067,384 @@
   ],
   "palabras": [
    {
-    "t": "It's",
-    "en": 0.11,
-    "fin": 0.23
+    "t": "Will",
+    "en": 0.05,
+    "fin": 0.29
    },
    {
-    "t": "also",
-    "en": 0.23,
-    "fin": 0.39
+    "t": "I",
+    "en": 0.29,
+    "fin": 0.43
    },
    {
-    "t": "a",
-    "en": 0.39,
+    "t": "get",
+    "en": 0.43,
     "fin": 0.59
    },
    {
-    "t": "very",
+    "t": "lost?",
     "en": 0.59,
-    "fin": 0.89
+    "fin": 0.99
    },
    {
-    "t": "safe",
-    "en": 0.89,
-    "fin": 1.25
+    "t": "Honestly,",
+    "en": 1.21,
+    "fin": 1.63
    },
    {
-    "t": "route.",
-    "en": 1.25,
-    "fin": 1.53
+    "t": "it's",
+    "en": 1.63,
+    "fin": 2.03
    },
    {
-    "t": "Other",
-    "en": 1.81,
-    "fin": 1.93
+    "t": "very",
+    "en": 2.03,
+    "fin": 2.29
    },
    {
-    "t": "pilgrims",
-    "en": 1.93,
-    "fin": 2.43
+    "t": "hard.",
+    "en": 2.29,
+    "fin": 2.65
    },
    {
-    "t": "wishing",
-    "en": 2.43,
-    "fin": 2.99
+    "t": "The",
+    "en": 2.77,
+    "fin": 2.87
    },
    {
-    "t": "you",
-    "en": 2.99,
-    "fin": 3.23
+    "t": "whole",
+    "en": 2.87,
+    "fin": 3.17
    },
    {
-    "t": "Buen Camino",
-    "en": 3.23,
+    "t": "Camino",
+    "en": 3.17,
+    "fin": 3.59
+   },
+   {
+    "t": "is",
+    "en": 3.59,
+    "fin": 3.87
+   },
+   {
+    "t": "marked",
+    "en": 3.87,
     "fin": 4.11
    },
    {
-    "t": "and",
+    "t": "with",
     "en": 4.11,
-    "fin": 4.75
+    "fin": 4.33
    },
    {
-    "t": "cafes",
-    "en": 4.75,
-    "fin": 5.07
+    "t": "yellow",
+    "en": 4.33,
+    "fin": 4.69
+   },
+   {
+    "t": "arrows",
+    "en": 4.69,
+    "fin": 5.13
+   },
+   {
+    "t": "and",
+    "en": 5.13,
+    "fin": 5.57
+   },
+   {
+    "t": "stone",
+    "en": 5.57,
+    "fin": 5.85
+   },
+   {
+    "t": "markers",
+    "en": 5.85,
+    "fin": 6.25
+   },
+   {
+    "t": "with",
+    "en": 6.25,
+    "fin": 6.63
+   },
+   {
+    "t": "a",
+    "en": 6.63,
+    "fin": 6.83
+   },
+   {
+    "t": "scallop",
+    "en": 6.83,
+    "fin": 7.31
+   },
+   {
+    "t": "shell",
+    "en": 7.31,
+    "fin": 7.73
+   },
+   {
+    "t": "and in Galicia.",
+    "en": 7.73,
+    "fin": 8.93
+   },
+   {
+    "t": "Those",
+    "en": 9.17,
+    "fin": 9.41
+   },
+   {
+    "t": "markers",
+    "en": 9.41,
+    "fin": 9.75
+   },
+   {
+    "t": "even",
+    "en": 9.75,
+    "fin": 10.11
+   },
+   {
+    "t": "tell",
+    "en": 10.11,
+    "fin": 10.31
+   },
+   {
+    "t": "you",
+    "en": 10.31,
+    "fin": 10.49
+   },
+   {
+    "t": "how",
+    "en": 10.49,
+    "fin": 10.85
+   },
+   {
+    "t": "many",
+    "en": 10.85,
+    "fin": 11.13
+   },
+   {
+    "t": "kilometers",
+    "en": 11.13,
+    "fin": 11.63
+   },
+   {
+    "t": "are",
+    "en": 11.63,
+    "fin": 11.89
+   },
+   {
+    "t": "left",
+    "en": 11.89,
+    "fin": 12.15
+   },
+   {
+    "t": "to",
+    "en": 12.15,
+    "fin": 12.41
+   },
+   {
+    "t": "Santiago",
+    "en": 12.41,
+    "fin": 12.91
+   },
+   {
+    "t": "watching",
+    "en": 13.42,
+    "fin": 13.72
+   },
+   {
+    "t": "that",
+    "en": 13.72,
+    "fin": 13.94
+   },
+   {
+    "t": "number",
+    "en": 13.94,
+    "fin": 14.1
+   },
+   {
+    "t": "go",
+    "en": 14.1,
+    "fin": 14.36
+   },
+   {
+    "t": "down",
+    "en": 14.36,
+    "fin": 14.56
    },
    {
     "t": "every",
-    "en": 5.07,
-    "fin": 5.51
+    "en": 14.56,
+    "fin": 14.9
    },
    {
-    "t": "few",
-    "en": 5.51,
-    "fin": 5.77
+    "t": "day",
+    "en": 14.9,
+    "fin": 15.18
    },
    {
-    "t": "kilometers.",
-    "en": 5.77,
-    "fin": 6.27
+    "t": "is",
+    "en": 15.18,
+    "fin": 15.4
    },
    {
-    "t": "Many",
-    "en": 6.74,
-    "fin": 6.92
+    "t": "a",
+    "en": 15.4,
+    "fin": 15.6
    },
    {
-    "t": "people",
-    "en": 6.92,
-    "fin": 7.22
+    "t": "lovely",
+    "en": 15.6,
+    "fin": 16.04
    },
    {
-    "t": "walk",
-    "en": 7.22,
-    "fin": 7.52
+    "t": "feeling.",
+    "en": 16.04,
+    "fin": 16.52
    },
    {
-    "t": "it",
-    "en": 7.52,
-    "fin": 7.64
+    "t": "It's",
+    "en": 16.86,
+    "fin": 16.98
    },
    {
-    "t": "alone",
-    "en": 7.64,
-    "fin": 8.02
+    "t": "also",
+    "en": 16.98,
+    "fin": 17.14
    },
    {
-    "t": "and",
-    "en": 8.02,
-    "fin": 8.54
+    "t": "a",
+    "en": 17.14,
+    "fin": 17.34
    },
    {
     "t": "very",
-    "en": 8.54,
-    "fin": 8.98
+    "en": 17.34,
+    "fin": 17.64
+   },
+   {
+    "t": "safe",
+    "en": 17.64,
+    "fin": 18.0
+   },
+   {
+    "t": "route.",
+    "en": 18.0,
+    "fin": 18.28
+   },
+   {
+    "t": "Other",
+    "en": 18.56,
+    "fin": 18.68
+   },
+   {
+    "t": "pilgrims",
+    "en": 18.68,
+    "fin": 19.18
+   },
+   {
+    "t": "wishing",
+    "en": 19.18,
+    "fin": 19.74
+   },
+   {
+    "t": "you",
+    "en": 19.74,
+    "fin": 19.98
+   },
+   {
+    "t": "Buen Camino",
+    "en": 19.98,
+    "fin": 20.86
+   },
+   {
+    "t": "and",
+    "en": 20.86,
+    "fin": 21.5
+   },
+   {
+    "t": "cafes",
+    "en": 21.5,
+    "fin": 21.82
+   },
+   {
+    "t": "every",
+    "en": 21.82,
+    "fin": 22.26
    },
    {
     "t": "few",
-    "en": 8.98,
-    "fin": 9.22
+    "en": 22.26,
+    "fin": 22.52
+   },
+   {
+    "t": "kilometers.",
+    "en": 22.52,
+    "fin": 23.02
+   },
+   {
+    "t": "Many",
+    "en": 23.47,
+    "fin": 23.65
+   },
+   {
+    "t": "people",
+    "en": 23.65,
+    "fin": 23.95
+   },
+   {
+    "t": "walk",
+    "en": 23.95,
+    "fin": 24.25
+   },
+   {
+    "t": "it",
+    "en": 24.25,
+    "fin": 24.37
+   },
+   {
+    "t": "alone",
+    "en": 24.37,
+    "fin": 24.75
+   },
+   {
+    "t": "and",
+    "en": 24.75,
+    "fin": 25.27
+   },
+   {
+    "t": "very",
+    "en": 25.27,
+    "fin": 25.71
+   },
+   {
+    "t": "few",
+    "en": 25.71,
+    "fin": 25.95
    },
    {
     "t": "of",
-    "en": 9.22,
-    "fin": 9.38
+    "en": 25.95,
+    "fin": 26.11
    },
    {
     "t": "them",
-    "en": 9.38,
-    "fin": 9.58
+    "en": 26.11,
+    "fin": 26.31
    },
    {
     "t": "feel",
-    "en": 9.58,
-    "fin": 9.84
+    "en": 26.31,
+    "fin": 26.57
    },
    {
     "t": "lonely",
-    "en": 9.84,
-    "fin": 10.36
+    "en": 26.57,
+    "fin": 27.09
    }
   ],
   "cartelas": [
    {
-    "en": 7.64,
+    "en": 24.37,
     "dur": 2.73,
     "principal": "Very safe, rarely lonely",
     "secundaria": "Walking alone?"

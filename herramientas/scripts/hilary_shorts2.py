@@ -161,7 +161,7 @@ SHORTS = {
                   ("towers", "v190", 2.6), ("stones", "v191", 2.8)]),
     "h13-12-etapas-60s": dict(
         tramos=[("this is the portuguese coastal camino", "portuguese coastal camino", 640),
-                ("stage 1 porto to pavua", "around 31 kilometers", 740, [("stage 1 porto to pavua", "stage 1 porto to pavua", 740)]), ("stage two of to", "around 20 kilometers", 764),
+                ("stage 1 porto to pavua", "around 31 kilometers", 749), ("stage two of to", "around 20 kilometers", 764),
                 ("stage three esposand", "around 25 kilometers", 0), ("stage four", "around 18 kilometers", 19), ("stage 5", "around 13 kilometers", 19),
                 ("stage 6", "around 31 kilometers", 49), ("stage 7", "around 25 kilometers", 83), ("stage 8 vo to arca day", "around 23 kilometers", 120),
                 ("stage 9", "around 12 kilometers", 138), ("stage 10", "around 22 kilometers", 149), ("stage 11", "around 19 kilometers", 181),

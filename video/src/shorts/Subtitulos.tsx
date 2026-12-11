@@ -90,10 +90,12 @@ export const Subtitulos: React.FC<{
   trasTitular?: number;
   /** Segundos en que cambia la toma: la línea de subtítulos empieza de nuevo. */
   cortes?: number[];
-}> = ({ palabras, soloVerde = false, top = 1200, arriba, alto = 620, trasTitular = 0, cortes = [] }) => {
+  /** Sin la placa con el logo cuando la voz dice "Santiago Ways": en vertical se lee como un rótulo diminuto. */
+  sinLogo?: boolean;
+}> = ({ palabras, soloVerde = false, top = 1200, arriba, alto = 620, trasTitular = 0, cortes = [], sinLogo = false }) => {
   const frame = useCurrentFrame();
   const t = frame / fps;
-  const paginas = paginar(tokens(palabras), cortes);
+  const paginas = paginar(tokens(palabras).filter((w) => !(sinLogo && w.logo)), cortes);
 
   const idx = paginas.findIndex((p, i) => {
     const sig = paginas[i + 1];
