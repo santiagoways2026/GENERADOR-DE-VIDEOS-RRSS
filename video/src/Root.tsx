@@ -8,6 +8,7 @@ import { ComposicionesXacobeo } from "./xacobeo/Composiciones";
 import { ComposicionesWebinar } from "./webinar/Webinar";
 import { ComposicionesYtWebinar } from "./ytweb/Ventanas";
 import { ComposicionesHilaryYT } from "./hilary/HilaryYT";
+import { ComposicionesShortSW } from "./shorts/ShortSW";
 import { ComposicionesPortadaYT, ComposicionPortadaCanal, ComposicionPortadaPaula, ComposicionesPortadaPeregrina } from "./ytweb/PortadaYT";
 
 export const RemotionRoot: React.FC = () => {
@@ -22,6 +23,7 @@ export const RemotionRoot: React.FC = () => {
       <ComposicionesWebinar />
       <ComposicionesYtWebinar />
       <ComposicionesHilaryYT />
+      <ComposicionesShortSW />
       <ComposicionesPortadaYT />
       <ComposicionPortadaCanal />
       <ComposicionPortadaPaula />
