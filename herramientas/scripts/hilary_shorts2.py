@@ -42,7 +42,7 @@ PAUSA_MAX, PAUSA_DEJA = 0.7, 0.35
 CTA = 4.0   # cartela final blanca: logo, "Follow us" y el vídeo completo en YouTube
 # Mapas verticales (configurador, en español; los que hay en el Drive de Script 1).
 MAPAS_VEL = {"costa": 2.0}
-MAPAS = {"costa": "hilary1/mapas-v/costa-porto-260-bb27-en.mp4", "baiona": "hilary1/mapas-v/costa-baiona-limpio.mp4", "central": "hilary1/mapas-v/central-porto-limpio.mp4"}   # sin el crédito de imágenes de abajo
+MAPAS = {"costa": "hilary1/mapas-v/costa-porto-260-bb27-en.mp4", "baiona": "hilary1/mapas-v/costa-baiona-bb27-en.mp4", "central": "hilary1/mapas-v/central-porto-limpio.mp4"}   # sin el crédito de imágenes de abajo
 # Clips del Camino para cubrir los tramos largos de Hilary a cámara.
 # Solo peregrinos caminando, sin ningún sitio reconocible: un relleno no puede
 # contradecir lo que se dice (antes salían la capilla, la Puerta Santa, el mojón
