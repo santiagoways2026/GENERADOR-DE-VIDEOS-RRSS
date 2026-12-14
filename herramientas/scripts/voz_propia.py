@@ -18,7 +18,7 @@ audio, salida, bloques_f = sys.argv[1:4]
 bloques = json.load(open(bloques_f))
 SR = 48000
 raw = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-ac", "1", "-ar", str(SR),
-                      "-af", "adeclip", "-f", "f32le", "-"], capture_output=True).stdout
+                      "-af", "adeclip,afftdn=nr=18:nf=-45,lowpass=f=7600", "-f", "f32le", "-"], capture_output=True).stdout
 a = np.frombuffer(raw, np.float32).copy()
 norm = lambda s: re.sub(r"[^\w]", "", s.lower())
 num = {"1": "one", "2": "two", "3": "three", "4": "four", "5": "five"}
@@ -109,12 +109,12 @@ for k, b in enumerate(bloques):
 dur = round(sum(y - x for x, y in keep), 3)
 json.dump({"duracion": dur, "segmentos": out}, open(salida + ".json", "w"), ensure_ascii=False, indent=1)
 
-f = int(0.03 * SR); trozos = []
+f = int(0.05 * SR); trozos = []
 for x, y in keep:
     p = a[int(x * SR):int(y * SR)].copy()
     p[:f] *= np.linspace(0, 1, f); p[-f:] *= np.linspace(1, 0, f); trozos.append(p)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
-                "-af", "volume=0.8,highpass=f=80,acompressor=threshold=-20dB:ratio=3,loudnorm=I=-16:TP=-1.5",
+                "-af", "volume=0.8,highpass=f=80,acompressor=threshold=-20dB:ratio=3:attack=10:release=150,loudnorm=I=-16:TP=-1.5,lowpass=f=7600",
                 "-b:a", "192k", salida + ".mp3"], input=np.concatenate(trozos).astype(np.float32).tobytes(), check=True)
 subprocess.run([sys.executable, __file__.replace("voz_propia.py", "suavizar_arranques.py"), salida + ".mp3"], check=True)
 print(dur)

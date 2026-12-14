@@ -9,8 +9,8 @@ v = 240; e = np.array([np.sqrt((a[i:i + v] ** 2).mean()) for i in range(0, len(a
 n = 0
 for k in range(1, len(e)):
     if e[k - 1] < 0.004 and e[k] > 0.1:
-        i = k * v; L = int(0.015 * SR)
+        i = k * v; L = int(0.03 * SR)
         a[i:i + L] *= np.linspace(0, 1, L) ** 2; n += 1
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-b:a", "192k", f],
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", "lowpass=f=7600", "-b:a", "192k", f],
                input=a.tobytes(), check=True)
 print(f, n, "arranques suavizados")
