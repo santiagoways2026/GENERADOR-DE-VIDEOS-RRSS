@@ -1,11 +1,13 @@
+import { CartelaEntrada, SubtitulosKaraoke } from "../webinar/Estilo";
+import { CierreMarca, DURACION_CIERRE } from "./CierreMarca";
+import { Audio } from "@remotion/media";
 import React from "react";
 import {
   AbsoluteFill,
   Easing,
   interpolate,
   Sequence,
-  useCurrentFrame,
-} from "remotion";
+  useCurrentFrame, staticFile } from "remotion";
 import voz from "../../public/enero/voz-en/03.json";
 import { curva, fuente, s2f } from "./marca";
 import {
@@ -19,7 +21,7 @@ import {
 import { Montaje, type Toma, Velo } from "./Montaje";
 import { Tarjeta } from "./Tarjeta";
 import { VozEnOff } from "./VozEnOff";
-import { Subtitulos, Titular } from "./Texto";
+import { Titular } from "./Texto";
 import type { Voz } from "./subtitulos";
 
 /**
@@ -29,7 +31,7 @@ import type { Voz } from "./subtitulos";
  */
 const V = voz as Voz;
 const S = V.segmentos.map((s) => s.ini);
-export const DURACION_03_EN = s2f(V.duracion + 1.4);
+export const DURACION_03_EN = s2f(V.duracion + 0.6) + DURACION_CIERRE;
 
 const RUTAS = [
   {
@@ -118,10 +120,12 @@ const Gancho: React.FC = () => {
         }))}
         santiago={interpolate(f, [0, 10], [0, 1], clamp)}
       />
-      <Titular
-        texto="4 Caminos you can walk in [5 days]"
-        tam={82}
-        arriba={290}
+      <CartelaEntrada
+        texto={"4 Caminos you can\nwalk in [5 days]"}
+        hasta={s2f(S[1]) - 4}
+        tam={60}
+        centrado
+        arriba={260}
       />
       <Atribucion />
     </>
@@ -230,6 +234,8 @@ export const Video03EN: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: "#0d1b2a", fontFamily: fuente }}>
       <VozEnOff id="03" carpeta="voz-en" />
+      {/* Base chill propia, sin derechos (herramientas/scripts/musica_chill.py). */}
+      <Audio src={staticFile("enero/audio/chill-03.wav")} volume={0.16} />
       <Sequence from={b[0]} durationInFrames={b[1] - b[0]} name="Gancho">
         <Gancho />
       </Sequence>
@@ -246,7 +252,10 @@ export const Video03EN: React.FC = () => {
       <Sequence from={b[5]} durationInFrames={b[6] - b[5]} name="Cierre">
         <Cierre />
       </Sequence>
-      <Subtitulos voz={V} arriba={1250} />
+      <SubtitulosKaraoke voz={V} arriba={1250} tam={54} />
+      <Sequence from={DURACION_03_EN - DURACION_CIERRE} name="Cierre de marca">
+        <CierreMarca />
+      </Sequence>
     </AbsoluteFill>
   );
 };

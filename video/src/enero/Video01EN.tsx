@@ -1,12 +1,12 @@
+import { CartelaEntrada, SubtitulosKaraoke } from "../webinar/Estilo";
+import { CierreMarca, DURACION_CIERRE } from "./CierreMarca";
 import { Audio } from "@remotion/media";
 import React from "react";
 import { AbsoluteFill, Sequence, staticFile } from "remotion";
 import voz from "../../public/enero/voz-en/01.json";
 import { fuente, s2f } from "./marca";
-import { Boton } from "./Boton";
 import { Montaje, type Toma, Velo } from "./Montaje";
 import { VozEnOff } from "./VozEnOff";
-import { CartelaEntrada, SubtitulosKaraoke } from "../webinar/Estilo";
 import type { Voz } from "./subtitulos";
 
 /**
@@ -15,7 +15,7 @@ import type { Voz } from "./subtitulos";
  * se ve la fachada de la Quintana y la voz cuenta que ya está abierta.
  */
 const V = voz as Voz;
-export const DURACION_01_EN = s2f(V.duracion + 2.3);
+export const DURACION_01_EN = s2f(V.duracion + 0.8) + DURACION_CIERRE;
 const FIN = DURACION_01_EN / 30;
 const S = V.segmentos.map((x) => x.ini);
 
@@ -47,10 +47,9 @@ export const Video01EN: React.FC = () => (
     <Sequence durationInFrames={s2f(5.5)} name="Titular">
       <CartelaEntrada texto={"The [Holy Door]\nis open"} hasta={s2f(5.5)} tam={60} centrado arriba={260} />
     </Sequence>
-    <Sequence from={s2f(V.segmentos[3].ini + 0.4)} name="CTA">
-      <Boton texto="Tell us in the comments" arriba={980} tam={50} />
+    <SubtitulosKaraoke voz={V} arriba={1240} tam={54} />
+    <Sequence from={DURACION_01_EN - DURACION_CIERRE} name="Cierre de marca">
+      <CierreMarca />
     </Sequence>
-    {/* La llamada final no lleva subtítulo: ya la dice el botón. */}
-    <SubtitulosKaraoke voz={{ ...V, segmentos: V.segmentos.slice(0, 4) }} arriba={1240} tam={54} />
   </AbsoluteFill>
 );

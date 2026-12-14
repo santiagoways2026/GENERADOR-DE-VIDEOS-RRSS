@@ -1,0 +1,106 @@
+"""Prepara una locución propia (nota de voz) para un vertical de enero.
+
+Uso: python3 voz_propia.py audio.ogg salida_sin_extension bloques.json
+
+bloques.json: lista de {"texto": "...", "clave": ["..."]} con el guion por bloques.
+- Transcribe por palabra con faster-whisper (dos pasadas: con y sin el guion como
+  pista) y se queda con la que más palabras del guion reconoce.
+- Alinea esas palabras con el guion: el texto de los subtítulos sale del guion
+  (ortografía correcta) y cada bloque acaba donde acaba su frase.
+- Corta solo pausas entre frases que sean silencio de verdad, con fundido corto.
+- Repara saturación y normaliza. Escribe salida.mp3 y salida.json.
+"""
+import difflib, json, re, subprocess, sys
+import numpy as np
+from faster_whisper import WhisperModel
+
+audio, salida, bloques_f = sys.argv[1:4]
+bloques = json.load(open(bloques_f))
+SR = 48000
+raw = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-ac", "1", "-ar", str(SR),
+                      "-af", "adeclip", "-f", "f32le", "-"], capture_output=True).stdout
+a = np.frombuffer(raw, np.float32).copy()
+norm = lambda s: re.sub(r"[^\w]", "", s.lower())
+num = {"1": "one", "2": "two", "3": "three", "4": "four", "5": "five"}
+clave_n = lambda s: num.get(norm(s), norm(s))
+
+G = []  # palabras del guion: (texto, bloque)
+for k, b in enumerate(bloques):
+    G += [(t, k) for t in b["texto"].split()]
+gn = [clave_n(t) for t, _ in G]
+
+m = WhisperModel("small", device="cpu", compute_type="int8")
+mejor = None
+for pista in (None, " ".join(b["texto"] for b in bloques)):
+    segs, _ = m.transcribe(a[::3].copy(), language="en", word_timestamps=True,
+                           initial_prompt=pista, condition_on_previous_text=False)
+    W = [[w.start, w.end, w.word.strip()] for s in segs for w in s.words if w.word.strip()]
+    sm = difflib.SequenceMatcher(None, [clave_n(w[2]) for w in W], gn, autojunk=False)
+    ok = sum(bl.size for bl in sm.get_matching_blocks())
+    if mejor is None or ok > mejor[0]:
+        mejor = (ok, W, sm)
+ok, W, sm = mejor
+print(f"palabras del guion reconocidas: {ok}/{len(G)}")
+
+# Cada palabra del guion recibe tiempos: las reconocidas, los suyos; las que
+# Whisper no oyó, repartidas entre las vecinas.
+T = [None] * len(G)
+for op, i1, i2, j1, j2 in sm.get_opcodes():
+    if op == "equal":
+        for d in range(i2 - i1):
+            T[j1 + d] = (W[i1 + d][0], W[i1 + d][1])
+    elif op == "replace" and i2 > i1:
+        ini, fin = W[i1][0], W[i2 - 1][1]
+        paso = (fin - ini) / (j2 - j1)
+        for d in range(j2 - j1):
+            T[j1 + d] = (ini + d * paso, ini + (d + 1) * paso)
+conocidos = [i for i, t in enumerate(T) if t]
+for i in range(len(T)):
+    if T[i] is None:
+        antes = max([j for j in conocidos if j < i], default=None)
+        despues = min([j for j in conocidos if j > i], default=None)
+        t0 = T[antes][1] if antes is not None else max(0, T[despues][0] - 0.5)
+        t1 = T[despues][0] if despues is not None else T[antes][1] + 0.5
+        huecos = (despues if despues is not None else len(T)) - (antes if antes is not None else -1)
+        pos = i - (antes if antes is not None else -1)
+        paso = (t1 - t0) / huecos
+        T[i] = (t0 + (pos - 1) * paso, t0 + pos * paso)
+
+env = np.sqrt(np.convolve(a ** 2, np.ones(480) / 480, "same"))
+voz_nivel = np.percentile(env, 75)
+# Pausa = casi toda por debajo de una quinta parte del nivel de la voz (aguanta respiraciones).
+silencio = lambda x, y: np.percentile(env[int(x * SR):int(y * SR)], 90) < 0.2 * voz_nivel if y - x > 0.05 else True
+
+keep, ini = [], max(0, T[0][0] - 0.15)
+for i in range(len(G) - 1):
+    fin_a, ini_b = T[i][1], T[i + 1][0]
+    if G[i][0][-1] in ".?!:" and ini_b - fin_a > 0.55 and silencio(fin_a + 0.2, ini_b - 0.2):
+        keep.append((ini, fin_a + 0.25)); ini = ini_b - 0.25
+keep.append((ini, T[-1][1] + 0.35))
+
+def mapa(t):
+    acc = 0
+    for x, y in keep:
+        if t <= y:
+            return round(acc + max(0, t - x), 3)
+        acc += y - x
+    return round(acc, 3)
+
+out = []
+for k, b in enumerate(bloques):
+    pal = [{"t": G[i][0], "ini": mapa(T[i][0]), "fin": mapa(T[i][1])} for i in range(len(G)) if G[i][1] == k]
+    out.append({"voz": b["texto"], "clave": b.get("clave", []),
+                "ini": pal[0]["ini"], "fin": pal[-1]["fin"], "palabras": pal})
+dur = round(sum(y - x for x, y in keep), 3)
+json.dump({"duracion": dur, "segmentos": out}, open(salida + ".json", "w"), ensure_ascii=False, indent=1)
+
+f = int(0.03 * SR); trozos = []
+for x, y in keep:
+    p = a[int(x * SR):int(y * SR)].copy()
+    p[:f] *= np.linspace(0, 1, f); p[-f:] *= np.linspace(1, 0, f); trozos.append(p)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                "-af", "volume=0.8,highpass=f=80,acompressor=threshold=-20dB:ratio=3,loudnorm=I=-16:TP=-1.5",
+                "-b:a", "192k", salida + ".mp3"], input=np.concatenate(trozos).astype(np.float32).tobytes(), check=True)
+print(dur)
+for s in out:
+    print(f'{s["ini"]:6.2f} {s["fin"]:6.2f}  {s["voz"][:70]}')

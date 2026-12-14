@@ -1,11 +1,13 @@
+import { CartelaEntrada, SubtitulosKaraoke } from "../webinar/Estilo";
+import { CierreMarca, DURACION_CIERRE } from "./CierreMarca";
+import { Audio } from "@remotion/media";
 import React from "react";
-import { AbsoluteFill, Sequence } from "remotion";
+import { AbsoluteFill, Sequence, staticFile } from "remotion";
 import voz from "../../public/enero/voz-en/05.json";
 import { c, cajaPlana, fuente, s2f, seguro, sombraTexto } from "./marca";
-import { Boton } from "./Boton";
 import { Montaje, type Toma, Velo } from "./Montaje";
 import { VozEnOff } from "./VozEnOff";
-import { Subtitulos, Titular, useEntrada } from "./Texto";
+import { useEntrada } from "./Texto";
 import type { Voz } from "./subtitulos";
 
 /**
@@ -14,7 +16,7 @@ import type { Voz } from "./subtitulos";
  */
 const V = voz as Voz;
 const S = V.segmentos.map((s) => s.ini);
-export const DURACION_05_EN = s2f(V.duracion + 1.8);
+export const DURACION_05_EN = s2f(V.duracion + 0.6) + DURACION_CIERRE;
 const FIN = DURACION_05_EN / 30;
 
 const TOMAS_05: Toma[] = [
@@ -113,15 +115,17 @@ const Fechas: React.FC = () => {
 export const Video05EN: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#2E2E2D", fontFamily: fuente }}>
     <VozEnOff id="05" carpeta="voz-en" />
+    {/* Base chill propia, sin derechos (herramientas/scripts/musica_chill.py). */}
+    <Audio src={staticFile("enero/audio/chill-05.wav")} volume={0.16} />
     <Montaje tomas={TOMAS_05} />
     <Velo />
     <Sequence durationInFrames={s2f(S[1]) - 2} name="Gancho">
-      <Titular texto="Easter in a [Holy Year]" tam={88} arriba={290} />
+      <CartelaEntrada texto={"Easter in\na [Holy Year]"} hasta={s2f(S[1]) - 2} tam={60} centrado arriba={260} />
       <Fechas />
     </Sequence>
-    <Sequence from={s2f(S[4])} name="CTA">
-      <Boton texto="Get your quote" arriba={980} tam={62} />
+    <SubtitulosKaraoke voz={V} arriba={1240} tam={54} />
+    <Sequence from={DURACION_05_EN - DURACION_CIERRE} name="Cierre de marca">
+      <CierreMarca />
     </Sequence>
-    <Subtitulos voz={V} arriba={1220} />
   </AbsoluteFill>
 );

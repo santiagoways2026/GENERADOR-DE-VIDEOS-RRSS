@@ -1,16 +1,18 @@
+import { CartelaEntrada, SubtitulosKaraoke } from "../webinar/Estilo";
+import { CierreMarca, DURACION_CIERRE } from "./CierreMarca";
+import { Audio } from "@remotion/media";
 import React from "react";
 import {
   AbsoluteFill,
   Easing,
   interpolate,
   Sequence,
-  useCurrentFrame,
-} from "remotion";
+  useCurrentFrame, staticFile } from "remotion";
 import voz from "../../public/enero/voz-en/02.json";
 import { c, cajaGrafico, curva, fuente, s2f, seguro } from "./marca";
 import { VozEnOff } from "./VozEnOff";
 import { Montaje } from "./Montaje";
-import { Subtitulos, Titular, useEntrada } from "./Texto";
+import { Titular, useEntrada } from "./Texto";
 import type { Voz } from "./subtitulos";
 
 /**
@@ -20,7 +22,7 @@ import type { Voz } from "./subtitulos";
  */
 const V = voz as Voz;
 const S = V.segmentos.map((s) => s2f(s.ini));
-export const DURACION_02_EN = s2f(V.duracion + 1.2);
+export const DURACION_02_EN = s2f(V.duracion + 0.6) + DURACION_CIERRE;
 
 /** Cada bloque entra 3 fotogramas antes de que empiece su frase. */
 const inicioBloque = (i: number) => (i === 0 ? 0 : S[i] - 3);
@@ -147,11 +149,12 @@ const Gancho: React.FC = () => {
   );
   return (
     <>
-      <Titular
-        texto="4 facts about the [Holy Year]"
-        tema="foto"
-        tam={80}
-        arriba={290}
+      <CartelaEntrada
+        texto={"4 facts about\nthe [Holy Year]"}
+        hasta={S[1] - 4}
+        tam={60}
+        centrado
+        arriba={260}
       />
       <Centro>
         <div
@@ -660,6 +663,8 @@ export const Video02EN: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: c.grafito, fontFamily: fuente }}>
       <VozEnOff id="02" carpeta="voz-en" />
+      {/* Base chill propia, sin derechos (herramientas/scripts/musica_chill.py). */}
+      <Audio src={staticFile("enero/audio/chill-02.wav")} volume={0.16} />
       <Fondo />
       {bloques.map(([Bloque, titulo], i) => {
         const desde = inicioBloque(i);
@@ -677,7 +682,11 @@ export const Video02EN: React.FC = () => {
           </Sequence>
         );
       })}
-      <Subtitulos voz={V} tema="foto" arriba={1235} tam={58} />
+      <SubtitulosKaraoke voz={V} arriba={1240} tam={54} />
+      <Sequence from={DURACION_02_EN - DURACION_CIERRE} name="Cierre de marca">
+        <CierreMarca />
+      </Sequence>
+
     </AbsoluteFill>
   );
 };

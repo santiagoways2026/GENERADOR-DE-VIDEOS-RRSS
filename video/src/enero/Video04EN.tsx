@@ -1,10 +1,12 @@
+import { CartelaEntrada, SubtitulosKaraoke } from "../webinar/Estilo";
+import { CierreMarca, DURACION_CIERRE } from "./CierreMarca";
+import { Audio } from "@remotion/media";
 import React from "react";
-import { AbsoluteFill, Sequence } from "remotion";
+import { AbsoluteFill, Sequence, staticFile } from "remotion";
 import voz from "../../public/enero/voz-en/04.json";
 import { fuente, s2f } from "./marca";
 import { Montaje, type Toma, Velo } from "./Montaje";
 import { Tarjeta } from "./Tarjeta";
-import { Subtitulos, Titular } from "./Texto";
 import { VozEnOff } from "./VozEnOff";
 import type { Voz } from "./subtitulos";
 
@@ -17,7 +19,7 @@ import type { Voz } from "./subtitulos";
  */
 const V = voz as Voz;
 const S = V.segmentos.map((s) => s.ini);
-export const DURACION_04_EN = s2f(V.duracion + 1.6);
+export const DURACION_04_EN = s2f(V.duracion + 0.6) + DURACION_CIERRE;
 const FIN = DURACION_04_EN / 30;
 const c = (n: string) => `enero/clips/${n}.mp4`;
 
@@ -66,10 +68,12 @@ const ETAPAS: [string, string][] = [
 export const Video04EN: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#2E2E2D", fontFamily: fuente }}>
     <VozEnOff id="04" carpeta="voz-en" />
+    {/* Base chill propia, sin derechos (herramientas/scripts/musica_chill.py). */}
+    <Audio src={staticFile("enero/audio/chill-04.wav")} volume={0.16} />
     <Montaje tomas={TOMAS_04} />
     <Velo />
     <Sequence durationInFrames={s2f(S[1]) - 2} name="Titular">
-      <Titular texto="The 5 stages from [Sarria]" tam={86} arriba={290} />
+      <CartelaEntrada texto={"The 5 stages\nfrom [Sarria]"} hasta={s2f(S[1]) - 2} tam={60} centrado arriba={260} />
     </Sequence>
     {ETAPAS.map(([t, d], i) => (
       <Sequence
@@ -89,6 +93,9 @@ export const Video04EN: React.FC = () => (
         relevo={6}
       />
     </Sequence>
-    <Subtitulos voz={V} arriba={1220} />
+    <SubtitulosKaraoke voz={V} arriba={1240} tam={54} />
+    <Sequence from={DURACION_04_EN - DURACION_CIERRE} name="Cierre de marca">
+      <CierreMarca />
+    </Sequence>
   </AbsoluteFill>
 );

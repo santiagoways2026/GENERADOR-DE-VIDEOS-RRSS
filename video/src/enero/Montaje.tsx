@@ -10,6 +10,7 @@ import {
   useCurrentFrame,
 } from "remotion";
 import { curva, s2f } from "./marca";
+import duraciones from "./duraciones.json";
 
 export type Toma = {
   /** Ruta dentro de public/, por ejemplo «enero/clips/v12.mp4». */
@@ -32,6 +33,19 @@ export type Toma = {
 };
 
 const esFoto = (src: string) => /\.(jpe?g|png|webp)$/i.test(src);
+
+/**
+ * Velocidad a la que el plano llega al final de la toma sin quedarse sin
+ * metraje: si el clip no da para tanto, se ralentiza lo justo en vez de congelarse.
+ */
+const velocidadSegura = (toma: Toma, frames: number) => {
+  const v = toma.velocidad ?? 1;
+  const total = (duraciones as Record<string, number>)[toma.src];
+  if (!total) return v;
+  const disponible = total - (toma.desde ?? 0) - 0.08;
+  const necesita = (frames / 30) * v;
+  return necesita > disponible ? (disponible / (frames / 30)) : v;
+};
 
 /** Oscurece arriba y abajo para que se lean el titular y los subtítulos. */
 export const Velo: React.FC<{ fuerza?: number }> = ({ fuerza = 1 }) => (
@@ -92,7 +106,7 @@ const Capa: React.FC<{
         <OffthreadVideo
           src={staticFile(toma.src)}
           trimBefore={toma.desde ? Math.round(toma.desde * 30) : undefined}
-          playbackRate={toma.velocidad ?? 1}
+          playbackRate={velocidadSegura(toma, dura)}
           volume={toma.volumen ?? 0}
           style={estilo}
         />
