@@ -184,7 +184,9 @@ SHORTS = {
         cartelas=[("sea", 4.0, "The coast", "Sea views, a bit more wind"), ("forests", 4.0, "The central route", "Forests, villages, shorter")],
         recursos=[("sea", H1V + "playas-acantilados", 2.4), ("forests", "v111", 2.4)]),
     "h16-etapa-12": dict(
-        tramos=[("stage 12 padron to santiago", "finally the prada do obra dara", 197, [("the first glimpse of the cathedral", "the first glimpse of the cathedral", 201)])],
+        # "Most people..." de la segunda toma (227): en la primera se traba antes (nota de diciembre).
+        tramos=[("stage 12 padron to santiago", "finally the prada do obra dara", 197, [("the first glimpse of the cathedral", "the first glimpse of the cathedral", 201)]),
+                ("most people just sit down", "stay there for a while", 227)],
         titulo=["The last day", "[into Santiago]"],
         cartelas=[("emotional", 4.0, "Stage 12", "The most emotional day")],
         recursos=[("tired", "v183", 2.4), ("towers", "v190", 2.6), ("old", "v24", 2.4), ("finally", "v22", 2.4), ("stones", "v191", 2.8)]),
