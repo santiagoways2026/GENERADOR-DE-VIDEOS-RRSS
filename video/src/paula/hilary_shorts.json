@@ -4103,14 +4103,14 @@
    "of the Coastal Camino"
   ],
   "tituloCentrado": true,
-  "duracion": 187.9,
-  "finVoz": 184.9,
+  "duracion": 182.9,
+  "finVoz": 179.9,
   "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h11-las-12-etapas.mp4",
     "desde": 0,
-    "dur": 184.9,
+    "dur": 179.9,
     "en": 0.0,
     "zoom": 1.0
    }
@@ -4254,13 +4254,6 @@
     "dur": 2.6,
     "src": "cesar-v/Vertical/v190.mp4",
     "desde": 0.0
-   },
-   {
-    "en": 182.38,
-    "dur": 2.62,
-    "src": "cesar-v/Vertical/v191.mp4",
-    "desde": 0.0,
-    "velocidad": 0.668
    }
   ],
   "palabras": [
@@ -6123,76 +6116,6 @@
     "t": "Praza do Obradoiro.",
     "en": 177.79,
     "fin": 179.55
-   },
-   {
-    "t": "Most",
-    "en": 180.13,
-    "fin": 180.73
-   },
-   {
-    "t": "people",
-    "en": 180.73,
-    "fin": 181.21
-   },
-   {
-    "t": "just",
-    "en": 181.21,
-    "fin": 181.65
-   },
-   {
-    "t": "sit",
-    "en": 181.65,
-    "fin": 181.83
-   },
-   {
-    "t": "down",
-    "en": 181.83,
-    "fin": 182.19
-   },
-   {
-    "t": "on",
-    "en": 182.19,
-    "fin": 182.41
-   },
-   {
-    "t": "the",
-    "en": 182.41,
-    "fin": 182.53
-   },
-   {
-    "t": "stones",
-    "en": 182.53,
-    "fin": 182.91
-   },
-   {
-    "t": "and",
-    "en": 182.91,
-    "fin": 183.21
-   },
-   {
-    "t": "stay",
-    "en": 183.21,
-    "fin": 183.51
-   },
-   {
-    "t": "there",
-    "en": 183.51,
-    "fin": 183.75
-   },
-   {
-    "t": "for",
-    "en": 183.75,
-    "fin": 184.07
-   },
-   {
-    "t": "a",
-    "en": 184.07,
-    "fin": 184.29
-   },
-   {
-    "t": "while.",
-    "en": 184.29,
-    "fin": 184.63
    }
   ],
   "cartelas": [
