@@ -10,9 +10,10 @@
    "the [Coastal Camino]"
   ],
   "tituloCentrado": true,
-  "duracion": 55.333,
+  "duracion": 56.333,
   "finVoz": 52.333,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h01-error-albergue.mp4",
@@ -60,7 +61,13 @@
     "desde": 0.0
    },
    {
-    "en": 41.14,
+    "en": 38.35,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v04.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 44.12,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v184.mp4",
     "desde": 0.0
@@ -716,9 +723,10 @@
    "[Two ways] to walk it"
   ],
   "tituloCentrado": true,
-  "duracion": 37.367,
+  "duracion": 38.367,
   "finVoz": 34.367,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h02-porto-o-baiona.mp4",
@@ -751,14 +759,14 @@
    },
    {
     "en": 21.18,
-    "dur": 2.6,
+    "dur": 2.68,
     "src": "cesar-v/Vertical/v190.mp4",
     "desde": 0.0
    },
    {
-    "en": 27.88,
-    "dur": 2.14,
-    "src": "cesar-v/Vertical/v47.mp4",
+    "en": 23.86,
+    "dur": 2.34,
+    "src": "cesar-v/Vertical/v186.mp4",
     "desde": 0.0
    },
    {
@@ -1084,9 +1092,10 @@
    "[You can do this]"
   ],
   "tituloCentrado": true,
-  "duracion": 23.467,
+  "duracion": 24.467,
   "finVoz": 20.467,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h03-compostela.mp4",
@@ -2025,9 +2034,10 @@
    "in [brand new shoes]"
   ],
   "tituloCentrado": true,
-  "duracion": 29.567,
+  "duracion": 30.567,
   "finVoz": 26.567,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h05-zapatillas-nuevas.mp4",
@@ -2040,13 +2050,19 @@
   "recursos": [
    {
     "en": 8.88,
-    "dur": 2.4,
+    "dur": 2.48,
     "src": "cesar-v/Vertical/179.mp4",
     "desde": 0.0
    },
    {
-    "en": 15.71,
-    "dur": 2.4,
+    "en": 11.36,
+    "dur": 2.3,
+    "src": "cesar-v/Vertical/v187.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 17.57,
+    "dur": 2.46,
     "src": "cesar-v/Vertical/v40.mp4",
     "desde": 0.0
    },
@@ -2441,27 +2457,28 @@
    "[without the backpack]"
   ],
   "tituloCentrado": true,
-  "duracion": 19.7,
-  "finVoz": 16.7,
-  "ctaFinal": 3.0,
+  "duracion": 20.067,
+  "finVoz": 16.067,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h06-sin-mochila.mp4",
     "desde": 0,
-    "dur": 16.7,
+    "dur": 16.067,
     "en": 0.0,
     "zoom": 1.0
    }
   ],
   "recursos": [
    {
-    "en": 7.71,
+    "en": 7.08,
     "dur": 2.4,
     "src": "cesar-v/Vertical/v02.mp4",
     "desde": 0.0
    },
    {
-    "en": 11.85,
+    "en": 11.22,
     "dur": 2.1,
     "src": "cesar-v/Vertical/v142.mp4",
     "desde": 0.0
@@ -2470,213 +2487,213 @@
   "palabras": [
    {
     "t": "In",
-    "en": 0.26,
-    "fin": 0.94
+    "en": 0.03,
+    "fin": 0.31
    },
    {
     "t": "the",
-    "en": 0.94,
-    "fin": 1.1
+    "en": 0.31,
+    "fin": 0.47
    },
    {
     "t": "morning",
-    "en": 1.1,
-    "fin": 1.52
+    "en": 0.47,
+    "fin": 0.89
    },
    {
     "t": "you",
-    "en": 1.52,
-    "fin": 2.02
+    "en": 0.89,
+    "fin": 1.39
    },
    {
     "t": "leave",
-    "en": 2.02,
-    "fin": 2.5
+    "en": 1.39,
+    "fin": 1.87
    },
    {
     "t": "your",
-    "en": 2.5,
-    "fin": 2.76
+    "en": 1.87,
+    "fin": 2.13
    },
    {
     "t": "suitcase",
-    "en": 2.76,
-    "fin": 3.18
+    "en": 2.13,
+    "fin": 2.55
    },
    {
     "t": "at",
-    "en": 3.18,
-    "fin": 3.8
+    "en": 2.55,
+    "fin": 3.17
    },
    {
     "t": "reception",
-    "en": 3.8,
-    "fin": 4.28
+    "en": 3.17,
+    "fin": 3.65
    },
    {
     "t": "when",
-    "en": 4.28,
-    "fin": 5.06
+    "en": 3.65,
+    "fin": 4.43
    },
    {
     "t": "you",
-    "en": 5.06,
-    "fin": 5.24
+    "en": 4.43,
+    "fin": 4.61
    },
    {
     "t": "arrive",
-    "en": 5.24,
-    "fin": 5.66
+    "en": 4.61,
+    "fin": 5.03
    },
    {
     "t": "at",
-    "en": 5.66,
-    "fin": 6.0
+    "en": 5.03,
+    "fin": 5.37
    },
    {
     "t": "your",
-    "en": 6.0,
-    "fin": 6.14
+    "en": 5.37,
+    "fin": 5.51
    },
    {
     "t": "next",
-    "en": 6.14,
-    "fin": 6.46
+    "en": 5.51,
+    "fin": 5.83
    },
    {
     "t": "hotel",
-    "en": 6.46,
-    "fin": 6.98
+    "en": 5.83,
+    "fin": 6.35
    },
    {
     "t": "It's",
-    "en": 6.98,
-    "fin": 7.44
+    "en": 6.35,
+    "fin": 6.81
    },
    {
     "t": "already",
-    "en": 7.44,
-    "fin": 7.86
+    "en": 6.81,
+    "fin": 7.23
    },
    {
     "t": "waiting",
-    "en": 7.86,
-    "fin": 8.16
+    "en": 7.23,
+    "fin": 7.53
    },
    {
     "t": "for",
-    "en": 8.16,
-    "fin": 8.46
+    "en": 7.53,
+    "fin": 7.83
    },
    {
     "t": "you.",
-    "en": 8.46,
-    "fin": 8.82
+    "en": 7.83,
+    "fin": 8.19
    },
    {
     "t": "You",
-    "en": 8.82,
-    "fin": 9.26
+    "en": 8.19,
+    "fin": 8.63
    },
    {
     "t": "just",
-    "en": 9.26,
-    "fin": 9.58
+    "en": 8.63,
+    "fin": 8.95
    },
    {
     "t": "walk",
-    "en": 9.58,
-    "fin": 10.24
+    "en": 8.95,
+    "fin": 9.61
    },
    {
     "t": "with",
-    "en": 10.24,
-    "fin": 10.4
+    "en": 9.61,
+    "fin": 9.77
    },
    {
     "t": "a",
-    "en": 10.4,
-    "fin": 10.52
+    "en": 9.77,
+    "fin": 9.89
    },
    {
     "t": "small",
-    "en": 10.52,
-    "fin": 10.76
+    "en": 9.89,
+    "fin": 10.13
    },
    {
     "t": "day pack",
-    "en": 10.76,
-    "fin": 11.22
+    "en": 10.13,
+    "fin": 10.59
    },
    {
     "t": "water",
-    "en": 11.22,
-    "fin": 11.68
+    "en": 10.59,
+    "fin": 11.05
    },
    {
     "t": "a",
-    "en": 11.68,
-    "fin": 12.0
+    "en": 11.05,
+    "fin": 11.37
    },
    {
     "t": "snack",
-    "en": 12.0,
-    "fin": 12.4
+    "en": 11.37,
+    "fin": 11.77
    },
    {
     "t": "a",
-    "en": 12.4,
-    "fin": 12.64
+    "en": 11.77,
+    "fin": 12.01
    },
    {
     "t": "rain",
-    "en": 12.64,
-    "fin": 12.78
+    "en": 12.01,
+    "fin": 12.15
    },
    {
     "t": "jacket",
-    "en": 12.78,
-    "fin": 13.16
+    "en": 12.15,
+    "fin": 12.53
    },
    {
     "t": "your",
-    "en": 13.16,
-    "fin": 13.88
+    "en": 12.53,
+    "fin": 13.25
    },
    {
     "t": "back",
-    "en": 13.88,
-    "fin": 14.24
+    "en": 13.25,
+    "fin": 13.61
    },
    {
     "t": "and",
-    "en": 14.24,
-    "fin": 14.48
+    "en": 13.61,
+    "fin": 13.85
    },
    {
     "t": "your",
-    "en": 14.48,
-    "fin": 14.62
+    "en": 13.85,
+    "fin": 13.99
    },
    {
     "t": "knees",
-    "en": 14.62,
-    "fin": 14.96
+    "en": 13.99,
+    "fin": 14.33
    },
    {
     "t": "will",
-    "en": 14.96,
-    "fin": 15.28
+    "en": 14.33,
+    "fin": 14.65
    },
    {
     "t": "thank",
-    "en": 15.28,
-    "fin": 15.62
+    "en": 14.65,
+    "fin": 14.99
    },
    {
     "t": "you",
-    "en": 15.62,
-    "fin": 16.2
+    "en": 14.99,
+    "fin": 15.57
    }
   ],
   "cartelas": [
@@ -2705,9 +2722,10 @@
    "walk [the Camino]"
   ],
   "tituloCentrado": true,
-  "duracion": 24.833,
+  "duracion": 25.833,
   "finVoz": 21.833,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h07-mejor-epoca.mp4",
@@ -3048,9 +3066,10 @@
    "[Portuguese Camino]"
   ],
   "tituloCentrado": true,
-  "duracion": 26.2,
+  "duracion": 27.2,
   "finVoz": 23.2,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h08-comida.mp4",
@@ -3069,8 +3088,14 @@
    },
    {
     "en": 8.96,
-    "dur": 2.2,
+    "dur": 0.76,
     "src": "cesar-v/Vertical/v185.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 9.72,
+    "dur": 2.0,
+    "src": "cesar-v/Vertical/v12.mp4",
     "desde": 0.0
    },
    {
@@ -3374,9 +3399,10 @@
    "on the Camino?"
   ],
   "tituloCentrado": true,
-  "duracion": 19.8,
+  "duracion": 20.8,
   "finVoz": 16.8,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h09-dudas.mp4",
@@ -4104,9 +4130,10 @@
    "of the Coastal Camino"
   ],
   "tituloCentrado": true,
-  "duracion": 182.9,
+  "duracion": 183.9,
   "finVoz": 179.9,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h11-las-12-etapas.mp4",
@@ -6205,9 +6232,10 @@
    "[the last 120 km]"
   ],
   "tituloCentrado": true,
-  "duracion": 90.067,
+  "duracion": 91.067,
   "finVoz": 87.067,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h12-baiona-santiago.mp4",
@@ -7881,9 +7909,10 @@
    "the [start of the Camino]"
   ],
   "tituloCentrado": true,
-  "duracion": 28.767,
+  "duracion": 29.767,
   "finVoz": 25.767,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h14-llegar-al-inicio.mp4",
@@ -8311,296 +8340,326 @@
    "[Porto or Baiona?]"
   ],
   "tituloCentrado": true,
-  "duracion": 29.767,
-  "finVoz": 26.767,
-  "ctaFinal": 3.0,
+  "duracion": 24.433,
+  "finVoz": 20.433,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h15-costa-o-central.mp4",
     "desde": 0,
-    "dur": 26.767,
+    "dur": 20.433,
     "en": 0.0,
     "zoom": 1.0
    }
   ],
   "recursos": [
    {
-    "en": 4.36,
+    "en": 8.0,
     "dur": 2.4,
-    "src": "hilary1v/playas-acantilados.mp4",
+    "src": "cesar-v/Vertical/v192.mp4",
     "desde": 0.0
    },
    {
-    "en": 7.8,
-    "dur": 5.0,
-    "src": "hilary1/mapas-v/central-porto-limpio.mp4",
-    "desde": 3.45,
-    "mapa": true
+    "en": 9.2,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v111.mp4",
+    "desde": 0.0
    },
    {
-    "en": 21.67,
+    "en": 15.7,
     "dur": 2.4,
-    "src": "cesar-v/Vertical/v192.mp4",
+    "src": "cesar-v/Vertical/v193.mp4",
     "desde": 0.0
    }
   ],
   "palabras": [
    {
     "t": "coastal",
-    "en": 0.45,
-    "fin": 1.43
+    "en": 0.07,
+    "fin": 0.53
    },
    {
     "t": "or",
-    "en": 1.43,
-    "fin": 1.89
+    "en": 0.53,
+    "fin": 0.99
    },
    {
     "t": "central.",
-    "en": 1.89,
-    "fin": 2.43
+    "en": 0.99,
+    "fin": 1.53
    },
    {
     "t": "Choose",
-    "en": 2.95,
-    "fin": 3.17
+    "en": 2.05,
+    "fin": 2.27
    },
    {
     "t": "the",
-    "en": 3.17,
-    "fin": 3.41
+    "en": 2.27,
+    "fin": 2.51
    },
    {
     "t": "coast",
-    "en": 3.41,
-    "fin": 3.67
+    "en": 2.51,
+    "fin": 2.77
    },
    {
     "t": "if",
-    "en": 3.67,
-    "fin": 3.87
+    "en": 2.77,
+    "fin": 2.97
    },
    {
     "t": "you",
-    "en": 3.87,
-    "fin": 4.03
+    "en": 2.97,
+    "fin": 3.13
    },
    {
     "t": "love",
-    "en": 4.03,
-    "fin": 4.29
+    "en": 3.13,
+    "fin": 3.39
    },
    {
     "t": "the",
-    "en": 4.29,
-    "fin": 4.51
+    "en": 3.39,
+    "fin": 3.61
    },
    {
     "t": "sea",
-    "en": 4.51,
-    "fin": 4.83
+    "en": 3.61,
+    "fin": 3.93
    },
    {
     "t": "and",
-    "en": 4.83,
-    "fin": 5.33
+    "en": 3.93,
+    "fin": 4.43
    },
    {
     "t": "don't",
-    "en": 5.33,
-    "fin": 5.69
+    "en": 4.43,
+    "fin": 4.79
    },
    {
     "t": "mind",
-    "en": 5.69,
-    "fin": 5.99
+    "en": 4.79,
+    "fin": 5.09
    },
    {
     "t": "a",
-    "en": 5.99,
-    "fin": 6.25
+    "en": 5.09,
+    "fin": 5.35
    },
    {
     "t": "bit",
-    "en": 6.25,
-    "fin": 6.43
+    "en": 5.35,
+    "fin": 5.53
    },
    {
     "t": "more",
-    "en": 6.43,
-    "fin": 6.65
+    "en": 5.53,
+    "fin": 5.75
    },
    {
     "t": "wind.",
-    "en": 6.65,
-    "fin": 7.07
+    "en": 5.75,
+    "fin": 6.17
    },
    {
-    "t": "Both",
-    "en": 13.4,
-    "fin": 13.5
-   },
-   {
-    "t": "meet",
-    "en": 13.5,
-    "fin": 13.78
-   },
-   {
-    "t": "in",
-    "en": 13.78,
-    "fin": 14.22
-   },
-   {
-    "t": "Redondela.",
-    "en": 14.22,
-    "fin": 15.06
-   },
-   {
-    "t": "so",
-    "en": 15.48,
-    "fin": 15.67
-   },
-   {
-    "t": "Porto",
-    "en": 15.95,
-    "fin": 16.57
-   },
-   {
-    "t": "or",
-    "en": 16.57,
-    "fin": 16.83
-   },
-   {
-    "t": "Baiona",
-    "en": 16.83,
-    "fin": 17.37
-   },
-   {
-    "t": "tell",
-    "en": 17.37,
-    "fin": 18.03
-   },
-   {
-    "t": "us",
-    "en": 18.03,
-    "fin": 18.19
-   },
-   {
-    "t": "in",
-    "en": 18.19,
-    "fin": 18.29
+    "t": "Choose",
+    "en": 6.29,
+    "fin": 6.81
    },
    {
     "t": "the",
-    "en": 18.29,
-    "fin": 18.45
+    "en": 6.81,
+    "fin": 7.05
    },
    {
-    "t": "comments",
-    "en": 18.45,
-    "fin": 18.85
+    "t": "central",
+    "en": 7.05,
+    "fin": 7.35
    },
    {
-    "t": "where",
-    "en": 18.85,
-    "fin": 19.21
-   },
-   {
-    "t": "you're",
-    "en": 19.21,
-    "fin": 19.59
+    "t": "route",
+    "en": 7.35,
+    "fin": 7.71
    },
    {
     "t": "from",
-    "en": 19.59,
-    "fin": 19.95
+    "en": 7.71,
+    "fin": 8.15
    },
    {
-    "t": "which",
-    "en": 19.95,
-    "fin": 20.55
+    "t": "Tui",
+    "en": 8.15,
+    "fin": 8.55
    },
    {
-    "t": "one",
-    "en": 20.55,
-    "fin": 20.81
+    "t": "if",
+    "en": 8.55,
+    "fin": 8.89
    },
    {
     "t": "you",
-    "en": 20.81,
-    "fin": 21.01
+    "en": 8.89,
+    "fin": 9.05
    },
    {
-    "t": "choose",
-    "en": 21.01,
-    "fin": 21.53
+    "t": "prefer",
+    "en": 9.05,
+    "fin": 9.35
+   },
+   {
+    "t": "forests,",
+    "en": 9.35,
+    "fin": 9.97
+   },
+   {
+    "t": "villages",
+    "en": 9.97,
+    "fin": 10.61
    },
    {
     "t": "and",
-    "en": 21.53,
-    "fin": 21.91
+    "en": 10.61,
+    "fin": 11.09
    },
    {
-    "t": "when",
-    "en": 21.91,
-    "fin": 22.19
+    "t": "shorter",
+    "en": 11.09,
+    "fin": 11.49
+   },
+   {
+    "t": "distance.",
+    "en": 11.49,
+    "fin": 12.15
+   },
+   {
+    "t": "tell",
+    "en": 12.45,
+    "fin": 12.64
+   },
+   {
+    "t": "us",
+    "en": 12.64,
+    "fin": 12.8
+   },
+   {
+    "t": "in",
+    "en": 12.8,
+    "fin": 12.9
+   },
+   {
+    "t": "the",
+    "en": 12.9,
+    "fin": 13.06
+   },
+   {
+    "t": "comments",
+    "en": 13.06,
+    "fin": 13.46
+   },
+   {
+    "t": "where",
+    "en": 13.46,
+    "fin": 13.82
    },
    {
     "t": "you're",
-    "en": 22.19,
-    "fin": 22.45
+    "en": 13.82,
+    "fin": 14.2
    },
    {
-    "t": "thinking",
-    "en": 22.45,
-    "fin": 22.75
+    "t": "from",
+    "en": 14.2,
+    "fin": 14.56
    },
    {
-    "t": "of",
-    "en": 22.75,
-    "fin": 23.11
-   },
-   {
-    "t": "going",
-    "en": 23.11,
-    "fin": 23.51
-   },
-   {
-    "t": "we",
-    "en": 23.51,
-    "fin": 24.37
-   },
-   {
-    "t": "answer",
-    "en": 24.37,
-    "fin": 24.65
-   },
-   {
-    "t": "every",
-    "en": 24.65,
-    "fin": 25.11
-   },
-   {
-    "t": "single",
-    "en": 25.11,
-    "fin": 25.41
+    "t": "which",
+    "en": 14.56,
+    "fin": 15.16
    },
    {
     "t": "one",
-    "en": 25.41,
-    "fin": 25.71
+    "en": 15.16,
+    "fin": 15.42
+   },
+   {
+    "t": "you",
+    "en": 15.42,
+    "fin": 15.62
+   },
+   {
+    "t": "choose",
+    "en": 15.62,
+    "fin": 16.14
+   },
+   {
+    "t": "and",
+    "en": 16.14,
+    "fin": 16.52
+   },
+   {
+    "t": "when",
+    "en": 16.52,
+    "fin": 16.8
+   },
+   {
+    "t": "you're",
+    "en": 16.8,
+    "fin": 17.06
+   },
+   {
+    "t": "thinking",
+    "en": 17.06,
+    "fin": 17.36
+   },
+   {
+    "t": "of",
+    "en": 17.36,
+    "fin": 17.72
+   },
+   {
+    "t": "going",
+    "en": 17.72,
+    "fin": 18.12
+   },
+   {
+    "t": "we",
+    "en": 18.12,
+    "fin": 18.98
+   },
+   {
+    "t": "answer",
+    "en": 18.98,
+    "fin": 19.26
+   },
+   {
+    "t": "every",
+    "en": 19.26,
+    "fin": 19.72
+   },
+   {
+    "t": "single",
+    "en": 19.72,
+    "fin": 20.02
+   },
+   {
+    "t": "one",
+    "en": 20.02,
+    "fin": 20.32
    }
   ],
   "cartelas": [
    {
-    "en": 4.51,
-    "dur": 3.19,
+    "en": 3.8,
+    "dur": 4.0,
     "principal": "Sea views, a bit more wind",
     "secundaria": "The coast"
    },
    {
-    "en": 12.9,
-    "dur": 2.5,
+    "en": 9.35,
+    "dur": 4.0,
     "principal": "Forests, villages, shorter",
     "secundaria": "The central route"
    }
@@ -8623,14 +8682,15 @@
    "[into Santiago]"
   ],
   "tituloCentrado": true,
-  "duracion": 18.967,
-  "finVoz": 15.967,
-  "ctaFinal": 3.0,
+  "duracion": 24.2,
+  "finVoz": 20.2,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h16-etapa-12.mp4",
     "desde": 0,
-    "dur": 15.967,
+    "dur": 20.2,
     "en": 0.0,
     "zoom": 1.0
    }
@@ -8656,10 +8716,16 @@
    },
    {
     "en": 12.94,
-    "dur": 3.13,
+    "dur": 2.4,
     "src": "cesar-v/Vertical/v22.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 17.77,
+    "dur": 2.53,
+    "src": "cesar-v/Vertical/v191.mp4",
     "desde": 0.0,
-    "velocidad": 0.955
+    "velocidad": 0.692
    }
   ],
   "palabras": [
@@ -8837,6 +8903,76 @@
     "t": "Praza do Obradoiro.",
     "en": 13.85,
     "fin": 15.61
+   },
+   {
+    "t": "Most",
+    "en": 16.02,
+    "fin": 16.36
+   },
+   {
+    "t": "people",
+    "en": 16.36,
+    "fin": 16.64
+   },
+   {
+    "t": "just",
+    "en": 16.64,
+    "fin": 16.92
+   },
+   {
+    "t": "sit",
+    "en": 16.92,
+    "fin": 17.14
+   },
+   {
+    "t": "down",
+    "en": 17.14,
+    "fin": 17.52
+   },
+   {
+    "t": "on",
+    "en": 17.52,
+    "fin": 17.74
+   },
+   {
+    "t": "the",
+    "en": 17.74,
+    "fin": 17.92
+   },
+   {
+    "t": "stones",
+    "en": 17.92,
+    "fin": 18.32
+   },
+   {
+    "t": "and",
+    "en": 18.32,
+    "fin": 18.6
+   },
+   {
+    "t": "stay",
+    "en": 18.6,
+    "fin": 18.9
+   },
+   {
+    "t": "there",
+    "en": 18.9,
+    "fin": 19.12
+   },
+   {
+    "t": "for",
+    "en": 19.12,
+    "fin": 19.4
+   },
+   {
+    "t": "a",
+    "en": 19.4,
+    "fin": 19.64
+   },
+   {
+    "t": "while.",
+    "en": 19.64,
+    "fin": 19.9
    }
   ],
   "cartelas": [
@@ -8865,9 +9001,10 @@
    "[when you walk with us]"
   ],
   "tituloCentrado": true,
-  "duracion": 27.067,
+  "duracion": 28.067,
   "finVoz": 24.067,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h17-que-incluye.mp4",
@@ -9220,9 +9357,10 @@
    "[Coastal Camino] begins"
   ],
   "tituloCentrado": true,
-  "duracion": 19.733,
+  "duracion": 20.733,
   "finVoz": 16.733,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h18-oporto.mp4",
@@ -9495,9 +9633,10 @@
    "[to walk alone?]"
   ],
   "tituloCentrado": true,
-  "duracion": 30.4,
+  "duracion": 31.4,
   "finVoz": 27.4,
-  "ctaFinal": 3.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
   "planos": [
    {
     "src": "hshorts2/h19-es-seguro.mp4",
