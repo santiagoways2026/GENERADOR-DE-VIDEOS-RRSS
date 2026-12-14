@@ -112,14 +112,14 @@ SHORTS = {
         titulo=["5 honest things about", "the [Coastal Camino]"],
         cartelas=[("stronger", 2.2, "First", "The sun"), ("second", 3.0, "Second", "The wind"), ("boat", 3.5, "Third", "The boat at Caminha"),
                   ("31", 3.5, "Fourth", "A Guarda to Baiona, 31 km"), ("rain", 3.0, "Fifth", "The rain")],
-        recursos=[("wind", H1V + "peregrino-olas", 2.6), ("jacket", "v188", 2.4)]),
+        recursos=[("wind", H1V + "costa-dron", 2.6), ("jacket", "v188", 2.4)]),
     "h05-zapatillas-nuevas": dict(
         tramos=[("walk a little in the weeks", "adapted to your pace", 406)],
         titulo=["Never walk the Camino", "in [brand new shoes]"],
         cartelas=[("socks", 5.0, "Pack", "Socks, blister kit, rain jacket")],
         recursos=[("shoes", "179", 2.4), ("boots", "v187", 2.4), ("jacket", "v188", 2.2), ("adapted", "v183", 2.4)]),
     "h06-sin-mochila": dict(
-        tramos=[("you don't need to carry a heavy backpack", "knees will thank you", 288)],
+        tramos=[("in the morning you leave", "knees will thank you", 288)],
         titulo=["Walk the Camino", "[without the backpack]"],
         cartelas=[("reception", 4.5, "Luggage transfer", "Hotel to hotel")],
         recursos=[("backpack", "v178", 2.2), ("suitcase", "v01", 2.4), ("waiting", "v02", 2.4), ("snack", "v142", 2.4)]),
@@ -135,11 +135,11 @@ SHORTS = {
         cartelas=[("portugal", 4.0, "Portugal", "Bacalhau, sardines, pastel de nata"), ("galicia", 4.0, "Galicia", "Octopus, empanada, Albariño")],
         recursos=[("sardines", "v127", 2.2), ("rice", "v125", 2.0), ("octopus", "v185", 2.2), ("empanada", "v12", 2.0), ("menu", "v146", 2.6)]),
     "h09-dudas": dict(
-        tramos=[("will i get lost", "very few of them feel lonely", 541, [("and watching that number and", "watching that number go", 541)]),
-                ("do i need spanish", "go a long way", 587), ("and in portugal people will love", "village bars", 602)],
+        # Solo las señales: acaba en "a lovely feeling" (nota de diciembre: sin lo del español ni el pago).
+        tramos=[("will i get lost", "is a lovely feeling", 541, [("and watching that number and", "watching that number go", 541)])],
         titulo=["Will I get [lost]", "on the Camino?"],
-        cartelas=[("yellow", 4.5, "Follow", "Yellow arrows and markers"), ("card", 4.0, "Card or cash?", "Card almost everywhere")],
-        recursos=[("scallop", "v140", 2.4), ("kilometers", "v16", 2.4), ("pilgrims", "v135", 2.4), ("alone", "v174", 2.4), ("hola", "v198", 2.4)]),
+        cartelas=[("yellow", 4.5, "Follow", "Yellow arrows and markers")],
+        recursos=[("scallop", "v140", 2.4), ("kilometers", "v16", 2.4)]),
     "h10-barco-a-espana": dict(
         tramos=[("stage 5 via praia", "split it in two for you", 19, ETAPAS_3_6[3])],
         titulo=["Crossing into Spain", "[by boat]"],
@@ -194,7 +194,7 @@ SHORTS = {
         tramos=[("the coastal camino officially begins in porto", "walks with you for days", 727)],
         titulo=["Porto: where the", "[Coastal Camino] begins"],
         cartelas=[("cobbled", 4.5, "Porto", "Cobbled streets, the Douro, port wine")],
-        recursos=[("cobbled", H1V + "oporto-ribeira", 3.9), ("atlantic", H1V + "peregrino-olas", 2.6)]),
+        recursos=[("cobbled", H1V + "oporto-ribeira", 3.9), ("atlantic", H1V + "playas-acantilados", 2.6)]),
     "h19-es-seguro": dict(
         tramos=[("will i get lost", "very few of them feel lonely", 541, [("and watching that number and", "watching that number go", 541)])],
         titulo=["Is the Camino safe", "[to walk alone?]"],
@@ -237,7 +237,15 @@ def energia():
     return _R
 
 
+# Arranques fijados a mano: borde_ini retrocede hasta un silencio de 60 ms y a
+# veces se trae un titubeo que Whisper no transcribe ("Spe-" antes del
+# "Spectacular," repetido de la etapa 6, short 10).
+INI_FIJO = {63.06: 62.97}
+
+
 def borde_ini(t):
+    if round(t, 2) in INI_FIJO:
+        return INI_FIJO[round(t, 2)]
     r, um = energia(), -42.0
     i = int(t * 100)
     lim = max(0, i - 40)
