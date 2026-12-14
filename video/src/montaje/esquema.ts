@@ -7,7 +7,7 @@ import { TOMAS } from "./tomas";
  * Todo lo que aparece en el panel de Props de Studio sale de aquí: cada
  * campo es un control (desplegable, deslizador, texto). Lo que se cambia
  * allí se ve al momento en la vista previa y, con el botón de guardar, se
- * escribe de vuelta en Composition.tsx.
+ * escribe de vuelta en Root.tsx.
  *
  * Los tiempos van en segundos, que es como se leen en la locución.
  */
