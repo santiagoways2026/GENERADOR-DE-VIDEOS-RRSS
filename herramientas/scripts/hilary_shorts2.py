@@ -146,9 +146,11 @@ SHORTS = {
         cartelas=[("tide", 4.5, "Tip", "Check the boat times the day before")],
         recursos=[("monastery", H1V + "monasterio-oia", 1.7), ("cabo", H1V + "cabo-silleiro", 1.8), ("cíes", H1V + "playas-acantilados", 2.4), ("split", "v113", 2.4)]),
     "h11-las-12-etapas": dict(
-        tramos=ETAPA_1_2 + [ETAPAS_3_6, ETAPAS_7_12],
+        # Mini intro con el mapa entero antes de ir etapa por etapa (nota de diciembre).
+        tramos=[("this is the portuguese coastal camino", "portuguese coastal camino", 640),
+                ("the full coastal camino from porto", "around 260 kilometers", 665)] + ETAPA_1_2 + [ETAPAS_3_6, ETAPAS_7_12],
         titulo=["All [12 stages]", "of the Coastal Camino"], etapas=True,
-        mapas=[("beaches", "costa", 5.0)],
+        mapas=[("260", "costa", 5.0)],
         recursos=[("boardwalks", H1V + "costa-dron", 2.4), ("ocean", H1V + "playas-acantilados", 2.4), ("santa", H1V + "santa-luzia", 2.6), ("pine", "v116", 2.4),
                   ("monastery", H1V + "monasterio-oia", 1.7), ("cabo", H1V + "cabo-silleiro", 1.8), ("beaches", H1V + "playas-acantilados", 2.4),
                   ("promenades", H1V + "costa-dron", 2.4), ("pilgrims", "v135", 2.4), ("villages", "v111", 2.4), ("towers", "v190", 2.6),
@@ -212,6 +214,10 @@ W = json.load(open(PALABRAS))
 for _w in W:
     if abs(_w[0] - 747.1) < 0.15 and _w[2].strip().lower() == "stage":
         _w[0], _w[1] = 749.3, 749.5
+    # En 120,5 Whisper estira "stage" sobre un empalme del bruto (silencio digital
+    # y chasquido); la palabra suena en 122,5 (shorts 11 y 12, nota de diciembre).
+    if abs(_w[0] - 120.5) < 0.15 and _w[2].strip().lower() == "stage":
+        _w[0], _w[1] = 122.5, 122.7
 NORM = [re.sub(r"[^\w']", "", w[2].lower()) for w in W]
 
 
