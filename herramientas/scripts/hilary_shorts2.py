@@ -138,12 +138,13 @@ SHORTS = {
         titulo=["The best time to", "walk [the Camino]"],
         cartelas=[("spring", 3.0, "Spring", "Green and mild"), ("summer", 3.0, "Summer", "Lively, long days"), ("autumn", 3.0, "Autumn", "Quieter, softer"), ("winter", 3.0, "Winter", "Real peace")],
         recursos=[("green", "v111", 2.4), ("sunsets", H1V + "playas-acantilados", 2.6), ("authentic", "v193", 2.4), ("peace", "v118", 2.6)]),
+    # Comida de Galicia: solo los clips reales que hay (pulpo y pimientos de Padrón); el pan no es empanada.
     "h08-comida": dict(
         tramos=[("as for food", "very fair price", 450)],
         titulo=["What to eat on the", "[Portuguese Camino]"],
         sinRelleno=True,   # en la comida, solo planos de comida
         cartelas=[("portugal", 4.0, "Portugal", "Bacalhau, sardines, pastel de nata"), ("galicia", 4.0, "Galicia", "Octopus, empanada, Albariño")],
-        recursos=[("sardines", "v127", 2.2), ("rice", "v125", 2.0), ("octopus", "v185", 2.2), ("empanada", "v12", 2.0), ("menu", "v146", 2.6)]),
+        recursos=[("sardines", "v127", 2.2), ("rice", "v125", 2.0), ("octopus", "v185", 2.2), ("padrón", "s2/b/pimientos-d-epadron", 2.6), ("menu", "v146", 2.6)]),
     "h09-dudas": dict(
         # Solo las señales: acaba en "a lovely feeling" (nota de diciembre: sin lo del español ni el pago).
         tramos=[("will i get lost", "is a lovely feeling", 541, [("and watching that number and", "watching that number go", 541)])],
