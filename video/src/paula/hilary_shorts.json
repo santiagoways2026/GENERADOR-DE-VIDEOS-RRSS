@@ -7922,20 +7922,7 @@
     "zoom": 1.0
    }
   ],
-  "recursos": [
-   {
-    "en": 14.21,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v46.mp4",
-    "desde": 0.0
-   },
-   {
-    "en": 21.42,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v02.mp4",
-    "desde": 0.0
-   }
-  ],
+  "recursos": [],
   "palabras": [
    {
     "t": "Getting",

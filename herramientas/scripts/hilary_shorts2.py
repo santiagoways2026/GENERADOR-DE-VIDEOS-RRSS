@@ -186,7 +186,8 @@ SHORTS = {
         tramos=[("getting to the start is easy", "buses or trains", 378)],
         titulo=["How to get to", "the [start of the Camino]"],
         cartelas=[("airport", 4.5, "Starting in Porto", "Porto Airport, then the metro"), ("vigo", 4.5, "Starting in Baiona", "Vigo Airport, 40 min away")],
-        recursos=[("transfers", "v02", 2.4)]),
+        # Nota de diciembre: solo Hilary hablando, sin vídeos de stock.
+        recursos=[], sinRelleno=True),
     "h15-costa-o-central": dict(
         # Nota de diciembre: de "shorter distance" salta a "tell us in the comments" y acaba en "every single one".
         tramos=[("coastal or central choose the coast", "and shorter distance", 567), ("tell us in the comments", "every single one", 602)],
