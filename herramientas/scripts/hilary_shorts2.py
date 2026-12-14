@@ -227,6 +227,9 @@ for _w in W:
     # "tell us in the comments" suena en 615,25, no en 614,8 (si no, se cuela "Bayona"; short 15).
     if abs(_w[0] - 614.8) < 0.15 and _w[2].strip().lower() == "tell":
         _w[0] = 615.25
+    # El "fourth" bueno suena en 360,82, tras un empalme del bruto con silencio digital (short 4).
+    if abs(_w[0] - 359.94) < 0.15 and _w[2].strip().lower() == "fourth":
+        _w[0] = 360.84
 NORM = [re.sub(r"[^\w']", "", w[2].lower()) for w in W]
 
 
@@ -255,7 +258,7 @@ def energia():
 # Arranques fijados a mano: borde_ini retrocede hasta un silencio de 60 ms y a
 # veces se trae un titubeo que Whisper no transcribe ("Spe-" antes del
 # "Spectacular," repetido de la etapa 6, short 10).
-INI_FIJO = {63.06: 62.97}
+INI_FIJO = {63.06: 62.97, 360.84: 360.82}
 
 
 def borde_ini(t):
