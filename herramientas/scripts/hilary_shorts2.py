@@ -84,7 +84,8 @@ NUM = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6
 ETAPA_1_2 = [("stage 1 porto to pavua", "flat and easy to follow", 740, [("stage 1 porto to pavua", "stage 1 porto to pavua", 740)]), ("stage two of to around", "right next to the ocean", 764)]
 ETAPAS_3_6 = ("stage three esposand", "split it in two for you", 0,
               [("spectacular the monastery of oya cabo cie", "spectacular the monastery", 49), ("it's long so if you'd like you can split", "it's long so if you'd like we can", 63)])
-ETAPAS_7_12 = ("and this is where the short route begins", "stay there for a while", 83,
+# Acaba en el Obradoiro: en "Most people just sit down..." se equivoca al empezar (nota de diciembre).
+ETAPAS_7_12 = ("and this is where the short route begins", "finally the prada do obra dara", 83,
                [("stage 8 vio to our", "stage 8 vo to arca day around 23", 99), ("stage 11 calle de re", "stage 11 calle de re", 150),
                 ("the first glimpse of the cathedral", "the first glimpse of the cathedral", 201)])
 
@@ -183,7 +184,7 @@ SHORTS = {
         cartelas=[("sea", 4.0, "The coast", "Sea views, a bit more wind"), ("forests", 4.0, "The central route", "Forests, villages, shorter")],
         recursos=[("sea", H1V + "playas-acantilados", 2.4), ("forests", "v111", 2.4)]),
     "h16-etapa-12": dict(
-        tramos=[("stage 12 padron to santiago", "stay there for a while", 197, [("the first glimpse of the cathedral", "the first glimpse of the cathedral", 201)])],
+        tramos=[("stage 12 padron to santiago", "finally the prada do obra dara", 197, [("the first glimpse of the cathedral", "the first glimpse of the cathedral", 201)])],
         titulo=["The last day", "[into Santiago]"],
         cartelas=[("emotional", 4.0, "Stage 12", "The most emotional day")],
         recursos=[("tired", "v183", 2.4), ("towers", "v190", 2.6), ("old", "v24", 2.4), ("finally", "v22", 2.4), ("stones", "v191", 2.8)]),

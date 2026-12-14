@@ -6281,14 +6281,14 @@
    "[the last 120 km]"
   ],
   "tituloCentrado": true,
-  "duracion": 95.067,
-  "finVoz": 92.067,
+  "duracion": 90.067,
+  "finVoz": 87.067,
   "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h12-baiona-santiago.mp4",
     "desde": 0,
-    "dur": 92.067,
+    "dur": 87.067,
     "en": 0.0,
     "zoom": 1.0
    }
@@ -6360,13 +6360,6 @@
     "dur": 2.6,
     "src": "cesar-v/Vertical/v190.mp4",
     "desde": 0.0
-   },
-   {
-    "en": 89.55,
-    "dur": 2.62,
-    "src": "cesar-v/Vertical/v191.mp4",
-    "desde": 0.0,
-    "velocidad": 0.668
    }
   ],
   "palabras": [
@@ -7259,76 +7252,6 @@
     "t": "Praza do Obradoiro.",
     "en": 84.95,
     "fin": 86.71
-   },
-   {
-    "t": "Most",
-    "en": 87.3,
-    "fin": 87.9
-   },
-   {
-    "t": "people",
-    "en": 87.9,
-    "fin": 88.38
-   },
-   {
-    "t": "just",
-    "en": 88.38,
-    "fin": 88.82
-   },
-   {
-    "t": "sit",
-    "en": 88.82,
-    "fin": 89.0
-   },
-   {
-    "t": "down",
-    "en": 89.0,
-    "fin": 89.36
-   },
-   {
-    "t": "on",
-    "en": 89.36,
-    "fin": 89.58
-   },
-   {
-    "t": "the",
-    "en": 89.58,
-    "fin": 89.7
-   },
-   {
-    "t": "stones",
-    "en": 89.7,
-    "fin": 90.08
-   },
-   {
-    "t": "and",
-    "en": 90.08,
-    "fin": 90.38
-   },
-   {
-    "t": "stay",
-    "en": 90.38,
-    "fin": 90.68
-   },
-   {
-    "t": "there",
-    "en": 90.68,
-    "fin": 90.92
-   },
-   {
-    "t": "for",
-    "en": 90.92,
-    "fin": 91.24
-   },
-   {
-    "t": "a",
-    "en": 91.24,
-    "fin": 91.46
-   },
-   {
-    "t": "while.",
-    "en": 91.46,
-    "fin": 91.8
    }
   ],
   "cartelas": [
@@ -8776,14 +8699,14 @@
    "[into Santiago]"
   ],
   "tituloCentrado": true,
-  "duracion": 23.967,
-  "finVoz": 20.967,
+  "duracion": 18.967,
+  "finVoz": 15.967,
   "ctaFinal": 3.0,
   "planos": [
    {
     "src": "hshorts2/h16-etapa-12.mp4",
     "desde": 0,
-    "dur": 20.967,
+    "dur": 15.967,
     "en": 0.0,
     "zoom": 1.0
    }
@@ -8797,16 +8720,22 @@
    },
    {
     "en": 10.82,
-    "dur": 2.6,
+    "dur": 0.92,
     "src": "cesar-v/Vertical/v190.mp4",
     "desde": 0.0
    },
    {
-    "en": 18.45,
-    "dur": 2.62,
-    "src": "cesar-v/Vertical/v191.mp4",
+    "en": 11.74,
+    "dur": 1.2,
+    "src": "cesar-v/Vertical/v24.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 12.94,
+    "dur": 3.13,
+    "src": "cesar-v/Vertical/v22.mp4",
     "desde": 0.0,
-    "velocidad": 0.668
+    "velocidad": 0.955
    }
   ],
   "palabras": [
@@ -8984,76 +8913,6 @@
     "t": "Praza do Obradoiro.",
     "en": 13.85,
     "fin": 15.61
-   },
-   {
-    "t": "Most",
-    "en": 16.2,
-    "fin": 16.8
-   },
-   {
-    "t": "people",
-    "en": 16.8,
-    "fin": 17.28
-   },
-   {
-    "t": "just",
-    "en": 17.28,
-    "fin": 17.72
-   },
-   {
-    "t": "sit",
-    "en": 17.72,
-    "fin": 17.9
-   },
-   {
-    "t": "down",
-    "en": 17.9,
-    "fin": 18.26
-   },
-   {
-    "t": "on",
-    "en": 18.26,
-    "fin": 18.48
-   },
-   {
-    "t": "the",
-    "en": 18.48,
-    "fin": 18.6
-   },
-   {
-    "t": "stones",
-    "en": 18.6,
-    "fin": 18.98
-   },
-   {
-    "t": "and",
-    "en": 18.98,
-    "fin": 19.28
-   },
-   {
-    "t": "stay",
-    "en": 19.28,
-    "fin": 19.58
-   },
-   {
-    "t": "there",
-    "en": 19.58,
-    "fin": 19.82
-   },
-   {
-    "t": "for",
-    "en": 19.82,
-    "fin": 20.14
-   },
-   {
-    "t": "a",
-    "en": 20.14,
-    "fin": 20.36
-   },
-   {
-    "t": "while.",
-    "en": 20.36,
-    "fin": 20.7
    }
   ],
   "cartelas": [
