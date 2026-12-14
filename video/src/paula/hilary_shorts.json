@@ -7912,18 +7912,19 @@
  {
   "id": "h14-llegar-al-inicio",
   "titulo": [
-   "How to get to",
-   "the start of the Camino"
+   "How to get",
+   "to the start of the Camino"
   ],
   "tituloCaja": [
-   "How to get to",
-   "the [start of the Camino]"
+   "How to get",
+   "[to the start of the Camino]"
   ],
   "tituloCentrado": true,
   "duracion": 29.767,
   "finVoz": 25.767,
   "ctaFinal": 4.0,
   "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
   "planos": [
    {
     "src": "hshorts2/h14-llegar-al-inicio.mp4",
@@ -8325,8 +8326,7 @@
    "vol": 0
   },
   "sinCierre": true,
-  "cartelasTop": 230,
-  "subtitulosSinBorde": true
+  "cartelasTop": 230
  },
  {
   "id": "h15-costa-o-central",

@@ -184,7 +184,7 @@ SHORTS = {
         recursos=[("emotional", "v190", 2.4)]),
     "h14-llegar-al-inicio": dict(
         tramos=[("getting to the start is easy", "buses or trains", 378)],
-        titulo=["How to get to", "the [start of the Camino]"],
+        titulo=["How to get", "[to the start of the Camino]"],
         cartelas=[("airport", 4.5, "Starting in Porto", "Porto Airport, then the metro"), ("vigo", 4.5, "Starting in Baiona", "Vigo Airport, 40 min away")],
         # Nota de diciembre: solo Hilary hablando, sin vídeos de stock.
         recursos=[], sinRelleno=True),
