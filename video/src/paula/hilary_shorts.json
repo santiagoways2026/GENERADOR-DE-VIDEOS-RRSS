@@ -756,7 +756,7 @@
    {
     "en": 15.36,
     "dur": 5.0,
-    "src": "hilary1/mapas-v/costa-baiona-limpio.mp4",
+    "src": "hilary1/mapas-v/costa-baiona-bb27-en.mp4",
     "desde": 3.45,
     "mapa": true
    },
@@ -2533,7 +2533,7 @@
     "fin": 3.17
    },
    {
-    "t": "reception",
+    "t": "reception,",
     "en": 3.17,
     "fin": 3.65
    },
@@ -6242,6 +6242,7 @@
   "finVoz": 87.067,
   "ctaFinal": 4.0,
   "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
   "planos": [
    {
     "src": "hshorts2/h12-baiona-santiago.mp4",
@@ -6255,7 +6256,7 @@
    {
     "en": 5.14,
     "dur": 5.0,
-    "src": "hilary1/mapas-v/costa-baiona-limpio.mp4",
+    "src": "hilary1/mapas-v/costa-baiona-bb27-en.mp4",
     "desde": 3.45,
     "mapa": true
    },
@@ -7255,8 +7256,7 @@
    "vol": 0
   },
   "sinCierre": true,
-  "cartelasTop": 230,
-  "subtitulosSinBorde": true
+  "cartelasTop": 230
  },
  {
   "id": "h13-12-etapas-60s",
