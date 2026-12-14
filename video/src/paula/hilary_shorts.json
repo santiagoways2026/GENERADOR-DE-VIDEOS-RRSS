@@ -2466,6 +2466,7 @@
   "finVoz": 16.067,
   "ctaFinal": 4.0,
   "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
   "planos": [
    {
     "src": "hshorts2/h06-sin-mochila.mp4",
@@ -2626,12 +2627,12 @@
     "fin": 10.13
    },
    {
-    "t": "day pack",
+    "t": "day pack,",
     "en": 10.13,
     "fin": 10.59
    },
    {
-    "t": "water",
+    "t": "water,",
     "en": 10.59,
     "fin": 11.05
    },
@@ -2714,8 +2715,7 @@
    "vol": 0
   },
   "sinCierre": true,
-  "cartelasTop": 230,
-  "subtitulosSinBorde": true
+  "cartelasTop": 230
  },
  {
   "id": "h07-mejor-epoca",

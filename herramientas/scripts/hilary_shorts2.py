@@ -132,7 +132,8 @@ SHORTS = {
         tramos=[("in the morning you leave", "knees will thank you", 288)],
         titulo=["Walk the Camino", "[without the backpack]"],
         cartelas=[("reception", 4.5, "Luggage transfer", "Hotel to hotel")],
-        recursos=[("backpack", "v178", 2.2), ("suitcase", "v01", 2.4), ("waiting", "v02", 2.4), ("snack", "v142", 2.4)]),
+        recursos=[("backpack", "v178", 2.2), ("suitcase", "v01", 2.4), ("waiting", "v02", 2.4), ("snack", "v142", 2.4)],
+        comas=[10.13, 10.59]),   # "water" sola en el subtítulo (nota de diciembre)
     "h07-mejor-epoca": dict(
         tramos=[("spring is the most beautiful", "the time that fits you", 457)],
         titulo=["The best time to", "walk [the Camino]"],
@@ -592,7 +593,8 @@ def construir(sid):
         "planos": [{"src": src, "desde": 0, "dur": total, "en": 0.0, "zoom": 1.0}],
         "recursos": recursos,
         # Sin subtítulos mientras está un mapa en pantalla.
-        "palabras": [p for p in pal if not any(p["fin"] > mp["en"] - 0.3 and p["en"] < mp["en"] + mp["dur"] for mp in mapas)],
+        "palabras": [dict(p, t=p["t"] + ",") if any(abs(p["en"] - c) < 0.06 for c in s.get("comas", [])) and not p["t"].endswith(",") else p
+                     for p in pal if not any(p["fin"] > mp["en"] - 0.3 and p["en"] < mp["en"] + mp["dur"] for mp in mapas)],
         "cartelas": cartelas,
         "musica": {"src": "musica/chill_Backbay_Lounge.mp3", "vol": 0},
         "sinCierre": True,
