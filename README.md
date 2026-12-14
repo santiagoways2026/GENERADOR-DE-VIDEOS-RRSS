@@ -13,8 +13,11 @@ npm install
 npm run dev
 ```
 
-`npm run dev` abre Remotion Studio: la preview con línea de tiempo. Los textos
-se editan desde la interfaz y se escriben solos en el código.
+`npm run dev` abre Remotion Studio: la preview con línea de tiempo. Con
+`Cmd/Ctrl+J` se abre el panel de Props, donde se edita el reel entero como en
+un editor de vídeo: tomas, cortes, encuadres, cartelas, gráficos y audio. El
+botón de guardar escribe los cambios en `video/src/Root.tsx`, y un panel de
+avisos señala lo que rompe las reglas de montaje (no sale en el render).
 
 Para exportar:
 
