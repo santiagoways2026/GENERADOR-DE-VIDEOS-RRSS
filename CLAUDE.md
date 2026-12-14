@@ -80,12 +80,36 @@ Estas salieron de revisar piezas reales y ahorran repetir errores:
 - Las fuentes se empaquetan con `@fontsource`, no se descargan de Google: así
   el render sale igual en cualquier máquina y funciona sin conexión.
 
+## Editar un reel desde Studio (el "CapCut" del proyecto)
+
+Los reels no se escriben como JSX a mano: cada uno es un objeto de datos en
+los `defaultProps` de su `<Composition>` en `video/src/Root.tsx`, y lo pinta
+`video/src/montaje/Montaje.tsx`. El esquema de esos datos está en
+`video/src/montaje/esquema.ts`.
+
+Con `npm run dev` y `Cmd/Ctrl+J` se abre el panel de Props, desde donde se
+cambian bloques, inicios, tomas (desplegable con lo que hay en
+`public/brutos`), duraciones, encuadres, cartelas, gráficos y audio. La vista
+previa responde al momento y el botón de guardar reescribe `Root.tsx`.
+
+- **Los `defaultProps` se quedan en línea en `Root.tsx`.** Studio solo sabe
+  guardar en el archivo raíz y solo si el objeto está escrito literal.
+- Al añadir o quitar planos en `public/brutos`: `npm run tomas` para
+  regenerar el desplegable.
+- En la vista previa aparece un panel de **avisos de montaje** con lo que
+  rompe las reglas de abajo (tomas que se estiran, repetidas entre bloques,
+  cartela más gráfico, oscurecido por encima del 40 %). Nunca sale en el
+  render. Se apaga con el campo `avisos`.
+- Un gráfico nuevo se añade como un tipo más en `grafico` del esquema y un
+  caso más en `Montaje.tsx`.
+
 ## Comandos
 
 ```bash
 cd video
 npm install
 npm run dev                                   # Studio, preview editable
+npm run tomas                                 # Refrescar la lista de planos
 npx remotion render ReelXacobeo salida.mp4    # Exportar
 ```
 

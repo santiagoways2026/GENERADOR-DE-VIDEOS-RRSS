@@ -15,14 +15,14 @@ las animaciones CSS no sirven aquí: todo el movimiento sale de `interpolate()`.
 | `src/escenas/BloqueOlivo.tsx` | Pieza gráfica: olivo sólido, titular en mayúsculas. |
 | `src/escenas/BloqueFoto.tsx` | Pieza emocional: foto real, overlay y brushstroke lima. |
 | `src/escenas/Cierre.tsx` | Cierre en bosque con el único CTA de la pieza. |
-| `src/Reel.tsx` | Une las escenas con `<Sequence>`. |
-| `src/Composition.tsx` | Declara el vídeo: duración, fps, tamaño y textos. |
+| `src/montaje/` | El editor: esquema de un reel, `Montaje` que lo pinta y los avisos de montaje. |
+| `src/Root.tsx` | Registra los vídeos. Cada reel lleva su montaje en `defaultProps`, editable desde Studio. |
 
 ## Comandos
 
 ```bash
 npm run dev                                  # Remotion Studio: preview editable
-npx remotion render ReelCamino salida.mp4    # Exportar
+npx remotion render ReelXacobeo salida.mp4    # Exportar
 ```
 
 En Studio puedes editar los textos desde la interfaz y se escriben solos en el
@@ -58,5 +58,5 @@ Remotion descarga su propio Chrome la primera vez. Si el entorno lo bloquea, se
 le puede pasar un Chromium ya instalado:
 
 ```bash
-npx remotion render ReelCamino salida.mp4 --browser-executable=/ruta/a/chrome
+npx remotion render ReelXacobeo salida.mp4 --browser-executable=/ruta/a/chrome
 ```

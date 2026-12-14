@@ -55,12 +55,17 @@ ffmpeg -i locucion.mp3 -af silencedetect=noise=-30dB:d=0.28 -f null - 2>&1 \
 
 Cada bloque del reel arranca en el final de una de esas pausas, de modo que la
 imagen cambia justo cuando la voz empieza a decir lo que ilustra. Esos tiempos
-van al array `B` de la composición.
+van al campo `inicio` de cada bloque en los `defaultProps` del reel, en
+`video/src/Root.tsx`.
 
 ## 5. Montar
 
-Usa `Planos` para encadenar las tomas de cada bloque: reparte la duración en
-proporción a lo que dura cada una, así ninguna se estira de más. Basta con que
+Un reel nuevo es un `<Composition>` más en `video/src/Root.tsx` con
+`component={Montaje}`, `schema={esquemaMontaje}` y la pieza escrita en línea en
+`defaultProps` (copia la del Xacobeo como plantilla). `Montaje` usa `Planos`
+para encadenar las tomas de cada bloque: reparte la duración en proporción a
+lo que dura cada una, así ninguna se estira de más. Después se ajusta desde el
+panel de Props de Studio y se revisa el panel de avisos. Basta con que
 la suma de las tomas cubra el bloque.
 
 Reglas de contenido:

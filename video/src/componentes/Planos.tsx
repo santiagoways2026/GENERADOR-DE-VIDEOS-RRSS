@@ -42,7 +42,7 @@ export const Planos: React.FC<{
         const duracion = fin - inicio;
         if (duracion <= 0) return null;
         return (
-          <Sequence key={p.src} from={inicio} durationInFrames={duracion} name={p.src}>
+          <Sequence key={`${i}-${p.src}`} from={inicio} durationInFrames={duracion} name={p.src}>
             <Clip
               src={`brutos/${p.src}.mp4`}
               duracion={duracion}
