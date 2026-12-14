@@ -18,7 +18,7 @@ audio, salida, bloques_f = sys.argv[1:4]
 bloques = json.load(open(bloques_f))
 SR = 48000
 raw = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-ac", "1", "-ar", str(SR),
-                      "-af", "adeclip,afftdn=nr=18:nf=-45,lowpass=f=7600", "-f", "f32le", "-"], capture_output=True).stdout
+                      "-f", "f32le", "-"], capture_output=True).stdout
 a = np.frombuffer(raw, np.float32).copy()
 norm = lambda s: re.sub(r"[^\w]", "", s.lower())
 num = {"1": "one", "2": "two", "3": "three", "4": "four", "5": "five"}
@@ -85,13 +85,9 @@ def final(t):
         i += 240
     return i / SR
 
-keep, ini = [], max(0, arranque(T[0][0]) - 0.15)
-for i in range(len(G) - 1):
-    fin_a, ini_b = final(T[i][1]), arranque(T[i + 1][0])
-    # Solo entre frases (punto o interrogación), nunca tras dos puntos.
-    if G[i][0][-1] in ".?!" and ini_b - fin_a > 0.7 and silencio(fin_a + 0.1, ini_b - 0.1):
-        keep.append((ini, fin_a + 0.25)); ini = ini_b - 0.25
-keep.append((ini, T[-1][1] + 0.35))
+# Sin cortes por dentro: el audio se usa tal cual, solo sin el silencio
+# del principio y del final.
+keep = [(max(0, arranque(T[0][0]) - 0.15), min(len(a) / SR, final(T[-1][1]) + 0.35))]
 
 def mapa(t):
     acc = 0
@@ -109,14 +105,13 @@ for k, b in enumerate(bloques):
 dur = round(sum(y - x for x, y in keep), 3)
 json.dump({"duracion": dur, "segmentos": out}, open(salida + ".json", "w"), ensure_ascii=False, indent=1)
 
-f = int(0.05 * SR); trozos = []
+f = int(0.02 * SR); trozos = []
 for x, y in keep:
     p = a[int(x * SR):int(y * SR)].copy()
     p[:f] *= np.linspace(0, 1, f); p[-f:] *= np.linspace(1, 0, f); trozos.append(p)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
-                "-af", "volume=0.8,highpass=f=80,acompressor=threshold=-20dB:ratio=3:attack=10:release=150,loudnorm=I=-16:TP=-1.5,lowpass=f=7600",
+                "-af", "loudnorm=I=-16:TP=-1.5",
                 "-b:a", "192k", salida + ".mp3"], input=np.concatenate(trozos).astype(np.float32).tobytes(), check=True)
-subprocess.run([sys.executable, __file__.replace("voz_propia.py", "suavizar_arranques.py"), salida + ".mp3"], check=True)
 print(dur)
 for s in out:
     print(f'{s["ini"]:6.2f} {s["fin"]:6.2f}  {s["voz"][:70]}')

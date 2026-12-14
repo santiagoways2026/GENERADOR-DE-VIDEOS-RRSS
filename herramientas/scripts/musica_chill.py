@@ -1,4 +1,4 @@
-"""Base lo-fi chill propia (sin derechos): acordes tipo Rhodes, bajo, kick, caja suave y hi-hat.
+"""Base lo-fi chill propia (sin derechos): acordes tipo Rhodes, bajo y bombo suave.
 Uso: python3 musica_chill.py salida.wav segundos"""
 import sys, wave, numpy as np
 SR=44100; BPM=84; beat=60/BPM
@@ -25,17 +25,12 @@ while t<dur+1:
     put(rhodes(nota(a[-1]+24),beat*1.5),t+2.5*beat,0.05,0.7)
     tb=np.arange(int(SR*compas*0.9))/SR
     put(np.sin(2*np.pi*nota(bajos[k%4])*tb)*np.exp(-tb*0.9)*(1-np.exp(-tb*80)),t,0.22)
-    for b in range(4):
-        tb2=t+b*beat
-        tk=np.arange(int(SR*0.35))/SR
-        if b in (0,2) or (b==3 and k%2): put(np.sin(2*np.pi*(50+90*np.exp(-tk*30))*tk)*np.exp(-tk*9),tb2 if b!=3 else tb2+beat/2,0.45)
-        if b in (1,3):
-            ts=np.arange(int(SR*0.25))/SR
-            put(rng.standard_normal(len(ts))*np.exp(-ts*22)*0.5,tb2,0.12)
-        for h in (0,0.5):
-            th=np.arange(int(SR*0.05))/SR
-            x=np.diff(rng.standard_normal(len(th)+1))*np.exp(-th*90)
-            put(x,tb2+h*beat+(0.03 if h else 0),0.035,0.65)
+    # Solo un bombo suave y redondo: nada de platillos ni caja de ruido, que
+    # sonaban a chasquido debajo de la voz.
+    for b in (0, 2):
+        tk=np.arange(int(SR*0.4))/SR
+        env=np.exp(-tk*7)*(1-np.exp(-tk*400))
+        put(np.sin(2*np.pi*(48+40*np.exp(-tk*25))*tk)*env,t+b*beat,0.35)
     t+=compas; k+=1
 # filtro paso bajo suave (calidez) y fundidos
 from numpy.fft import rfft, irfft
