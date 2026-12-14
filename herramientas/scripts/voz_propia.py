@@ -71,10 +71,25 @@ voz_nivel = np.percentile(env, 75)
 # Pausa = casi toda por debajo de una quinta parte del nivel de la voz (aguanta respiraciones).
 silencio = lambda x, y: np.percentile(env[int(x * SR):int(y * SR)], 90) < 0.2 * voz_nivel if y - x > 0.05 else True
 
-keep, ini = [], max(0, T[0][0] - 0.15)
+# Límites reales de la voz por volumen: Whisper a veces marca tarde el arranque
+# de una palabra y el corte se comería su primera consonante.
+bajo = 0.12 * voz_nivel
+def arranque(t):
+    i = int(t * SR)
+    while i > 0 and env[max(0, i - 240):i].max() > bajo:
+        i -= 240
+    return i / SR
+def final(t):
+    i = int(t * SR)
+    while i < len(env) - 240 and env[i:i + 240].max() > bajo:
+        i += 240
+    return i / SR
+
+keep, ini = [], max(0, arranque(T[0][0]) - 0.15)
 for i in range(len(G) - 1):
-    fin_a, ini_b = T[i][1], T[i + 1][0]
-    if G[i][0][-1] in ".?!:" and ini_b - fin_a > 0.55 and silencio(fin_a + 0.2, ini_b - 0.2):
+    fin_a, ini_b = final(T[i][1]), arranque(T[i + 1][0])
+    # Solo entre frases (punto o interrogación), nunca tras dos puntos.
+    if G[i][0][-1] in ".?!" and ini_b - fin_a > 0.7 and silencio(fin_a + 0.1, ini_b - 0.1):
         keep.append((ini, fin_a + 0.25)); ini = ini_b - 0.25
 keep.append((ini, T[-1][1] + 0.35))
 

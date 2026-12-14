@@ -295,17 +295,6 @@ const Calendario: React.FC = () => {
           })}
         </div>
       </div>
-      <div
-        style={{
-          marginTop: 30,
-          fontSize: 46,
-          fontWeight: 800,
-          color: c.blanco,
-          opacity: marca,
-        }}
-      >
-        July 25, 2027: Sunday
-      </div>
     </Centro>
   );
 };
