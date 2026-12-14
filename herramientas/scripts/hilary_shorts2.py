@@ -75,7 +75,7 @@ ARREGLOS = [
     ("oya", "Oia"), ("cabo cie rho", "Cabo Silleiro"), ("theas", "Cíes"), ("biona", "Baiona"), ("bayona", "Baiona"), ("vio", "Vigo"), ("vo", "Vigo"),
     ("arca day", "Arcade"), ("arcadé", "Arcade"), ("redon de la", "Redondela"), ("redondella", "Redondela"), ("ponte sempayo", "Ponte Sampaio"),
     ("calda de rey", "Caldas de Reis"), ("calle de re", "Caldas de Reis"), ("calda", "Caldas"), ("padron", "Padrón"), ("prada do obra dara", "Praza do Obradoiro"),
-    ("preta do obra d'orva", "Praza do Obradoiro"), ("santa luizia", "Santa Luzia"), ("mino", "Miño"), ("minho", "Miño"), ("balacao", "bacalhau"),
+    ("preta do obra d'orva", "Praza do Obradoiro"), ("santa luizia", "Santa Luzia"), ("mino", "Miño"), ("minho", "Miño"), ("balacao", "bacalao"),
     ("tartar", "tarta"), ("albarino", "Albariño"), ("albert", "albergues"), ("waze", "Ways"), ("tui", "Tui"), ("buen cominos", "Buen Caminos"),
     ("one camino", "Buen Camino"), ("center of river", "the Douro River"), ("sieges", "stages"), ("daypack", "day pack"),
 ]
@@ -144,8 +144,8 @@ SHORTS = {
         tramos=[("as for food", "very fair price", 450)],
         titulo=["What to eat on the", "[Portuguese Camino]"],
         sinRelleno=True,   # en la comida, solo planos de comida
-        cartelas=[("portugal", 4.0, "Portugal", "Bacalhau, sardines, pastel de nata"), ("galicia", 4.0, "Galicia", "Octopus, empanada, Albariño")],
-        recursos=[("sardines", "v127", 2.2), ("rice", "v125", 2.0), ("octopus", "v185", 2.2), ("padrón", "s2/b/pimientos-d-epadron", 2.6), ("menu", "v146", 2.6)]),
+        cartelas=[("portugal", 4.0, "Portugal", "Bacalao, sardines, pastel de nata"), ("galicia", 4.0, "Galicia", "Octopus, empanada, Albariño")],
+        recursos=[("seafood", "s2/b/arroz-plato", 1.3), ("pastel", "s2/b/nata-plato", 1.6), ("octopus", "v185", 2.2)]),   # solo pulpo, arroz y nata (nota de diciembre)
     "h09-dudas": dict(
         # Solo las señales: acaba en "a lovely feeling" (nota de diciembre: sin lo del español ni el pago).
         tramos=[("will i get lost", "is a lovely feeling", 541, [("and watching that number and", "watching that number go", 541)])],
