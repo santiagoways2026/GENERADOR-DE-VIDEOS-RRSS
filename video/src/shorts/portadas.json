@@ -558,7 +558,9 @@
       "[in Portugal]",
       "and Galicia"
     ],
-    "foto": "paula-dic/pulpo.jpg"
+    "foto": "paula-dic/pulpo.jpg",
+    "alto": 260,
+    "encuadre": "42% 50%"
   },
   {
     "id": "h09-dudas",
