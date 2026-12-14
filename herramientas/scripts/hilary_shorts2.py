@@ -529,7 +529,16 @@ def construir(sid):
     for k, r in enumerate(recursos):
         hasta = recursos[k + 1]["en"] if k + 1 < len(recursos) else total + 0.1
         hueco = hasta - (r["en"] + r["dur"])
-        limite = 0.7 if k + 1 < len(recursos) else 1.5
+        limite = 1.2 if k + 1 < len(recursos) else 1.5
+        if 0 < hueco < limite and r.get("mapa") and k + 1 < len(recursos):
+            # Un mapa no se alarga: el recurso siguiente se adelanta hasta él.
+            sig = recursos[k + 1]
+            sig["en"] = round(r["en"] + r["dur"], 2)
+            sig["dur"] = round(sig["dur"] + hueco, 2)
+            disp = duracion(sig["src"]) - sig.get("desde", 0) - 0.05
+            if sig["dur"] > disp:
+                sig["velocidad"] = round(max(0.6, disp / sig["dur"]), 3)
+            continue
         if 0 < hueco < limite:
             nueva = round(hasta - r["en"] + (0.05 if k + 1 < len(recursos) else 0), 2)
             disp = duracion(r["src"]) - r.get("desde", 0) - 0.05

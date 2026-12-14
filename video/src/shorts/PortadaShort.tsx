@@ -16,6 +16,8 @@ import portadas from "./portadas.json";
  * public/portadas/<id>.jpg. Orden de preferencia: fotos propias, fotos de
  * clientes y, solo si hace falta, stock.
  *
+ * La tarjeta va centrada en vertical salvo que se fije `alto`.
+ *
  * Todo lo que importa cae dentro del recorte 4:5 de la cuadrícula de
  * Instagram (y 285 a 1635).
  */
@@ -48,7 +50,7 @@ export const PortadaShort: React.FC<{ id: string }> = ({ id }) => {
       />
       <Interactive.Div
         name="Titular de la portada"
-        style={{ position: "absolute", top: d.alto ?? 330, left: 0, right: 0, display: "flex", justifyContent: "center" }}
+        style={{ position: "absolute", ...(d.alto == null ? { top: 0, bottom: 0, alignItems: "center" } : { top: d.alto }), left: 0, right: 0, display: "flex", justifyContent: "center" }}
       >
         <div
           style={{
