@@ -1,5 +1,5 @@
 import React from "react";
-import { Easing, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { Easing, getInputProps, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import "../fuentes";
 import { c, cajaPlana, curva, fuente, seguro, sombraTexto } from "./marca";
 import { agrupar, type Trozo, trocear, type Voz } from "./subtitulos";
@@ -75,10 +75,12 @@ export const Subtitulos: React.FC<{
   const { fps } = useVideoConfig();
   const t = frame / fps;
   const trozos = React.useMemo(() => trocear(voz), [voz]);
+  // Con --props='{"sinSubs":true}' el vídeo sale sin subtítulos.
+  const sinSubs = Boolean(getInputProps().sinSubs);
   const actual: Trozo | undefined = trozos.find(
     (tr) => t >= tr.ini && t < tr.fin,
   );
-  if (!actual || ocultar.includes(actual.seg)) return null;
+  if (sinSubs || !actual || ocultar.includes(actual.seg)) return null;
   const desde = Math.round(actual.ini * fps);
   return (
     <div
