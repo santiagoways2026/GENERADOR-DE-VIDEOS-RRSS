@@ -45,7 +45,7 @@ export const Video01EN: React.FC = () => (
     <Montaje tomas={TOMAS_01} fundido={12} />
     <Velo />
     <Sequence durationInFrames={s2f(5.5)} name="Titular">
-      <CartelaEntrada texto="The [Holy Door] is open" hasta={s2f(5.5)} tam={52} centrado arriba={260} />
+      <CartelaEntrada texto={"The [Holy Door]\nis open"} hasta={s2f(5.5)} tam={52} centrado arriba={260} />
     </Sequence>
     <Sequence from={s2f(V.segmentos[3].ini + 0.4)} name="CTA">
       <Boton texto="Tell us in the comments" arriba={980} tam={50} />

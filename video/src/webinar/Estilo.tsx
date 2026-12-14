@@ -52,24 +52,28 @@ export const CartelaEntrada: React.FC<{
           boxShadow: "0 10px 30px rgba(46,46,45,0.18)",
         }}
       >
-        {marcar(texto).map((p, i) =>
-          p.clave ? (
-            <span
-              key={i}
-              style={{
-                backgroundColor: c.verde,
-                color: c.blanco,
-                borderRadius: 10,
-                padding: "0 12px 4px",
-                margin: "0 6px",
-              }}
-            >
-              {p.texto}
-            </span>
-          ) : (
-            <span key={i}>{` ${p.texto} `}</span>
-          ),
-        )}
+        {texto.split("\n").map((linea, l) => (
+          <div key={l}>
+            {marcar(linea).map((p, i) =>
+              p.clave ? (
+                <span
+                  key={i}
+                  style={{
+                    backgroundColor: c.verde,
+                    color: c.blanco,
+                    borderRadius: 10,
+                    padding: "0 12px 4px",
+                    margin: "0 6px",
+                  }}
+                >
+                  {p.texto}
+                </span>
+              ) : (
+                <span key={i}>{` ${p.texto} `}</span>
+              ),
+            )}
+          </div>
+        ))}
       </div>
     </div>
   );
