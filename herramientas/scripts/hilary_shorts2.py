@@ -241,6 +241,9 @@ for _w in W:
     # El "fourth" bueno suena en 360,82, tras un empalme del bruto con silencio digital (short 4).
     if abs(_w[0] - 359.94) < 0.15 and _w[2].strip().lower() == "fourth":
         _w[0] = 360.84
+    # "the full coastal Camino" empieza en 670,68; antes se colaba el final de "options" (short 11).
+    if abs(_w[0] - 670.46) < 0.15 and _w[2].strip().lower() == "the":
+        _w[0] = 670.68
     # "In the morning" empieza en 291,5; Whisper lo pega a "backpack" (short 6).
     if abs(_w[0] - 291.1) < 0.15 and _w[2].strip().lower() == "in":
         _w[0] = 291.5
@@ -280,7 +283,7 @@ def energia():
 # Arranques fijados a mano: borde_ini retrocede hasta un silencio de 60 ms y a
 # veces se trae un titubeo que Whisper no transcribe ("Spe-" antes del
 # "Spectacular," repetido de la etapa 6, short 10).
-INI_FIJO = {63.06: 62.97, 360.84: 360.82, 291.5: 291.47}
+INI_FIJO = {63.06: 62.97, 360.84: 360.82, 291.5: 291.47, 670.68: 670.6}
 
 
 def borde_ini(t):
