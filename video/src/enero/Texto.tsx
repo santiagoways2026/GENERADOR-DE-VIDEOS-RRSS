@@ -145,6 +145,8 @@ export const Titular: React.FC<{
   arriba?: number;
   desde?: number;
   alinear?: "center" | "left";
+  /** Placa blanca con el texto en grafito (la tinta de la marca, nunca negro puro). */
+  placa?: boolean;
 }> = ({
   texto,
   tema = "foto",
@@ -152,8 +154,38 @@ export const Titular: React.FC<{
   arriba = 300,
   desde = 0,
   alinear = "center",
+  placa = false,
 }) => {
   const e = useEntrada(desde, 8, 20);
+  if (placa)
+    return (
+      <div
+        style={{
+          position: "absolute",
+          left: seguro.izquierda,
+          right: seguro.derecha,
+          top: arriba,
+          textAlign: alinear,
+          ...e,
+        }}
+      >
+        <div
+          style={{
+            display: "inline-block",
+            backgroundColor: c.blanco,
+            color: c.grafito,
+            fontFamily: fuente,
+            fontWeight: 800,
+            fontSize: tam,
+            lineHeight: 1.2,
+            letterSpacing: "-0.01em",
+            padding: "0.38em 0.6em 0.42em",
+          }}
+        >
+          <Frase partes={marcar(texto)} tema="claro" />
+        </div>
+      </div>
+    );
   return (
     <div
       style={{

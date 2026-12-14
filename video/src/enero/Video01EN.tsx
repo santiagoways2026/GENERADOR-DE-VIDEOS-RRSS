@@ -33,7 +33,7 @@ const TOMAS_01: Toma[] = [
   { src: "enero/clips/vertical-v23.mp4", ini: S[2] + 2.8, fin: S[2] + 5.6, volumen: 0.15 },
   { src: "enero/clips/santiago-153.mp4", ini: S[2] + 5.6, fin: S[3], encuadre: "46% 50%", volumen: 0.15 },
   // Cierre: un peregrino feliz y la Puerta Santa de nuevo, con aire para el texto.
-  { src: "enero/clips/vertical-v59.mp4", ini: S[3], fin: S[3] + 2.4, volumen: 0.12 },
+  { src: "enero/clips/vertical-v59.mp4", ini: S[3], fin: S[3] + 2.4, volumen: 0 },
   { src: "enero/fotos/puerta-santa.jpg", ini: S[3] + 2.4, fin: FIN, encuadre: "50% 60%", zoom: [1.14, 1.0] },
 ];
 
@@ -45,7 +45,7 @@ export const Video01EN: React.FC = () => (
     <Montaje tomas={TOMAS_01} fundido={12} />
     <Velo />
     <Sequence durationInFrames={s2f(5.5)} name="Titular">
-      <Titular texto="The [Holy Door] is open" tam={88} arriba={290} />
+      <Titular texto="The [Holy Door] is open" tam={54} arriba={250} placa />
     </Sequence>
     <Sequence from={s2f(V.segmentos[3].ini + 0.4)} name="CTA">
       <Boton texto="Tell us in the comments" arriba={980} tam={50} />
