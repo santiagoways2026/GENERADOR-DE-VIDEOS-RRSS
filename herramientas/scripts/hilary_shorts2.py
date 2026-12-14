@@ -41,7 +41,7 @@ VOZ = "highpass=f=100:poles=2,afftdn=nr=12:nf=-40:tn=1,anlmdn=s=4:p=0.002:r=0.00
 PAUSA_MAX, PAUSA_DEJA = 0.7, 0.35
 CTA = 4.0   # cartela final blanca: logo, "Follow us" y el vídeo completo en YouTube
 # Mapas verticales (configurador, en español; los que hay en el Drive de Script 1).
-MAPAS = {"costa": "hilary1/mapas-v/costa-porto-limpio.mp4", "baiona": "hilary1/mapas-v/costa-baiona-limpio.mp4", "central": "hilary1/mapas-v/central-porto-limpio.mp4"}   # sin el crédito de imágenes de abajo
+MAPAS = {"costa": "hilary1/mapas-v/costa-porto-260-en.mp4", "baiona": "hilary1/mapas-v/costa-baiona-limpio.mp4", "central": "hilary1/mapas-v/central-porto-limpio.mp4"}   # sin el crédito de imágenes de abajo
 # Clips del Camino para cubrir los tramos largos de Hilary a cámara.
 # Solo peregrinos caminando, sin ningún sitio reconocible: un relleno no puede
 # contradecir lo que se dice (antes salían la capilla, la Puerta Santa, el mojón
@@ -105,7 +105,7 @@ SHORTS = {
         tramos=[("a lot of people think", "really feel looked after", 227)],
         titulo=["The #1 mistake on", "the [Coastal Camino]"],
         cartelas=[("served", 4.5, "Public albergues", "First come, first served"), ("advance", 4.5, "The other way", "Hotels booked in advance")],
-        recursos=[("25", "v183", 2.6), ("bunk", "v03", 2.4), ("rural", "v09", 2.6), ("own", "v04", 2.4), ("family", "v27", 2.2), ("backpack", "v178", 2.4)]),
+        recursos=[("25", "v183", 2.6), ("bunk", "s2/b/litera-albergue", 2.4), ("rural", "v09", 2.6), ("own", "v04", 2.4), ("family", "v27", 2.2), ("backpack", "v178", 2.4)]),
     "h02-porto-o-baiona": dict(
         tramos=[("so you really have two options", "not a race", 668)],
         titulo=["Porto or Baiona?", "[Two ways] to walk it"],

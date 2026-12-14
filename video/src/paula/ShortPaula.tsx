@@ -57,7 +57,7 @@ export const ShortPaula: React.FC<{ id?: string }> = ({ id }) => {
       ))}
 
       {datos.recursos.map((r, i) => (
-        <Sequence key={`r${i}`} from={f(r.en)} durationInFrames={f(r.dur)} name={`Recurso ${i + 1}`}>
+        <Sequence key={`r${i}`} from={f(r.en)} durationInFrames={f(r.en + r.dur) - f(r.en)} name={`Recurso ${i + 1}`}>
           <Recurso
             src={r.src}
             desde={r.desde}
