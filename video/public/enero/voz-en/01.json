@@ -432,12 +432,12 @@
    ]
   },
   {
-   "voz": "What about you? Is 2027 your Camino year? Tell us in the comments.",
+   "voz": "What about you? Is 2027 your Camino year?",
    "clave": [
     "Camino year"
    ],
    "ini": 26.4,
-   "fin": 30.88,
+   "fin": 29.54,
    "palabras": [
     {
      "t": "What",
@@ -478,7 +478,15 @@
      "t": "year?",
      "ini": 29.32,
      "fin": 29.54
-    },
+    }
+   ]
+  },
+  {
+   "voz": "Tell us in the comments.",
+   "clave": [],
+   "ini": 30.04,
+   "fin": 30.88,
+   "palabras": [
     {
      "t": "Tell",
      "ini": 30.04,

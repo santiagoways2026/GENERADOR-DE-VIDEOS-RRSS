@@ -1,5 +1,6 @@
+import { Audio } from "@remotion/media";
 import React from "react";
-import { AbsoluteFill, Sequence } from "remotion";
+import { AbsoluteFill, Sequence, staticFile } from "remotion";
 import voz from "../../public/enero/voz-en/01.json";
 import { fuente, s2f } from "./marca";
 import { Boton } from "./Boton";
@@ -39,6 +40,8 @@ const TOMAS_01: Toma[] = [
 export const Video01EN: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#2E2E2D", fontFamily: fuente }}>
     <VozEnOff id="01" carpeta="voz-en" />
+    {/* Base chill propia, sin derechos (herramientas/scripts/musica_chill.py). */}
+    <Audio src={staticFile("enero/audio/chill-01.wav")} volume={0.16} />
     <Montaje tomas={TOMAS_01} fundido={12} />
     <Velo />
     <Sequence durationInFrames={s2f(5.5)} name="Titular">
@@ -47,6 +50,6 @@ export const Video01EN: React.FC = () => (
     <Sequence from={s2f(V.segmentos[3].ini + 0.4)} name="CTA">
       <Boton texto="Tell us in the comments" arriba={980} tam={50} />
     </Sequence>
-    <Subtitulos voz={V} arriba={1220} />
+    <Subtitulos voz={V} arriba={1220} ocultar={[4]} />
   </AbsoluteFill>
 );
