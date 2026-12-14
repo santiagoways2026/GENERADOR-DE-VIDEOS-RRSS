@@ -95,6 +95,7 @@ export const ShortPaula: React.FC<{ id?: string }> = ({ id }) => {
       <Subtitulos
         palabras={datos.palabras}
         soloVerde
+        sinBorde={Boolean((datos as { subtitulosSinBorde?: boolean }).subtitulosSinBorde)}
         sinLogo={Boolean((datos as { ctaFinal?: number }).ctaFinal)}
         trasTitular={durTitular}
         cortes={datos.planos.map((q) => q.en)}

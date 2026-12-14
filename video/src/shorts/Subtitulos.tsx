@@ -92,7 +92,9 @@ export const Subtitulos: React.FC<{
   cortes?: number[];
   /** Sin la placa con el logo cuando la voz dice "Santiago Ways": en vertical se lee como un rótulo diminuto. */
   sinLogo?: boolean;
-}> = ({ palabras, soloVerde = false, top = 1200, arriba, alto = 620, trasTitular = 0, cortes = [], sinLogo = false }) => {
+  /** Estilo de diciembre de 2026 (short "Holy Door"): blanco sin contorno, solo una sombra suave, y algo más pequeño. */
+  sinBorde?: boolean;
+}> = ({ palabras, soloVerde = false, top = 1200, arriba, alto = 620, trasTitular = 0, cortes = [], sinLogo = false, sinBorde = false }) => {
   const frame = useCurrentFrame();
   const t = frame / fps;
   const paginas = paginar(tokens(palabras).filter((w) => !(sinLogo && w.logo)), cortes);
@@ -116,7 +118,7 @@ export const Subtitulos: React.FC<{
   // Tamaño que cabe en los 630 px de la línea: unos 0,62 em por carácter
   // de Montserrat 800, más el relleno de cada palabra y los huecos.
   const letras = pagina.reduce((n, w) => n + (w.logo ? 6 : limpiar(w.texto).length), 0);
-  const tam = Math.min(72, Math.floor((630 - 28 * pagina.length - 14 * (pagina.length - 1)) / (letras * 0.62)));
+  const tam = Math.min(sinBorde ? 58 : 72, Math.floor((630 - 28 * pagina.length - 14 * (pagina.length - 1)) / (letras * 0.62)));
   return (
     <div
       style={{
@@ -162,14 +164,14 @@ export const Subtitulos: React.FC<{
               lineHeight: 1.08,
               fontWeight: 800,
               letterSpacing: "-0.01em",
-              padding: "2px 14px 6px",
-              borderRadius: 12,
+              padding: sinBorde ? "2px 12px 6px" : "2px 14px 6px",
+              borderRadius: sinBorde ? 10 : 12,
               color: activa && !soloVerde ? brand.forest : brand.white,
               backgroundColor: activa ? (soloVerde ? paleta.verdeWays : brand.lime) : "transparent",
-              WebkitTextStroke: activa ? "0px" : `12px ${soloVerde ? paleta.grafito : brand.forest}`,
+              WebkitTextStroke: activa || sinBorde ? "0px" : `12px ${soloVerde ? paleta.grafito : brand.forest}`,
               paintOrder: "stroke fill",
-              textShadow: activa ? "none" : soloVerde ? "0 6px 18px rgba(46, 46, 45, 0.45)" : "0 6px 18px rgba(14, 44, 31, 0.55)",
-              scale: activa ? 1.06 : 1,
+              textShadow: activa ? "none" : sinBorde ? "0 2px 12px rgba(46, 46, 45, 0.6)" : soloVerde ? "0 6px 18px rgba(46, 46, 45, 0.45)" : "0 6px 18px rgba(14, 44, 31, 0.55)",
+              scale: activa && !sinBorde ? 1.06 : 1,
             }}
           >
             {limpiar(w.texto)}

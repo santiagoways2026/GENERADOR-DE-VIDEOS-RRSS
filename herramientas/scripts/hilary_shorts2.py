@@ -588,7 +588,7 @@ def construir(sid):
         "duracion": round(total + CTA, 3),
         "finVoz": total,
         "ctaFinal": CTA,
-        "ctaYoutube": "@santiagoways-EN",
+        "ctaYoutube": "@santiagoways-EN", "subtitulosSinBorde": True,
         "planos": [{"src": src, "desde": 0, "dur": total, "en": 0.0, "zoom": 1.0}],
         "recursos": recursos,
         # Sin subtítulos mientras está un mapa en pantalla.
