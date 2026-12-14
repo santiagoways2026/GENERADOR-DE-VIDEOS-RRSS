@@ -1,5 +1,5 @@
 import React from "react";
-import { Easing, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { Easing, getInputProps, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { c, curva, fuente, seguro } from "../enero/marca";
 import { marcar } from "../enero/Texto";
 import type { Voz } from "../enero/subtitulos";
@@ -145,12 +145,14 @@ export const SubtitulosKaraoke: React.FC<{
   const { fps } = useVideoConfig();
   const t = frame / fps;
   const gs = React.useMemo(() => grupos(voz), [voz]);
+  // Con --props='{"sinSubs":true}' el vídeo sale sin subtítulos.
+  const sinSubs = Boolean(getInputProps().sinSubs);
   const gi = gs.findIndex(
     (g, i) =>
       t >= g[0].ini - 0.05 &&
       t < (gs[i + 1] ? gs[i + 1][0].ini - 0.05 : g[g.length - 1].fin + 0.4),
   );
-  if (gi < 0) return null;
+  if (sinSubs || gi < 0) return null;
   const g = gs[gi];
   const desde = Math.round((g[0].ini - 0.05) * fps);
   const e = interpolate(frame, [desde, desde + 4], [0.85, 1], {
