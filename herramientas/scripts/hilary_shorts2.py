@@ -135,7 +135,7 @@ SHORTS = {
         titulo=["Walk the Camino", "[without the backpack]"],
         cartelas=[("reception", 4.5, "Luggage transfer", "Hotel to hotel")],
         recursos=[("backpack", "v178", 2.2), ("suitcase", "v01", 2.4), ("waiting", "v02", 2.4), ("snack", "v142", 2.4)],
-        comas=[10.13, 10.59]),   # "water" sola en el subtítulo (nota de diciembre)
+        comas=[3.17, 10.13, 10.59]),   # "water" sola y "when" separado de "reception" (notas de diciembre)
     "h07-mejor-epoca": dict(
         tramos=[("spring is the most beautiful", "the time that fits you", 457)],
         titulo=["The best time to", "walk [the Camino]"],
