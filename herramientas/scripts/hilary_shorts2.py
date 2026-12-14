@@ -39,7 +39,7 @@ V = "cesar-v/Vertical/"
 RECORTE = "crop=608:1080:736:0,scale=1080:1920:flags=lanczos,setsar=1"
 VOZ = "highpass=f=100:poles=2,afftdn=nr=12:nf=-40:tn=1,anlmdn=s=4:p=0.002:r=0.006,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000"
 PAUSA_MAX, PAUSA_DEJA = 0.7, 0.35
-CTA = 3.0   # cartela final blanca con el logo y "Follow us"
+CTA = 4.0   # cartela final blanca: logo, "Follow us" y el vídeo completo en YouTube
 # Mapas verticales (configurador, en español; los que hay en el Drive de Script 1).
 MAPAS = {"costa": "hilary1/mapas-v/costa-porto-limpio.mp4", "baiona": "hilary1/mapas-v/costa-baiona-limpio.mp4", "central": "hilary1/mapas-v/central-porto-limpio.mp4"}   # sin el crédito de imágenes de abajo
 # Clips del Camino para cubrir los tramos largos de Hilary a cámara.
@@ -574,6 +574,7 @@ def construir(sid):
         "duracion": round(total + CTA, 3),
         "finVoz": total,
         "ctaFinal": CTA,
+        "ctaYoutube": "@santiagoways-EN",
         "planos": [{"src": src, "desde": 0, "dur": total, "en": 0.0, "zoom": 1.0}],
         "recursos": recursos,
         # Sin subtítulos mientras está un mapa en pantalla.

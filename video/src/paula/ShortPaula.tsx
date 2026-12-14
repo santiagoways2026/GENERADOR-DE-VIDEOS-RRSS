@@ -112,7 +112,7 @@ export const ShortPaula: React.FC<{ id?: string }> = ({ id }) => {
       {/* Cartela final blanca con el logo y "Follow us" (shorts de Hilary 1). */}
       {(datos as { ctaFinal?: number }).ctaFinal ? (
         <Sequence from={finVoz} name="CTA final">
-          <CierreBrandbookV dur={(datos as { ctaFinal?: number }).ctaFinal! + 0.2} />
+          <CierreBrandbookV dur={(datos as { ctaFinal?: number }).ctaFinal! + 0.2} youtube={(datos as { ctaYoutube?: string }).ctaYoutube} />
         </Sequence>
       ) : null}
 
