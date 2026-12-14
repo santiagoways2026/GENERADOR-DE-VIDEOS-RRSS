@@ -8339,6 +8339,7 @@
   "finVoz": 20.433,
   "ctaFinal": 4.0,
   "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
   "planos": [
    {
     "src": "hshorts2/h15-costa-o-central.mp4",
@@ -8655,7 +8656,7 @@
    {
     "en": 9.35,
     "dur": 4.0,
-    "principal": "Forests, villages, shorter",
+    "principal": "Forests, villages, shorter distance",
     "secundaria": "The central route"
    }
   ],
@@ -8664,8 +8665,7 @@
    "vol": 0
   },
   "sinCierre": true,
-  "cartelasTop": 230,
-  "subtitulosSinBorde": true
+  "cartelasTop": 230
  },
  {
   "id": "h16-etapa-12",

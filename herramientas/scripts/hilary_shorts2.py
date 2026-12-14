@@ -193,7 +193,7 @@ SHORTS = {
         # Nota de diciembre: de "shorter distance" salta a "tell us in the comments" y acaba en "every single one".
         tramos=[("coastal or central choose the coast", "and shorter distance", 567), ("tell us in the comments", "every single one", 602)],
         titulo=["Coastal or Central?", "[Porto or Baiona?]"],   # sin mapa: no aportaba (nota de diciembre)
-        cartelas=[("sea", 4.0, "The coast", "Sea views, a bit more wind"), ("forests", 4.0, "The central route", "Forests, villages, shorter")],
+        cartelas=[("sea", 4.0, "The coast", "Sea views, a bit more wind"), ("forests", 4.0, "The central route", "Forests, villages, shorter distance")],
         recursos=[("sea", H1V + "playas-acantilados", 2.4), ("forests", "v111", 2.4)]),
     "h16-etapa-12": dict(
         # "Most people..." de la segunda toma (227): en la primera se traba antes (nota de diciembre).
