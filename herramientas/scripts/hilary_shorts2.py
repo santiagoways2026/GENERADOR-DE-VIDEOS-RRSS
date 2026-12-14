@@ -178,9 +178,9 @@ SHORTS = {
         cartelas=[("airport", 4.5, "Starting in Porto", "Porto Airport, then the metro"), ("vigo", 4.5, "Starting in Baiona", "Vigo Airport, 40 min away")],
         recursos=[("transfers", "v02", 2.4)]),
     "h15-costa-o-central": dict(
-        tramos=[("coastal or central choose the coast", "both meet in redondella", 567), ("so porto or bayona", "every single one", 602)],
-        titulo=["Coastal or Central?", "[Porto or Baiona?]"],
-        mapas=[("central", "central", 5.0)],
+        # Nota de diciembre: de "shorter distance" salta a "tell us in the comments" y acaba en "every single one".
+        tramos=[("coastal or central choose the coast", "and shorter distance", 567), ("tell us in the comments", "every single one", 602)],
+        titulo=["Coastal or Central?", "[Porto or Baiona?]"],   # sin mapa: no aportaba (nota de diciembre)
         cartelas=[("sea", 4.0, "The coast", "Sea views, a bit more wind"), ("forests", 4.0, "The central route", "Forests, villages, shorter")],
         recursos=[("sea", H1V + "playas-acantilados", 2.4), ("forests", "v111", 2.4)]),
     "h16-etapa-12": dict(
@@ -219,6 +219,12 @@ for _w in W:
     # y chasquido); la palabra suena en 122,5 (shorts 11 y 12, nota de diciembre).
     if abs(_w[0] - 120.5) < 0.15 and _w[2].strip().lower() == "stage":
         _w[0], _w[1] = 122.5, 122.7
+    # Whisper adelanta "coastal" en 570,9 y el corte se traía el final de "lonely" (short 15).
+    if abs(_w[0] - 570.88) < 0.15 and _w[2].strip().lower() == "coastal":
+        _w[0] = 571.4
+    # "tell us in the comments" suena en 615,25, no en 614,8 (si no, se cuela "Bayona"; short 15).
+    if abs(_w[0] - 614.8) < 0.15 and _w[2].strip().lower() == "tell":
+        _w[0] = 615.25
 NORM = [re.sub(r"[^\w']", "", w[2].lower()) for w in W]
 
 
@@ -261,7 +267,14 @@ def borde_ini(t):
     return max(0.0, i / 100 - 0.05)
 
 
+# Finales fijados a mano cuando la siguiente palabra va pegada: "every single
+# one" deja solo 80 ms antes de "and" (short 15).
+FIN_FIJO = {623.12: 623.22}
+
+
 def borde_fin(t, extra):
+    if round(t, 2) in FIN_FIJO:
+        return FIN_FIJO[round(t, 2)]
     r, um = energia(), -42.0
     j = int(t * 100)
     lim = min(len(r) - 10, j + 80)
