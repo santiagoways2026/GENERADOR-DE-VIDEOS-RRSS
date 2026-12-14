@@ -487,5 +487,179 @@
       "on the Camino"
     ],
     "alto": 300
+  },
+  {
+    "id": "h01-error-albergue",
+    "lineas": [
+      "Don't make",
+      "[this mistake]",
+      "on the Camino"
+    ],
+    "foto": "Fotos camino sacadas por paula/Copia de 17E900AD-06E5-4B04-8395-152AC89FB204.jpg"
+  },
+  {
+    "id": "h02-porto-o-baiona",
+    "lineas": [
+      "Porto",
+      "[or Baiona?]",
+      "2 ways to walk"
+    ],
+    "foto": "Fotos clientes/1000169051.jpg",
+    "alto": 1150
+  },
+  {
+    "id": "h03-compostela",
+    "lineas": [
+      "First Camino?",
+      "[You can]",
+      "do this"
+    ],
+    "foto": "Fotos clientes/1531583691727855.jpeg",
+    "alto": 1150
+  },
+  {
+    "id": "h04-lo-que-nadie-cuenta",
+    "lineas": [
+      "5 honest",
+      "[truths]",
+      "about the coast"
+    ],
+    "foto": "Fotos clientes/1587368332755890.jpeg"
+  },
+  {
+    "id": "h05-zapatillas-nuevas",
+    "lineas": [
+      "Never walk it",
+      "[in new shoes]",
+      "on the Camino"
+    ],
+    "foto": "Fotos clientes/1069593522305976.jpeg"
+  },
+  {
+    "id": "h06-sin-mochila",
+    "lineas": [
+      "Walk the Camino",
+      "[without]",
+      "the backpack"
+    ],
+    "foto": "Fotos clientes/1616186212922280.jpeg"
+  },
+  {
+    "id": "h07-mejor-epoca",
+    "lineas": [
+      "The best",
+      "[time]",
+      "to walk"
+    ],
+    "foto": "Fotos clientes/2054789665462196.jpeg"
+  },
+  {
+    "id": "h08-comida",
+    "lineas": [
+      "What to eat",
+      "[in Portugal]",
+      "and Galicia"
+    ],
+    "foto": "Fotos camino sacadas por paula/Copia de 1C60BBAF-3726-49E2-AA6A-52C03CD61E55.jpg"
+  },
+  {
+    "id": "h09-dudas",
+    "lineas": [
+      "Will I",
+      "[get lost]",
+      "on the Camino?"
+    ],
+    "foto": "Fotos camino sacadas por paula/Copia de IMG_5242.JPEG"
+  },
+  {
+    "id": "h10-barco-a-espana",
+    "lineas": [
+      "Crossing",
+      "[into Spain]",
+      "by boat"
+    ],
+    "foto": "Fotos clientes/1223437680002775.jpeg",
+    "alto": 1250
+  },
+  {
+    "id": "h11-las-12-etapas",
+    "lineas": [
+      "Porto to",
+      "[Santiago]",
+      "in 12 stages"
+    ],
+    "foto": "Fotos clientes/1002500912433203.jpeg"
+  },
+  {
+    "id": "h12-baiona-santiago",
+    "lineas": [
+      "Baiona to",
+      "[Santiago]",
+      "the last 120 km"
+    ],
+    "foto": "Fotos clientes/1564315318813770.jpeg"
+  },
+  {
+    "id": "h13-12-etapas-60s",
+    "lineas": [
+      "12 stages",
+      "[under 2 min]",
+      "Coastal Camino"
+    ],
+    "foto": "Fotos clientes/1229668259009818.jpeg"
+  },
+  {
+    "id": "h14-llegar-al-inicio",
+    "lineas": [
+      "How to get",
+      "[to the start]",
+      "of the Camino"
+    ],
+    "foto": "Fotos clientes/1205577172629404.jpeg"
+  },
+  {
+    "id": "h15-costa-o-central",
+    "lineas": [
+      "Coastal",
+      "[or Central?]",
+      "Porto or Baiona"
+    ],
+    "foto": "Fotos clientes/1716760696161274.jpeg"
+  },
+  {
+    "id": "h16-etapa-12",
+    "lineas": [
+      "The last day",
+      "[into]",
+      "Santiago"
+    ],
+    "foto": "Fotos camino sacadas por paula/Copia de 26BE584C-B60D-4457-B664-DE9FBDAF93E5.jpg"
+  },
+  {
+    "id": "h17-que-incluye",
+    "lineas": [
+      "What's",
+      "[included]",
+      "with us"
+    ],
+    "foto": "Fotos camino sacadas por paula/Copia de 64CBA79E-2E56-4588-B7DC-53B3F2992FE3.jpg"
+  },
+  {
+    "id": "h18-oporto",
+    "lineas": [
+      "Porto",
+      "[where it]",
+      "all begins"
+    ],
+    "foto": "Fotos clientes/1531336495117183.jpeg"
+  },
+  {
+    "id": "h19-es-seguro",
+    "lineas": [
+      "Is the Camino",
+      "[safe]",
+      "to walk alone?"
+    ],
+    "foto": "Fotos clientes/1515099749907848.jpeg"
   }
 ]
