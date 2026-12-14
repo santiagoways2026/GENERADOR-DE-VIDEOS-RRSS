@@ -56,6 +56,15 @@ BLOQUEO = ["boat", "tide", "river", "miño", "wind", "beach", "beaches", "ocean"
 # Clips propios en horizontal pasados a vertical (video/public/hilary1v, Drive del vídeo largo).
 H1V = "hilary1v/"
 
+# Frases sin puntuar en la transcripción (short 4, nota de diciembre).
+PUNTOS = [
+    ("wind itself the coast", "wind itself. The coast"),
+    ("inland route third the", "inland route. Third, the"),
+    ("weather so planned around it fourth", "weather, so plan around it. Fourth,"),
+    ("kilometers if that's too much we can split it in two and fifth rain it will rain at some point this is",
+     "kilometers. If that's too much, we can split it in two. And fifth, rain. It will rain at some point. This is"),
+]
+
 ARREGLOS = [
     ("we're the most popular", "Or the most popular"),
     ("and a galicia", "and in Galicia"),
@@ -230,6 +239,17 @@ for _w in W:
     # El "fourth" bueno suena en 360,82, tras un empalme del bruto con silencio digital (short 4).
     if abs(_w[0] - 359.94) < 0.15 and _w[2].strip().lower() == "fourth":
         _w[0] = 360.84
+    # "In the morning" empieza en 291,5; Whisper lo pega a "backpack" (short 6).
+    if abs(_w[0] - 291.1) < 0.15 and _w[2].strip().lower() == "in":
+        _w[0] = 291.5
+# Short 4: tiempos medidos de nuevo con faster-whisper (medium.en) en 333-377 s.
+# La transcripción general adelantaba hasta 0,6 s algunas palabras y los
+# subtítulos iban por delante de la voz (nota de diciembre).
+RETIEMPOS = {343.50: 343.82, 346.62: 347.22, 347.46: 347.72, 354.04: 354.52, 358.20: 358.62,
+             364.22: 364.58, 365.54: 366.00, 367.46: 367.80, 368.14: 368.52, 368.60: 369.10, 374.22: 374.78}
+for _w in W:
+    if round(_w[0], 2) in RETIEMPOS:
+        _w[0] = RETIEMPOS[round(_w[0], 2)]
 NORM = [re.sub(r"[^\w']", "", w[2].lower()) for w in W]
 
 
@@ -258,7 +278,7 @@ def energia():
 # Arranques fijados a mano: borde_ini retrocede hasta un silencio de 60 ms y a
 # veces se trae un titubeo que Whisper no transcribe ("Spe-" antes del
 # "Spectacular," repetido de la etapa 6, short 10).
-INI_FIJO = {63.06: 62.97, 360.84: 360.82}
+INI_FIJO = {63.06: 62.97, 360.84: 360.82, 291.5: 291.47}
 
 
 def borde_ini(t):
@@ -372,6 +392,16 @@ def arreglar(pal):
     for p in out:
         if re.sub(r"[^\w]", "", p["t"].lower()) == "camino":
             p["t"] = "C" + p["t"][1:]
+    # Puntuación que Whisper no puso: sin ella los subtítulos juntan frases
+    # distintas en la misma línea ("split it in two and fifth"). Misma cantidad
+    # de palabras a cada lado; solo cambia el texto.
+    norm = [re.sub(r"[^\w'é]", "", p["t"].lower()) for p in out]
+    for mal, bien in PUNTOS:
+        m, b = mal.split(), bien.split()
+        for i in range(len(out) - len(m) + 1):
+            if norm[i:i + len(m)] == m:
+                for k, txt in enumerate(b):
+                    out[i + k]["t"] = txt
     return out
 
 
