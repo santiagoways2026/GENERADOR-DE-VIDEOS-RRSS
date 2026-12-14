@@ -116,6 +116,7 @@ for x, y in keep:
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
                 "-af", "volume=0.8,highpass=f=80,acompressor=threshold=-20dB:ratio=3,loudnorm=I=-16:TP=-1.5",
                 "-b:a", "192k", salida + ".mp3"], input=np.concatenate(trozos).astype(np.float32).tobytes(), check=True)
+subprocess.run([sys.executable, __file__.replace("voz_propia.py", "suavizar_arranques.py"), salida + ".mp3"], check=True)
 print(dur)
 for s in out:
     print(f'{s["ini"]:6.2f} {s["fin"]:6.2f}  {s["voz"][:70]}')

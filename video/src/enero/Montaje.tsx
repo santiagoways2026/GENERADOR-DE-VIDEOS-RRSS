@@ -107,7 +107,9 @@ const Capa: React.FC<{
           src={staticFile(toma.src)}
           trimBefore={toma.desde ? Math.round(toma.desde * 30) : undefined}
           playbackRate={velocidadSegura(toma, dura)}
-          volume={toma.volumen ?? 0}
+          // Sin sonido de los planos: entraba y salía de golpe en cada corte y se
+          // deformaba al ralentizar. El fondo sonoro es la música.
+          volume={0}
           style={estilo}
         />
       )}

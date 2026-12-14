@@ -1,5 +1,5 @@
 {
- "duracion": 31.56,
+ "duracion": 32.46,
  "segmentos": [
   {
    "voz": "This is the Holy Door of Santiago Cathedral. It stays sealed for years and only opens in a Holy Year. And as of today, it is open.",
@@ -7,287 +7,287 @@
     "Holy Door"
    ],
    "ini": 0.15,
-   "fin": 8.93,
+   "fin": 9.13,
    "palabras": [
     {
      "t": "This",
      "ini": 0.15,
-     "fin": 0.71
+     "fin": 0.67
     },
     {
      "t": "is",
-     "ini": 0.71,
-     "fin": 0.97
+     "ini": 0.67,
+     "fin": 0.91
     },
     {
      "t": "the",
-     "ini": 0.97,
-     "fin": 1.17
+     "ini": 0.91,
+     "fin": 1.09
     },
     {
      "t": "Holy",
-     "ini": 1.17,
-     "fin": 1.39
+     "ini": 1.09,
+     "fin": 1.33
     },
     {
      "t": "Door",
-     "ini": 1.39,
-     "fin": 1.67
+     "ini": 1.33,
+     "fin": 1.63
     },
     {
      "t": "of",
-     "ini": 1.67,
-     "fin": 1.87
+     "ini": 1.63,
+     "fin": 1.81
     },
     {
      "t": "Santiago",
-     "ini": 1.87,
-     "fin": 2.31
+     "ini": 1.81,
+     "fin": 2.25
     },
     {
      "t": "Cathedral.",
-     "ini": 2.31,
-     "fin": 2.91
+     "ini": 2.25,
+     "fin": 2.87
     },
     {
      "t": "It",
-     "ini": 3.41,
-     "fin": 3.57
+     "ini": 3.53,
+     "fin": 3.65
     },
     {
      "t": "stays",
-     "ini": 3.57,
-     "fin": 3.81
+     "ini": 3.65,
+     "fin": 3.87
     },
     {
      "t": "sealed",
-     "ini": 3.81,
-     "fin": 4.19
+     "ini": 3.87,
+     "fin": 4.27
     },
     {
      "t": "for",
-     "ini": 4.19,
-     "fin": 4.41
+     "ini": 4.27,
+     "fin": 4.49
     },
     {
      "t": "years",
-     "ini": 4.41,
-     "fin": 4.69
+     "ini": 4.49,
+     "fin": 4.77
     },
     {
      "t": "and",
-     "ini": 4.69,
-     "fin": 5.01
+     "ini": 4.77,
+     "fin": 5.09
     },
     {
      "t": "only",
-     "ini": 5.01,
-     "fin": 5.35
+     "ini": 5.09,
+     "fin": 5.43
     },
     {
      "t": "opens",
-     "ini": 5.35,
-     "fin": 5.73
+     "ini": 5.43,
+     "fin": 5.81
     },
     {
      "t": "in",
-     "ini": 5.73,
-     "fin": 6.11
+     "ini": 5.81,
+     "fin": 6.19
     },
     {
      "t": "a",
-     "ini": 6.11,
-     "fin": 6.21
+     "ini": 6.19,
+     "fin": 6.29
     },
     {
      "t": "Holy",
-     "ini": 6.21,
-     "fin": 6.39
+     "ini": 6.29,
+     "fin": 6.47
     },
     {
      "t": "Year.",
-     "ini": 6.39,
-     "fin": 6.67
+     "ini": 6.47,
+     "fin": 6.75
     },
     {
      "t": "And",
-     "ini": 7.17,
-     "fin": 7.35
+     "ini": 7.37,
+     "fin": 7.55
     },
     {
      "t": "as",
-     "ini": 7.35,
-     "fin": 7.51
+     "ini": 7.55,
+     "fin": 7.71
     },
     {
      "t": "of",
-     "ini": 7.51,
-     "fin": 7.61
+     "ini": 7.71,
+     "fin": 7.81
     },
     {
      "t": "today,",
-     "ini": 7.61,
-     "fin": 7.87
+     "ini": 7.81,
+     "fin": 8.07
     },
     {
      "t": "it",
-     "ini": 8.37,
-     "fin": 8.55
+     "ini": 8.55,
+     "fin": 8.75
     },
     {
      "t": "is",
-     "ini": 8.55,
-     "fin": 8.67
+     "ini": 8.75,
+     "fin": 8.87
     },
     {
      "t": "open.",
-     "ini": 8.67,
-     "fin": 8.93
+     "ini": 8.87,
+     "fin": 9.13
     }
    ]
   },
   {
-   "voz": "A Holy Year happens when July 25th, St. James' Day, falls on a Sunday. It doesn't come every year, which is why each one feels so special.",
+   "voz": "A Holy Year happens when July 25, Saint James' Day, falls on a Sunday. It doesn't come every year, which is why each one feels so special.",
    "clave": [
     "Sunday"
    ],
-   "ini": 9.43,
-   "fin": 18.11,
+   "ini": 9.735,
+   "fin": 18.495,
    "palabras": [
     {
      "t": "A",
-     "ini": 9.43,
-     "fin": 9.61
+     "ini": 9.735,
+     "fin": 9.875
     },
     {
      "t": "Holy",
-     "ini": 9.61,
-     "fin": 9.83
+     "ini": 9.875,
+     "fin": 10.095
     },
     {
      "t": "Year",
-     "ini": 9.83,
-     "fin": 10.13
+     "ini": 10.095,
+     "fin": 10.395
     },
     {
      "t": "happens",
-     "ini": 10.13,
-     "fin": 10.75
+     "ini": 10.395,
+     "fin": 11.015
     },
     {
      "t": "when",
-     "ini": 10.75,
-     "fin": 11.07
+     "ini": 11.015,
+     "fin": 11.335
     },
     {
      "t": "July",
-     "ini": 11.07,
-     "fin": 11.45
+     "ini": 11.335,
+     "fin": 11.715
     },
     {
-     "t": "25th,",
-     "ini": 11.45,
-     "fin": 12.13
+     "t": "25,",
+     "ini": 11.715,
+     "fin": 12.215
     },
     {
-     "t": "St.",
-     "ini": 12.23,
-     "fin": 12.39
+     "t": "Saint",
+     "ini": 12.415,
+     "fin": 12.655
     },
     {
      "t": "James'",
-     "ini": 12.47,
-     "fin": 12.65
+     "ini": 12.655,
+     "fin": 12.915
     },
     {
      "t": "Day,",
-     "ini": 12.83,
-     "fin": 13.11
+     "ini": 13.135,
+     "fin": 13.375
     },
     {
      "t": "falls",
-     "ini": 13.41,
-     "fin": 13.75
+     "ini": 13.695,
+     "fin": 14.015
     },
     {
      "t": "on",
-     "ini": 13.75,
-     "fin": 13.91
+     "ini": 14.015,
+     "fin": 14.175
     },
     {
      "t": "a",
-     "ini": 13.91,
-     "fin": 14.01
+     "ini": 14.175,
+     "fin": 14.275
     },
     {
      "t": "Sunday.",
-     "ini": 14.01,
-     "fin": 14.27
+     "ini": 14.275,
+     "fin": 14.535
     },
     {
      "t": "It",
-     "ini": 14.77,
-     "fin": 14.87
+     "ini": 15.155,
+     "fin": 15.255
     },
     {
      "t": "doesn't",
-     "ini": 14.87,
-     "fin": 15.15
+     "ini": 15.255,
+     "fin": 15.515
     },
     {
      "t": "come",
-     "ini": 15.15,
-     "fin": 15.29
+     "ini": 15.515,
+     "fin": 15.695
     },
     {
      "t": "every",
-     "ini": 15.29,
-     "fin": 15.49
+     "ini": 15.695,
+     "fin": 15.875
     },
     {
      "t": "year,",
-     "ini": 15.49,
-     "fin": 15.79
+     "ini": 15.875,
+     "fin": 16.175
     },
     {
      "t": "which",
-     "ini": 15.97,
-     "fin": 16.19
+     "ini": 16.355,
+     "fin": 16.575
     },
     {
      "t": "is",
-     "ini": 16.19,
-     "fin": 16.33
+     "ini": 16.575,
+     "fin": 16.715
     },
     {
      "t": "why",
-     "ini": 16.33,
-     "fin": 16.49
+     "ini": 16.715,
+     "fin": 16.875
     },
     {
      "t": "each",
-     "ini": 16.49,
-     "fin": 16.83
+     "ini": 16.875,
+     "fin": 17.215
     },
     {
      "t": "one",
-     "ini": 16.83,
-     "fin": 17.07
+     "ini": 17.215,
+     "fin": 17.455
     },
     {
      "t": "feels",
-     "ini": 17.07,
-     "fin": 17.45
+     "ini": 17.455,
+     "fin": 17.835
     },
     {
      "t": "so",
-     "ini": 17.45,
-     "fin": 17.73
+     "ini": 17.835,
+     "fin": 18.115
     },
     {
      "t": "special.",
-     "ini": 17.73,
-     "fin": 18.11
+     "ini": 18.115,
+     "fin": 18.495
     }
    ]
   },
@@ -296,138 +296,138 @@
    "clave": [
     "2027"
    ],
-   "ini": 18.61,
-   "fin": 26.23,
+   "ini": 19.15,
+   "fin": 26.69,
    "palabras": [
     {
      "t": "In",
-     "ini": 18.61,
-     "fin": 19.17
+     "ini": 19.15,
+     "fin": 19.67
     },
     {
      "t": "2027,",
-     "ini": 19.17,
-     "fin": 19.73
-    },
-    {
-     "t": "it",
-     "ini": 20.13,
+     "ini": 19.67,
      "fin": 20.19
     },
     {
+     "t": "it",
+     "ini": 20.59,
+     "fin": 20.67
+    },
+    {
      "t": "does.",
-     "ini": 20.19,
-     "fin": 20.47
+     "ini": 20.67,
+     "fin": 20.93
     },
     {
      "t": "Thousands",
-     "ini": 20.97,
-     "fin": 21.31
+     "ini": 21.43,
+     "fin": 21.77
     },
     {
      "t": "of",
-     "ini": 21.31,
-     "fin": 21.61
-    },
-    {
-     "t": "pilgrims",
-     "ini": 21.61,
+     "ini": 21.77,
      "fin": 22.07
     },
     {
-     "t": "will",
+     "t": "pilgrims",
      "ini": 22.07,
-     "fin": 22.25
+     "fin": 22.51
     },
     {
-     "t": "walk",
-     "ini": 22.25,
-     "fin": 22.43
-    },
-    {
-     "t": "all",
-     "ini": 22.43,
+     "t": "will",
+     "ini": 22.51,
      "fin": 22.71
     },
     {
-     "t": "the",
+     "t": "walk",
      "ini": 22.71,
-     "fin": 22.83
+     "fin": 22.89
+    },
+    {
+     "t": "all",
+     "ini": 22.89,
+     "fin": 23.17
+    },
+    {
+     "t": "the",
+     "ini": 23.17,
+     "fin": 23.29
     },
     {
      "t": "way",
-     "ini": 22.83,
-     "fin": 23.05
+     "ini": 23.29,
+     "fin": 23.49
     },
     {
      "t": "to",
-     "ini": 23.05,
-     "fin": 23.47
+     "ini": 23.49,
+     "fin": 23.93
     },
     {
      "t": "this",
-     "ini": 23.47,
-     "fin": 23.67
+     "ini": 23.93,
+     "fin": 24.13
     },
     {
      "t": "square",
-     "ini": 23.67,
-     "fin": 24.03
+     "ini": 24.13,
+     "fin": 24.49
     },
     {
      "t": "to",
-     "ini": 24.03,
-     "fin": 24.31
+     "ini": 24.49,
+     "fin": 24.79
     },
     {
      "t": "step",
-     "ini": 24.31,
-     "fin": 24.53
+     "ini": 24.79,
+     "fin": 24.99
     },
     {
      "t": "through",
-     "ini": 24.53,
-     "fin": 24.69
+     "ini": 24.99,
+     "fin": 25.17
     },
     {
      "t": "the",
-     "ini": 24.69,
-     "fin": 24.81
+     "ini": 25.17,
+     "fin": 25.27
     },
     {
      "t": "door",
-     "ini": 24.81,
-     "fin": 25.09
+     "ini": 25.27,
+     "fin": 25.55
     },
     {
      "t": "at",
-     "ini": 25.09,
-     "fin": 25.47
+     "ini": 25.55,
+     "fin": 25.93
     },
     {
      "t": "the",
-     "ini": 25.47,
-     "fin": 25.57
+     "ini": 25.93,
+     "fin": 26.03
     },
     {
      "t": "end",
-     "ini": 25.57,
-     "fin": 25.69
+     "ini": 26.03,
+     "fin": 26.15
     },
     {
      "t": "of",
-     "ini": 25.69,
-     "fin": 25.79
+     "ini": 26.15,
+     "fin": 26.25
     },
     {
      "t": "their",
-     "ini": 25.79,
-     "fin": 25.91
+     "ini": 26.25,
+     "fin": 26.37
     },
     {
      "t": "Camino.",
-     "ini": 25.91,
-     "fin": 26.23
+     "ini": 26.37,
+     "fin": 26.69
     }
    ]
   },
@@ -436,81 +436,81 @@
    "clave": [
     "Camino year"
    ],
-   "ini": 26.73,
-   "fin": 29.87,
+   "ini": 27.31,
+   "fin": 30.59,
    "palabras": [
     {
      "t": "What",
-     "ini": 26.73,
-     "fin": 26.93
+     "ini": 27.31,
+     "fin": 27.57
     },
     {
      "t": "about",
-     "ini": 26.93,
-     "fin": 27.15
+     "ini": 27.57,
+     "fin": 27.79
     },
     {
      "t": "you?",
-     "ini": 27.15,
-     "fin": 27.41
+     "ini": 27.79,
+     "fin": 28.03
     },
     {
      "t": "Is",
-     "ini": 27.91,
-     "fin": 28.15
+     "ini": 28.61,
+     "fin": 28.87
     },
     {
      "t": "2027",
-     "ini": 28.15,
-     "fin": 28.95
+     "ini": 28.87,
+     "fin": 29.69
     },
     {
      "t": "your",
-     "ini": 28.95,
-     "fin": 29.29
+     "ini": 29.69,
+     "fin": 30.01
     },
     {
      "t": "Camino",
-     "ini": 29.29,
-     "fin": 29.65
+     "ini": 30.01,
+     "fin": 30.37
     },
     {
      "t": "year?",
-     "ini": 29.65,
-     "fin": 29.87
+     "ini": 30.37,
+     "fin": 30.59
     }
    ]
   },
   {
    "voz": "Tell us in the comments.",
    "clave": [],
-   "ini": 30.37,
-   "fin": 31.21,
+   "ini": 31.27,
+   "fin": 32.11,
    "palabras": [
     {
      "t": "Tell",
-     "ini": 30.37,
-     "fin": 30.63
+     "ini": 31.27,
+     "fin": 31.53
     },
     {
      "t": "us",
-     "ini": 30.63,
-     "fin": 30.77
+     "ini": 31.53,
+     "fin": 31.67
     },
     {
      "t": "in",
-     "ini": 30.77,
-     "fin": 30.89
+     "ini": 31.67,
+     "fin": 31.79
     },
     {
      "t": "the",
-     "ini": 30.89,
-     "fin": 30.97
+     "ini": 31.79,
+     "fin": 31.87
     },
     {
      "t": "comments.",
-     "ini": 30.97,
-     "fin": 31.21
+     "ini": 31.87,
+     "fin": 32.11
     }
    ]
   }
