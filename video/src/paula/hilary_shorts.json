@@ -8335,8 +8335,8 @@
    "[Porto or Baiona?]"
   ],
   "tituloCentrado": true,
-  "duracion": 24.433,
-  "finVoz": 20.433,
+  "duracion": 26.033,
+  "finVoz": 22.033,
   "ctaFinal": 4.0,
   "ctaYoutube": "@santiagoways-EN",
   "subtitulosSinBorde": true,
@@ -8344,7 +8344,7 @@
    {
     "src": "hshorts2/h15-costa-o-central.mp4",
     "desde": 0,
-    "dur": 20.433,
+    "dur": 22.033,
     "en": 0.0,
     "zoom": 1.0
    }
@@ -8616,12 +8616,12 @@
     "fin": 17.72
    },
    {
-    "t": "going",
+    "t": "going.",
     "en": 17.72,
     "fin": 18.12
    },
    {
-    "t": "we",
+    "t": "We",
     "en": 18.12,
     "fin": 18.98
    },
@@ -8644,6 +8644,16 @@
     "t": "one",
     "en": 20.02,
     "fin": 20.32
+   },
+   {
+    "t": "Buen",
+    "en": 20.68,
+    "fin": 20.76
+   },
+   {
+    "t": "Camino.",
+    "en": 20.76,
+    "fin": 21.32
    }
   ],
   "cartelas": [
