@@ -41,7 +41,8 @@ VOZ = "highpass=f=100:poles=2,afftdn=nr=12:nf=-40:tn=1,anlmdn=s=4:p=0.002:r=0.00
 PAUSA_MAX, PAUSA_DEJA = 0.7, 0.35
 CTA = 4.0   # cartela final blanca: logo, "Follow us" y el vídeo completo en YouTube
 # Mapas verticales (configurador, en español; los que hay en el Drive de Script 1).
-MAPAS = {"costa": "hilary1/mapas-v/costa-porto-260-en.mp4", "baiona": "hilary1/mapas-v/costa-baiona-limpio.mp4", "central": "hilary1/mapas-v/central-porto-limpio.mp4"}   # sin el crédito de imágenes de abajo
+MAPAS_VEL = {"costa": 2.0}
+MAPAS = {"costa": "hilary1/mapas-v/costa-porto-260-bb27-en.mp4", "baiona": "hilary1/mapas-v/costa-baiona-limpio.mp4", "central": "hilary1/mapas-v/central-porto-limpio.mp4"}   # sin el crédito de imágenes de abajo
 # Clips del Camino para cubrir los tramos largos de Hilary a cámara.
 # Solo peregrinos caminando, sin ningún sitio reconocible: un relleno no puede
 # contradecir lo que se dice (antes salían la capilla, la Puerta Santa, el mojón
@@ -481,8 +482,10 @@ def construir(sid):
         t0 = m[0]["en"] - 0.15
         # Se ve el tramo final del mapa: la ruta terminando y el título con los km, que se lea
         d = round(min(dur, duracion(csrc) - 0.3, total - t0 - 0.4), 2)
-        desde = round(max(0.0, duracion(csrc) - d - 0.05), 2)
-        recursos.append({"en": round(t0, 2), "dur": d, "src": csrc, "desde": desde, "mapa": True})
+        # El mapa de la costa se para un segundo antes del zoom final: se ve a doble velocidad.
+        vel = MAPAS_VEL.get(mapa, 1.0)
+        desde = round(max(0.0, duracion(csrc) - d * vel - 0.05), 2)
+        recursos.append({"en": round(t0, 2), "dur": d, "src": csrc, "desde": desde, "mapa": True, **({"velocidad": vel} if vel != 1.0 else {})})
     mapas = list(recursos)
     for clave, clip, dur in s.get("recursos", []):
         csrc = (clip if "/" in clip else V + clip) + ".mp4"

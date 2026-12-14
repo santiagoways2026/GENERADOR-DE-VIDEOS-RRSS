@@ -742,9 +742,10 @@
    {
     "en": 4.44,
     "dur": 5.0,
-    "src": "hilary1/mapas-v/costa-porto-260-en.mp4",
-    "desde": 15.55,
-    "mapa": true
+    "src": "hilary1/mapas-v/costa-porto-260-bb27-en.mp4",
+    "desde": 10.55,
+    "mapa": true,
+    "velocidad": 2.0
    },
    {
     "en": 13.54,
@@ -4151,9 +4152,10 @@
    {
     "en": 5.1,
     "dur": 5.0,
-    "src": "hilary1/mapas-v/costa-porto-260-en.mp4",
-    "desde": 15.55,
-    "mapa": true
+    "src": "hilary1/mapas-v/costa-porto-260-bb27-en.mp4",
+    "desde": 10.55,
+    "mapa": true,
+    "velocidad": 2.0
    },
    {
     "en": 13.01,
