@@ -14,10 +14,13 @@ const ease = Easing.bezier(...curva);
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 /** Caja blanca de entrada con la palabra clave en pastilla verde. */
-export const CartelaEntrada: React.FC<{ texto: string; hasta: number }> = ({
-  texto,
-  hasta,
-}) => {
+export const CartelaEntrada: React.FC<{
+  texto: string;
+  hasta: number;
+  tam?: number;
+  centrado?: boolean;
+  arriba?: number;
+}> = ({ texto, hasta, tam = 66, centrado = false, arriba = 270 }) => {
   const f = useCurrentFrame();
   const t = interpolate(f, [0, 8], [0, 1], { ...clamp, easing: ease });
   const sale = interpolate(f, [hasta - 8, hasta], [1, 0], clamp);
@@ -25,7 +28,7 @@ export const CartelaEntrada: React.FC<{ texto: string; hasta: number }> = ({
     <div
       style={{
         position: "absolute",
-        top: 270,
+        top: arriba,
         left: seguro.izquierda,
         right: seguro.derecha,
         display: "flex",
@@ -41,10 +44,10 @@ export const CartelaEntrada: React.FC<{ texto: string; hasta: number }> = ({
           padding: "26px 34px 30px",
           fontFamily: fuente,
           fontWeight: 800,
-          fontSize: 66,
+          fontSize: tam,
           lineHeight: 1.22,
           color: c.grafito,
-          textAlign: "left",
+          textAlign: centrado ? "center" : "left",
           maxWidth: 760,
           boxShadow: "0 10px 30px rgba(46,46,45,0.18)",
         }}
@@ -129,10 +132,11 @@ const grupos = (voz: Voz): Ficha[][] => {
 };
 
 /** Subtítulos palabra a palabra: la que suena va en pastilla verde. */
-export const SubtitulosKaraoke: React.FC<{ voz: Voz; arriba?: number }> = ({
-  voz,
-  arriba = 640,
-}) => {
+export const SubtitulosKaraoke: React.FC<{
+  voz: Voz;
+  arriba?: number;
+  tam?: number;
+}> = ({ voz, arriba = 640, tam = 62 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -162,7 +166,7 @@ export const SubtitulosKaraoke: React.FC<{ voz: Voz; arriba?: number }> = ({
         gap: "6px 14px",
         fontFamily: fuente,
         fontWeight: 800,
-        fontSize: 62,
+        fontSize: tam,
         transform: `scale(${e})`,
       }}
     >

@@ -6,7 +6,7 @@ import { fuente, s2f } from "./marca";
 import { Boton } from "./Boton";
 import { Montaje, type Toma, Velo } from "./Montaje";
 import { VozEnOff } from "./VozEnOff";
-import { Subtitulos, Titular } from "./Texto";
+import { CartelaEntrada, SubtitulosKaraoke } from "../webinar/Estilo";
 import type { Voz } from "./subtitulos";
 
 /**
@@ -45,11 +45,12 @@ export const Video01EN: React.FC = () => (
     <Montaje tomas={TOMAS_01} fundido={12} />
     <Velo />
     <Sequence durationInFrames={s2f(5.5)} name="Titular">
-      <Titular texto="The [Holy Door] is open" tam={54} arriba={250} placa />
+      <CartelaEntrada texto="The [Holy Door] is open" hasta={s2f(5.5)} tam={52} centrado arriba={260} />
     </Sequence>
     <Sequence from={s2f(V.segmentos[3].ini + 0.4)} name="CTA">
       <Boton texto="Tell us in the comments" arriba={980} tam={50} />
     </Sequence>
-    <Subtitulos voz={V} arriba={1220} ocultar={[4]} />
+    {/* La llamada final no lleva subtítulo: ya la dice el botón. */}
+    <SubtitulosKaraoke voz={{ ...V, segmentos: V.segmentos.slice(0, 4) }} arriba={1240} tam={54} />
   </AbsoluteFill>
 );
