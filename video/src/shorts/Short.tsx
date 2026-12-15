@@ -16,6 +16,7 @@ import { Cartela } from "../componentes/Cartela";
 import { Barrido, Credencial, Dato, DondeSellar, DosSellos, ExpertoDistancias, Requisitos, Suscribete } from "./Graficos";
 import { Cierre } from "../escenas/Cierre";
 import { Subtitulos } from "./Subtitulos";
+import { TitularCaja } from "./TitularCaja";
 import datos from "./shorts.json";
 
 /**
@@ -60,6 +61,11 @@ export const Short: React.FC<{ id: string }> = ({ id }) => {
   const d = datos.find((x) => x.id === id) as DatosShort;
   const total = f(d.duracion);
   const finVoz = f(d.cierre.en);
+  const extra = d as { tituloCaja?: string[]; tituloCentrado?: boolean; tituloDur?: number; subtitulosSinBorde?: boolean };
+  const caja = extra.tituloCaja;
+  const centrado = extra.tituloCentrado ?? true;
+  const durTitular = caja ? (extra.tituloDur ?? d.gancho.dur) : d.gancho.dur;
+  const sinBorde = Boolean(extra.subtitulosSinBorde);
 
   return (
     <AbsoluteFill style={{ backgroundColor: paleta.verdeWays, fontFamily }}>
@@ -111,13 +117,19 @@ export const Short: React.FC<{ id: string }> = ({ id }) => {
 
       {/* Sin rótulo "Camino Expert": no hay cartela del kit para él y no se escribe a mano. */}
 
-      <Sequence durationInFrames={f(d.gancho.dur)} name="Gancho">
-        <Gancho titulo={d.titulo} acento={d.acento} src={d.gancho.src} />
+      {/* Estilo de diciembre de 2026: titular en tarjeta blanca (como la portada)
+          y subtítulos sin borde. Las piezas sin `tituloCaja` siguen como estaban. */}
+      <Sequence durationInFrames={f(durTitular)} name="Gancho">
+        {caja ? (
+          <TitularCaja lineas={caja} dur={f(durTitular)} centrado={centrado} top={230} />
+        ) : (
+          <Gancho titulo={d.titulo} acento={d.acento} src={d.gancho.src} />
+        )}
       </Sequence>
 
       {/* Los subtítulos acompañan toda la pieza, gancho incluido. */}
       <Sequence durationInFrames={finVoz} name="Subtítulos">
-        <Subtitulos palabras={d.palabras} soloVerde trasTitular={d.gancho.dur} />
+        <Subtitulos palabras={d.palabras} soloVerde trasTitular={durTitular} sinBorde={sinBorde} />
       </Sequence>
 
       <Sequence from={finVoz} durationInFrames={total - finVoz} name="Cierre">

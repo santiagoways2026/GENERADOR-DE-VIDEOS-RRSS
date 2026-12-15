@@ -3778,7 +3778,14 @@
     "hasta": 28.2,
     "escala": 1.08
    }
-  ]
+  ],
+  "tituloCaja": [
+   "The hardest part",
+   "isn't what",
+   "[you think]"
+  ],
+  "tituloCentrado": true,
+  "subtitulosSinBorde": true
  },
  {
   "id": "06-error-zapatillas",

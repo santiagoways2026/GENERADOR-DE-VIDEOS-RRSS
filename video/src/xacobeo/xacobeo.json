@@ -3778,7 +3778,14 @@
   "musica": {
    "src": "musica/Easy_Lemon.mp3",
    "vol": 0.06
-  }
+  },
+  "tituloCaja": [
+   "100 km",
+   "is not the",
+   "[indulgence]"
+  ],
+  "tituloCentrado": true,
+  "subtitulosSinBorde": true
  },
  {
   "id": "08-que-ruta-2027",

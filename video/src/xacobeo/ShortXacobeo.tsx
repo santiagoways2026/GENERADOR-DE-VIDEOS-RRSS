@@ -17,6 +17,7 @@ import { Calendario } from "../graficos/Calendario";
 import { Candado } from "../graficos/Candado";
 import { LineaTiempo } from "../graficos/LineaTiempo";
 import { Subtitulos } from "../shorts/Subtitulos";
+import { TitularCaja } from "../shorts/TitularCaja";
 import { Dato, Requisitos } from "../shorts/Graficos";
 import datos from "./xacobeo.json";
 
@@ -78,7 +79,12 @@ export const ShortXacobeo: React.FC<{ id: string }> = ({ id }) => {
         ))}
 
       <Sequence durationInFrames={f(d.gancho.dur)} name="Gancho">
-        <Gancho titulo={d.titulo} acento={d.acento} dur={f(d.gancho.dur)} />
+        {/* Estilo de diciembre de 2026: titular en tarjeta blanca y subtítulos sin borde. */}
+        {(d as { tituloCaja?: string[] }).tituloCaja ? (
+          <TitularCaja lineas={(d as unknown as { tituloCaja: string[] }).tituloCaja} dur={f(d.gancho.dur)} centrado={(d as { tituloCentrado?: boolean }).tituloCentrado ?? true} top={230} />
+        ) : (
+          <Gancho titulo={d.titulo} acento={d.acento} dur={f(d.gancho.dur)} />
+        )}
       </Sequence>
 
       {d.capas
@@ -97,7 +103,7 @@ export const ShortXacobeo: React.FC<{ id: string }> = ({ id }) => {
           </Sequence>
         ))}
 
-      <Subtitulos palabras={d.palabras} soloVerde trasTitular={d.gancho.dur} />
+      <Subtitulos palabras={d.palabras} soloVerde trasTitular={d.gancho.dur} sinBorde={Boolean((d as { subtitulosSinBorde?: boolean }).subtitulosSinBorde)} />
 
       <Audio
         src={staticFile(d.musica.src)}

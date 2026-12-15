@@ -281,10 +281,22 @@ def construir(carpeta, s, idx):
     )
 
 
+# Estilo de diciembre de 2026 (rehechos a petición): titular en tarjeta blanca
+# con la parte clave en placa verde, y subtítulos sin borde.
+ESTILO_NUEVO = {"07-100km-indulgencia": ["100 km", "is not the", "[indulgence]"]}
+
+
+def estilo_nuevo(datos):
+    for d in datos:
+        if d["id"] in ESTILO_NUEVO:
+            d.update(tituloCaja=ESTILO_NUEVO[d["id"]], tituloCentrado=True, subtitulosSinBorde=True)
+    return datos
+
+
 def main():
     datos = [construir(sys.argv[1], s, i) for i, s in enumerate(SHORTS)]
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
-    json.dump(datos, open(SALIDA, "w"), ensure_ascii=False, indent=1)
+    json.dump(estilo_nuevo(datos), open(SALIDA, "w"), ensure_ascii=False, indent=1)
     for d in datos:
         tipos = [c["tipo"] for c in d["capas"]]
         print(f"{d['id']:26s} {d['duracion']:5.1f}s  capas {len(tipos):2d}  "
