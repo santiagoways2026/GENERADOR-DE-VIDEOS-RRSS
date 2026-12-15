@@ -4951,7 +4951,14 @@
   "musica": {
    "src": "musica/Pamgaea.mp3",
    "vol": 0.06
-  }
+  },
+  "tituloCaja": [
+   "Will the Camino",
+   "be too crowded",
+   "[in 2027?]"
+  ],
+  "tituloCentrado": true,
+  "subtitulosSinBorde": true
  },
  {
   "id": "10-tu-camino-2027",

@@ -283,7 +283,8 @@ def construir(carpeta, s, idx):
 
 # Estilo de diciembre de 2026 (rehechos a petición): titular en tarjeta blanca
 # con la parte clave en placa verde, y subtítulos sin borde.
-ESTILO_NUEVO = {"07-100km-indulgencia": ["100 km", "is not the", "[indulgence]"]}
+ESTILO_NUEVO = {"07-100km-indulgencia": ["100 km", "is not the", "[indulgence]"],
+                "09-demasiado-lleno": ["Will the Camino", "be too crowded", "[in 2027?]"]}
 
 
 def estilo_nuevo(datos):
