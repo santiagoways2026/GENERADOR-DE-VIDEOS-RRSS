@@ -7351,12 +7351,12 @@
  {
   "id": "j18-para-quien",
   "titulo": [
-   "Who is this Camino",
-   "for?"
+   "Who is this",
+   "Camino for?"
   ],
   "tituloCaja": [
-   "Who is this Camino",
-   "[for?]"
+   "Who is this",
+   "[Camino for?]"
   ],
   "tituloCentrado": true,
   "duracion": 26.1,
@@ -7383,14 +7383,15 @@
    {
     "en": 11.23,
     "dur": 2.2,
-    "src": "s2/b/desayuno.mp4",
+    "src": "s2/b/terraza-casa-piedra.mp4",
     "desde": 0.0
    },
    {
     "en": 14.73,
     "dur": 2.2,
     "src": "s2/b/pareja-sendero.mp4",
-    "desde": 0.0
+    "desde": 0.0,
+    "encuadre": "79% 50%"
    }
   ],
   "palabras": [

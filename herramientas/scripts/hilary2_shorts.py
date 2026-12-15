@@ -93,6 +93,8 @@ ETAPAS = [
 ]
 NUM = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6"}
 B = "s2/b/"
+# Clips horizontales cuya gente no está en el centro: dónde recortar el vertical.
+ENCUADRES = {B + "pareja-sendero.mp4": "79% 50%"}
 
 # Cada short: tramos = [(frase inicio, frase fin, segundo del bruto desde el que buscar, [quitar])],
 # recursos = [(palabra clave, clip, duración)], cartelas = [(clave, dur, antetítulo, texto)].
@@ -181,8 +183,8 @@ SHORTS = {
         recursos=[("francesinha", B + "francesinha.jpg", 2.2), ("octopus", B + "pulpo", 2.2), ("padr", B + "pimientos-d-epadron", 2.0)]),
     "j18-para-quien": dict(
         tramos=[("if it's your first camino this is one", "feel accompanied", 789)],
-        titulo=["Who is this Camino", "[for?]"],
-        recursos=[("coffee", B + "desayuno", 2.2), ("couples", B + "pareja-sendero", 2.4)]),
+        titulo=["Who is this", "[Camino for?]"],
+        recursos=[("coffee", B + "terraza-casa-piedra", 2.2), ("couples", B + "pareja-sendero", 2.4)]),
     "j19-gancho": dict(
         tramos=[("on one side of the river", "places to start any camino", 0)],
         titulo=["Portugal on one side,", "[Spain on the other]"],
@@ -457,7 +459,8 @@ def construir(sid):
         elif choca:
             continue
         if d >= 1.2:
-            recursos.append({"en": round(t0, 2), "dur": d, "src": csrc, "desde": 0.0})
+            recursos.append({"en": round(t0, 2), "dur": d, "src": csrc, "desde": 0.0,
+                             **({"encuadre": ENCUADRES[csrc]} if csrc in ENCUADRES else {})})
     recursos.sort(key=lambda r: r["en"])
     # Relleno: que Hilary no esté más de ~5 s seguidos a cámara. Clips del
     # Camino que no se repitan dentro del short, en el inicio de una frase.
