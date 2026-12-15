@@ -7,6 +7,7 @@ import { CierreMarca, DURACION_CIERRE } from "../enero/CierreMarca";
 import { CartelaEntrada, SubtitulosKaraoke } from "../webinar/Estilo";
 import type { Voz } from "../enero/subtitulos";
 import calendario from "../../public/habla/calendario-datos.json";
+import leyendas from "../../public/habla/leyendas-datos.json";
 
 /**
  * Piezas habladas a cámara: la toma ya cortada (cortar_toma.py), cartelas
@@ -66,7 +67,7 @@ export const Habla: React.FC<{ datos: DatosHabla }> = ({ datos }) => (
   </AbsoluteFill>
 );
 
-const PIEZAS = [{ ...calendario, id: "calendario" }] as unknown as DatosHabla[];
+const PIEZAS = [{ ...calendario, id: "calendario" }, { ...leyendas, id: "leyendas" }] as unknown as DatosHabla[];
 
 export const ComposicionesHabla: React.FC = () => (
   <>

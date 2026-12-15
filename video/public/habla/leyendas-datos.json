@@ -1,0 +1,475 @@
+{
+ "voz": {
+  "duracion": 24.75,
+  "segmentos": [
+   {
+    "voz": "En Galicia hay una procesión de almas que recorre los caminos de noche.",
+    "clave": [],
+    "ini": 0.0,
+    "fin": 4.16,
+    "palabras": [
+     {
+      "t": "En",
+      "ini": 0.0,
+      "fin": 0.18
+     },
+     {
+      "t": "Galicia",
+      "ini": 0.18,
+      "fin": 0.62
+     },
+     {
+      "t": "hay",
+      "ini": 0.62,
+      "fin": 1.24
+     },
+     {
+      "t": "una",
+      "ini": 1.24,
+      "fin": 1.38
+     },
+     {
+      "t": "procesión",
+      "ini": 1.38,
+      "fin": 2.02
+     },
+     {
+      "t": "de",
+      "ini": 2.02,
+      "fin": 2.22
+     },
+     {
+      "t": "almas",
+      "ini": 2.22,
+      "fin": 2.52
+     },
+     {
+      "t": "que",
+      "ini": 2.52,
+      "fin": 2.72
+     },
+     {
+      "t": "recorre",
+      "ini": 2.72,
+      "fin": 3.18
+     },
+     {
+      "t": "los",
+      "ini": 3.18,
+      "fin": 3.32
+     },
+     {
+      "t": "caminos",
+      "ini": 3.32,
+      "fin": 3.74
+     },
+     {
+      "t": "de",
+      "ini": 3.74,
+      "fin": 3.88
+     },
+     {
+      "t": "noche.",
+      "ini": 3.88,
+      "fin": 4.16
+     }
+    ]
+   },
+   {
+    "voz": "Es la Santa Compaña.",
+    "clave": [],
+    "ini": 4.78,
+    "fin": 6.32,
+    "palabras": [
+     {
+      "t": "Es",
+      "ini": 4.78,
+      "fin": 4.78
+     },
+     {
+      "t": "la",
+      "ini": 4.78,
+      "fin": 5.26
+     },
+     {
+      "t": "Santa",
+      "ini": 5.26,
+      "fin": 5.6
+     },
+     {
+      "t": "Compaña.",
+      "ini": 5.6,
+      "fin": 6.32
+     }
+    ]
+   },
+   {
+    "voz": "Dicen que quien se la cruza tiene que dibujar un círculo en el suelo y no salir de él hasta que pase.",
+    "clave": [],
+    "ini": 6.48,
+    "fin": 12.72,
+    "palabras": [
+     {
+      "t": "Dicen",
+      "ini": 6.48,
+      "fin": 6.92
+     },
+     {
+      "t": "que",
+      "ini": 6.92,
+      "fin": 7.24
+     },
+     {
+      "t": "quien",
+      "ini": 7.24,
+      "fin": 7.44
+     },
+     {
+      "t": "se",
+      "ini": 7.44,
+      "fin": 7.62
+     },
+     {
+      "t": "la",
+      "ini": 7.62,
+      "fin": 7.74
+     },
+     {
+      "t": "cruza",
+      "ini": 7.74,
+      "fin": 8.16
+     },
+     {
+      "t": "tiene",
+      "ini": 8.16,
+      "fin": 8.74
+     },
+     {
+      "t": "que",
+      "ini": 8.74,
+      "fin": 8.88
+     },
+     {
+      "t": "dibujar",
+      "ini": 8.88,
+      "fin": 9.42
+     },
+     {
+      "t": "un",
+      "ini": 9.42,
+      "fin": 9.8
+     },
+     {
+      "t": "círculo",
+      "ini": 9.8,
+      "fin": 10.24
+     },
+     {
+      "t": "en",
+      "ini": 10.24,
+      "fin": 10.38
+     },
+     {
+      "t": "el",
+      "ini": 10.38,
+      "fin": 10.5
+     },
+     {
+      "t": "suelo",
+      "ini": 10.5,
+      "fin": 10.84
+     },
+     {
+      "t": "y",
+      "ini": 10.84,
+      "fin": 11.42
+     },
+     {
+      "t": "no",
+      "ini": 11.42,
+      "fin": 11.54
+     },
+     {
+      "t": "salir",
+      "ini": 11.54,
+      "fin": 11.78
+     },
+     {
+      "t": "de",
+      "ini": 11.78,
+      "fin": 12.0
+     },
+     {
+      "t": "él",
+      "ini": 12.0,
+      "fin": 12.14
+     },
+     {
+      "t": "hasta",
+      "ini": 12.14,
+      "fin": 12.3
+     },
+     {
+      "t": "que",
+      "ini": 12.3,
+      "fin": 12.46
+     },
+     {
+      "t": "pase.",
+      "ini": 12.46,
+      "fin": 12.72
+     }
+    ]
+   },
+   {
+    "voz": "En O Cebreiro cuentan que, en plena tormenta de nieve,",
+    "clave": [],
+    "ini": 12.88,
+    "fin": 16.02,
+    "palabras": [
+     {
+      "t": "En",
+      "ini": 12.88,
+      "fin": 12.98
+     },
+     {
+      "t": "O",
+      "ini": 12.98,
+      "fin": 13.04
+     },
+     {
+      "t": "Cebreiro",
+      "ini": 13.04,
+      "fin": 13.5
+     },
+     {
+      "t": "cuentan",
+      "ini": 13.5,
+      "fin": 14.02
+     },
+     {
+      "t": "que,",
+      "ini": 14.02,
+      "fin": 14.22
+     },
+     {
+      "t": "en",
+      "ini": 14.64,
+      "fin": 14.72
+     },
+     {
+      "t": "plena",
+      "ini": 14.72,
+      "fin": 15.02
+     },
+     {
+      "t": "tormenta",
+      "ini": 15.02,
+      "fin": 15.58
+     },
+     {
+      "t": "de",
+      "ini": 15.58,
+      "fin": 15.68
+     },
+     {
+      "t": "nieve,",
+      "ini": 15.68,
+      "fin": 16.02
+     }
+    ]
+   },
+   {
+    "voz": "el pan y el vino se convirtieron en carne y sangre ante un monje que no creía.",
+    "clave": [],
+    "ini": 16.16,
+    "fin": 21.08,
+    "palabras": [
+     {
+      "t": "el",
+      "ini": 16.16,
+      "fin": 16.24
+     },
+     {
+      "t": "pan",
+      "ini": 16.24,
+      "fin": 16.48
+     },
+     {
+      "t": "y",
+      "ini": 16.48,
+      "fin": 16.62
+     },
+     {
+      "t": "el",
+      "ini": 16.62,
+      "fin": 16.72
+     },
+     {
+      "t": "vino",
+      "ini": 16.72,
+      "fin": 16.88
+     },
+     {
+      "t": "se",
+      "ini": 16.88,
+      "fin": 17.08
+     },
+     {
+      "t": "convirtieron",
+      "ini": 17.08,
+      "fin": 17.74
+     },
+     {
+      "t": "en",
+      "ini": 17.74,
+      "fin": 18.12
+     },
+     {
+      "t": "carne",
+      "ini": 18.12,
+      "fin": 18.5
+     },
+     {
+      "t": "y",
+      "ini": 18.5,
+      "fin": 18.64
+     },
+     {
+      "t": "sangre",
+      "ini": 18.64,
+      "fin": 18.98
+     },
+     {
+      "t": "ante",
+      "ini": 18.98,
+      "fin": 19.66
+     },
+     {
+      "t": "un",
+      "ini": 19.66,
+      "fin": 19.86
+     },
+     {
+      "t": "monje",
+      "ini": 19.86,
+      "fin": 20.24
+     },
+     {
+      "t": "que",
+      "ini": 20.24,
+      "fin": 20.5
+     },
+     {
+      "t": "no",
+      "ini": 20.5,
+      "fin": 20.68
+     },
+     {
+      "t": "creía.",
+      "ini": 20.68,
+      "fin": 21.08
+     }
+    ]
+   },
+   {
+    "voz": "Las piedras siguen ahí. ¿Qué leyenda del Camino conoces tú?",
+    "clave": [],
+    "ini": 21.3,
+    "fin": 24.58,
+    "palabras": [
+     {
+      "t": "Las",
+      "ini": 21.3,
+      "fin": 21.44
+     },
+     {
+      "t": "piedras",
+      "ini": 21.44,
+      "fin": 21.9
+     },
+     {
+      "t": "siguen",
+      "ini": 21.9,
+      "fin": 22.8
+     },
+     {
+      "t": "ahí.",
+      "ini": 22.8,
+      "fin": 22.96
+     },
+     {
+      "t": "¿Qué",
+      "ini": 23.18,
+      "fin": 23.2
+     },
+     {
+      "t": "leyenda",
+      "ini": 23.2,
+      "fin": 23.54
+     },
+     {
+      "t": "del",
+      "ini": 23.54,
+      "fin": 23.7
+     },
+     {
+      "t": "Camino",
+      "ini": 23.7,
+      "fin": 23.9
+     },
+     {
+      "t": "conoces",
+      "ini": 23.9,
+      "fin": 24.38
+     },
+     {
+      "t": "tú?",
+      "ini": 24.38,
+      "fin": 24.58
+     }
+    ]
+   }
+  ]
+ },
+ "cierre": "¡Síguenos!",
+ "cartelas": [
+  {
+   "texto": "Leyendas del\n[Camino]",
+   "ini": 0,
+   "fin": 4.4
+  },
+  {
+   "texto": "La [Santa Compaña]",
+   "ini": 4.5,
+   "fin": 12.8
+  },
+  {
+   "texto": "El milagro de\n[O Cebreiro]",
+   "ini": 12.9,
+   "fin": 21.2
+  },
+  {
+   "texto": "¿Qué leyenda\n[conoces tú]?",
+   "ini": 23.1,
+   "fin": 24.75
+  }
+ ],
+ "planos": [
+  {
+   "src": "enero/clips/vertical-v183.mp4",
+   "ini": 4.15,
+   "fin": 6.7
+  },
+  {
+   "src": "enero/clips/vertical-v21.mp4",
+   "ini": 12.6,
+   "fin": 16.4
+  },
+  {
+   "src": "enero/clips/vertical-v195.mp4",
+   "ini": 21.0,
+   "fin": 23.0
+  }
+ ]
+}
