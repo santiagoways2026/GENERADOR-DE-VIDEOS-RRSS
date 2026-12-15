@@ -2104,9 +2104,9 @@
   ],
   "recursos": [
    {
-    "en": 8.02,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v113.mp4",
+    "en": 8.89,
+    "dur": 2.34,
+    "src": "s2/b/santiago-plaza-obradoiro-gente-abrazandose.mp4",
     "desde": 0.0
    },
    {
@@ -4438,6 +4438,12 @@
     "en": 27.48,
     "dur": 1.53,
     "src": "s2/b/catedral-berenguela.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 30.54,
+    "dur": 2.6,
+    "src": "hilary1v/playas-acantilados.mp4",
     "desde": 0.0
    }
   ],
@@ -6859,9 +6865,21 @@
   ],
   "recursos": [
    {
-    "en": 20.67,
+    "en": 14.71,
     "dur": 2.2,
+    "src": "s2/b/francesinha.jpg",
+    "desde": 0.0
+   },
+   {
+    "en": 20.67,
+    "dur": 1.68,
     "src": "s2/b/pulpo.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 22.35,
+    "dur": 2.0,
+    "src": "s2/b/pimientos-d-epadron.mp4",
     "desde": 0.0
    }
   ],
@@ -7593,8 +7611,8 @@
    "[Spain on the other]"
   ],
   "tituloCentrado": true,
-  "duracion": 37.6,
-  "finVoz": 33.6,
+  "duracion": 23.4,
+  "finVoz": 19.4,
   "ctaFinal": 4.0,
   "ctaYoutube": "@santiagoways-EN",
   "subtitulosSinBorde": true,
@@ -7602,7 +7620,7 @@
    {
     "src": "hshorts3/j19-gancho.mp4",
     "desde": 0,
-    "dur": 33.6,
+    "dur": 19.4,
     "en": 0.0,
     "zoom": 1.0
    }
@@ -7626,20 +7644,6 @@
     "dur": 2.4,
     "src": "s2/b/tui-2.jpeg",
     "desde": 0.0
-   },
-   {
-    "en": 27.36,
-    "dur": 2.92,
-    "src": "cesar-v/Vertical/v44.mp4",
-    "desde": 0.0,
-    "velocidad": 0.764
-   },
-   {
-    "en": 30.23,
-    "dur": 3.47,
-    "src": "s2/b/pareja-sendero.mp4",
-    "desde": 0.0,
-    "velocidad": 0.648
    }
   ],
   "palabras": [
@@ -7867,171 +7871,6 @@
     "t": "Camino.",
     "en": 18.54,
     "fin": 19.1
-   },
-   {
-    "t": "I'll",
-    "en": 19.46,
-    "fin": 19.86
-   },
-   {
-    "t": "take",
-    "en": 19.86,
-    "fin": 20.0
-   },
-   {
-    "t": "you",
-    "en": 20.0,
-    "fin": 20.16
-   },
-   {
-    "t": "through",
-    "en": 20.16,
-    "fin": 20.36
-   },
-   {
-    "t": "every",
-    "en": 20.36,
-    "fin": 20.72
-   },
-   {
-    "t": "stage,",
-    "en": 20.72,
-    "fin": 21.16
-   },
-   {
-    "t": "from",
-    "en": 21.2,
-    "fin": 21.46
-   },
-   {
-    "t": "Tui",
-    "en": 21.46,
-    "fin": 21.84
-   },
-   {
-    "t": "and",
-    "en": 21.84,
-    "fin": 22.28
-   },
-   {
-    "t": "from",
-    "en": 22.28,
-    "fin": 22.54
-   },
-   {
-    "t": "Porto,",
-    "en": 22.54,
-    "fin": 23.06
-   },
-   {
-    "t": "including",
-    "en": 23.1,
-    "fin": 23.52
-   },
-   {
-    "t": "one",
-    "en": 23.52,
-    "fin": 23.98
-   },
-   {
-    "t": "turning",
-    "en": 23.98,
-    "fin": 24.58
-   },
-   {
-    "t": "on",
-    "en": 24.58,
-    "fin": 24.92
-   },
-   {
-    "t": "the",
-    "en": 24.92,
-    "fin": 25.12
-   },
-   {
-    "t": "very",
-    "en": 25.12,
-    "fin": 25.38
-   },
-   {
-    "t": "first",
-    "en": 25.38,
-    "fin": 25.74
-   },
-   {
-    "t": "morning",
-    "en": 25.74,
-    "fin": 26.22
-   },
-   {
-    "t": "that",
-    "en": 26.22,
-    "fin": 26.5
-   },
-   {
-    "t": "decides",
-    "en": 26.5,
-    "fin": 27.12
-   },
-   {
-    "t": "whether",
-    "en": 27.12,
-    "fin": 28.12
-   },
-   {
-    "t": "your",
-    "en": 28.12,
-    "fin": 29.02
-   },
-   {
-    "t": "Camino",
-    "en": 29.02,
-    "fin": 29.42
-   },
-   {
-    "t": "starts",
-    "en": 29.42,
-    "fin": 29.86
-   },
-   {
-    "t": "beside",
-    "en": 29.86,
-    "fin": 30.18
-   },
-   {
-    "t": "a",
-    "en": 30.18,
-    "fin": 30.38
-   },
-   {
-    "t": "river",
-    "en": 30.38,
-    "fin": 30.64
-   },
-   {
-    "t": "or",
-    "en": 30.64,
-    "fin": 31.36
-   },
-   {
-    "t": "through",
-    "en": 31.36,
-    "fin": 31.78
-   },
-   {
-    "t": "an",
-    "en": 31.78,
-    "fin": 32.12
-   },
-   {
-    "t": "industrial",
-    "en": 32.12,
-    "fin": 32.64
-   },
-   {
-    "t": "estate.",
-    "en": 32.64,
-    "fin": 33.2
    }
   ],
   "cartelas": [],
