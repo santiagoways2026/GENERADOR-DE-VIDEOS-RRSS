@@ -187,7 +187,7 @@ SHORTS = {
         recursos=[("coffee", B + "terraza-casa-piedra", 2.2), ("couples", B + "pareja-sendero", 2.4)]),
     "j19-gancho": dict(
         tramos=[("on one side of the river", "places to start any camino", 0)],
-        titulo=["Portugal on one side,", "[Spain on the other]"],
+        titulo=["One river,", "[two countries]"],
         recursos=[("kilometers", B + "puente-mino.jpg", 2.6), ("tui", B + "tui-2.jpeg", 2.4)]),
 }
 
