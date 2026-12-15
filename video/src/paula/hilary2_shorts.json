@@ -5298,6 +5298,538 @@
   "cartelasTop": 230
  },
  {
+  "id": "j13-preguntas",
+  "titulo": [
+   "4 questions",
+   "everyone asks"
+  ],
+  "tituloCaja": [
+   "4 questions",
+   "[everyone asks]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 39.033,
+  "finVoz": 35.033,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j13-preguntas.mp4",
+    "desde": 0,
+    "dur": 35.033,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 8.2,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v140.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 12.48,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v16.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 17.71,
+    "dur": 2.96,
+    "src": "cesar-v/Vertical/v70.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 20.62,
+    "dur": 2.06,
+    "src": "cesar-v/Vertical/v135.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 25.31,
+    "dur": 1.66,
+    "src": "cesar-v/Vertical/v120.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Will I get lost?.",
+    "en": 0.05,
+    "fin": 1.27
+   },
+   {
+    "t": "Honestly,",
+    "en": 1.45,
+    "fin": 1.85
+   },
+   {
+    "t": "it's",
+    "en": 1.85,
+    "fin": 2.13
+   },
+   {
+    "t": "very",
+    "en": 2.13,
+    "fin": 2.35
+   },
+   {
+    "t": "hard",
+    "en": 2.35,
+    "fin": 2.57
+   },
+   {
+    "t": "to",
+    "en": 2.57,
+    "fin": 2.75
+   },
+   {
+    "t": "get",
+    "en": 2.75,
+    "fin": 2.89
+   },
+   {
+    "t": "lost.",
+    "en": 2.89,
+    "fin": 3.17
+   },
+   {
+    "t": "The",
+    "en": 3.53,
+    "fin": 3.75
+   },
+   {
+    "t": "whole",
+    "en": 3.75,
+    "fin": 3.99
+   },
+   {
+    "t": "Camino",
+    "en": 3.99,
+    "fin": 4.39
+   },
+   {
+    "t": "is",
+    "en": 4.39,
+    "fin": 4.77
+   },
+   {
+    "t": "marked",
+    "en": 4.77,
+    "fin": 5.15
+   },
+   {
+    "t": "with",
+    "en": 5.15,
+    "fin": 5.51
+   },
+   {
+    "t": "yellow",
+    "en": 5.51,
+    "fin": 5.99
+   },
+   {
+    "t": "arrows",
+    "en": 5.99,
+    "fin": 6.39
+   },
+   {
+    "t": "and",
+    "en": 6.39,
+    "fin": 6.83
+   },
+   {
+    "t": "stone",
+    "en": 6.83,
+    "fin": 7.17
+   },
+   {
+    "t": "markers",
+    "en": 7.17,
+    "fin": 7.61
+   },
+   {
+    "t": "with",
+    "en": 7.61,
+    "fin": 8.13
+   },
+   {
+    "t": "a",
+    "en": 8.13,
+    "fin": 8.35
+   },
+   {
+    "t": "scallop",
+    "en": 8.35,
+    "fin": 8.67
+   },
+   {
+    "t": "shell.",
+    "en": 8.67,
+    "fin": 9.03
+   },
+   {
+    "t": "And",
+    "en": 9.03,
+    "fin": 9.57
+   },
+   {
+    "t": "in",
+    "en": 9.57,
+    "fin": 9.75
+   },
+   {
+    "t": "Galicia,",
+    "en": 9.75,
+    "fin": 10.11
+   },
+   {
+    "t": "those",
+    "en": 10.39,
+    "fin": 10.57
+   },
+   {
+    "t": "markers",
+    "en": 10.57,
+    "fin": 11.07
+   },
+   {
+    "t": "even",
+    "en": 11.07,
+    "fin": 11.57
+   },
+   {
+    "t": "tell",
+    "en": 11.57,
+    "fin": 11.87
+   },
+   {
+    "t": "you",
+    "en": 11.87,
+    "fin": 12.13
+   },
+   {
+    "t": "how",
+    "en": 12.13,
+    "fin": 12.35
+   },
+   {
+    "t": "many",
+    "en": 12.35,
+    "fin": 12.63
+   },
+   {
+    "t": "kilometers",
+    "en": 12.63,
+    "fin": 13.07
+   },
+   {
+    "t": "are",
+    "en": 13.07,
+    "fin": 13.51
+   },
+   {
+    "t": "left",
+    "en": 13.51,
+    "fin": 13.97
+   },
+   {
+    "t": "to",
+    "en": 13.97,
+    "fin": 14.27
+   },
+   {
+    "t": "Santiago.",
+    "en": 14.27,
+    "fin": 14.77
+   },
+   {
+    "t": "Is",
+    "en": 15.37,
+    "fin": 15.37
+   },
+   {
+    "t": "it",
+    "en": 15.37,
+    "fin": 16.25
+   },
+   {
+    "t": "safe",
+    "en": 16.25,
+    "fin": 16.47
+   },
+   {
+    "t": "to",
+    "en": 16.47,
+    "fin": 16.75
+   },
+   {
+    "t": "walk",
+    "en": 16.75,
+    "fin": 16.91
+   },
+   {
+    "t": "alone?",
+    "en": 16.91,
+    "fin": 17.31
+   },
+   {
+    "t": "Yes,",
+    "en": 17.81,
+    "fin": 18.23
+   },
+   {
+    "t": "it's",
+    "en": 18.51,
+    "fin": 18.93
+   },
+   {
+    "t": "a",
+    "en": 18.93,
+    "fin": 19.21
+   },
+   {
+    "t": "very",
+    "en": 19.21,
+    "fin": 19.41
+   },
+   {
+    "t": "safe",
+    "en": 19.41,
+    "fin": 19.71
+   },
+   {
+    "t": "route",
+    "en": 19.71,
+    "fin": 19.89
+   },
+   {
+    "t": "with",
+    "en": 19.89,
+    "fin": 20.13
+   },
+   {
+    "t": "pilgrims",
+    "en": 20.13,
+    "fin": 20.49
+   },
+   {
+    "t": "and",
+    "en": 20.49,
+    "fin": 20.77
+   },
+   {
+    "t": "locals",
+    "en": 20.77,
+    "fin": 21.11
+   },
+   {
+    "t": "around",
+    "en": 21.11,
+    "fin": 21.51
+   },
+   {
+    "t": "you",
+    "en": 21.51,
+    "fin": 21.75
+   },
+   {
+    "t": "all",
+    "en": 21.75,
+    "fin": 22.01
+   },
+   {
+    "t": "day.",
+    "en": 22.01,
+    "fin": 22.37
+   },
+   {
+    "t": "Do",
+    "en": 23.03,
+    "fin": 23.13
+   },
+   {
+    "t": "I",
+    "en": 23.13,
+    "fin": 23.21
+   },
+   {
+    "t": "need",
+    "en": 23.21,
+    "fin": 23.33
+   },
+   {
+    "t": "to",
+    "en": 23.33,
+    "fin": 23.53
+   },
+   {
+    "t": "speak",
+    "en": 23.53,
+    "fin": 23.71
+   },
+   {
+    "t": "Spanish?",
+    "en": 23.71,
+    "fin": 24.23
+   },
+   {
+    "t": "No,",
+    "en": 24.59,
+    "fin": 25.03
+   },
+   {
+    "t": "a",
+    "en": 25.41,
+    "fin": 25.59
+   },
+   {
+    "t": "few",
+    "en": 25.59,
+    "fin": 25.73
+   },
+   {
+    "t": "words",
+    "en": 25.73,
+    "fin": 25.99
+   },
+   {
+    "t": "will",
+    "en": 25.99,
+    "fin": 26.17
+   },
+   {
+    "t": "help,",
+    "en": 26.17,
+    "fin": 26.43
+   },
+   {
+    "t": "but",
+    "en": 26.47,
+    "fin": 26.63
+   },
+   {
+    "t": "you'll",
+    "en": 26.63,
+    "fin": 26.85
+   },
+   {
+    "t": "manage",
+    "en": 26.85,
+    "fin": 27.19
+   },
+   {
+    "t": "perfectly",
+    "en": 27.19,
+    "fin": 27.85
+   },
+   {
+    "t": "in",
+    "en": 27.85,
+    "fin": 28.15
+   },
+   {
+    "t": "English.",
+    "en": 28.15,
+    "fin": 28.55
+   },
+   {
+    "t": "Can",
+    "en": 29.16,
+    "fin": 29.28
+   },
+   {
+    "t": "I",
+    "en": 29.28,
+    "fin": 29.44
+   },
+   {
+    "t": "take",
+    "en": 29.44,
+    "fin": 29.6
+   },
+   {
+    "t": "a",
+    "en": 29.6,
+    "fin": 29.76
+   },
+   {
+    "t": "rest",
+    "en": 29.76,
+    "fin": 29.9
+   },
+   {
+    "t": "day?",
+    "en": 29.9,
+    "fin": 30.28
+   },
+   {
+    "t": "Of",
+    "en": 30.56,
+    "fin": 30.8
+   },
+   {
+    "t": "course,",
+    "en": 30.8,
+    "fin": 31.38
+   },
+   {
+    "t": "Pontevedra",
+    "en": 31.94,
+    "fin": 32.5
+   },
+   {
+    "t": "is",
+    "en": 32.5,
+    "fin": 32.8
+   },
+   {
+    "t": "a",
+    "en": 32.8,
+    "fin": 33.1
+   },
+   {
+    "t": "perfect",
+    "en": 33.1,
+    "fin": 33.4
+   },
+   {
+    "t": "place",
+    "en": 33.4,
+    "fin": 33.72
+   },
+   {
+    "t": "for",
+    "en": 33.72,
+    "fin": 33.92
+   },
+   {
+    "t": "an",
+    "en": 33.92,
+    "fin": 34.1
+   },
+   {
+    "t": "extra",
+    "en": 34.1,
+    "fin": 34.38
+   },
+   {
+    "t": "night.",
+    "en": 34.38,
+    "fin": 34.78
+   }
+  ],
+  "cartelas": [],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
