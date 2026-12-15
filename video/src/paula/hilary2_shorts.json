@@ -6833,6 +6833,406 @@
   "cartelasTop": 230
  },
  {
+  "id": "j17-cuando-y-comida",
+  "titulo": [
+   "When to go",
+   "and what to eat"
+  ],
+  "tituloCaja": [
+   "When to go",
+   "[and what to eat]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 34.9,
+  "finVoz": 30.9,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j17-cuando-y-comida.mp4",
+    "desde": 0,
+    "dur": 30.9,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 20.67,
+    "dur": 2.2,
+    "src": "s2/b/pulpo.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Spring",
+    "en": 0.05,
+    "fin": 0.37
+   },
+   {
+    "t": "and",
+    "en": 0.37,
+    "fin": 0.57
+   },
+   {
+    "t": "autumn",
+    "en": 0.57,
+    "fin": 0.73
+   },
+   {
+    "t": "are",
+    "en": 0.73,
+    "fin": 0.97
+   },
+   {
+    "t": "ideal.",
+    "en": 0.97,
+    "fin": 1.39
+   },
+   {
+    "t": "Mild",
+    "en": 1.73,
+    "fin": 1.89
+   },
+   {
+    "t": "temperatures",
+    "en": 1.89,
+    "fin": 2.43
+   },
+   {
+    "t": "and",
+    "en": 2.43,
+    "fin": 2.87
+   },
+   {
+    "t": "green",
+    "en": 2.87,
+    "fin": 3.39
+   },
+   {
+    "t": "landscapes.",
+    "en": 3.39,
+    "fin": 4.21
+   },
+   {
+    "t": "Summer",
+    "en": 4.73,
+    "fin": 4.91
+   },
+   {
+    "t": "is",
+    "en": 4.91,
+    "fin": 5.15
+   },
+   {
+    "t": "lively,",
+    "en": 5.15,
+    "fin": 5.63
+   },
+   {
+    "t": "but",
+    "en": 5.65,
+    "fin": 6.07
+   },
+   {
+    "t": "hotter",
+    "en": 6.07,
+    "fin": 6.35
+   },
+   {
+    "t": "and",
+    "en": 6.35,
+    "fin": 6.85
+   },
+   {
+    "t": "busier.",
+    "en": 6.85,
+    "fin": 7.29
+   },
+   {
+    "t": "Winter",
+    "en": 7.93,
+    "fin": 8.09
+   },
+   {
+    "t": "is",
+    "en": 8.09,
+    "fin": 8.37
+   },
+   {
+    "t": "quiet",
+    "en": 8.37,
+    "fin": 8.85
+   },
+   {
+    "t": "and",
+    "en": 8.85,
+    "fin": 9.11
+   },
+   {
+    "t": "beautiful",
+    "en": 9.11,
+    "fin": 9.45
+   },
+   {
+    "t": "in",
+    "en": 9.45,
+    "fin": 9.75
+   },
+   {
+    "t": "its",
+    "en": 9.75,
+    "fin": 9.93
+   },
+   {
+    "t": "own",
+    "en": 9.93,
+    "fin": 10.19
+   },
+   {
+    "t": "way,",
+    "en": 10.19,
+    "fin": 10.51
+   },
+   {
+    "t": "but",
+    "en": 10.65,
+    "fin": 10.83
+   },
+   {
+    "t": "rainy,",
+    "en": 10.83,
+    "fin": 11.35
+   },
+   {
+    "t": "so",
+    "en": 11.61,
+    "fin": 11.81
+   },
+   {
+    "t": "pack",
+    "en": 11.81,
+    "fin": 12.11
+   },
+   {
+    "t": "well.",
+    "en": 12.11,
+    "fin": 12.45
+   },
+   {
+    "t": "as",
+    "en": 12.98,
+    "fin": 13.18
+   },
+   {
+    "t": "for",
+    "en": 13.18,
+    "fin": 13.42
+   },
+   {
+    "t": "food",
+    "en": 13.42,
+    "fin": 13.6
+   },
+   {
+    "t": "in",
+    "en": 13.6,
+    "fin": 13.78
+   },
+   {
+    "t": "Portugal,",
+    "en": 13.78,
+    "fin": 14.1
+   },
+   {
+    "t": "try",
+    "en": 14.36,
+    "fin": 14.58
+   },
+   {
+    "t": "a",
+    "en": 14.58,
+    "fin": 14.86
+   },
+   {
+    "t": "francesinha",
+    "en": 14.86,
+    "fin": 15.86
+   },
+   {
+    "t": "in",
+    "en": 15.86,
+    "fin": 16.44
+   },
+   {
+    "t": "Porto,",
+    "en": 16.44,
+    "fin": 17.34
+   },
+   {
+    "t": "bacalao",
+    "en": 17.34,
+    "fin": 18.1
+   },
+   {
+    "t": "and",
+    "en": 18.1,
+    "fin": 18.28
+   },
+   {
+    "t": "a",
+    "en": 18.28,
+    "fin": 18.4
+   },
+   {
+    "t": "glass",
+    "en": 18.4,
+    "fin": 18.6
+   },
+   {
+    "t": "of",
+    "en": 18.6,
+    "fin": 18.8
+   },
+   {
+    "t": "vinho verde,",
+    "en": 18.8,
+    "fin": 19.64
+   },
+   {
+    "t": "In Galicia,",
+    "en": 20.3,
+    "fin": 20.82
+   },
+   {
+    "t": "octopus",
+    "en": 20.82,
+    "fin": 21.4
+   },
+   {
+    "t": "empanada,",
+    "en": 21.4,
+    "fin": 22.24
+   },
+   {
+    "t": "Padrón",
+    "en": 22.5,
+    "fin": 22.72
+   },
+   {
+    "t": "peppers,",
+    "en": 22.72,
+    "fin": 23.12
+   },
+   {
+    "t": "and",
+    "en": 23.6,
+    "fin": 23.8
+   },
+   {
+    "t": "tarta",
+    "en": 23.8,
+    "fin": 24.0
+   },
+   {
+    "t": "de",
+    "en": 24.0,
+    "fin": 24.26
+   },
+   {
+    "t": "Santiago.",
+    "en": 24.26,
+    "fin": 24.8
+   },
+   {
+    "t": "And",
+    "en": 25.45,
+    "fin": 25.61
+   },
+   {
+    "t": "look",
+    "en": 25.61,
+    "fin": 25.75
+   },
+   {
+    "t": "for",
+    "en": 25.75,
+    "fin": 25.93
+   },
+   {
+    "t": "the",
+    "en": 25.93,
+    "fin": 26.11
+   },
+   {
+    "t": "pilgrim's menu,",
+    "en": 26.11,
+    "fin": 26.89
+   },
+   {
+    "t": "three",
+    "en": 27.19,
+    "fin": 27.33
+   },
+   {
+    "t": "courses,",
+    "en": 27.33,
+    "fin": 27.77
+   },
+   {
+    "t": "and",
+    "en": 27.97,
+    "fin": 28.23
+   },
+   {
+    "t": "wine",
+    "en": 28.23,
+    "fin": 28.53
+   },
+   {
+    "t": "at",
+    "en": 28.53,
+    "fin": 28.85
+   },
+   {
+    "t": "a",
+    "en": 28.85,
+    "fin": 29.31
+   },
+   {
+    "t": "very",
+    "en": 29.31,
+    "fin": 29.63
+   },
+   {
+    "t": "good",
+    "en": 29.63,
+    "fin": 30.09
+   },
+   {
+    "t": "price.",
+    "en": 30.09,
+    "fin": 30.51
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 3.5,
+    "principal": "Spring and autumn",
+    "secundaria": "Best time"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",

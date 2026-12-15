@@ -178,7 +178,7 @@ SHORTS = {
         tramos=[("spring and autumn are ideal", "pack well", 742), ("as for food in portugal try a francacinha in porto", "very good price", 769)],
         titulo=["When to go", "[and what to eat]"], sinRelleno=True,
         cartelas=[("spring", 3.5, "Best time", "Spring and autumn")],
-        recursos=[("francacinha", B + "francesinha.jpg", 2.2), ("octopus", B + "pulpo", 2.2), ("padron", B + "pimientos-d-epadron", 2.0)]),
+        recursos=[("francesinha", B + "francesinha.jpg", 2.2), ("octopus", B + "pulpo", 2.2), ("padr", B + "pimientos-d-epadron", 2.0)]),
     "j18-para-quien": dict(
         tramos=[("if it's your first camino this is one", "feel accompanied", 789)],
         titulo=["Who is this Camino", "[for?]"],
