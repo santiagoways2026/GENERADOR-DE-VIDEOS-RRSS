@@ -127,12 +127,12 @@ SHORTS = {
         recursos=[("finally", B + "santiago-plaza-obradoiro-gente-abrazandose", 2.6), ("hotels", B + "hotel", 2.2)]),
     "j07-desde-oporto": dict(
         tramos=[("starting in porto then you walk", "oldest town in portugal", 282)],
-        titulo=["From Porto to Tui:", "[the first 3 days]"],
+        titulo=["From Porto:", "[the first 3 days]"],
         cartelas=[("rooster", 4.0, "Day 2", "Barcelos and its rooster")],
         recursos=[("cobbled", H1V + "oporto-ribeira", 2.6), ("rooster", B + "gallo-barcelos.jpg", 2.6), ("roman", B + "ponte-de-lima.jpg", 2.6)]),
     "j08-subida-dura": dict(
         tramos=[("day 4 ponte de lima de hoveance", "dinner reservation", 347)],
-        titulo=["The toughest climb", "[of the Portuguese Camino]"],
+        titulo=["The hardest climb", "[from Porto]"],
         cartelas=[("350", 4.0, "Serra da Labruja", "350 m up in just over 4 km"), ("ahead", 3.5, "Remember", "Spain is 1 hour ahead")],
         recursos=[("bridge", B + "puente-mino.jpg", 2.6)]),
     "j09-donde-dormir": dict(
@@ -143,7 +143,7 @@ SHORTS = {
         recursos=[("dormitories", B + "litera-albergue", 2.4), ("hotel", B + "hotel", 2.4), ("suitcase", "v01", 2.4), ("small", "v178", 2.2)]),
     "j10-parte-dura": dict(
         tramos=[("the honest part from porto barcelos", "if you need to", 528)],
-        titulo=["The honest part", "[of the Portuguese Camino]"],
+        titulo=["The honest part", "[of this Camino]"],
         cartelas=[("33", 4.0, "Barcelos → Ponte de Lima", "A long day: around 33 km")],
         recursos=[("pilgrims", "v135", 2.4)]),
     "j11-cuantos-dias": dict(
@@ -167,7 +167,7 @@ SHORTS = {
         recursos=[("afternoons", B + "plaza-peregrinos", 2.4)]),
     "j15-dificultad": dict(
         tramos=[("from tui the difficulty is moderate", "you'll be fine", 703)],
-        titulo=["Is the Camino from Tui", "[hard?]"],
+        titulo=["Is the Camino", "[from Tui hard?]"],
         cartelas=[("moderate", 4.0, "Difficulty", "Moderate: no big mountains")],
         recursos=[("shoes", B + "atando-botas", 2.4)]),
     "j16-que-llevar": dict(

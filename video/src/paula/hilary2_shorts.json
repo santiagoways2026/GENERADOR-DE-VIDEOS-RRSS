@@ -2392,11 +2392,11 @@
  {
   "id": "j07-desde-oporto",
   "titulo": [
-   "From Porto to Tui:",
+   "From Porto:",
    "the first 3 days"
   ],
   "tituloCaja": [
-   "From Porto to Tui:",
+   "From Porto:",
    "[the first 3 days]"
   ],
   "tituloCentrado": true,
@@ -3022,12 +3022,12 @@
  {
   "id": "j08-subida-dura",
   "titulo": [
-   "The toughest climb",
-   "of the Portuguese Camino"
+   "The hardest climb",
+   "from Porto"
   ],
   "tituloCaja": [
-   "The toughest climb",
-   "[of the Portuguese Camino]"
+   "The hardest climb",
+   "[from Porto]"
   ],
   "tituloCentrado": true,
   "duracion": 34.9,
@@ -4117,11 +4117,11 @@
   "id": "j10-parte-dura",
   "titulo": [
    "The honest part",
-   "of the Portuguese Camino"
+   "of this Camino"
   ],
   "tituloCaja": [
    "The honest part",
-   "[of the Portuguese Camino]"
+   "[of this Camino]"
   ],
   "tituloCentrado": true,
   "duracion": 27.267,
@@ -6333,12 +6333,12 @@
  {
   "id": "j15-dificultad",
   "titulo": [
-   "Is the Camino from Tui",
-   "hard?"
+   "Is the Camino",
+   "from Tui hard?"
   ],
   "tituloCaja": [
-   "Is the Camino from Tui",
-   "[hard?]"
+   "Is the Camino",
+   "[from Tui hard?]"
   ],
   "tituloCentrado": true,
   "duracion": 22.2,
