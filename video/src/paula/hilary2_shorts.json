@@ -3430,12 +3430,12 @@
  {
   "id": "j09-donde-dormir",
   "titulo": [
-   "Where do you sleep",
-   "on the Camino?"
+   "Where to sleep",
+   "on the Camino"
   ],
   "tituloCaja": [
-   "Where do you sleep",
-   "[on the Camino?]"
+   "Where to sleep",
+   "[on the Camino]"
   ],
   "tituloCentrado": true,
   "duracion": 50.5,

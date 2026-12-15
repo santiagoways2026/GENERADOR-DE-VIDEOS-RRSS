@@ -138,7 +138,7 @@ SHORTS = {
     "j09-donde-dormir": dict(
         tramos=[("so where do you sleep iberge the pilgrim", "find one", 390), ("if you'd rather not think about that", "every night", 417),
                 ("you leave your suitcase", "surviving it", 430)],
-        titulo=["Where do you sleep", "[on the Camino?]"],
+        titulo=["Where to sleep", "[on the Camino]"],
         cartelas=[("serve", 4.0, "Public albergues", "First come, first served"), ("own", 4.0, "Book ahead", "Your own room and bathroom")],
         recursos=[("dormitories", B + "litera-albergue", 2.4), ("hotel", B + "hotel", 2.4), ("suitcase", "v01", 2.4), ("small", "v178", 2.2)]),
     "j10-parte-dura": dict(
