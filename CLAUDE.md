@@ -65,7 +65,10 @@ Estas salieron de revisar piezas reales y ahorran repetir errores:
    error de montaje.
 5. **Los cortes se apoyan en la locución.** Se miden los silencios del audio y
    cada bloque arranca cuando empieza la frase que ilustra.
-6. **Un gráfico no puede tapar una cara.** Si el plano tiene gente en el
+6. **En las piezas habladas, nada de huecos cortos de la persona.** Entre dos
+   planos encima, o se la deja ver más de un segundo o los planos se encadenan
+   sin hueco. Se tapan los saltos de corte y los gestos de mirar a un lado.
+7. **Un gráfico no puede tapar una cara.** Si el plano tiene gente en el
    centro, va donde el gráfico ya se ha retirado.
 
 ## Reglas técnicas de Remotion

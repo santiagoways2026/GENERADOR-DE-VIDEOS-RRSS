@@ -319,19 +319,14 @@
    "fin": 7.35
   },
   {
-   "src": "enero/clips/santiago-159.mp4",
-   "ini": 8.2,
-   "fin": 11.0
-  },
-  {
    "src": "enero/fotos/puerta-santa.jpg",
    "ini": 11.1,
-   "fin": 14.7,
+   "fin": 15.0,
    "encuadre": "50% 60%"
   },
   {
    "src": "enero/clips/santiago-153.mp4",
-   "ini": 14.85,
+   "ini": 14.8,
    "fin": 16.7
   }
  ]
