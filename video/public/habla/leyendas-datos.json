@@ -457,9 +457,10 @@
  ],
  "planos": [
   {
-   "src": "enero/clips/vertical-v183.mp4",
+   "src": "habla/santa-compana.jpg",
    "ini": 4.15,
-   "fin": 6.7
+   "fin": 6.7,
+   "encuadre": "60% 50%"
   },
   {
    "src": "enero/clips/vertical-v21.mp4",
@@ -470,6 +471,13 @@
    "src": "enero/clips/vertical-v195.mp4",
    "ini": 21.0,
    "fin": 23.0
+  }
+ ],
+ "escenas": [
+  {
+   "tipo": "peregrino-circulo",
+   "ini": 8.0,
+   "fin": 12.75
   }
  ]
 }

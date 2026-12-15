@@ -6,6 +6,7 @@ import { Montaje, Velo } from "../enero/Montaje";
 import { CierreMarca, DURACION_CIERRE } from "../enero/CierreMarca";
 import { CartelaEntrada, SubtitulosKaraoke } from "../webinar/Estilo";
 import type { Voz } from "../enero/subtitulos";
+import { PeregrinoCirculo } from "./PeregrinoCirculo";
 import calendario from "../../public/habla/calendario-datos.json";
 import leyendas from "../../public/habla/leyendas-datos.json";
 
@@ -23,6 +24,8 @@ export type DatosHabla = {
   /** Planos encima de la toma: archivo en public, inicio y fin en segundos. */
   planos: { src: string; ini: number; fin: number; encuadre?: string }[];
   cierre?: string;
+  /** Ilustraciones animadas a pantalla completa. */
+  escenas?: { tipo: "peregrino-circulo"; ini: number; fin: number }[];
 };
 
 const Plano: React.FC<{ dura: number; src: string; encuadre?: string }> = ({ dura, src, encuadre }) => {
@@ -52,6 +55,11 @@ export const Habla: React.FC<{ datos: DatosHabla }> = ({ datos }) => (
     {datos.planos.map((p, j) => (
       <Sequence key={j} from={s2f(p.ini)} durationInFrames={s2f(p.fin) - s2f(p.ini)} name={`Plano ${j + 1}`}>
         <Plano dura={s2f(p.fin) - s2f(p.ini)} src={p.src} encuadre={p.encuadre} />
+      </Sequence>
+    ))}
+    {(datos.escenas ?? []).map((e, j) => (
+      <Sequence key={`e${j}`} from={s2f(e.ini)} durationInFrames={s2f(e.fin) - s2f(e.ini)} name={`Escena ${j + 1}`}>
+        <PeregrinoCirculo />
       </Sequence>
     ))}
     <Velo fuerza={0.6} />
