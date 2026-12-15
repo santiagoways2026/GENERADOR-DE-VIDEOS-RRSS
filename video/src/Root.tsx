@@ -3,6 +3,7 @@ import { MyComposition } from "./Composition";
 import { PruebaGrafico } from "./PruebaGrafico";
 import { ComposicionesEnero } from "./enero/Composiciones";
 import { ComposicionesWebinar } from "./webinar/Composiciones";
+import { ComposicionesHabla } from "./habla/Habla";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -11,6 +12,7 @@ export const RemotionRoot: React.FC = () => {
       <PruebaGrafico />
       <ComposicionesEnero />
       <ComposicionesWebinar />
+      <ComposicionesHabla />
     </>
   );
 };

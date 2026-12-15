@@ -1,0 +1,86 @@
+import React from "react";
+import { AbsoluteFill, Composition, Easing, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame } from "remotion";
+import "../fuentes";
+import { curva, FPS, fuente, s2f } from "../enero/marca";
+import { Montaje, Velo } from "../enero/Montaje";
+import { CierreMarca, DURACION_CIERRE } from "../enero/CierreMarca";
+import { CartelaEntrada, SubtitulosKaraoke } from "../webinar/Estilo";
+import type { Voz } from "../enero/subtitulos";
+import calendario from "../../public/habla/calendario-datos.json";
+
+/**
+ * Piezas habladas a cámara: la toma ya cortada (cortar_toma.py), cartelas
+ * blancas con la clave en verde, planos del banco encima en los tramos
+ * indicados, subtítulos por palabra y cierre de marca.
+ * El audio se mezcla después con ffmpeg: aquí el vídeo va mudo.
+ */
+export type DatosHabla = {
+  id: string;
+  voz: Voz;
+  /** Cartelas: texto con [clave] y \n, inicio y fin en segundos. */
+  cartelas: { texto: string; ini: number; fin: number }[];
+  /** Planos encima de la toma: archivo en public, inicio y fin en segundos. */
+  planos: { src: string; ini: number; fin: number; encuadre?: string }[];
+  cierre?: string;
+};
+
+const Plano: React.FC<{ dura: number; src: string; encuadre?: string }> = ({ dura, src, encuadre }) => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill
+      style={{
+        opacity: interpolate(f, [0, 6, dura - 6, dura], [0, 1, 1, 0], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+          easing: Easing.bezier(...curva),
+        }),
+      }}
+    >
+      <Montaje tomas={[{ src, ini: 0, fin: dura / FPS, velocidad: 0.85, encuadre, zoom: [1.08, 1.0] }]} />
+    </AbsoluteFill>
+  );
+};
+
+export const Habla: React.FC<{ datos: DatosHabla }> = ({ datos }) => (
+  <AbsoluteFill style={{ backgroundColor: "#2E2E2D", fontFamily: fuente }}>
+    <OffthreadVideo
+      src={staticFile(`habla/${datos.id}.mov`)}
+      volume={0}
+      style={{ width: "100%", height: "100%", objectFit: "cover" }}
+    />
+    {datos.planos.map((p, j) => (
+      <Sequence key={j} from={s2f(p.ini)} durationInFrames={s2f(p.fin) - s2f(p.ini)} name={`Plano ${j + 1}`}>
+        <Plano dura={s2f(p.fin) - s2f(p.ini)} src={p.src} encuadre={p.encuadre} />
+      </Sequence>
+    ))}
+    <Velo fuerza={0.6} />
+    {datos.cartelas.map((c, j) => (
+      <Sequence key={j} from={s2f(c.ini)} durationInFrames={s2f(c.fin) - s2f(c.ini)} name={`Cartela ${j + 1}`}>
+        <CartelaEntrada texto={c.texto} hasta={s2f(c.fin) - s2f(c.ini)} tam={58} centrado arriba={250} />
+      </Sequence>
+    ))}
+    <SubtitulosKaraoke voz={datos.voz} arriba={1240} tam={54} />
+    <Sequence from={s2f(datos.voz.duracion + 0.4)} name="Cierre de marca">
+      <CierreMarca texto={datos.cierre ?? "¡Síguenos!"} />
+    </Sequence>
+  </AbsoluteFill>
+);
+
+const PIEZAS = [{ ...calendario, id: "calendario" }] as unknown as DatosHabla[];
+
+export const ComposicionesHabla: React.FC = () => (
+  <>
+    {PIEZAS.map((d) => (
+      <Composition
+        key={d.id}
+        id={`Habla-${d.id}`}
+        component={Habla}
+        defaultProps={{ datos: d }}
+        durationInFrames={s2f(d.voz.duracion + 0.4) + DURACION_CIERRE}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+    ))}
+  </>
+);

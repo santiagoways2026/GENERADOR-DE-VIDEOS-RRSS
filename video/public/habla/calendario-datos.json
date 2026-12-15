@@ -1,0 +1,333 @@
+{
+ "voz": {
+  "duracion": 19.775,
+  "segmentos": [
+   {
+    "voz": "Todas las fechas del Año Santo en un calendario. ¿Lo quieres?",
+    "clave": [],
+    "ini": 0.06,
+    "fin": 2.9,
+    "palabras": [
+     {
+      "t": "Todas",
+      "ini": 0.06,
+      "fin": 0.28
+     },
+     {
+      "t": "las",
+      "ini": 0.28,
+      "fin": 0.4
+     },
+     {
+      "t": "fechas",
+      "ini": 0.4,
+      "fin": 0.7
+     },
+     {
+      "t": "del",
+      "ini": 0.7,
+      "fin": 0.9
+     },
+     {
+      "t": "Año",
+      "ini": 0.9,
+      "fin": 1.06
+     },
+     {
+      "t": "Santo",
+      "ini": 1.06,
+      "fin": 1.38
+     },
+     {
+      "t": "en",
+      "ini": 1.38,
+      "fin": 1.52
+     },
+     {
+      "t": "un",
+      "ini": 1.52,
+      "fin": 1.64
+     },
+     {
+      "t": "calendario.",
+      "ini": 1.64,
+      "fin": 2.16
+     },
+     {
+      "t": "¿Lo",
+      "ini": 2.44,
+      "fin": 2.64
+     },
+     {
+      "t": "quieres?",
+      "ini": 2.64,
+      "fin": 2.9
+     }
+    ]
+   },
+   {
+    "voz": "La Semana Santa, del 21 al 28 de marzo.",
+    "clave": [],
+    "ini": 3.25,
+    "fin": 7.23,
+    "palabras": [
+     {
+      "t": "La",
+      "ini": 3.25,
+      "fin": 3.81
+     },
+     {
+      "t": "Semana",
+      "ini": 3.81,
+      "fin": 4.37
+     },
+     {
+      "t": "Santa,",
+      "ini": 4.37,
+      "fin": 4.69
+     },
+     {
+      "t": "del",
+      "ini": 4.95,
+      "fin": 5.15
+     },
+     {
+      "t": "21",
+      "ini": 5.15,
+      "fin": 5.57
+     },
+     {
+      "t": "al",
+      "ini": 5.57,
+      "fin": 5.69
+     },
+     {
+      "t": "28",
+      "ini": 5.69,
+      "fin": 5.95
+     },
+     {
+      "t": "de",
+      "ini": 5.95,
+      "fin": 6.31
+     },
+     {
+      "t": "marzo.",
+      "ini": 6.31,
+      "fin": 7.23
+     }
+    ]
+   },
+   {
+    "voz": "25 de julio, Día del Apóstol, que este Año cae domingo.",
+    "clave": [],
+    "ini": 7.605,
+    "fin": 11.765,
+    "palabras": [
+     {
+      "t": "25",
+      "ini": 7.605,
+      "fin": 8.165
+     },
+     {
+      "t": "de",
+      "ini": 8.165,
+      "fin": 8.485
+     },
+     {
+      "t": "julio,",
+      "ini": 8.485,
+      "fin": 8.865
+     },
+     {
+      "t": "Día",
+      "ini": 9.145,
+      "fin": 9.305
+     },
+     {
+      "t": "del",
+      "ini": 9.305,
+      "fin": 9.465
+     },
+     {
+      "t": "Apóstol,",
+      "ini": 9.465,
+      "fin": 9.985
+     },
+     {
+      "t": "que",
+      "ini": 10.205,
+      "fin": 10.305
+     },
+     {
+      "t": "este",
+      "ini": 10.305,
+      "fin": 10.545
+     },
+     {
+      "t": "Año",
+      "ini": 10.545,
+      "fin": 10.845
+     },
+     {
+      "t": "cae",
+      "ini": 10.845,
+      "fin": 11.285
+     },
+     {
+      "t": "domingo.",
+      "ini": 11.285,
+      "fin": 11.765
+     }
+    ]
+   },
+   {
+    "voz": "Y el 31 de diciembre, cuando se cierra la Puerta Santa,",
+    "clave": [],
+    "ini": 11.965,
+    "fin": 15.565,
+    "palabras": [
+     {
+      "t": "Y",
+      "ini": 11.965,
+      "fin": 12.565
+     },
+     {
+      "t": "el",
+      "ini": 12.565,
+      "fin": 12.665
+     },
+     {
+      "t": "31",
+      "ini": 12.665,
+      "fin": 12.945
+     },
+     {
+      "t": "de",
+      "ini": 12.945,
+      "fin": 13.325
+     },
+     {
+      "t": "diciembre,",
+      "ini": 13.325,
+      "fin": 13.785
+     },
+     {
+      "t": "cuando",
+      "ini": 13.965,
+      "fin": 14.185
+     },
+     {
+      "t": "se",
+      "ini": 14.185,
+      "fin": 14.405
+     },
+     {
+      "t": "cierra",
+      "ini": 14.405,
+      "fin": 14.705
+     },
+     {
+      "t": "la",
+      "ini": 14.705,
+      "fin": 14.885
+     },
+     {
+      "t": "Puerta",
+      "ini": 14.885,
+      "fin": 15.185
+     },
+     {
+      "t": "Santa,",
+      "ini": 15.185,
+      "fin": 15.565
+     }
+    ]
+   },
+   {
+    "voz": "Comenta «FECHA» y te lo mando.",
+    "clave": [],
+    "ini": 15.86,
+    "fin": 19.64,
+    "palabras": [
+     {
+      "t": "Comenta",
+      "ini": 15.86,
+      "fin": 18.18
+     },
+     {
+      "t": "«FECHA»",
+      "ini": 18.34,
+      "fin": 18.7
+     },
+     {
+      "t": "y",
+      "ini": 18.7,
+      "fin": 19.0
+     },
+     {
+      "t": "te",
+      "ini": 19.0,
+      "fin": 19.12
+     },
+     {
+      "t": "lo",
+      "ini": 19.12,
+      "fin": 19.22
+     },
+     {
+      "t": "mando.",
+      "ini": 19.22,
+      "fin": 19.64
+     }
+    ]
+   }
+  ]
+ },
+ "cierre": "¡Síguenos!",
+ "cartelas": [
+  {
+   "texto": "Todas las fechas del\n[Año Santo] 2027",
+   "ini": 0,
+   "fin": 3.1
+  },
+  {
+   "texto": "Semana Santa\n[21 al 28 de marzo]",
+   "ini": 3.3,
+   "fin": 7.3
+  },
+  {
+   "texto": "[25 de julio]\ncae en domingo",
+   "ini": 7.6,
+   "fin": 11.8
+  },
+  {
+   "texto": "[31 de diciembre]\nse cierra la Puerta Santa",
+   "ini": 12.0,
+   "fin": 15.6
+  },
+  {
+   "texto": "Comenta [FECHA]",
+   "ini": 15.9,
+   "fin": 19.7
+  }
+ ],
+ "planos": [
+  {
+   "src": "enero/clips/vertical-v19.mp4",
+   "ini": 3.6,
+   "fin": 6.9
+  },
+  {
+   "src": "enero/clips/santiago-159.mp4",
+   "ini": 8.3,
+   "fin": 11.4
+  },
+  {
+   "src": "enero/fotos/puerta-santa.jpg",
+   "ini": 12.6,
+   "fin": 15.4,
+   "encuadre": "50% 60%"
+  }
+ ]
+}
