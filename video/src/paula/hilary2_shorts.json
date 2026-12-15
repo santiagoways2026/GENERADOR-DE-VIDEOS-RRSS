@@ -1649,8 +1649,13 @@
     "fin": 25.69
    },
    {
-    "t": "almost car-free",
+    "t": "almost",
     "en": 25.69,
+    "fin": 26.277
+   },
+   {
+    "t": "car-free",
+    "en": 26.277,
     "fin": 26.91
    },
    {
@@ -1987,8 +1992,23 @@
     "fin": 22.86
    },
    {
-    "t": "It's also the home",
+    "t": "It's",
     "en": 23.16,
+    "fin": 23.379
+   },
+   {
+    "t": "also",
+    "en": 23.379,
+    "fin": 23.597
+   },
+   {
+    "t": "the",
+    "en": 23.597,
+    "fin": 23.761
+   },
+   {
+    "t": "home",
+    "en": 23.761,
     "fin": 23.98
    },
    {
@@ -2396,6 +2416,12 @@
   ],
   "recursos": [
    {
+    "en": 7.79,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v46.mp4",
+    "desde": 0.0
+   },
+   {
     "en": 11.63,
     "dur": 2.6,
     "src": "hilary1v/oporto-ribeira.mp4",
@@ -2403,8 +2429,8 @@
    },
    {
     "en": 17.98,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v46.mp4",
+    "dur": 2.14,
+    "src": "cesar-v/Vertical/v47.mp4",
     "desde": 0.0
    },
    {
@@ -2415,8 +2441,8 @@
    },
    {
     "en": 35.52,
-    "dur": 2.14,
-    "src": "cesar-v/Vertical/v47.mp4",
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v48.mp4",
     "desde": 0.0
    },
    {
@@ -2513,8 +2539,18 @@
     "fin": 5.51
    },
    {
-    "t": "Porto to Vilarinho,",
+    "t": "Porto",
     "en": 5.71,
+    "fin": 6.01
+   },
+   {
+    "t": "to",
+    "en": 6.01,
+    "fin": 6.8
+   },
+   {
+    "t": "Vilarinho,",
+    "en": 7.89,
     "fin": 8.51
    },
    {
@@ -2843,8 +2879,18 @@
     "fin": 33.52
    },
    {
-    "t": "Barcelos to Ponte de Lima,",
+    "t": "Barcelos",
     "en": 33.74,
+    "fin": 34.28
+   },
+   {
+    "t": "to",
+    "en": 34.28,
+    "fin": 34.415
+   },
+   {
+    "t": "Ponte de Lima,",
+    "en": 34.415,
     "fin": 35.36
    },
    {
@@ -3030,8 +3076,18 @@
     "fin": 0.91
    },
    {
-    "t": "Ponte de Lima to Rubiães,",
+    "t": "Ponte de Lima",
     "en": 1.09,
+    "fin": 2.102
+   },
+   {
+    "t": "to",
+    "en": 2.102,
+    "fin": 2.257
+   },
+   {
+    "t": "Rubiães,",
+    "en": 2.257,
     "fin": 2.88
    },
    {

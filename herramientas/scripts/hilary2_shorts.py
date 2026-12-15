@@ -315,7 +315,22 @@ def arreglar(pal):
             seq = [re.sub(r"[^\w'é]", "", p["t"].lower()) for p in pal[i:i + len(m)]]
             if seq == m:
                 cola = re.sub(r"^.*?([.,?!:;]*)$", r"\1", pal[i + len(m) - 1]["t"])
-                out.append({"t": bien + cola, "en": pal[i]["en"], "fin": pal[i + len(m) - 1]["fin"]})
+                if bien[-1:] in ".,?!:;":
+                    cola = ""
+                # Cada palabra en su placa; solo los nombres de lugar van juntos.
+                ud = re.findall(r"O Porriño|[A-ZÁÉÍÓÚ][\wñáéíóúãç']*(?: (?:de|do|da) [A-ZÁÉÍÓÚ][\wñáéíóúãç']*)+|\S+", bien)
+                ud[-1] += cola
+                orig = pal[i:i + len(m)]
+                if len(ud) == len(orig):
+                    out += [{"t": u, "en": o["en"], "fin": o["fin"]} for u, o in zip(ud, orig)]
+                else:
+                    a, b = orig[0]["en"], orig[-1]["fin"]
+                    tot = sum(len(u) for u in ud)
+                    t = a
+                    for u in ud:
+                        f = t + (b - a) * len(u) / tot
+                        out.append({"t": u, "en": round(t, 3), "fin": round(f, 3)})
+                        t = f
                 i += len(m)
                 hecho = True
                 break
