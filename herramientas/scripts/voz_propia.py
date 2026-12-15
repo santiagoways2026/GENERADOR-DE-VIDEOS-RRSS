@@ -31,12 +31,15 @@ gn = [clave_n(t) for t, _ in G]
 
 m = WhisperModel("small", device="cpu", compute_type="int8")
 mejor = None
+libre = None  # pasada sin guion: no se inventa palabras del guion
 for pista in (None, " ".join(b["texto"] for b in bloques)):
     segs, _ = m.transcribe(a[::3].copy(), language="en", word_timestamps=True,
                            initial_prompt=pista, condition_on_previous_text=False)
     W = [[w.start, w.end, w.word.strip()] for s in segs for w in s.words if w.word.strip()]
     sm = difflib.SequenceMatcher(None, [clave_n(w[2]) for w in W], gn, autojunk=False)
     ok = sum(bl.size for bl in sm.get_matching_blocks())
+    if pista is None:
+        libre = (W, sm)
     if mejor is None or ok > mejor[0]:
         mejor = (ok, W, sm)
 ok, W, sm = mejor
@@ -45,10 +48,12 @@ print(f"palabras del guion reconocidas: {ok}/{len(G)}")
 # Cada palabra del guion recibe tiempos: las reconocidas, los suyos; las que
 # Whisper no oyó, repartidas entre las vecinas.
 T = [None] * len(G)
+oido = [False] * len(G)
 for op, i1, i2, j1, j2 in sm.get_opcodes():
     if op == "equal":
         for d in range(i2 - i1):
             T[j1 + d] = (W[i1 + d][0], W[i1 + d][1])
+            oido[j1 + d] = True
     elif op == "replace" and i2 > i1:
         ini, fin = W[i1][0], W[i2 - 1][1]
         paso = (fin - ini) / (j2 - j1)
@@ -97,9 +102,28 @@ def mapa(t):
         acc += y - x
     return round(acc, 3)
 
+# Las palabras del guion que no están en el audio (cortadas en la edición)
+# no salen en los subtítulos: solo se muestra lo que suena.
+W0, sm0 = libre
+oido0 = set()
+for op, i1, i2, j1, j2 in sm0.get_opcodes():
+    if op == "equal":
+        oido0.update(range(j1, j2))
+def suena(i):
+    x, y = T[i]
+    sig = gn[i + 1] if i + 1 < len(G) else None
+    tapa = any(w[0] < y - 0.05 and w[1] > x + 0.05 and clave_n(w[2]) != sig for w in W0)
+    if i not in oido0 and not tapa and any(abs(w[0] - x) < 2 for w in W0):
+        return False  # la pasada libre oye alrededor y en ese hueco no hay nada
+    if oido[i]:
+        return True
+    x, y = T[i]
+    return y - x > 0.08 and not silencio(x, y) and any(oido[j] for j in range(max(0, i - 3), min(len(G), i + 4)))
+borrar = {i for i in range(len(G)) if not suena(i)}
+print("fuera de subtítulos:", [G[i][0] for i in sorted(borrar)])
 out = []
 for k, b in enumerate(bloques):
-    pal = [{"t": G[i][0], "ini": mapa(T[i][0]), "fin": mapa(T[i][1])} for i in range(len(G)) if G[i][1] == k]
+    pal = [{"t": G[i][0], "ini": mapa(T[i][0]), "fin": mapa(T[i][1])} for i in range(len(G)) if G[i][1] == k and i not in borrar]
     out.append({"voz": b["texto"], "clave": b.get("clave", []),
                 "ini": pal[0]["ini"], "fin": pal[-1]["fin"], "palabras": pal})
 dur = round(sum(y - x for x, y in keep), 3)
