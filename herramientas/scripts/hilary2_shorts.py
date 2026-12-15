@@ -110,7 +110,7 @@ SHORTS = {
         recursos=[("quiet", B + "sendero-rio-louro", 1.7)]),
     "j03-compostela": dict(
         tramos=[("new to the camino", "very first time", 72), ("walk at least the last 100 kilometers", "credential is included", 121)],
-        titulo=["Your first Camino?", "[How to get the Compostela]"],
+        titulo=["How to get", "[the Compostela]"],
         cartelas=[("100", 4.0, "The Compostela", "Last 100 km, 2 stamps a day")],
         recursos=[("stamps", B + "sellando-credencial", 2.4), ("compostela", B + "compostela-sellada", 2.4)]),
     "j04-etapas-2-3": dict(

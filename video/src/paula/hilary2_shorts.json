@@ -908,12 +908,12 @@
  {
   "id": "j03-compostela",
   "titulo": [
-   "Your first Camino?",
-   "How to get the Compostela"
+   "How to get",
+   "the Compostela"
   ],
   "tituloCaja": [
-   "Your first Camino?",
-   "[How to get the Compostela]"
+   "How to get",
+   "[the Compostela]"
   ],
   "tituloCentrado": true,
   "duracion": 30.2,
