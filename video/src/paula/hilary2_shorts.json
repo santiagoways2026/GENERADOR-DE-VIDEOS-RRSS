@@ -1307,6 +1307,379 @@
   "cartelasTop": 230
  },
  {
+  "id": "j04-etapas-2-3",
+  "titulo": [
+   "From Tui:",
+   "stages 2 and 3"
+  ],
+  "tituloCaja": [
+   "From Tui:",
+   "[stages 2 and 3]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 32.2,
+  "finVoz": 28.2,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j04-etapas-2-3.mp4",
+    "desde": 0,
+    "dur": 28.2,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 8.18,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v58.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 19.52,
+    "dur": 2.4,
+    "src": "s2/b/ponte-sampaio.jpg",
+    "desde": 0.0
+   },
+   {
+    "en": 24.92,
+    "dur": 3.38,
+    "src": "s2/b/pontevedra.jpg",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Stage",
+    "en": 0.05,
+    "fin": 0.69
+   },
+   {
+    "t": "two,",
+    "en": 0.69,
+    "fin": 1.07
+   },
+   {
+    "t": "O Porriño",
+    "en": 1.31,
+    "fin": 1.95
+   },
+   {
+    "t": "to",
+    "en": 1.95,
+    "fin": 2.35
+   },
+   {
+    "t": "Arcade,",
+    "en": 2.35,
+    "fin": 2.85
+   },
+   {
+    "t": "around",
+    "en": 3.22,
+    "fin": 3.6
+   },
+   {
+    "t": "22",
+    "en": 3.6,
+    "fin": 4.26
+   },
+   {
+    "t": "kilometers.",
+    "en": 4.26,
+    "fin": 4.76
+   },
+   {
+    "t": "In",
+    "en": 5.26,
+    "fin": 5.42
+   },
+   {
+    "t": "Redondela,",
+    "en": 5.42,
+    "fin": 6.08
+   },
+   {
+    "t": "the",
+    "en": 6.34,
+    "fin": 6.5
+   },
+   {
+    "t": "coastal",
+    "en": 6.5,
+    "fin": 6.82
+   },
+   {
+    "t": "route",
+    "en": 6.82,
+    "fin": 7.12
+   },
+   {
+    "t": "joins",
+    "en": 7.12,
+    "fin": 7.56
+   },
+   {
+    "t": "this",
+    "en": 7.56,
+    "fin": 7.8
+   },
+   {
+    "t": "one.",
+    "en": 7.8,
+    "fin": 8.08
+   },
+   {
+    "t": "And",
+    "en": 8.28,
+    "fin": 8.42
+   },
+   {
+    "t": "from",
+    "en": 8.42,
+    "fin": 8.6
+   },
+   {
+    "t": "here,",
+    "en": 8.6,
+    "fin": 8.88
+   },
+   {
+    "t": "you'll",
+    "en": 9.0,
+    "fin": 9.26
+   },
+   {
+    "t": "meet",
+    "en": 9.26,
+    "fin": 9.44
+   },
+   {
+    "t": "many",
+    "en": 9.44,
+    "fin": 9.82
+   },
+   {
+    "t": "more",
+    "en": 9.82,
+    "fin": 10.06
+   },
+   {
+    "t": "pilgrims.",
+    "en": 10.06,
+    "fin": 10.46
+   },
+   {
+    "t": "Arcade",
+    "en": 10.75,
+    "fin": 11.31
+   },
+   {
+    "t": "is",
+    "en": 11.31,
+    "fin": 11.67
+   },
+   {
+    "t": "famous",
+    "en": 11.67,
+    "fin": 12.05
+   },
+   {
+    "t": "for",
+    "en": 12.05,
+    "fin": 12.29
+   },
+   {
+    "t": "its",
+    "en": 12.29,
+    "fin": 12.51
+   },
+   {
+    "t": "oysters.",
+    "en": 12.51,
+    "fin": 13.15
+   },
+   {
+    "t": "Stage",
+    "en": 13.45,
+    "fin": 13.77
+   },
+   {
+    "t": "three,",
+    "en": 13.77,
+    "fin": 14.25
+   },
+   {
+    "t": "Arcade",
+    "en": 14.55,
+    "fin": 15.15
+   },
+   {
+    "t": "to",
+    "en": 15.15,
+    "fin": 15.33
+   },
+   {
+    "t": "Pontevedra,",
+    "en": 15.33,
+    "fin": 16.11
+   },
+   {
+    "t": "around",
+    "en": 16.35,
+    "fin": 16.59
+   },
+   {
+    "t": "12",
+    "en": 16.59,
+    "fin": 17.01
+   },
+   {
+    "t": "kilometers.",
+    "en": 17.01,
+    "fin": 17.53
+   },
+   {
+    "t": "You",
+    "en": 18.21,
+    "fin": 18.37
+   },
+   {
+    "t": "cross",
+    "en": 18.37,
+    "fin": 18.69
+   },
+   {
+    "t": "the",
+    "en": 18.69,
+    "fin": 18.91
+   },
+   {
+    "t": "historic",
+    "en": 18.91,
+    "fin": 19.33
+   },
+   {
+    "t": "stone",
+    "en": 19.33,
+    "fin": 19.67
+   },
+   {
+    "t": "bridge",
+    "en": 19.67,
+    "fin": 20.01
+   },
+   {
+    "t": "of",
+    "en": 20.01,
+    "fin": 20.31
+   },
+   {
+    "t": "Ponte",
+    "en": 20.31,
+    "fin": 20.53
+   },
+   {
+    "t": "Sampaio,",
+    "en": 20.53,
+    "fin": 21.37
+   },
+   {
+    "t": "it's",
+    "en": 21.71,
+    "fin": 22.07
+   },
+   {
+    "t": "a",
+    "en": 22.07,
+    "fin": 22.21
+   },
+   {
+    "t": "short",
+    "en": 22.21,
+    "fin": 22.43
+   },
+   {
+    "t": "day.",
+    "en": 22.43,
+    "fin": 22.69
+   },
+   {
+    "t": "So",
+    "en": 22.83,
+    "fin": 23.17
+   },
+   {
+    "t": "take",
+    "en": 23.17,
+    "fin": 23.49
+   },
+   {
+    "t": "your",
+    "en": 23.49,
+    "fin": 23.65
+   },
+   {
+    "t": "time",
+    "en": 23.65,
+    "fin": 23.91
+   },
+   {
+    "t": "in",
+    "en": 23.91,
+    "fin": 24.13
+   },
+   {
+    "t": "Pontevedra's",
+    "en": 24.13,
+    "fin": 25.07
+   },
+   {
+    "t": "beautiful",
+    "en": 25.07,
+    "fin": 25.69
+   },
+   {
+    "t": "almost car-free",
+    "en": 25.69,
+    "fin": 26.91
+   },
+   {
+    "t": "old",
+    "en": 26.91,
+    "fin": 27.25
+   },
+   {
+    "t": "town.",
+    "en": 27.25,
+    "fin": 27.95
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 4.5,
+    "principal": "O Porriño → Arcade",
+    "secundaria": "Stage 2 · 22 km"
+   },
+   {
+    "en": 13.45,
+    "dur": 4.5,
+    "principal": "Arcade → Pontevedra",
+    "secundaria": "Stage 3 · 12 km"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
