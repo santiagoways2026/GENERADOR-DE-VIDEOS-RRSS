@@ -7,7 +7,7 @@ Uso: cortar_toma.py bruto.MOV palabras.json tramos.json salida
 Escribe salida.mp4 (1080x1920, con su audio) y salida.json (voz con
 palabras en tiempos del vídeo cortado, para los subtítulos).
 
-Dentro de cada tramo, los silencios de más de 0,45 s se recortan a 0,25 s.
+Dentro de cada tramo, los silencios de más de 0,3 s se quitan: solo queda la voz.
 """
 import json, subprocess, sys
 import numpy as np
@@ -35,20 +35,22 @@ def final(t):
 
 keep, segmentos = [], []
 for t0, t1 in tramos:
-    ws = [w for w in W if w[0] >= t0 - 0.05 and w[1] <= t1 + 0.05]
+    ws = [w for w in W if w[1] > t0 + 0.1 and w[1] <= t1 + 0.05]
     if not ws:
         continue
     # Trozos de habla continua dentro del tramo.
     trozos = [[ws[0]]]
     for w in ws[1:]:
-        if w[0] - trozos[-1][-1][1] > 0.45:
+        if w[0] - trozos[-1][-1][1] > 0.3:
             trozos.append([w])
         else:
             trozos[-1].append(w)
     pal = []
-    for tr in trozos:
-        x = max(arranque(tr[0][0]) - 0.06, keep[-1][1] if keep else 0)
-        y = final(tr[-1][1]) + 0.12
+    for j, tr in enumerate(trozos):
+        x = max(arranque(tr[0][0]) - 0.03, keep[-1][1] if keep else 0)
+        if j == 0:
+            x = max(x, t0)  # el inicio del tramo manda: no entra lo de antes
+        y = final(tr[-1][1]) + 0.06
         keep.append([x, y, tr])
     segmentos.append(len(keep))
 
