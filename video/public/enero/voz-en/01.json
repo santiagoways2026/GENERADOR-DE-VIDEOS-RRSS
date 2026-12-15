@@ -1,5 +1,5 @@
 {
- "duracion": 34.235,
+ "duracion": 32.6,
  "segmentos": [
   {
    "voz": "This is the Holy Door of Santiago Cathedral. It stays sealed for years and only opens in a Holy Year. And as of today, it is open.",
@@ -478,39 +478,6 @@
      "t": "year?",
      "ini": 32.07,
      "fin": 32.29
-    }
-   ]
-  },
-  {
-   "voz": "Tell us in the comments.",
-   "clave": [],
-   "ini": 32.97,
-   "fin": 33.81,
-   "palabras": [
-    {
-     "t": "Tell",
-     "ini": 32.97,
-     "fin": 33.23
-    },
-    {
-     "t": "us",
-     "ini": 33.23,
-     "fin": 33.37
-    },
-    {
-     "t": "in",
-     "ini": 33.37,
-     "fin": 33.49
-    },
-    {
-     "t": "the",
-     "ini": 33.49,
-     "fin": 33.57
-    },
-    {
-     "t": "comments.",
-     "ini": 33.57,
-     "fin": 33.81
     }
    ]
   }
