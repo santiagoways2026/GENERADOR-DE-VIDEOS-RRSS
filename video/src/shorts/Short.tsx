@@ -166,7 +166,7 @@ const Grafico: React.FC<{ c: CapaGrafico }> = ({ c }) => {
   if (c.g === "sellos") return <DosSellos dur={dur} />;
   if (c.g === "donde") return <DondeSellar dur={dur} />;
   if (c.g === "requisitos") return <Requisitos dur={dur} pasos={c.pasos ?? []} nota={c.nota ?? ""} titulo={c.titulo} />;
-  if (c.g === "dato") return <Dato dur={dur} ante={c.ante ?? ""} titulo={c.titulo ?? ""} oscuro={c.oscuro} />;
+  if (c.g === "dato") return <Dato dur={dur} ante={(c.ante ?? "").toUpperCase()} titulo={c.titulo ?? ""} oscuro={c.oscuro} />;
   if (c.g === "suscribete") return <Suscribete dur={dur} pregunta={c.pregunta ?? [0, 0]} />;
   if (c.g === "barrido") return <Barrido />;
   return null;

@@ -94,7 +94,7 @@ export const ShortXacobeo: React.FC<{ id: string }> = ({ id }) => {
             {c.tipo === "lista" ? (
               <Requisitos dur={f(c.dur)} titulo={c.principal} pasos={(c as { pasos?: { texto: string; en: number }[] }).pasos ?? []} nota="" />
             ) : c.tipo === "tarjeta" ? (
-              <Dato dur={f(c.dur)} ante={(c as { ante?: string }).ante ?? ""} titulo={c.principal ?? ""} oscuro={(c as { oscuro?: boolean }).oscuro} />
+              <Dato dur={f(c.dur)} ante={((c as { ante?: string }).ante ?? "").toUpperCase()} titulo={c.principal ?? ""} oscuro={(c as { oscuro?: boolean }).oscuro} />
             ) : c.tipo === "cartela" ? (
               <Cartela principal={c.principal ?? ""} secundaria={c.secundaria ?? undefined} top={ARRIBA} tinta={paleta.grafito} />
             ) : (
