@@ -3517,7 +3517,7 @@
     "fin": 1.39
    },
    {
-    "t": "Albergues..",
+    "t": "Albergues.",
     "en": 1.97,
     "fin": 2.33
    },
@@ -3622,8 +3622,13 @@
     "fin": 10.65
    },
    {
-    "t": "first served",
+    "t": "first",
     "en": 10.65,
+    "fin": 10.95
+   },
+   {
+    "t": "served",
+    "en": 10.95,
     "fin": 11.23
    },
    {
@@ -4089,7 +4094,7 @@
   ],
   "cartelas": [
    {
-    "en": 10.65,
+    "en": 10.95,
     "dur": 4.0,
     "principal": "First come, first served",
     "secundaria": "Public albergues"
@@ -5424,8 +5429,23 @@
   ],
   "palabras": [
    {
-    "t": "Will I get lost?.",
+    "t": "Will",
     "en": 0.05,
+    "fin": 0.39
+   },
+   {
+    "t": "I",
+    "en": 0.53,
+    "fin": 0.75
+   },
+   {
+    "t": "get",
+    "en": 0.75,
+    "fin": 0.99
+   },
+   {
+    "t": "lost?",
+    "en": 0.99,
     "fin": 1.27
    },
    {
@@ -7177,13 +7197,23 @@
     "fin": 18.8
    },
    {
-    "t": "vinho verde,",
+    "t": "vinho",
     "en": 18.8,
+    "fin": 19.06
+   },
+   {
+    "t": "verde,",
+    "en": 19.06,
     "fin": 19.64
    },
    {
-    "t": "In Galicia,",
+    "t": "In",
     "en": 20.3,
+    "fin": 20.404
+   },
+   {
+    "t": "Galicia,",
+    "en": 20.404,
     "fin": 20.82
    },
    {
@@ -7247,8 +7277,13 @@
     "fin": 26.11
    },
    {
-    "t": "pilgrim's menu,",
+    "t": "pilgrim's",
     "en": 26.11,
+    "fin": 26.39
+   },
+   {
+    "t": "menu,",
+    "en": 26.39,
     "fin": 26.89
    },
    {
