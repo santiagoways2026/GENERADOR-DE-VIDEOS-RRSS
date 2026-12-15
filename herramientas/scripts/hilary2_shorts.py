@@ -173,7 +173,7 @@ SHORTS = {
     "j16-que-llevar": dict(
         tramos=[("never walk in new shoes", "less is more", 723)],
         titulo=["What to pack", "[for the Camino]"],
-        recursos=[("trail", B + "botas", 2.4), ("small", "v178", 2.4)]),
+        recursos=[("walking", B + "botas", 2.4), ("rain", B + "atando-botas", 2.2), ("small", "v178", 2.4)]),
     "j17-cuando-y-comida": dict(
         tramos=[("spring and autumn are ideal", "pack well", 742), ("as for food in portugal try a francacinha in porto", "very good price", 769)],
         titulo=["When to go", "[and what to eat]"], sinRelleno=True,

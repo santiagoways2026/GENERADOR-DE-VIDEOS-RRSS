@@ -6672,9 +6672,16 @@
   ],
   "recursos": [
    {
-    "en": 7.75,
-    "dur": 2.4,
-    "src": "cesar-v/Vertical/v70.mp4",
+    "en": 6.44,
+    "dur": 3.59,
+    "src": "s2/b/botas.mp4",
+    "desde": 0.0,
+    "velocidad": 0.822
+   },
+   {
+    "en": 9.98,
+    "dur": 2.32,
+    "src": "s2/b/atando-botas.mp4",
     "desde": 0.0
    },
    {
