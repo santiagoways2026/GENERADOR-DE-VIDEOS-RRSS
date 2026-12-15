@@ -6243,6 +6243,327 @@
   "cartelasTop": 230
  },
  {
+  "id": "j15-dificultad",
+  "titulo": [
+   "Is the Camino from Tui",
+   "hard?"
+  ],
+  "tituloCaja": [
+   "Is the Camino from Tui",
+   "[hard?]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 22.2,
+  "finVoz": 18.2,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j15-dificultad.mp4",
+    "desde": 0,
+    "dur": 18.2,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 8.62,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v49.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 15.23,
+    "dur": 3.07,
+    "src": "s2/b/atando-botas.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "From",
+    "en": 0.05,
+    "fin": 0.37
+   },
+   {
+    "t": "Tui,",
+    "en": 0.37,
+    "fin": 0.77
+   },
+   {
+    "t": "the",
+    "en": 0.97,
+    "fin": 1.07
+   },
+   {
+    "t": "difficulty",
+    "en": 1.07,
+    "fin": 1.53
+   },
+   {
+    "t": "is",
+    "en": 1.53,
+    "fin": 1.93
+   },
+   {
+    "t": "moderate.",
+    "en": 1.93,
+    "fin": 2.39
+   },
+   {
+    "t": "There",
+    "en": 2.81,
+    "fin": 2.91
+   },
+   {
+    "t": "are",
+    "en": 2.91,
+    "fin": 3.29
+   },
+   {
+    "t": "no",
+    "en": 3.29,
+    "fin": 3.51
+   },
+   {
+    "t": "big",
+    "en": 3.51,
+    "fin": 3.81
+   },
+   {
+    "t": "mountains,",
+    "en": 3.81,
+    "fin": 4.17
+   },
+   {
+    "t": "just",
+    "en": 4.45,
+    "fin": 4.65
+   },
+   {
+    "t": "gentle",
+    "en": 4.65,
+    "fin": 5.17
+   },
+   {
+    "t": "up",
+    "en": 5.17,
+    "fin": 5.59
+   },
+   {
+    "t": "and",
+    "en": 5.59,
+    "fin": 5.97
+   },
+   {
+    "t": "downs",
+    "en": 5.97,
+    "fin": 6.41
+   },
+   {
+    "t": "through",
+    "en": 6.41,
+    "fin": 6.75
+   },
+   {
+    "t": "the",
+    "en": 6.75,
+    "fin": 6.95
+   },
+   {
+    "t": "forest",
+    "en": 6.95,
+    "fin": 7.23
+   },
+   {
+    "t": "and",
+    "en": 7.23,
+    "fin": 7.75
+   },
+   {
+    "t": "villages.",
+    "en": 7.75,
+    "fin": 8.17
+   },
+   {
+    "t": "If",
+    "en": 8.72,
+    "fin": 8.88
+   },
+   {
+    "t": "you",
+    "en": 8.88,
+    "fin": 9.0
+   },
+   {
+    "t": "can",
+    "en": 9.0,
+    "fin": 9.14
+   },
+   {
+    "t": "walk",
+    "en": 9.14,
+    "fin": 9.32
+   },
+   {
+    "t": "four",
+    "en": 9.32,
+    "fin": 9.54
+   },
+   {
+    "t": "or",
+    "en": 9.54,
+    "fin": 9.72
+   },
+   {
+    "t": "five",
+    "en": 9.72,
+    "fin": 9.86
+   },
+   {
+    "t": "hours",
+    "en": 9.86,
+    "fin": 10.22
+   },
+   {
+    "t": "a",
+    "en": 10.22,
+    "fin": 10.58
+   },
+   {
+    "t": "day",
+    "en": 10.58,
+    "fin": 10.82
+   },
+   {
+    "t": "with",
+    "en": 10.82,
+    "fin": 11.14
+   },
+   {
+    "t": "breaks,",
+    "en": 11.14,
+    "fin": 11.64
+   },
+   {
+    "t": "you",
+    "en": 11.82,
+    "fin": 12.06
+   },
+   {
+    "t": "can",
+    "en": 12.06,
+    "fin": 12.26
+   },
+   {
+    "t": "do",
+    "en": 12.26,
+    "fin": 12.42
+   },
+   {
+    "t": "this.",
+    "en": 12.42,
+    "fin": 12.82
+   },
+   {
+    "t": "Walk",
+    "en": 13.08,
+    "fin": 13.3
+   },
+   {
+    "t": "a",
+    "en": 13.3,
+    "fin": 13.5
+   },
+   {
+    "t": "little",
+    "en": 13.5,
+    "fin": 13.68
+   },
+   {
+    "t": "in",
+    "en": 13.68,
+    "fin": 13.86
+   },
+   {
+    "t": "the",
+    "en": 13.86,
+    "fin": 13.96
+   },
+   {
+    "t": "weeks",
+    "en": 13.96,
+    "fin": 14.16
+   },
+   {
+    "t": "before",
+    "en": 14.16,
+    "fin": 14.68
+   },
+   {
+    "t": "in",
+    "en": 14.68,
+    "fin": 15.18
+   },
+   {
+    "t": "the",
+    "en": 15.18,
+    "fin": 15.38
+   },
+   {
+    "t": "shoes",
+    "en": 15.38,
+    "fin": 15.88
+   },
+   {
+    "t": "you'll",
+    "en": 15.88,
+    "fin": 16.36
+   },
+   {
+    "t": "use",
+    "en": 16.36,
+    "fin": 16.72
+   },
+   {
+    "t": "and",
+    "en": 16.72,
+    "fin": 17.02
+   },
+   {
+    "t": "you'll",
+    "en": 17.02,
+    "fin": 17.26
+   },
+   {
+    "t": "be",
+    "en": 17.26,
+    "fin": 17.38
+   },
+   {
+    "t": "fine.",
+    "en": 17.38,
+    "fin": 17.72
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 4.0,
+    "principal": "Moderate: no big mountains",
+    "secundaria": "Difficulty"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
