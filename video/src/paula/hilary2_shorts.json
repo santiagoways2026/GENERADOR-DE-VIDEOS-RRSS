@@ -6564,6 +6564,275 @@
   "cartelasTop": 230
  },
  {
+  "id": "j16-que-llevar",
+  "titulo": [
+   "What to pack",
+   "for the Camino"
+  ],
+  "tituloCaja": [
+   "What to pack",
+   "[for the Camino]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 21.433,
+  "finVoz": 17.433,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j16-que-llevar.mp4",
+    "desde": 0,
+    "dur": 17.433,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 7.75,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v70.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 12.3,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v178.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Never",
+    "en": 0.05,
+    "fin": 0.39
+   },
+   {
+    "t": "walk",
+    "en": 0.39,
+    "fin": 0.67
+   },
+   {
+    "t": "in",
+    "en": 0.67,
+    "fin": 0.85
+   },
+   {
+    "t": "new",
+    "en": 0.85,
+    "fin": 0.99
+   },
+   {
+    "t": "shoes.",
+    "en": 0.99,
+    "fin": 1.41
+   },
+   {
+    "t": "Wear",
+    "en": 1.67,
+    "fin": 1.75
+   },
+   {
+    "t": "trail",
+    "en": 1.75,
+    "fin": 2.15
+   },
+   {
+    "t": "shoes",
+    "en": 2.15,
+    "fin": 2.55
+   },
+   {
+    "t": "you've",
+    "en": 2.55,
+    "fin": 2.97
+   },
+   {
+    "t": "already",
+    "en": 2.97,
+    "fin": 3.33
+   },
+   {
+    "t": "broken",
+    "en": 3.33,
+    "fin": 3.71
+   },
+   {
+    "t": "in",
+    "en": 3.71,
+    "fin": 4.27
+   },
+   {
+    "t": "and",
+    "en": 4.27,
+    "fin": 4.79
+   },
+   {
+    "t": "bring",
+    "en": 4.79,
+    "fin": 4.99
+   },
+   {
+    "t": "two",
+    "en": 4.99,
+    "fin": 5.31
+   },
+   {
+    "t": "or",
+    "en": 5.31,
+    "fin": 5.47
+   },
+   {
+    "t": "three",
+    "en": 5.47,
+    "fin": 5.61
+   },
+   {
+    "t": "pairs",
+    "en": 5.61,
+    "fin": 6.03
+   },
+   {
+    "t": "of",
+    "en": 6.03,
+    "fin": 6.33
+   },
+   {
+    "t": "good",
+    "en": 6.33,
+    "fin": 6.59
+   },
+   {
+    "t": "walking",
+    "en": 6.59,
+    "fin": 6.99
+   },
+   {
+    "t": "socks.",
+    "en": 6.99,
+    "fin": 7.51
+   },
+   {
+    "t": "blister",
+    "en": 7.85,
+    "fin": 8.49
+   },
+   {
+    "t": "plasters,",
+    "en": 8.49,
+    "fin": 9.13
+   },
+   {
+    "t": "and",
+    "en": 9.51,
+    "fin": 9.59
+   },
+   {
+    "t": "a",
+    "en": 9.59,
+    "fin": 9.79
+   },
+   {
+    "t": "light",
+    "en": 9.79,
+    "fin": 10.13
+   },
+   {
+    "t": "rain",
+    "en": 10.13,
+    "fin": 10.41
+   },
+   {
+    "t": "jacket,",
+    "en": 10.41,
+    "fin": 10.79
+   },
+   {
+    "t": "hat,",
+    "en": 11.07,
+    "fin": 11.37
+   },
+   {
+    "t": "sunscreen,",
+    "en": 11.61,
+    "fin": 11.97
+   },
+   {
+    "t": "and",
+    "en": 11.97,
+    "fin": 12.29
+   },
+   {
+    "t": "a",
+    "en": 12.29,
+    "fin": 12.45
+   },
+   {
+    "t": "small",
+    "en": 12.45,
+    "fin": 12.69
+   },
+   {
+    "t": "day",
+    "en": 12.69,
+    "fin": 12.89
+   },
+   {
+    "t": "pack.",
+    "en": 12.89,
+    "fin": 13.27
+   },
+   {
+    "t": "That's",
+    "en": 13.81,
+    "fin": 14.25
+   },
+   {
+    "t": "really",
+    "en": 14.25,
+    "fin": 14.49
+   },
+   {
+    "t": "all",
+    "en": 14.49,
+    "fin": 14.79
+   },
+   {
+    "t": "you",
+    "en": 14.79,
+    "fin": 14.99
+   },
+   {
+    "t": "need.",
+    "en": 14.99,
+    "fin": 15.33
+   },
+   {
+    "t": "Less",
+    "en": 15.75,
+    "fin": 15.99
+   },
+   {
+    "t": "is",
+    "en": 15.99,
+    "fin": 16.57
+   },
+   {
+    "t": "more.",
+    "en": 16.57,
+    "fin": 16.99
+   }
+  ],
+  "cartelas": [],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
