@@ -4047,6 +4047,362 @@
   "cartelasTop": 230
  },
  {
+  "id": "j10-parte-dura",
+  "titulo": [
+   "The honest part",
+   "of the Portuguese Camino"
+  ],
+  "tituloCaja": [
+   "The honest part",
+   "[of the Portuguese Camino]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 27.267,
+  "finVoz": 23.267,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j10-parte-dura.mp4",
+    "desde": 0,
+    "dur": 23.267,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 7.67,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v49.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 14.9,
+    "dur": 2.06,
+    "src": "cesar-v/Vertical/v135.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "The",
+    "en": 0.05,
+    "fin": 0.69
+   },
+   {
+    "t": "honest",
+    "en": 0.69,
+    "fin": 1.05
+   },
+   {
+    "t": "part,",
+    "en": 1.05,
+    "fin": 1.39
+   },
+   {
+    "t": "from",
+    "en": 1.55,
+    "fin": 1.71
+   },
+   {
+    "t": "Porto",
+    "en": 1.71,
+    "fin": 2.33
+   },
+   {
+    "t": "Barcelos",
+    "en": 2.33,
+    "fin": 3.53
+   },
+   {
+    "t": "to",
+    "en": 3.53,
+    "fin": 3.93
+   },
+   {
+    "t": "Ponte",
+    "en": 3.93,
+    "fin": 4.29
+   },
+   {
+    "t": "de",
+    "en": 4.29,
+    "fin": 4.49
+   },
+   {
+    "t": "Lima",
+    "en": 4.49,
+    "fin": 4.75
+   },
+   {
+    "t": "is",
+    "en": 4.75,
+    "fin": 5.09
+   },
+   {
+    "t": "a",
+    "en": 5.09,
+    "fin": 5.53
+   },
+   {
+    "t": "long",
+    "en": 5.53,
+    "fin": 5.77
+   },
+   {
+    "t": "day,",
+    "en": 5.77,
+    "fin": 6.21
+   },
+   {
+    "t": "around",
+    "en": 6.35,
+    "fin": 6.57
+   },
+   {
+    "t": "33",
+    "en": 6.57,
+    "fin": 7.03
+   },
+   {
+    "t": "kilometers,",
+    "en": 7.03,
+    "fin": 7.43
+   },
+   {
+    "t": "and",
+    "en": 7.77,
+    "fin": 7.89
+   },
+   {
+    "t": "the",
+    "en": 7.89,
+    "fin": 8.07
+   },
+   {
+    "t": "next",
+    "en": 8.07,
+    "fin": 8.29
+   },
+   {
+    "t": "day",
+    "en": 8.29,
+    "fin": 8.63
+   },
+   {
+    "t": "brings",
+    "en": 8.63,
+    "fin": 8.99
+   },
+   {
+    "t": "the",
+    "en": 8.99,
+    "fin": 9.23
+   },
+   {
+    "t": "toughest",
+    "en": 9.23,
+    "fin": 9.47
+   },
+   {
+    "t": "climb",
+    "en": 9.47,
+    "fin": 9.87
+   },
+   {
+    "t": "of",
+    "en": 9.87,
+    "fin": 10.15
+   },
+   {
+    "t": "the",
+    "en": 10.15,
+    "fin": 10.31
+   },
+   {
+    "t": "route.",
+    "en": 10.31,
+    "fin": 10.49
+   },
+   {
+    "t": "From",
+    "en": 10.85,
+    "fin": 11.05
+   },
+   {
+    "t": "Tui,",
+    "en": 11.05,
+    "fin": 11.39
+   },
+   {
+    "t": "and",
+    "en": 11.61,
+    "fin": 11.75
+   },
+   {
+    "t": "especially",
+    "en": 11.75,
+    "fin": 12.23
+   },
+   {
+    "t": "from",
+    "en": 12.23,
+    "fin": 12.59
+   },
+   {
+    "t": "Redondela,",
+    "en": 12.59,
+    "fin": 13.21
+   },
+   {
+    "t": "you'll",
+    "en": 13.73,
+    "fin": 13.99
+   },
+   {
+    "t": "meet",
+    "en": 13.99,
+    "fin": 14.11
+   },
+   {
+    "t": "plenty",
+    "en": 14.11,
+    "fin": 14.73
+   },
+   {
+    "t": "of",
+    "en": 14.73,
+    "fin": 15.05
+   },
+   {
+    "t": "pilgrims,",
+    "en": 15.05,
+    "fin": 15.37
+   },
+   {
+    "t": "more",
+    "en": 15.73,
+    "fin": 15.89
+   },
+   {
+    "t": "in",
+    "en": 15.89,
+    "fin": 16.15
+   },
+   {
+    "t": "summer.",
+    "en": 16.15,
+    "fin": 16.47
+   },
+   {
+    "t": "And",
+    "en": 16.95,
+    "fin": 17.15
+   },
+   {
+    "t": "the",
+    "en": 17.15,
+    "fin": 17.29
+   },
+   {
+    "t": "last",
+    "en": 17.29,
+    "fin": 17.51
+   },
+   {
+    "t": "day",
+    "en": 17.51,
+    "fin": 17.73
+   },
+   {
+    "t": "Padrón",
+    "en": 17.73,
+    "fin": 18.29
+   },
+   {
+    "t": "to",
+    "en": 18.29,
+    "fin": 18.53
+   },
+   {
+    "t": "Santiago",
+    "en": 18.53,
+    "fin": 19.05
+   },
+   {
+    "t": "is",
+    "en": 19.05,
+    "fin": 19.43
+   },
+   {
+    "t": "around",
+    "en": 19.43,
+    "fin": 19.67
+   },
+   {
+    "t": "24",
+    "en": 19.67,
+    "fin": 20.29
+   },
+   {
+    "t": "kilometers,",
+    "en": 20.29,
+    "fin": 20.83
+   },
+   {
+    "t": "so",
+    "en": 21.09,
+    "fin": 21.27
+   },
+   {
+    "t": "split",
+    "en": 21.27,
+    "fin": 21.69
+   },
+   {
+    "t": "it",
+    "en": 21.69,
+    "fin": 21.95
+   },
+   {
+    "t": "if",
+    "en": 21.95,
+    "fin": 22.11
+   },
+   {
+    "t": "you",
+    "en": 22.11,
+    "fin": 22.29
+   },
+   {
+    "t": "need",
+    "en": 22.29,
+    "fin": 22.49
+   },
+   {
+    "t": "to.",
+    "en": 22.49,
+    "fin": 22.93
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 6.57,
+    "dur": 4.0,
+    "principal": "A long day: around 33 km",
+    "secundaria": "Barcelos → Ponte de Lima"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
