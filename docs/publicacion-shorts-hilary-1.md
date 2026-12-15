@@ -117,14 +117,14 @@ Plan your first Camino: link in bio 🌿
 
 ---
 
-## 04 · 5 honest things about the Coastal Camino
+## 04 · 5 honest truths about the Coastal Camino
 
 **YouTube · título**
-5 honest things about the Portuguese Coastal Camino #Shorts
+5 honest truths about the Portuguese Coastal Camino #Shorts
 
 **YouTube · descripción**
 ```
-5 honest things nobody tells you about the Portuguese Coastal Camino:
+5 honest truths nobody tells you about the Portuguese Coastal Camino:
 
 1. The sun by the sea is stronger than you think, and the wind hides it.
 2. The coast has more wind than the inland route.
@@ -139,7 +139,7 @@ Plan your first Camino: link in bio 🌿
 
 **Instagram**
 ```
-5 honest things about the Portuguese Coastal Camino 🌊
+5 honest truths about the Portuguese Coastal Camino 🌊
 
 1️⃣ The sun by the sea is stronger than you think
 2️⃣ The coast is windier than the inland route
@@ -265,7 +265,7 @@ What to eat on the Portuguese Camino #Shorts
 ```
 What to eat on the Portuguese Camino.
 
-In Portugal: bacalhau, grilled sardines, seafood rice and pastel de nata with your morning coffee.
+In Portugal: bacalao, grilled sardines, seafood rice and pastel de nata with your morning coffee.
 In Galicia: octopus, empanada, Padrón peppers, a glass of Albariño and tarta de Santiago.
 
 And look out for the pilgrim's menu: starter, main course, dessert and wine at a very fair price.
@@ -279,14 +279,14 @@ And look out for the pilgrim's menu: starter, main course, dessert and wine at a
 ```
 What to eat on the Portuguese Camino 😋
 
-🇵🇹 Portugal: bacalhau, grilled sardines, seafood rice, pastel de nata
+🇵🇹 Portugal: bacalao, grilled sardines, seafood rice, pastel de nata
 🇪🇸 Galicia: octopus, empanada, Padrón peppers, Albariño, tarta de Santiago
 
 Tip: look out for the pilgrim's menu. Starter, main, dessert and wine at a very fair price.
 
 Which one are you trying first? 👇
 
-#CaminoDeSantiago #CaminoPortugues #PortugueseCamino #GalicianFood #PastelDeNata #Bacalhau #PulpoAFeira #Albarino #FoodOnTheCamino #Galicia
+#CaminoDeSantiago #CaminoPortugues #PortugueseCamino #GalicianFood #PastelDeNata #Bacalao #PulpoAFeira #Albarino #FoodOnTheCamino #Galicia
 ```
 
 ---
