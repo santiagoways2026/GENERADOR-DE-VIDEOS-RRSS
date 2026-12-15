@@ -124,7 +124,7 @@ SHORTS = {
     "j06-ultima-etapa": dict(
         tramos=[("stage 6 padron to santiago", "for you 24 7", 259)],
         titulo=["The last stage", "[into Santiago]"], etapas=True,
-        recursos=[("praça", B + "santiago-plaza-obradoiro-gente-abrazandose", 2.6), ("hotels", B + "hotel", 2.2)]),
+        recursos=[("finally", B + "santiago-plaza-obradoiro-gente-abrazandose", 2.6), ("hotels", B + "hotel", 2.2)]),
     "j07-desde-oporto": dict(
         tramos=[("starting in porto then you walk", "oldest town in portugal", 282)],
         titulo=["From Porto to Tui:", "[the first 3 days]"],

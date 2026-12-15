@@ -2078,6 +2078,292 @@
   "cartelasTop": 230
  },
  {
+  "id": "j06-ultima-etapa",
+  "titulo": [
+   "The last stage",
+   "into Santiago"
+  ],
+  "tituloCaja": [
+   "The last stage",
+   "[into Santiago]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 24.367,
+  "finVoz": 20.367,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j06-ultima-etapa.mp4",
+    "desde": 0,
+    "dur": 20.367,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 8.02,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v113.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 14.55,
+    "dur": 2.2,
+    "src": "s2/b/hotel.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Stage",
+    "en": 0.05,
+    "fin": 0.31
+   },
+   {
+    "t": "6,",
+    "en": 0.31,
+    "fin": 0.79
+   },
+   {
+    "t": "Padrón",
+    "en": 0.91,
+    "fin": 1.67
+   },
+   {
+    "t": "to",
+    "en": 1.67,
+    "fin": 1.93
+   },
+   {
+    "t": "Santiago,",
+    "en": 1.93,
+    "fin": 2.49
+   },
+   {
+    "t": "around",
+    "en": 2.69,
+    "fin": 2.91
+   },
+   {
+    "t": "24",
+    "en": 2.91,
+    "fin": 3.43
+   },
+   {
+    "t": "kilometers.",
+    "en": 3.43,
+    "fin": 3.91
+   },
+   {
+    "t": "If",
+    "en": 4.27,
+    "fin": 4.43
+   },
+   {
+    "t": "that",
+    "en": 4.43,
+    "fin": 4.57
+   },
+   {
+    "t": "feels",
+    "en": 4.57,
+    "fin": 4.85
+   },
+   {
+    "t": "long,",
+    "en": 4.85,
+    "fin": 5.25
+   },
+   {
+    "t": "split",
+    "en": 5.49,
+    "fin": 5.69
+   },
+   {
+    "t": "it",
+    "en": 5.69,
+    "fin": 5.83
+   },
+   {
+    "t": "with",
+    "en": 5.83,
+    "fin": 5.99
+   },
+   {
+    "t": "a",
+    "en": 5.99,
+    "fin": 6.21
+   },
+   {
+    "t": "night",
+    "en": 6.21,
+    "fin": 6.37
+   },
+   {
+    "t": "in",
+    "en": 6.37,
+    "fin": 6.65
+   },
+   {
+    "t": "Parada de Francos.",
+    "en": 6.65,
+    "fin": 7.61
+   },
+   {
+    "t": "And",
+    "en": 8.12,
+    "fin": 8.4
+   },
+   {
+    "t": "then,",
+    "en": 8.4,
+    "fin": 8.74
+   },
+   {
+    "t": "finally,",
+    "en": 9.04,
+    "fin": 9.3
+   },
+   {
+    "t": "the",
+    "en": 9.56,
+    "fin": 9.56
+   },
+   {
+    "t": "Praza do Obradoiro.",
+    "en": 9.56,
+    "fin": 11.26
+   },
+   {
+    "t": "These",
+    "en": 11.84,
+    "fin": 12.28
+   },
+   {
+    "t": "six",
+    "en": 12.28,
+    "fin": 12.6
+   },
+   {
+    "t": "stages",
+    "en": 12.6,
+    "fin": 13.02
+   },
+   {
+    "t": "are",
+    "en": 13.02,
+    "fin": 13.34
+   },
+   {
+    "t": "the",
+    "en": 13.34,
+    "fin": 13.48
+   },
+   {
+    "t": "trip",
+    "en": 13.48,
+    "fin": 13.66
+   },
+   {
+    "t": "we",
+    "en": 13.66,
+    "fin": 13.78
+   },
+   {
+    "t": "organize",
+    "en": 13.78,
+    "fin": 14.18
+   },
+   {
+    "t": "most.",
+    "en": 14.18,
+    "fin": 14.7
+   },
+   {
+    "t": "hotels",
+    "en": 14.7,
+    "fin": 15.18
+   },
+   {
+    "t": "booked,",
+    "en": 15.18,
+    "fin": 15.66
+   },
+   {
+    "t": "your",
+    "en": 16.18,
+    "fin": 16.26
+   },
+   {
+    "t": "bag",
+    "en": 16.26,
+    "fin": 16.48
+   },
+   {
+    "t": "moved",
+    "en": 16.48,
+    "fin": 16.74
+   },
+   {
+    "t": "every",
+    "en": 16.74,
+    "fin": 16.96
+   },
+   {
+    "t": "day,",
+    "en": 16.96,
+    "fin": 17.36
+   },
+   {
+    "t": "and",
+    "en": 17.64,
+    "fin": 17.78
+   },
+   {
+    "t": "someone",
+    "en": 17.78,
+    "fin": 18.0
+   },
+   {
+    "t": "there",
+    "en": 18.0,
+    "fin": 18.28
+   },
+   {
+    "t": "for",
+    "en": 18.28,
+    "fin": 18.52
+   },
+   {
+    "t": "you",
+    "en": 18.52,
+    "fin": 18.82
+   },
+   {
+    "t": "24-7.",
+    "en": 18.82,
+    "fin": 19.96
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 4.5,
+    "principal": "Padrón → Santiago",
+    "secundaria": "Stage 6 · 24 km"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
