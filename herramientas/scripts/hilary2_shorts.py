@@ -153,7 +153,7 @@ SHORTS = {
         recursos=[("rooftop", B + "catedral-berenguela", 2.4)]),
     "j12-como-llegar": dict(
         tramos=[("for porto fly straight into", "private transfers for you", 603)],
-        titulo=["How to get", "[to the start in Tui]"],
+        titulo=["How to get", "[to Tui]"],
         cartelas=[("vigo", 4.5, "Starting in Tui", "Vigo Airport, 30 min away")],
         recursos=[], sinRelleno=True),
     "j13-preguntas": dict(
