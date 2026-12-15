@@ -4985,6 +4985,319 @@
   "cartelasTop": 230
  },
  {
+  "id": "j12-como-llegar",
+  "titulo": [
+   "How to get",
+   "to the start in Tui"
+  ],
+  "tituloCaja": [
+   "How to get",
+   "[to the start in Tui]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 25.1,
+  "finVoz": 21.1,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j12-como-llegar.mp4",
+    "desde": 0,
+    "dur": 21.1,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [],
+  "palabras": [
+   {
+    "t": "For",
+    "en": 0.05,
+    "fin": 0.09
+   },
+   {
+    "t": "Porto,",
+    "en": 0.09,
+    "fin": 0.61
+   },
+   {
+    "t": "fly",
+    "en": 0.79,
+    "fin": 0.93
+   },
+   {
+    "t": "straight",
+    "en": 0.93,
+    "fin": 1.47
+   },
+   {
+    "t": "into",
+    "en": 1.47,
+    "fin": 1.89
+   },
+   {
+    "t": "Porto",
+    "en": 1.89,
+    "fin": 2.39
+   },
+   {
+    "t": "Airport.",
+    "en": 2.39,
+    "fin": 2.75
+   },
+   {
+    "t": "For",
+    "en": 3.09,
+    "fin": 3.23
+   },
+   {
+    "t": "Tui,",
+    "en": 3.23,
+    "fin": 3.51
+   },
+   {
+    "t": "the",
+    "en": 3.83,
+    "fin": 3.93
+   },
+   {
+    "t": "easiest",
+    "en": 3.93,
+    "fin": 4.29
+   },
+   {
+    "t": "options",
+    "en": 4.29,
+    "fin": 4.93
+   },
+   {
+    "t": "are",
+    "en": 4.93,
+    "fin": 5.35
+   },
+   {
+    "t": "Vigo",
+    "en": 5.35,
+    "fin": 5.85
+   },
+   {
+    "t": "Airport,",
+    "en": 5.85,
+    "fin": 6.29
+   },
+   {
+    "t": "about",
+    "en": 6.55,
+    "fin": 6.71
+   },
+   {
+    "t": "30",
+    "en": 6.71,
+    "fin": 7.09
+   },
+   {
+    "t": "minutes",
+    "en": 7.09,
+    "fin": 7.37
+   },
+   {
+    "t": "away,",
+    "en": 7.37,
+    "fin": 7.89
+   },
+   {
+    "t": "or",
+    "en": 8.03,
+    "fin": 8.51
+   },
+   {
+    "t": "Porto,",
+    "en": 8.51,
+    "fin": 9.07
+   },
+   {
+    "t": "about",
+    "en": 9.13,
+    "fin": 9.51
+   },
+   {
+    "t": "an",
+    "en": 9.51,
+    "fin": 9.77
+   },
+   {
+    "t": "hour",
+    "en": 9.77,
+    "fin": 10.07
+   },
+   {
+    "t": "and",
+    "en": 10.07,
+    "fin": 10.23
+   },
+   {
+    "t": "a",
+    "en": 10.23,
+    "fin": 10.39
+   },
+   {
+    "t": "quarter",
+    "en": 10.39,
+    "fin": 10.57
+   },
+   {
+    "t": "by",
+    "en": 10.57,
+    "fin": 10.85
+   },
+   {
+    "t": "car.",
+    "en": 10.85,
+    "fin": 11.27
+   },
+   {
+    "t": "And",
+    "en": 11.81,
+    "fin": 11.91
+   },
+   {
+    "t": "at",
+    "en": 11.91,
+    "fin": 12.03
+   },
+   {
+    "t": "the",
+    "en": 12.03,
+    "fin": 12.17
+   },
+   {
+    "t": "end,",
+    "en": 12.17,
+    "fin": 12.39
+   },
+   {
+    "t": "Santiago",
+    "en": 12.53,
+    "fin": 12.93
+   },
+   {
+    "t": "has",
+    "en": 12.93,
+    "fin": 13.25
+   },
+   {
+    "t": "its",
+    "en": 13.25,
+    "fin": 13.43
+   },
+   {
+    "t": "own",
+    "en": 13.43,
+    "fin": 13.69
+   },
+   {
+    "t": "airport.",
+    "en": 13.69,
+    "fin": 14.13
+   },
+   {
+    "t": "If",
+    "en": 14.41,
+    "fin": 14.53
+   },
+   {
+    "t": "you'd",
+    "en": 14.53,
+    "fin": 14.89
+   },
+   {
+    "t": "rather",
+    "en": 14.89,
+    "fin": 15.09
+   },
+   {
+    "t": "not",
+    "en": 15.09,
+    "fin": 15.39
+   },
+   {
+    "t": "deal",
+    "en": 15.39,
+    "fin": 15.69
+   },
+   {
+    "t": "with",
+    "en": 15.69,
+    "fin": 16.05
+   },
+   {
+    "t": "buses",
+    "en": 16.05,
+    "fin": 16.37
+   },
+   {
+    "t": "and",
+    "en": 16.37,
+    "fin": 16.73
+   },
+   {
+    "t": "trains,",
+    "en": 16.73,
+    "fin": 17.23
+   },
+   {
+    "t": "we",
+    "en": 17.87,
+    "fin": 17.95
+   },
+   {
+    "t": "can",
+    "en": 17.95,
+    "fin": 18.15
+   },
+   {
+    "t": "arrange",
+    "en": 18.15,
+    "fin": 18.55
+   },
+   {
+    "t": "private",
+    "en": 18.55,
+    "fin": 19.33
+   },
+   {
+    "t": "transfers",
+    "en": 19.33,
+    "fin": 19.91
+   },
+   {
+    "t": "for",
+    "en": 19.91,
+    "fin": 20.37
+   },
+   {
+    "t": "you.",
+    "en": 20.37,
+    "fin": 20.75
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 5.35,
+    "dur": 4.5,
+    "principal": "Vigo Airport, 30 min away",
+    "secundaria": "Starting in Tui"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
