@@ -3366,6 +3366,687 @@
   "cartelasTop": 230
  },
  {
+  "id": "j09-donde-dormir",
+  "titulo": [
+   "Where do you sleep",
+   "on the Camino?"
+  ],
+  "tituloCaja": [
+   "Where do you sleep",
+   "[on the Camino?]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 50.5,
+  "finVoz": 46.5,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j09-donde-dormir.mp4",
+    "desde": 0,
+    "dur": 46.5,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 7.1,
+    "dur": 2.4,
+    "src": "s2/b/litera-albergue.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 13.6,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v183.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 20.1,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v174.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 26.33,
+    "dur": 2.4,
+    "src": "s2/b/hotel.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 32.84,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v01.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 39.04,
+    "dur": 2.2,
+    "src": "cesar-v/Vertical/v178.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "So",
+    "en": 0.05,
+    "fin": 0.05
+   },
+   {
+    "t": "where",
+    "en": 0.05,
+    "fin": 0.23
+   },
+   {
+    "t": "do",
+    "en": 0.75,
+    "fin": 0.89
+   },
+   {
+    "t": "you",
+    "en": 0.89,
+    "fin": 1.01
+   },
+   {
+    "t": "sleep?",
+    "en": 1.01,
+    "fin": 1.39
+   },
+   {
+    "t": "Albergues..",
+    "en": 1.97,
+    "fin": 2.33
+   },
+   {
+    "t": "The",
+    "en": 2.57,
+    "fin": 2.73
+   },
+   {
+    "t": "pilgrim",
+    "en": 2.73,
+    "fin": 3.33
+   },
+   {
+    "t": "hostels",
+    "en": 3.33,
+    "fin": 3.97
+   },
+   {
+    "t": "are",
+    "en": 3.97,
+    "fin": 4.69
+   },
+   {
+    "t": "cheap",
+    "en": 4.69,
+    "fin": 5.05
+   },
+   {
+    "t": "and",
+    "en": 5.05,
+    "fin": 5.77
+   },
+   {
+    "t": "sociable,",
+    "en": 5.77,
+    "fin": 6.31
+   },
+   {
+    "t": "but",
+    "en": 6.31,
+    "fin": 6.77
+   },
+   {
+    "t": "they're",
+    "en": 6.77,
+    "fin": 7.03
+   },
+   {
+    "t": "shared",
+    "en": 7.03,
+    "fin": 7.25
+   },
+   {
+    "t": "dormitories",
+    "en": 7.25,
+    "fin": 7.93
+   },
+   {
+    "t": "and",
+    "en": 7.93,
+    "fin": 8.51
+   },
+   {
+    "t": "most",
+    "en": 8.51,
+    "fin": 8.79
+   },
+   {
+    "t": "public",
+    "en": 8.79,
+    "fin": 9.07
+   },
+   {
+    "t": "ones",
+    "en": 9.07,
+    "fin": 9.39
+   },
+   {
+    "t": "work",
+    "en": 9.39,
+    "fin": 9.85
+   },
+   {
+    "t": "on",
+    "en": 9.85,
+    "fin": 10.05
+   },
+   {
+    "t": "a",
+    "en": 10.05,
+    "fin": 10.19
+   },
+   {
+    "t": "first",
+    "en": 10.19,
+    "fin": 10.41
+   },
+   {
+    "t": "come",
+    "en": 10.41,
+    "fin": 10.65
+   },
+   {
+    "t": "first served",
+    "en": 10.65,
+    "fin": 11.23
+   },
+   {
+    "t": "basis.",
+    "en": 11.23,
+    "fin": 11.75
+   },
+   {
+    "t": "The",
+    "en": 12.08,
+    "fin": 12.16
+   },
+   {
+    "t": "Portuguese",
+    "en": 12.16,
+    "fin": 12.74
+   },
+   {
+    "t": "Camino",
+    "en": 12.74,
+    "fin": 13.26
+   },
+   {
+    "t": "is",
+    "en": 13.26,
+    "fin": 14.02
+   },
+   {
+    "t": "popular.",
+    "en": 14.02,
+    "fin": 14.8
+   },
+   {
+    "t": "So",
+    "en": 15.42,
+    "fin": 15.48
+   },
+   {
+    "t": "in",
+    "en": 15.48,
+    "fin": 15.68
+   },
+   {
+    "t": "spring",
+    "en": 15.68,
+    "fin": 16.0
+   },
+   {
+    "t": "and",
+    "en": 16.0,
+    "fin": 16.28
+   },
+   {
+    "t": "summer,",
+    "en": 16.28,
+    "fin": 16.6
+   },
+   {
+    "t": "the",
+    "en": 17.0,
+    "fin": 17.1
+   },
+   {
+    "t": "beds",
+    "en": 17.1,
+    "fin": 17.5
+   },
+   {
+    "t": "go",
+    "en": 17.5,
+    "fin": 17.84
+   },
+   {
+    "t": "quickly",
+    "en": 17.84,
+    "fin": 18.4
+   },
+   {
+    "t": "and",
+    "en": 18.4,
+    "fin": 18.76
+   },
+   {
+    "t": "arriving",
+    "en": 18.76,
+    "fin": 19.16
+   },
+   {
+    "t": "late",
+    "en": 19.16,
+    "fin": 19.56
+   },
+   {
+    "t": "after",
+    "en": 19.56,
+    "fin": 19.9
+   },
+   {
+    "t": "a",
+    "en": 19.9,
+    "fin": 20.18
+   },
+   {
+    "t": "long",
+    "en": 20.18,
+    "fin": 20.4
+   },
+   {
+    "t": "day",
+    "en": 20.4,
+    "fin": 20.74
+   },
+   {
+    "t": "can",
+    "en": 20.74,
+    "fin": 21.02
+   },
+   {
+    "t": "mean",
+    "en": 21.02,
+    "fin": 21.18
+   },
+   {
+    "t": "walking",
+    "en": 21.18,
+    "fin": 21.64
+   },
+   {
+    "t": "on",
+    "en": 21.64,
+    "fin": 22.18
+   },
+   {
+    "t": "to",
+    "en": 22.18,
+    "fin": 22.46
+   },
+   {
+    "t": "find",
+    "en": 22.46,
+    "fin": 22.86
+   },
+   {
+    "t": "one.",
+    "en": 22.86,
+    "fin": 23.16
+   },
+   {
+    "t": "If",
+    "en": 23.62,
+    "fin": 23.8
+   },
+   {
+    "t": "you'd",
+    "en": 23.8,
+    "fin": 24.06
+   },
+   {
+    "t": "rather",
+    "en": 24.06,
+    "fin": 24.26
+   },
+   {
+    "t": "not",
+    "en": 24.26,
+    "fin": 24.52
+   },
+   {
+    "t": "think",
+    "en": 24.52,
+    "fin": 24.72
+   },
+   {
+    "t": "about",
+    "en": 24.72,
+    "fin": 24.96
+   },
+   {
+    "t": "that",
+    "en": 24.96,
+    "fin": 25.34
+   },
+   {
+    "t": "book",
+    "en": 25.34,
+    "fin": 25.62
+   },
+   {
+    "t": "ahead",
+    "en": 25.62,
+    "fin": 26.1
+   },
+   {
+    "t": "a",
+    "en": 26.1,
+    "fin": 26.48
+   },
+   {
+    "t": "hotel",
+    "en": 26.48,
+    "fin": 27.0
+   },
+   {
+    "t": "or",
+    "en": 27.0,
+    "fin": 27.42
+   },
+   {
+    "t": "rural",
+    "en": 27.42,
+    "fin": 27.76
+   },
+   {
+    "t": "house",
+    "en": 27.76,
+    "fin": 28.22
+   },
+   {
+    "t": "with",
+    "en": 28.22,
+    "fin": 28.8
+   },
+   {
+    "t": "your",
+    "en": 28.8,
+    "fin": 28.96
+   },
+   {
+    "t": "own",
+    "en": 28.96,
+    "fin": 29.3
+   },
+   {
+    "t": "room",
+    "en": 29.3,
+    "fin": 29.68
+   },
+   {
+    "t": "and",
+    "en": 29.68,
+    "fin": 30.16
+   },
+   {
+    "t": "bathroom",
+    "en": 30.16,
+    "fin": 30.66
+   },
+   {
+    "t": "every",
+    "en": 30.66,
+    "fin": 31.2
+   },
+   {
+    "t": "night",
+    "en": 31.2,
+    "fin": 31.54
+   },
+   {
+    "t": "You",
+    "en": 31.95,
+    "fin": 32.51
+   },
+   {
+    "t": "leave",
+    "en": 32.51,
+    "fin": 32.75
+   },
+   {
+    "t": "your",
+    "en": 32.75,
+    "fin": 32.99
+   },
+   {
+    "t": "suitcase",
+    "en": 32.99,
+    "fin": 33.31
+   },
+   {
+    "t": "at",
+    "en": 33.31,
+    "fin": 33.73
+   },
+   {
+    "t": "reception",
+    "en": 33.73,
+    "fin": 34.17
+   },
+   {
+    "t": "in",
+    "en": 34.17,
+    "fin": 34.53
+   },
+   {
+    "t": "the",
+    "en": 34.53,
+    "fin": 34.67
+   },
+   {
+    "t": "morning",
+    "en": 34.67,
+    "fin": 34.99
+   },
+   {
+    "t": "and",
+    "en": 34.99,
+    "fin": 35.37
+   },
+   {
+    "t": "it's",
+    "en": 35.37,
+    "fin": 35.77
+   },
+   {
+    "t": "waiting",
+    "en": 35.77,
+    "fin": 36.11
+   },
+   {
+    "t": "at",
+    "en": 36.11,
+    "fin": 36.57
+   },
+   {
+    "t": "your",
+    "en": 36.57,
+    "fin": 36.75
+   },
+   {
+    "t": "next",
+    "en": 36.75,
+    "fin": 37.07
+   },
+   {
+    "t": "hotel.",
+    "en": 37.07,
+    "fin": 37.61
+   },
+   {
+    "t": "You",
+    "en": 38.09,
+    "fin": 38.31
+   },
+   {
+    "t": "only",
+    "en": 38.31,
+    "fin": 38.65
+   },
+   {
+    "t": "carry",
+    "en": 38.65,
+    "fin": 38.95
+   },
+   {
+    "t": "a",
+    "en": 38.95,
+    "fin": 39.19
+   },
+   {
+    "t": "small",
+    "en": 39.19,
+    "fin": 39.41
+   },
+   {
+    "t": "day",
+    "en": 39.41,
+    "fin": 39.67
+   },
+   {
+    "t": "pack,",
+    "en": 39.67,
+    "fin": 39.91
+   },
+   {
+    "t": "water,",
+    "en": 40.21,
+    "fin": 40.49
+   },
+   {
+    "t": "a",
+    "en": 40.75,
+    "fin": 40.87
+   },
+   {
+    "t": "snack,",
+    "en": 40.87,
+    "fin": 41.25
+   },
+   {
+    "t": "and",
+    "en": 41.35,
+    "fin": 41.47
+   },
+   {
+    "t": "a",
+    "en": 41.47,
+    "fin": 41.59
+   },
+   {
+    "t": "rain",
+    "en": 41.59,
+    "fin": 41.73
+   },
+   {
+    "t": "jacket.",
+    "en": 41.73,
+    "fin": 42.07
+   },
+   {
+    "t": "That's",
+    "en": 42.65,
+    "fin": 43.11
+   },
+   {
+    "t": "how",
+    "en": 43.11,
+    "fin": 43.23
+   },
+   {
+    "t": "you",
+    "en": 43.23,
+    "fin": 43.37
+   },
+   {
+    "t": "enjoy",
+    "en": 43.37,
+    "fin": 43.69
+   },
+   {
+    "t": "the",
+    "en": 43.69,
+    "fin": 43.89
+   },
+   {
+    "t": "walk",
+    "en": 43.89,
+    "fin": 44.25
+   },
+   {
+    "t": "instead",
+    "en": 44.25,
+    "fin": 44.65
+   },
+   {
+    "t": "of",
+    "en": 44.65,
+    "fin": 44.97
+   },
+   {
+    "t": "just",
+    "en": 44.97,
+    "fin": 45.33
+   },
+   {
+    "t": "surviving",
+    "en": 45.33,
+    "fin": 45.81
+   },
+   {
+    "t": "it.",
+    "en": 45.81,
+    "fin": 46.25
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 10.65,
+    "dur": 4.0,
+    "principal": "First come, first served",
+    "secundaria": "Public albergues"
+   },
+   {
+    "en": 28.96,
+    "dur": 4.0,
+    "principal": "Your own room and bathroom",
+    "secundaria": "Book ahead"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
