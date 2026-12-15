@@ -2364,6 +2364,610 @@
   "cartelasTop": 230
  },
  {
+  "id": "j07-desde-oporto",
+  "titulo": [
+   "From Porto to Tui:",
+   "the first 3 days"
+  ],
+  "tituloCaja": [
+   "From Porto to Tui:",
+   "[the first 3 days]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 48.6,
+  "finVoz": 44.6,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j07-desde-oporto.mp4",
+    "desde": 0,
+    "dur": 44.6,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 11.63,
+    "dur": 2.6,
+    "src": "hilary1v/oporto-ribeira.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 17.98,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v46.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 24.17,
+    "dur": 2.6,
+    "src": "s2/b/gallo-barcelos.jpg",
+    "desde": 0.0
+   },
+   {
+    "en": 35.52,
+    "dur": 2.14,
+    "src": "cesar-v/Vertical/v47.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 40.57,
+    "dur": 2.6,
+    "src": "s2/b/ponte-de-lima.jpg",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Starting",
+    "en": 0.05,
+    "fin": 0.31
+   },
+   {
+    "t": "in",
+    "en": 0.31,
+    "fin": 0.57
+   },
+   {
+    "t": "Porto,",
+    "en": 0.57,
+    "fin": 0.97
+   },
+   {
+    "t": "then",
+    "en": 1.17,
+    "fin": 1.29
+   },
+   {
+    "t": "you",
+    "en": 1.29,
+    "fin": 1.43
+   },
+   {
+    "t": "walk",
+    "en": 1.43,
+    "fin": 1.63
+   },
+   {
+    "t": "five",
+    "en": 1.63,
+    "fin": 2.01
+   },
+   {
+    "t": "days",
+    "en": 2.01,
+    "fin": 2.35
+   },
+   {
+    "t": "through",
+    "en": 2.35,
+    "fin": 2.57
+   },
+   {
+    "t": "northern",
+    "en": 2.57,
+    "fin": 2.97
+   },
+   {
+    "t": "Portugal",
+    "en": 2.97,
+    "fin": 3.47
+   },
+   {
+    "t": "before",
+    "en": 3.47,
+    "fin": 4.01
+   },
+   {
+    "t": "you",
+    "en": 4.01,
+    "fin": 4.21
+   },
+   {
+    "t": "reach",
+    "en": 4.21,
+    "fin": 4.43
+   },
+   {
+    "t": "Tui.",
+    "en": 4.43,
+    "fin": 4.73
+   },
+   {
+    "t": "Day",
+    "en": 5.15,
+    "fin": 5.23
+   },
+   {
+    "t": "1,",
+    "en": 5.23,
+    "fin": 5.51
+   },
+   {
+    "t": "Porto to Vilarinho,",
+    "en": 5.71,
+    "fin": 8.51
+   },
+   {
+    "t": "around",
+    "en": 8.74,
+    "fin": 8.81
+   },
+   {
+    "t": "27",
+    "en": 8.81,
+    "fin": 9.55
+   },
+   {
+    "t": "kilometers.",
+    "en": 9.55,
+    "fin": 10.01
+   },
+   {
+    "t": "You",
+    "en": 10.48,
+    "fin": 10.61
+   },
+   {
+    "t": "leave",
+    "en": 10.61,
+    "fin": 10.99
+   },
+   {
+    "t": "the",
+    "en": 10.99,
+    "fin": 11.22
+   },
+   {
+    "t": "city",
+    "en": 11.22,
+    "fin": 11.43
+   },
+   {
+    "t": "on",
+    "en": 11.43,
+    "fin": 11.78
+   },
+   {
+    "t": "cobbled",
+    "en": 11.78,
+    "fin": 12.16
+   },
+   {
+    "t": "streets",
+    "en": 12.16,
+    "fin": 12.49
+   },
+   {
+    "t": "and",
+    "en": 12.49,
+    "fin": 12.72
+   },
+   {
+    "t": "busy",
+    "en": 12.72,
+    "fin": 12.92
+   },
+   {
+    "t": "roads,",
+    "en": 12.92,
+    "fin": 13.28
+   },
+   {
+    "t": "and",
+    "en": 13.34,
+    "fin": 13.43
+   },
+   {
+    "t": "by",
+    "en": 13.43,
+    "fin": 13.55
+   },
+   {
+    "t": "the",
+    "en": 13.55,
+    "fin": 13.68
+   },
+   {
+    "t": "end",
+    "en": 13.68,
+    "fin": 13.81
+   },
+   {
+    "t": "of",
+    "en": 13.81,
+    "fin": 13.98
+   },
+   {
+    "t": "the",
+    "en": 13.98,
+    "fin": 14.05
+   },
+   {
+    "t": "day",
+    "en": 14.05,
+    "fin": 14.25
+   },
+   {
+    "t": "you're",
+    "en": 14.25,
+    "fin": 14.55
+   },
+   {
+    "t": "in",
+    "en": 14.55,
+    "fin": 14.75
+   },
+   {
+    "t": "green",
+    "en": 14.75,
+    "fin": 15.28
+   },
+   {
+    "t": "countryside",
+    "en": 15.28,
+    "fin": 15.87
+   },
+   {
+    "t": "and",
+    "en": 15.87,
+    "fin": 16.31
+   },
+   {
+    "t": "small",
+    "en": 16.31,
+    "fin": 16.68
+   },
+   {
+    "t": "villages.",
+    "en": 16.68,
+    "fin": 17.86
+   },
+   {
+    "t": "Day",
+    "en": 18.08,
+    "fin": 18.2
+   },
+   {
+    "t": "two,",
+    "en": 18.2,
+    "fin": 18.52
+   },
+   {
+    "t": "Vilarinho",
+    "en": 18.8,
+    "fin": 19.3
+   },
+   {
+    "t": "to",
+    "en": 19.3,
+    "fin": 19.72
+   },
+   {
+    "t": "Barcelos,",
+    "en": 19.72,
+    "fin": 20.52
+   },
+   {
+    "t": "around",
+    "en": 20.86,
+    "fin": 20.96
+   },
+   {
+    "t": "28",
+    "en": 20.96,
+    "fin": 21.44
+   },
+   {
+    "t": "kilometers.",
+    "en": 21.44,
+    "fin": 21.94
+   },
+   {
+    "t": "Barcelos",
+    "en": 22.42,
+    "fin": 22.88
+   },
+   {
+    "t": "is",
+    "en": 22.88,
+    "fin": 23.04
+   },
+   {
+    "t": "the",
+    "en": 23.04,
+    "fin": 23.36
+   },
+   {
+    "t": "home",
+    "en": 23.36,
+    "fin": 23.64
+   },
+   {
+    "t": "of",
+    "en": 23.64,
+    "fin": 23.88
+   },
+   {
+    "t": "the",
+    "en": 23.88,
+    "fin": 24.04
+   },
+   {
+    "t": "famous",
+    "en": 24.04,
+    "fin": 24.32
+   },
+   {
+    "t": "rooster",
+    "en": 24.32,
+    "fin": 24.76
+   },
+   {
+    "t": "you'll",
+    "en": 24.76,
+    "fin": 25.12
+   },
+   {
+    "t": "see",
+    "en": 25.12,
+    "fin": 25.28
+   },
+   {
+    "t": "in",
+    "en": 25.28,
+    "fin": 25.54
+   },
+   {
+    "t": "every",
+    "en": 25.54,
+    "fin": 26.08
+   },
+   {
+    "t": "Portuguese",
+    "en": 26.08,
+    "fin": 26.7
+   },
+   {
+    "t": "souvenir",
+    "en": 26.7,
+    "fin": 27.2
+   },
+   {
+    "t": "shop.",
+    "en": 27.2,
+    "fin": 27.6
+   },
+   {
+    "t": "There's",
+    "en": 27.8,
+    "fin": 28.28
+   },
+   {
+    "t": "a",
+    "en": 28.28,
+    "fin": 28.56
+   },
+   {
+    "t": "lovely",
+    "en": 28.56,
+    "fin": 28.84
+   },
+   {
+    "t": "legend",
+    "en": 28.84,
+    "fin": 29.22
+   },
+   {
+    "t": "behind",
+    "en": 29.22,
+    "fin": 29.58
+   },
+   {
+    "t": "it",
+    "en": 29.58,
+    "fin": 29.86
+   },
+   {
+    "t": "about",
+    "en": 29.86,
+    "fin": 30.18
+   },
+   {
+    "t": "a",
+    "en": 30.18,
+    "fin": 30.42
+   },
+   {
+    "t": "pilgrim",
+    "en": 30.42,
+    "fin": 30.88
+   },
+   {
+    "t": "saved",
+    "en": 30.88,
+    "fin": 31.32
+   },
+   {
+    "t": "from",
+    "en": 31.32,
+    "fin": 31.6
+   },
+   {
+    "t": "the",
+    "en": 31.6,
+    "fin": 31.76
+   },
+   {
+    "t": "gallows.",
+    "en": 31.76,
+    "fin": 32.36
+   },
+   {
+    "t": "Day",
+    "en": 32.58,
+    "fin": 33.22
+   },
+   {
+    "t": "three,",
+    "en": 33.22,
+    "fin": 33.52
+   },
+   {
+    "t": "Barcelos to Ponte de Lima,",
+    "en": 33.74,
+    "fin": 35.36
+   },
+   {
+    "t": "around",
+    "en": 35.62,
+    "fin": 35.82
+   },
+   {
+    "t": "33",
+    "en": 35.82,
+    "fin": 36.5
+   },
+   {
+    "t": "kilometers.",
+    "en": 36.5,
+    "fin": 37.12
+   },
+   {
+    "t": "A",
+    "en": 37.5,
+    "fin": 37.8
+   },
+   {
+    "t": "long",
+    "en": 37.8,
+    "fin": 38.02
+   },
+   {
+    "t": "day,",
+    "en": 38.02,
+    "fin": 38.38
+   },
+   {
+    "t": "but",
+    "en": 38.54,
+    "fin": 38.58
+   },
+   {
+    "t": "Ponte",
+    "en": 38.58,
+    "fin": 38.86
+   },
+   {
+    "t": "de",
+    "en": 38.86,
+    "fin": 39.12
+   },
+   {
+    "t": "Lima,",
+    "en": 39.12,
+    "fin": 39.38
+   },
+   {
+    "t": "with",
+    "en": 39.38,
+    "fin": 40.14
+   },
+   {
+    "t": "its",
+    "en": 40.14,
+    "fin": 40.36
+   },
+   {
+    "t": "part",
+    "en": 40.36,
+    "fin": 40.72
+   },
+   {
+    "t": "Roman",
+    "en": 40.72,
+    "fin": 41.0
+   },
+   {
+    "t": "bridge,",
+    "en": 41.0,
+    "fin": 41.38
+   },
+   {
+    "t": "is",
+    "en": 41.38,
+    "fin": 41.64
+   },
+   {
+    "t": "considered",
+    "en": 41.64,
+    "fin": 42.16
+   },
+   {
+    "t": "the",
+    "en": 42.16,
+    "fin": 42.42
+   },
+   {
+    "t": "oldest",
+    "en": 42.42,
+    "fin": 42.96
+   },
+   {
+    "t": "town",
+    "en": 42.96,
+    "fin": 43.44
+   },
+   {
+    "t": "in",
+    "en": 43.44,
+    "fin": 43.78
+   },
+   {
+    "t": "Portugal.",
+    "en": 43.78,
+    "fin": 44.3
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 24.32,
+    "dur": 4.0,
+    "principal": "Barcelos and its rooster",
+    "secundaria": "Day 2"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
