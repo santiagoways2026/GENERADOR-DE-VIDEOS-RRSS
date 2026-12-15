@@ -107,7 +107,7 @@ SHORTS = {
         tramos=[("stage one tui to oporino around 16", "take the river", 168)],
         titulo=["Day 1 from Tui:", "[take the river]"], etapas=True,
         cartelas=[("left,", 4.0, "The turning", "The river path, only 500 m longer")],
-        recursos=[]),
+        recursos=[("quiet", B + "sendero-rio-louro", 1.7)]),
     "j03-compostela": dict(
         tramos=[("new to the camino", "very first time", 72), ("walk at least the last 100 kilometers", "credential is included", 121)],
         titulo=["Your first Camino?", "[How to get the Compostela]"],
