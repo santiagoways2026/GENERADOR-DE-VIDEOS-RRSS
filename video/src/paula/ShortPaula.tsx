@@ -21,9 +21,10 @@ import datosPaula from "./paula.json";
 import equipoPaula from "./equipo.json";
 import webinarShorts from "./webinar_shorts.json";
 import hilaryShorts from "./hilary_shorts.json";
+import hilary2Shorts from "./hilary2_shorts.json";
 
 // Shorts del equipo y shorts verticales del webinar Holy Year 2027: misma composición.
-const equipo = [...equipoPaula, ...webinarShorts, ...hilaryShorts];
+const equipo = [...equipoPaula, ...webinarShorts, ...hilaryShorts, ...hilary2Shorts];
 
 type Datos = typeof datosPaula;
 
@@ -272,7 +273,7 @@ export const ComposicionPaula: React.FC = () => (
     {(equipo as unknown as (Datos & { id: string })[]).map((d) => (
       <Composition
         key={d.id}
-        id={/^w\d\d-/.test(d.id) ? `Webinar-short-${d.id}` : /^h\d\d-/.test(d.id) ? `Hilary-short-${d.id}` : `Equipo-${d.id}`}
+        id={/^w\d\d-/.test(d.id) ? `Webinar-short-${d.id}` : /^h\d\d-/.test(d.id) ? `Hilary-short-${d.id}` : /^j\d\d-/.test(d.id) ? `Hilary2-short-${d.id}` : `Equipo-${d.id}`}
         component={ShortPaula}
         defaultProps={{ id: d.id }}
         durationInFrames={Math.round(d.duracion * fps)}

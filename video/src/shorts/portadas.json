@@ -660,5 +660,176 @@
       "to walk alone?"
     ],
     "foto": "paula-dic/peregrina-camino.jpg"
+  },
+  {
+    "id": "j01-tui-o-porto",
+    "lineas": [
+      "Tui or Porto:",
+      "[where to start]",
+      "the Camino"
+    ],
+    "foto": "fotos-paula/Copia de IMG_5260.JPEG"
+  },
+  {
+    "id": "j02-primer-dia-rio",
+    "lineas": [
+      "The first-day",
+      "[turning]",
+      "from Tui"
+    ],
+    "foto": "fotos-paula/Copia de 728a335b-e80f-4c09-936e-2ae48957a20a.jpg"
+  },
+  {
+    "id": "j03-compostela",
+    "lineas": [
+      "How to get",
+      "[the Compostela]",
+      "from Tui"
+    ],
+    "foto": "fotos-paula/Copia de 4210715c-197c-4570-ba2e-f4e8cb5a97b6.jpg"
+  },
+  {
+    "id": "j04-etapas-2-3",
+    "lineas": [
+      "From Tui:",
+      "[stages 2 and 3]",
+      "of the Camino"
+    ],
+    "foto": "fotos-paula/Copia de IMG_5298.JPEG"
+  },
+  {
+    "id": "j05-caldas-padron",
+    "lineas": [
+      "Hot springs and",
+      "[Padrón peppers]",
+      "on the Camino"
+    ],
+    "foto": "fotos-paula/Copia de 808A55C0-1E9A-487B-AAFF-AAD7B8E28381.jpg"
+  },
+  {
+    "id": "j06-ultima-etapa",
+    "lineas": [
+      "The last stage",
+      "[into Santiago]",
+      "from Padrón"
+    ],
+    "foto": "fotos-paula/Copia de IMG_5509.JPEG"
+  },
+  {
+    "id": "j07-desde-oporto",
+    "lineas": [
+      "From Porto",
+      "[to Tui]",
+      "the first 3 days"
+    ],
+    "foto": "fotos-paula/Copia de 0C89BB45-9983-4166-B3F4-D068927B106E.jpg"
+  },
+  {
+    "id": "j08-subida-dura",
+    "lineas": [
+      "The toughest climb",
+      "[on the Camino]",
+      "from Porto"
+    ],
+    "foto": "fotos-paula/Copia de 3C6FAE7C-816B-4331-AB7F-19B7B9467317.jpg"
+  },
+  {
+    "id": "j09-donde-dormir",
+    "lineas": [
+      "Where do you",
+      "[sleep]",
+      "on the Camino?"
+    ],
+    "foto": "fotos-paula/Copia de 17E900AD-06E5-4B04-8395-152AC89FB204.jpg"
+  },
+  {
+    "id": "j10-parte-dura",
+    "lineas": [
+      "The honest",
+      "[truth]",
+      "about this route"
+    ],
+    "foto": "fotos-paula/Copia de IMG_5333.JPEG"
+  },
+  {
+    "id": "j11-cuantos-dias",
+    "lineas": [
+      "How many",
+      "[days]",
+      "do you really need?"
+    ],
+    "foto": "fotos-paula/Copia de IMG_5522.JPEG"
+  },
+  {
+    "id": "j12-como-llegar",
+    "lineas": [
+      "How to get",
+      "[to Tui]",
+      "to start the Camino"
+    ],
+    "foto": "fotos-paula/Copia de 0133500D-6948-4709-A9DF-64274D4D620D.jpg"
+  },
+  {
+    "id": "j13-preguntas",
+    "lineas": [
+      "4 questions",
+      "[everyone asks]",
+      "about the Camino"
+    ],
+    "foto": "fotos-paula/cd895529-f3b4-4713-91e0-b59f1dee8f87.jpg"
+  },
+  {
+    "id": "j14-mejor-consejo",
+    "lineas": [
+      "My best",
+      "[Camino tip]",
+      "start early"
+    ],
+    "foto": "fotos-paula/cdc59500-ca90-42c2-ab1a-0f62d3e832ac.jpg"
+  },
+  {
+    "id": "j15-dificultad",
+    "lineas": [
+      "Is the Camino",
+      "[from Tui]",
+      "hard?"
+    ],
+    "foto": "fotos-paula/IMG_5334.JPEG"
+  },
+  {
+    "id": "j16-que-llevar",
+    "lineas": [
+      "What to",
+      "[pack]",
+      "for the Camino"
+    ],
+    "foto": "fotos-paula/Copia de CD6F4E19-59F9-4807-8522-51FE5197D117.jpg"
+  },
+  {
+    "id": "j17-cuando-y-comida",
+    "lineas": [
+      "When to go",
+      "[and what to eat]",
+      "on the Camino"
+    ],
+    "foto": "fotos-paula/Copia de 76b6aaa8-c734-4ea9-b0eb-d57d9dae9bba.jpg"
+  },
+  {
+    "id": "j18-para-quien",
+    "lineas": [
+      "Who is this",
+      "[Camino]",
+      "for?"
+    ],
+    "foto": "fotos-paula/Copia de BCDC0BC3-2B9F-4FE2-A436-149E86FF7BA5.jpg"
+  },
+  {
+    "id": "j19-gancho",
+    "lineas": [
+      "Portugal on one side,",
+      "[Spain]",
+      "on the other"
+    ],
+    "foto": "fotos-paula/Copia de IMG_5261.JPEG"
   }
 ]
