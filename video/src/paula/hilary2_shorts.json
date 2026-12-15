@@ -4473,11 +4473,11 @@
   "id": "j11-cuantos-dias",
   "titulo": [
    "How many days",
-   "do you really need?"
+   "do you need?"
   ],
   "tituloCaja": [
    "How many days",
-   "[do you really need?]"
+   "[do you need?]"
   ],
   "tituloCentrado": true,
   "duracion": 39.633,
@@ -4505,12 +4505,6 @@
     "en": 27.48,
     "dur": 1.53,
     "src": "s2/b/catedral-berenguela.mp4",
-    "desde": 0.0
-   },
-   {
-    "en": 30.54,
-    "dur": 2.6,
-    "src": "hilary1v/playas-acantilados.mp4",
     "desde": 0.0
    }
   ],

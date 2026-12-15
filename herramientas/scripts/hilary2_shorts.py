@@ -148,9 +148,9 @@ SHORTS = {
         recursos=[("pilgrims", "v135", 2.4)]),
     "j11-cuantos-dias": dict(
         tramos=[("let's make it simple from tui", "meets the atlantic", 554, [("you can visit the cathedral rooftop", "you can visit the cathedral rooftops", 581)])],
-        titulo=["How many days", "[do you really need?]"],
+        titulo=["How many days", "[do you need?]"],
         cartelas=[("eight", 4.0, "From Tui", "8 days in total"), ("weeks", 3.5, "From Porto", "About 2 weeks")],
-        recursos=[("rooftop", B + "catedral-berenguela", 2.4), ("finisterre", H1V + "playas-acantilados", 2.6)]),
+        recursos=[("rooftop", B + "catedral-berenguela", 2.4)]),
     "j12-como-llegar": dict(
         tramos=[("for porto fly straight into", "private transfers for you", 603)],
         titulo=["How to get", "[to the start in Tui]"],
