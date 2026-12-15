@@ -40,7 +40,7 @@ export const PeregrinoCirculo: React.FC = () => {
             <path d="M 0 -170 L 80 20 L -80 20 Z" fill="#2B3D1E" />
           </g>
         ))}
-        <g transform="translate(0 780) scale(1.2)">
+        <g transform="translate(0 190) scale(1.05)">
           {/* Círculo trazado en el suelo */}
           <ellipse
             cx={0} cy={0} rx={rx} ry={ry}
