@@ -1680,6 +1680,404 @@
   "cartelasTop": 230
  },
  {
+  "id": "j05-caldas-padron",
+  "titulo": [
+   "Hot springs and",
+   "Padrón peppers"
+  ],
+  "tituloCaja": [
+   "Hot springs and",
+   "[Padrón peppers]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 33.067,
+  "finVoz": 29.067,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j05-caldas-padron.mp4",
+    "desde": 0,
+    "dur": 29.067,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 9.54,
+    "dur": 2.6,
+    "src": "s2/b/fuentes-caldas.jpg",
+    "desde": 0.0
+   },
+   {
+    "en": 25.07,
+    "dur": 4.1,
+    "src": "s2/b/pimientos-d-epadron.mp4",
+    "desde": 0.0,
+    "velocidad": 0.788
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Stage",
+    "en": 0.05,
+    "fin": 0.43
+   },
+   {
+    "t": "four,",
+    "en": 0.43,
+    "fin": 0.77
+   },
+   {
+    "t": "Pontevedra",
+    "en": 0.97,
+    "fin": 1.57
+   },
+   {
+    "t": "to",
+    "en": 1.57,
+    "fin": 1.83
+   },
+   {
+    "t": "Caldas de Reis,",
+    "en": 1.83,
+    "fin": 2.55
+   },
+   {
+    "t": "around",
+    "en": 3.15,
+    "fin": 3.41
+   },
+   {
+    "t": "21",
+    "en": 3.41,
+    "fin": 3.91
+   },
+   {
+    "t": "kilometers.",
+    "en": 3.91,
+    "fin": 4.37
+   },
+   {
+    "t": "Vineyards,",
+    "en": 4.85,
+    "fin": 5.33
+   },
+   {
+    "t": "forest,",
+    "en": 5.55,
+    "fin": 5.81
+   },
+   {
+    "t": "and",
+    "en": 6.37,
+    "fin": 6.49
+   },
+   {
+    "t": "at",
+    "en": 6.49,
+    "fin": 6.69
+   },
+   {
+    "t": "the",
+    "en": 6.69,
+    "fin": 6.89
+   },
+   {
+    "t": "end,",
+    "en": 6.89,
+    "fin": 7.09
+   },
+   {
+    "t": "Caldas,",
+    "en": 7.61,
+    "fin": 8.03
+   },
+   {
+    "t": "famous",
+    "en": 8.57,
+    "fin": 8.85
+   },
+   {
+    "t": "for",
+    "en": 8.85,
+    "fin": 9.07
+   },
+   {
+    "t": "its",
+    "en": 9.07,
+    "fin": 9.31
+   },
+   {
+    "t": "hot",
+    "en": 9.31,
+    "fin": 9.47
+   },
+   {
+    "t": "water",
+    "en": 9.47,
+    "fin": 9.69
+   },
+   {
+    "t": "fountains",
+    "en": 9.69,
+    "fin": 10.21
+   },
+   {
+    "t": "and",
+    "en": 10.21,
+    "fin": 10.55
+   },
+   {
+    "t": "spa.",
+    "en": 10.55,
+    "fin": 10.89
+   },
+   {
+    "t": "The",
+    "en": 11.17,
+    "fin": 11.29
+   },
+   {
+    "t": "perfect",
+    "en": 11.29,
+    "fin": 11.77
+   },
+   {
+    "t": "place",
+    "en": 11.77,
+    "fin": 12.13
+   },
+   {
+    "t": "to",
+    "en": 12.13,
+    "fin": 12.45
+   },
+   {
+    "t": "rest",
+    "en": 12.45,
+    "fin": 12.63
+   },
+   {
+    "t": "tired",
+    "en": 12.63,
+    "fin": 13.09
+   },
+   {
+    "t": "feet.",
+    "en": 13.09,
+    "fin": 13.51
+   },
+   {
+    "t": "Stage",
+    "en": 14.02,
+    "fin": 14.7
+   },
+   {
+    "t": "five,",
+    "en": 14.7,
+    "fin": 15.12
+   },
+   {
+    "t": "Caldas de Reis",
+    "en": 15.44,
+    "fin": 16.34
+   },
+   {
+    "t": "to",
+    "en": 16.34,
+    "fin": 16.56
+   },
+   {
+    "t": "Padrón,",
+    "en": 16.56,
+    "fin": 16.98
+   },
+   {
+    "t": "around",
+    "en": 17.1,
+    "fin": 17.3
+   },
+   {
+    "t": "19",
+    "en": 17.3,
+    "fin": 17.76
+   },
+   {
+    "t": "kilometers.",
+    "en": 17.76,
+    "fin": 18.4
+   },
+   {
+    "t": "Tradition",
+    "en": 18.4,
+    "fin": 19.02
+   },
+   {
+    "t": "says",
+    "en": 19.02,
+    "fin": 19.42
+   },
+   {
+    "t": "this",
+    "en": 19.42,
+    "fin": 19.68
+   },
+   {
+    "t": "is",
+    "en": 19.68,
+    "fin": 19.82
+   },
+   {
+    "t": "where",
+    "en": 19.82,
+    "fin": 19.98
+   },
+   {
+    "t": "the",
+    "en": 19.98,
+    "fin": 20.14
+   },
+   {
+    "t": "boat",
+    "en": 20.14,
+    "fin": 20.38
+   },
+   {
+    "t": "carrying",
+    "en": 20.38,
+    "fin": 20.72
+   },
+   {
+    "t": "the",
+    "en": 20.72,
+    "fin": 20.96
+   },
+   {
+    "t": "remains",
+    "en": 20.96,
+    "fin": 21.4
+   },
+   {
+    "t": "of",
+    "en": 21.4,
+    "fin": 21.74
+   },
+   {
+    "t": "St.",
+    "en": 21.74,
+    "fin": 21.96
+   },
+   {
+    "t": "James",
+    "en": 22.2,
+    "fin": 22.28
+   },
+   {
+    "t": "arrived.",
+    "en": 22.28,
+    "fin": 22.86
+   },
+   {
+    "t": "It's also the home",
+    "en": 23.16,
+    "fin": 23.98
+   },
+   {
+    "t": "of",
+    "en": 23.98,
+    "fin": 24.24
+   },
+   {
+    "t": "famous",
+    "en": 24.24,
+    "fin": 24.58
+   },
+   {
+    "t": "Padrón",
+    "en": 24.58,
+    "fin": 25.22
+   },
+   {
+    "t": "Peppers.",
+    "en": 25.22,
+    "fin": 25.76
+   },
+   {
+    "t": "Some",
+    "en": 25.98,
+    "fin": 26.14
+   },
+   {
+    "t": "are",
+    "en": 26.14,
+    "fin": 26.3
+   },
+   {
+    "t": "hot,",
+    "en": 26.3,
+    "fin": 26.54
+   },
+   {
+    "t": "and",
+    "en": 26.84,
+    "fin": 27.0
+   },
+   {
+    "t": "some",
+    "en": 27.0,
+    "fin": 27.18
+   },
+   {
+    "t": "are",
+    "en": 27.18,
+    "fin": 27.34
+   },
+   {
+    "t": "not.",
+    "en": 27.34,
+    "fin": 27.56
+   },
+   {
+    "t": "That's",
+    "en": 27.96,
+    "fin": 28.32
+   },
+   {
+    "t": "the",
+    "en": 28.32,
+    "fin": 28.42
+   },
+   {
+    "t": "fun.",
+    "en": 28.42,
+    "fin": 28.68
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 4.5,
+    "principal": "Pontevedra → Caldas de Reis",
+    "secundaria": "Stage 4 · 21 km"
+   },
+   {
+    "en": 14.02,
+    "dur": 4.5,
+    "principal": "Caldas de Reis → Padrón",
+    "secundaria": "Stage 5 · 19 km"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
