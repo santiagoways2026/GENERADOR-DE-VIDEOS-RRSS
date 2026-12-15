@@ -7233,6 +7233,356 @@
   "cartelasTop": 230
  },
  {
+  "id": "j18-para-quien",
+  "titulo": [
+   "Who is this Camino",
+   "for?"
+  ],
+  "tituloCaja": [
+   "Who is this Camino",
+   "[for?]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 26.1,
+  "finVoz": 22.1,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j18-para-quien.mp4",
+    "desde": 0,
+    "dur": 22.1,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 7.62,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v46.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 11.23,
+    "dur": 2.2,
+    "src": "s2/b/desayuno.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 14.73,
+    "dur": 2.2,
+    "src": "s2/b/pareja-sendero.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "If",
+    "en": 0.17,
+    "fin": 0.47
+   },
+   {
+    "t": "it's",
+    "en": 0.52,
+    "fin": 0.88
+   },
+   {
+    "t": "your",
+    "en": 0.88,
+    "fin": 1.06
+   },
+   {
+    "t": "first",
+    "en": 1.06,
+    "fin": 1.48
+   },
+   {
+    "t": "Camino,",
+    "en": 1.48,
+    "fin": 1.92
+   },
+   {
+    "t": "this",
+    "en": 2.2,
+    "fin": 2.46
+   },
+   {
+    "t": "is",
+    "en": 2.46,
+    "fin": 2.62
+   },
+   {
+    "t": "one",
+    "en": 2.62,
+    "fin": 2.78
+   },
+   {
+    "t": "of",
+    "en": 2.78,
+    "fin": 2.92
+   },
+   {
+    "t": "the",
+    "en": 2.92,
+    "fin": 3.08
+   },
+   {
+    "t": "best",
+    "en": 3.08,
+    "fin": 3.36
+   },
+   {
+    "t": "routes",
+    "en": 3.36,
+    "fin": 3.72
+   },
+   {
+    "t": "to",
+    "en": 3.72,
+    "fin": 3.98
+   },
+   {
+    "t": "start",
+    "en": 3.98,
+    "fin": 4.26
+   },
+   {
+    "t": "with.",
+    "en": 4.26,
+    "fin": 4.58
+   },
+   {
+    "t": "It's",
+    "en": 4.84,
+    "fin": 5.38
+   },
+   {
+    "t": "well",
+    "en": 5.38,
+    "fin": 5.58
+   },
+   {
+    "t": "marked,",
+    "en": 5.58,
+    "fin": 5.98
+   },
+   {
+    "t": "it",
+    "en": 6.14,
+    "fin": 6.18
+   },
+   {
+    "t": "has",
+    "en": 6.18,
+    "fin": 6.32
+   },
+   {
+    "t": "lots",
+    "en": 6.32,
+    "fin": 6.7
+   },
+   {
+    "t": "of",
+    "en": 6.7,
+    "fin": 6.92
+   },
+   {
+    "t": "services,",
+    "en": 6.92,
+    "fin": 7.38
+   },
+   {
+    "t": "the",
+    "en": 7.72,
+    "fin": 7.82
+   },
+   {
+    "t": "stages",
+    "en": 7.82,
+    "fin": 8.2
+   },
+   {
+    "t": "are",
+    "en": 8.2,
+    "fin": 8.46
+   },
+   {
+    "t": "manageable,",
+    "en": 8.46,
+    "fin": 8.94
+   },
+   {
+    "t": "and",
+    "en": 8.96,
+    "fin": 9.28
+   },
+   {
+    "t": "you'll",
+    "en": 9.28,
+    "fin": 9.56
+   },
+   {
+    "t": "always",
+    "en": 9.56,
+    "fin": 9.9
+   },
+   {
+    "t": "find",
+    "en": 9.9,
+    "fin": 10.2
+   },
+   {
+    "t": "someone",
+    "en": 10.2,
+    "fin": 10.64
+   },
+   {
+    "t": "to",
+    "en": 10.64,
+    "fin": 10.9
+   },
+   {
+    "t": "share",
+    "en": 10.9,
+    "fin": 11.12
+   },
+   {
+    "t": "a",
+    "en": 11.12,
+    "fin": 11.38
+   },
+   {
+    "t": "coffee",
+    "en": 11.38,
+    "fin": 11.76
+   },
+   {
+    "t": "or",
+    "en": 11.76,
+    "fin": 12.38
+   },
+   {
+    "t": "a",
+    "en": 12.38,
+    "fin": 12.56
+   },
+   {
+    "t": "conversation",
+    "en": 12.56,
+    "fin": 13.08
+   },
+   {
+    "t": "with.",
+    "en": 13.08,
+    "fin": 13.48
+   },
+   {
+    "t": "It's",
+    "en": 13.78,
+    "fin": 14.36
+   },
+   {
+    "t": "perfect",
+    "en": 14.36,
+    "fin": 14.66
+   },
+   {
+    "t": "for",
+    "en": 14.66,
+    "fin": 14.88
+   },
+   {
+    "t": "couples,",
+    "en": 14.88,
+    "fin": 15.28
+   },
+   {
+    "t": "for",
+    "en": 15.58,
+    "fin": 15.68
+   },
+   {
+    "t": "groups",
+    "en": 15.68,
+    "fin": 15.88
+   },
+   {
+    "t": "of",
+    "en": 15.88,
+    "fin": 16.12
+   },
+   {
+    "t": "friends,",
+    "en": 16.12,
+    "fin": 16.58
+   },
+   {
+    "t": "and",
+    "en": 16.58,
+    "fin": 16.92
+   },
+   {
+    "t": "also",
+    "en": 16.92,
+    "fin": 17.34
+   },
+   {
+    "t": "for",
+    "en": 17.34,
+    "fin": 17.72
+   },
+   {
+    "t": "people",
+    "en": 17.72,
+    "fin": 17.98
+   },
+   {
+    "t": "walking",
+    "en": 17.98,
+    "fin": 18.54
+   },
+   {
+    "t": "alone",
+    "en": 18.54,
+    "fin": 19.3
+   },
+   {
+    "t": "who",
+    "en": 19.3,
+    "fin": 19.96
+   },
+   {
+    "t": "want",
+    "en": 19.96,
+    "fin": 20.16
+   },
+   {
+    "t": "to",
+    "en": 20.16,
+    "fin": 20.44
+   },
+   {
+    "t": "feel",
+    "en": 20.44,
+    "fin": 20.84
+   },
+   {
+    "t": "accompanied.",
+    "en": 20.84,
+    "fin": 21.42
+   }
+  ],
+  "cartelas": [],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
@@ -7259,6 +7609,19 @@
   ],
   "recursos": [
    {
+    "en": 5.71,
+    "dur": 2.6,
+    "src": "s2/b/puente-mino.jpg",
+    "desde": 0.0
+   },
+   {
+    "en": 12.41,
+    "dur": 3.11,
+    "src": "cesar-v/Vertical/v42.mp4",
+    "desde": 0.0,
+    "velocidad": 0.794
+   },
+   {
     "en": 15.47,
     "dur": 2.4,
     "src": "s2/b/tui-2.jpeg",
@@ -7267,15 +7630,16 @@
    {
     "en": 27.36,
     "dur": 2.92,
-    "src": "cesar-v/Vertical/v42.mp4",
+    "src": "cesar-v/Vertical/v44.mp4",
     "desde": 0.0,
-    "velocidad": 0.846
+    "velocidad": 0.764
    },
    {
     "en": 30.23,
     "dur": 3.47,
-    "src": "s2/b/puente-mino.jpg",
-    "desde": 0.0
+    "src": "s2/b/pareja-sendero.mp4",
+    "desde": 0.0,
+    "velocidad": 0.648
    }
   ],
   "palabras": [
@@ -7415,7 +7779,7 @@
     "fin": 13.04
    },
    {
-    "t": "most-walled",
+    "t": "most-walked",
     "en": 13.04,
     "fin": 13.88
    },
