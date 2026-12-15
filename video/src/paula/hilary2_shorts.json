@@ -2968,6 +2968,404 @@
   "cartelasTop": 230
  },
  {
+  "id": "j08-subida-dura",
+  "titulo": [
+   "The toughest climb",
+   "of the Portuguese Camino"
+  ],
+  "tituloCaja": [
+   "The toughest climb",
+   "[of the Portuguese Camino]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 34.9,
+  "finVoz": 30.9,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j08-subida-dura.mp4",
+    "desde": 0,
+    "dur": 30.9,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 8.25,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v40.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 14.9,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v42.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 22.63,
+    "dur": 2.6,
+    "src": "s2/b/puente-mino.jpg",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Day",
+    "en": 0.15,
+    "fin": 0.4
+   },
+   {
+    "t": "4,",
+    "en": 0.64,
+    "fin": 0.91
+   },
+   {
+    "t": "Ponte de Lima to Rubiães,",
+    "en": 1.09,
+    "fin": 2.88
+   },
+   {
+    "t": "around",
+    "en": 3.44,
+    "fin": 3.58
+   },
+   {
+    "t": "18",
+    "en": 3.58,
+    "fin": 4.02
+   },
+   {
+    "t": "kilometers,",
+    "en": 4.02,
+    "fin": 4.52
+   },
+   {
+    "t": "the",
+    "en": 4.97,
+    "fin": 5.2
+   },
+   {
+    "t": "toughest",
+    "en": 5.2,
+    "fin": 5.68
+   },
+   {
+    "t": "climb",
+    "en": 5.68,
+    "fin": 6.2
+   },
+   {
+    "t": "of",
+    "en": 6.2,
+    "fin": 6.41
+   },
+   {
+    "t": "the",
+    "en": 6.41,
+    "fin": 6.53
+   },
+   {
+    "t": "whole",
+    "en": 6.53,
+    "fin": 6.76
+   },
+   {
+    "t": "Portuguese",
+    "en": 6.76,
+    "fin": 7.3
+   },
+   {
+    "t": "Camino,",
+    "en": 7.3,
+    "fin": 7.91
+   },
+   {
+    "t": "at",
+    "en": 8.35,
+    "fin": 8.56
+   },
+   {
+    "t": "the",
+    "en": 8.56,
+    "fin": 8.74
+   },
+   {
+    "t": "Serra da Labruja,",
+    "en": 8.74,
+    "fin": 10.18
+   },
+   {
+    "t": "about",
+    "en": 10.7,
+    "fin": 11.03
+   },
+   {
+    "t": "350",
+    "en": 11.03,
+    "fin": 11.84
+   },
+   {
+    "t": "meters",
+    "en": 11.84,
+    "fin": 12.18
+   },
+   {
+    "t": "in",
+    "en": 12.18,
+    "fin": 12.9
+   },
+   {
+    "t": "just",
+    "en": 12.9,
+    "fin": 13.24
+   },
+   {
+    "t": "over",
+    "en": 13.24,
+    "fin": 13.62
+   },
+   {
+    "t": "4",
+    "en": 13.62,
+    "fin": 14.06
+   },
+   {
+    "t": "kilometers.",
+    "en": 14.06,
+    "fin": 14.53
+   },
+   {
+    "t": "Take",
+    "en": 15.0,
+    "fin": 15.15
+   },
+   {
+    "t": "it",
+    "en": 15.15,
+    "fin": 15.34
+   },
+   {
+    "t": "slowly",
+    "en": 15.34,
+    "fin": 15.71
+   },
+   {
+    "t": "and",
+    "en": 15.71,
+    "fin": 16.09
+   },
+   {
+    "t": "enjoy",
+    "en": 16.09,
+    "fin": 16.44
+   },
+   {
+    "t": "the",
+    "en": 16.44,
+    "fin": 16.62
+   },
+   {
+    "t": "views.",
+    "en": 16.62,
+    "fin": 17.03
+   },
+   {
+    "t": "Day",
+    "en": 17.62,
+    "fin": 17.77
+   },
+   {
+    "t": "5,",
+    "en": 17.77,
+    "fin": 18.21
+   },
+   {
+    "t": "Rubiães",
+    "en": 18.53,
+    "fin": 19.09
+   },
+   {
+    "t": "to",
+    "en": 19.09,
+    "fin": 19.68
+   },
+   {
+    "t": "Tui,",
+    "en": 19.68,
+    "fin": 20.27
+   },
+   {
+    "t": "around",
+    "en": 20.46,
+    "fin": 20.68
+   },
+   {
+    "t": "20",
+    "en": 20.68,
+    "fin": 21.09
+   },
+   {
+    "t": "kilometers.",
+    "en": 21.09,
+    "fin": 21.53
+   },
+   {
+    "t": "You",
+    "en": 22.08,
+    "fin": 22.2
+   },
+   {
+    "t": "cross",
+    "en": 22.2,
+    "fin": 22.54
+   },
+   {
+    "t": "the",
+    "en": 22.54,
+    "fin": 22.78
+   },
+   {
+    "t": "bridge",
+    "en": 22.78,
+    "fin": 23.02
+   },
+   {
+    "t": "over",
+    "en": 23.02,
+    "fin": 23.36
+   },
+   {
+    "t": "to",
+    "en": 23.36,
+    "fin": 23.54
+   },
+   {
+    "t": "the",
+    "en": 23.54,
+    "fin": 23.98
+   },
+   {
+    "t": "Miño",
+    "en": 23.98,
+    "fin": 24.34
+   },
+   {
+    "t": "River",
+    "en": 24.34,
+    "fin": 24.66
+   },
+   {
+    "t": "and",
+    "en": 24.66,
+    "fin": 25.12
+   },
+   {
+    "t": "walk",
+    "en": 25.12,
+    "fin": 25.28
+   },
+   {
+    "t": "into",
+    "en": 25.28,
+    "fin": 25.6
+   },
+   {
+    "t": "Spain.",
+    "en": 25.6,
+    "fin": 26.0
+   },
+   {
+    "t": "Remember,",
+    "en": 26.66,
+    "fin": 26.66
+   },
+   {
+    "t": "Spain",
+    "en": 26.88,
+    "fin": 27.08
+   },
+   {
+    "t": "is",
+    "en": 27.08,
+    "fin": 27.26
+   },
+   {
+    "t": "one",
+    "en": 27.26,
+    "fin": 27.52
+   },
+   {
+    "t": "hour",
+    "en": 27.52,
+    "fin": 27.76
+   },
+   {
+    "t": "ahead",
+    "en": 27.76,
+    "fin": 28.02
+   },
+   {
+    "t": "of",
+    "en": 28.02,
+    "fin": 28.22
+   },
+   {
+    "t": "Portugal.",
+    "en": 28.22,
+    "fin": 28.56
+   },
+   {
+    "t": "Don't",
+    "en": 28.92,
+    "fin": 29.16
+   },
+   {
+    "t": "miss",
+    "en": 29.16,
+    "fin": 29.34
+   },
+   {
+    "t": "your",
+    "en": 29.34,
+    "fin": 29.48
+   },
+   {
+    "t": "dinner",
+    "en": 29.48,
+    "fin": 29.7
+   },
+   {
+    "t": "reservation.",
+    "en": 29.7,
+    "fin": 30.32
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 11.03,
+    "dur": 4.0,
+    "principal": "350 m up in just over 4 km",
+    "secundaria": "Serra da Labruja"
+   },
+   {
+    "en": 27.76,
+    "dur": 2.84,
+    "principal": "Spain is 1 hour ahead",
+    "secundaria": "Remember"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
