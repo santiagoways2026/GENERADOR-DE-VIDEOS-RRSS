@@ -5830,6 +5830,419 @@
   "cartelasTop": 230
  },
  {
+  "id": "j14-mejor-consejo",
+  "titulo": [
+   "My best tip",
+   "for the Camino"
+  ],
+  "tituloCaja": [
+   "My best tip",
+   "[for the Camino]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 31.1,
+  "finVoz": 27.1,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts3/j14-mejor-consejo.mp4",
+    "desde": 0,
+    "dur": 27.1,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 6.53,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v50.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 12.18,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v58.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 15.89,
+    "dur": 1.63,
+    "src": "s2/b/plaza-peregrinos.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 21.36,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v67.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "And",
+    "en": 0.45,
+    "fin": 0.63
+   },
+   {
+    "t": "my",
+    "en": 0.71,
+    "fin": 0.87
+   },
+   {
+    "t": "best",
+    "en": 0.87,
+    "fin": 1.07
+   },
+   {
+    "t": "tip,",
+    "en": 1.07,
+    "fin": 1.43
+   },
+   {
+    "t": "start",
+    "en": 2.01,
+    "fin": 2.15
+   },
+   {
+    "t": "early.",
+    "en": 2.15,
+    "fin": 2.53
+   },
+   {
+    "t": "In",
+    "en": 2.77,
+    "fin": 2.85
+   },
+   {
+    "t": "Galicia,",
+    "en": 2.85,
+    "fin": 3.15
+   },
+   {
+    "t": "the",
+    "en": 3.33,
+    "fin": 3.47
+   },
+   {
+    "t": "mornings",
+    "en": 3.47,
+    "fin": 3.77
+   },
+   {
+    "t": "are",
+    "en": 3.77,
+    "fin": 4.07
+   },
+   {
+    "t": "fresh",
+    "en": 4.07,
+    "fin": 4.55
+   },
+   {
+    "t": "and",
+    "en": 4.55,
+    "fin": 4.87
+   },
+   {
+    "t": "quiet,",
+    "en": 4.87,
+    "fin": 5.29
+   },
+   {
+    "t": "the",
+    "en": 5.63,
+    "fin": 5.83
+   },
+   {
+    "t": "light",
+    "en": 5.83,
+    "fin": 6.03
+   },
+   {
+    "t": "is",
+    "en": 6.03,
+    "fin": 6.23
+   },
+   {
+    "t": "beautiful,",
+    "en": 6.23,
+    "fin": 6.63
+   },
+   {
+    "t": "and",
+    "en": 6.63,
+    "fin": 7.01
+   },
+   {
+    "t": "you'll",
+    "en": 7.01,
+    "fin": 7.27
+   },
+   {
+    "t": "arrive",
+    "en": 7.27,
+    "fin": 7.67
+   },
+   {
+    "t": "in",
+    "en": 7.67,
+    "fin": 7.95
+   },
+   {
+    "t": "time",
+    "en": 7.95,
+    "fin": 8.15
+   },
+   {
+    "t": "to",
+    "en": 8.15,
+    "fin": 8.39
+   },
+   {
+    "t": "rest,",
+    "en": 8.39,
+    "fin": 8.81
+   },
+   {
+    "t": "shower,",
+    "en": 9.13,
+    "fin": 9.35
+   },
+   {
+    "t": "and",
+    "en": 9.51,
+    "fin": 9.65
+   },
+   {
+    "t": "enjoy",
+    "en": 9.65,
+    "fin": 10.07
+   },
+   {
+    "t": "the",
+    "en": 10.07,
+    "fin": 10.37
+   },
+   {
+    "t": "town",
+    "en": 10.37,
+    "fin": 10.69
+   },
+   {
+    "t": "in",
+    "en": 10.69,
+    "fin": 10.95
+   },
+   {
+    "t": "the",
+    "en": 10.95,
+    "fin": 11.09
+   },
+   {
+    "t": "afternoon.",
+    "en": 11.09,
+    "fin": 11.57
+   },
+   {
+    "t": "The",
+    "en": 12.28,
+    "fin": 12.42
+   },
+   {
+    "t": "Camino",
+    "en": 12.42,
+    "fin": 12.76
+   },
+   {
+    "t": "isn't",
+    "en": 12.76,
+    "fin": 13.22
+   },
+   {
+    "t": "only",
+    "en": 13.22,
+    "fin": 13.72
+   },
+   {
+    "t": "walking,",
+    "en": 13.72,
+    "fin": 14.52
+   },
+   {
+    "t": "it's",
+    "en": 14.82,
+    "fin": 15.46
+   },
+   {
+    "t": "also",
+    "en": 15.46,
+    "fin": 15.74
+   },
+   {
+    "t": "those",
+    "en": 15.74,
+    "fin": 16.04
+   },
+   {
+    "t": "afternoons.",
+    "en": 16.04,
+    "fin": 16.86
+   },
+   {
+    "t": "So",
+    "en": 17.3,
+    "fin": 17.54
+   },
+   {
+    "t": "Tui",
+    "en": 17.54,
+    "fin": 17.9
+   },
+   {
+    "t": "or",
+    "en": 17.9,
+    "fin": 18.42
+   },
+   {
+    "t": "Porto,",
+    "en": 18.42,
+    "fin": 18.98
+   },
+   {
+    "t": "tell",
+    "en": 19.14,
+    "fin": 19.34
+   },
+   {
+    "t": "us",
+    "en": 19.34,
+    "fin": 19.46
+   },
+   {
+    "t": "in",
+    "en": 19.46,
+    "fin": 19.6
+   },
+   {
+    "t": "the",
+    "en": 19.6,
+    "fin": 19.76
+   },
+   {
+    "t": "comments",
+    "en": 19.76,
+    "fin": 20.12
+   },
+   {
+    "t": "where",
+    "en": 20.12,
+    "fin": 20.5
+   },
+   {
+    "t": "you're",
+    "en": 20.5,
+    "fin": 20.8
+   },
+   {
+    "t": "from,",
+    "en": 20.8,
+    "fin": 21.14
+   },
+   {
+    "t": "which",
+    "en": 21.46,
+    "fin": 21.7
+   },
+   {
+    "t": "one",
+    "en": 21.7,
+    "fin": 21.96
+   },
+   {
+    "t": "you",
+    "en": 21.96,
+    "fin": 22.14
+   },
+   {
+    "t": "choose,",
+    "en": 22.14,
+    "fin": 22.74
+   },
+   {
+    "t": "and",
+    "en": 22.8,
+    "fin": 23.42
+   },
+   {
+    "t": "when",
+    "en": 23.42,
+    "fin": 23.72
+   },
+   {
+    "t": "you're",
+    "en": 23.72,
+    "fin": 24.04
+   },
+   {
+    "t": "thinking",
+    "en": 24.04,
+    "fin": 24.28
+   },
+   {
+    "t": "of",
+    "en": 24.28,
+    "fin": 24.5
+   },
+   {
+    "t": "going.",
+    "en": 24.5,
+    "fin": 24.82
+   },
+   {
+    "t": "We",
+    "en": 25.16,
+    "fin": 25.38
+   },
+   {
+    "t": "answer",
+    "en": 25.38,
+    "fin": 25.66
+   },
+   {
+    "t": "every",
+    "en": 25.66,
+    "fin": 26.0
+   },
+   {
+    "t": "single",
+    "en": 26.0,
+    "fin": 26.3
+   },
+   {
+    "t": "one.",
+    "en": 26.3,
+    "fin": 26.7
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 4.0,
+    "principal": "Start early",
+    "secundaria": "Best tip"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
   "id": "j19-gancho",
   "titulo": [
    "Portugal on one side,",
