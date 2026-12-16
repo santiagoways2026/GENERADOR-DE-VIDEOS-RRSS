@@ -7,8 +7,20 @@ import { CierreMarca, DURACION_CIERRE } from "../enero/CierreMarca";
 import { CartelaEntrada, SubtitulosKaraoke } from "../webinar/Estilo";
 import type { Voz } from "../enero/subtitulos";
 import { PeregrinoCirculo } from "./PeregrinoCirculo";
+import { DiaRodeado, Llenado, Nieve, SolMeses, Tachado, TuMes } from "./Animaciones";
+
+const ESCENAS: Record<string, React.FC<any>> = {
+  "peregrino-circulo": PeregrinoCirculo,
+  tachado: Tachado,
+  nieve: Nieve,
+  "sol-meses": SolMeses,
+  llenado: Llenado,
+  "dia-rodeado": DiaRodeado,
+  "tu-mes": TuMes,
+};
 import calendario from "../../public/habla/calendario-datos.json";
 import leyendas from "../../public/habla/leyendas-datos.json";
+import mejorEpoca from "../../public/habla/mejor-epoca-datos.json";
 
 /**
  * Piezas habladas a cámara: la toma ya cortada (cortar_toma.py), cartelas
@@ -25,7 +37,7 @@ export type DatosHabla = {
   planos: { src: string; ini: number; fin: number; encuadre?: string }[];
   cierre?: string;
   /** Ilustraciones animadas a pantalla completa. */
-  escenas?: { tipo: "peregrino-circulo"; ini: number; fin: number }[];
+  escenas?: { tipo: string; ini: number; fin: number; props?: Record<string, unknown> }[];
 };
 
 const Plano: React.FC<{ dura: number; src: string; encuadre?: string }> = ({ dura, src, encuadre }) => {
@@ -57,12 +69,15 @@ export const Habla: React.FC<{ datos: DatosHabla }> = ({ datos }) => (
         <Plano dura={s2f(p.fin) - s2f(p.ini)} src={p.src} encuadre={p.encuadre} />
       </Sequence>
     ))}
-    {(datos.escenas ?? []).map((e, j) => (
-      <Sequence key={`e${j}`} from={s2f(e.ini)} durationInFrames={s2f(e.fin) - s2f(e.ini)} name={`Escena ${j + 1}`}>
-        <PeregrinoCirculo />
-      </Sequence>
-    ))}
     <Velo fuerza={0.6} />
+    {(datos.escenas ?? []).map((e, j) => {
+      const Escena = ESCENAS[e.tipo];
+      return (
+        <Sequence key={`e${j}`} from={s2f(e.ini)} durationInFrames={s2f(e.fin) - s2f(e.ini)} name={`Escena ${e.tipo}`}>
+          <Escena {...(e.props ?? {})} />
+        </Sequence>
+      );
+    })}
     {datos.cartelas.map((c, j) => (
       <Sequence key={j} from={s2f(c.ini)} durationInFrames={s2f(c.fin) - s2f(c.ini)} name={`Cartela ${j + 1}`}>
         <CartelaEntrada texto={c.texto} hasta={s2f(c.fin) - s2f(c.ini)} tam={58} centrado arriba={250} />
@@ -75,7 +90,7 @@ export const Habla: React.FC<{ datos: DatosHabla }> = ({ datos }) => (
   </AbsoluteFill>
 );
 
-const PIEZAS = [{ ...calendario, id: "calendario" }, { ...leyendas, id: "leyendas" }] as unknown as DatosHabla[];
+const PIEZAS = [{ ...calendario, id: "calendario" }, { ...leyendas, id: "leyendas" }, { ...mejorEpoca, id: "mejor-epoca" }] as unknown as DatosHabla[];
 
 export const ComposicionesHabla: React.FC = () => (
   <>

@@ -1,0 +1,650 @@
+{
+ "voz": {
+  "duracion": 33.43,
+  "segmentos": [
+   {
+    "voz": "La mejor época para hacer el Camino no es el verano. Te lo explico.",
+    "clave": [],
+    "ini": 0.0,
+    "fin": 3.82,
+    "palabras": [
+     {
+      "t": "La",
+      "ini": 0.0,
+      "fin": 0.24
+     },
+     {
+      "t": "mejor",
+      "ini": 0.24,
+      "fin": 0.52
+     },
+     {
+      "t": "época",
+      "ini": 0.52,
+      "fin": 0.72
+     },
+     {
+      "t": "para",
+      "ini": 0.72,
+      "fin": 1.04
+     },
+     {
+      "t": "hacer",
+      "ini": 1.04,
+      "fin": 1.28
+     },
+     {
+      "t": "el",
+      "ini": 1.28,
+      "fin": 1.4
+     },
+     {
+      "t": "Camino",
+      "ini": 1.4,
+      "fin": 1.68
+     },
+     {
+      "t": "no",
+      "ini": 1.68,
+      "fin": 2.22
+     },
+     {
+      "t": "es",
+      "ini": 2.22,
+      "fin": 2.34
+     },
+     {
+      "t": "el",
+      "ini": 2.34,
+      "fin": 2.48
+     },
+     {
+      "t": "verano.",
+      "ini": 2.48,
+      "fin": 2.84
+     },
+     {
+      "t": "Te",
+      "ini": 3.14,
+      "fin": 3.34
+     },
+     {
+      "t": "lo",
+      "ini": 3.34,
+      "fin": 3.44
+     },
+     {
+      "t": "explico.",
+      "ini": 3.44,
+      "fin": 3.82
+     }
+    ]
+   },
+   {
+    "voz": "En invierno el Camino es tuyo. Silencio, niebla y casi nadie en los senderos.",
+    "clave": [],
+    "ini": 4.04,
+    "fin": 9.32,
+    "palabras": [
+     {
+      "t": "En",
+      "ini": 4.04,
+      "fin": 4.06
+     },
+     {
+      "t": "invierno",
+      "ini": 4.06,
+      "fin": 4.5
+     },
+     {
+      "t": "el",
+      "ini": 4.5,
+      "fin": 4.96
+     },
+     {
+      "t": "Camino",
+      "ini": 4.96,
+      "fin": 5.3
+     },
+     {
+      "t": "es",
+      "ini": 5.3,
+      "fin": 5.88
+     },
+     {
+      "t": "tuyo.",
+      "ini": 5.88,
+      "fin": 6.24
+     },
+     {
+      "t": "Silencio,",
+      "ini": 6.44,
+      "fin": 6.9
+     },
+     {
+      "t": "niebla",
+      "ini": 7.42,
+      "fin": 7.74
+     },
+     {
+      "t": "y",
+      "ini": 7.74,
+      "fin": 8.18
+     },
+     {
+      "t": "casi",
+      "ini": 8.18,
+      "fin": 8.36
+     },
+     {
+      "t": "nadie",
+      "ini": 8.36,
+      "fin": 8.66
+     },
+     {
+      "t": "en",
+      "ini": 8.66,
+      "fin": 8.8
+     },
+     {
+      "t": "los",
+      "ini": 8.8,
+      "fin": 8.86
+     },
+     {
+      "t": "senderos.",
+      "ini": 8.86,
+      "fin": 9.32
+     }
+    ]
+   },
+   {
+    "voz": "En marzo llega la primavera",
+    "clave": [],
+    "ini": 9.44,
+    "fin": 11.28,
+    "palabras": [
+     {
+      "t": "En",
+      "ini": 9.44,
+      "fin": 9.6
+     },
+     {
+      "t": "marzo",
+      "ini": 9.6,
+      "fin": 9.96
+     },
+     {
+      "t": "llega",
+      "ini": 9.96,
+      "fin": 10.54
+     },
+     {
+      "t": "la",
+      "ini": 10.54,
+      "fin": 10.72
+     },
+     {
+      "t": "primavera",
+      "ini": 10.72,
+      "fin": 11.28
+     }
+    ]
+   },
+   {
+    "voz": "y este año con la Semana Santa del Año Santo, del 21 al 28.",
+    "clave": [],
+    "ini": 11.28,
+    "fin": 15.2,
+    "palabras": [
+     {
+      "t": "y",
+      "ini": 11.28,
+      "fin": 11.44
+     },
+     {
+      "t": "este",
+      "ini": 11.44,
+      "fin": 11.68
+     },
+     {
+      "t": "año",
+      "ini": 11.68,
+      "fin": 11.98
+     },
+     {
+      "t": "con",
+      "ini": 11.98,
+      "fin": 12.4
+     },
+     {
+      "t": "la",
+      "ini": 12.4,
+      "fin": 12.5
+     },
+     {
+      "t": "Semana",
+      "ini": 12.5,
+      "fin": 12.82
+     },
+     {
+      "t": "Santa",
+      "ini": 12.82,
+      "fin": 13.12
+     },
+     {
+      "t": "del",
+      "ini": 13.12,
+      "fin": 13.4
+     },
+     {
+      "t": "Año",
+      "ini": 13.4,
+      "fin": 13.6
+     },
+     {
+      "t": "Santo,",
+      "ini": 13.6,
+      "fin": 13.94
+     },
+     {
+      "t": "del",
+      "ini": 14.16,
+      "fin": 14.34
+     },
+     {
+      "t": "21",
+      "ini": 14.34,
+      "fin": 14.78
+     },
+     {
+      "t": "al",
+      "ini": 14.78,
+      "fin": 14.9
+     },
+     {
+      "t": "28.",
+      "ini": 14.9,
+      "fin": 15.2
+     }
+    ]
+   },
+   {
+    "voz": "Mayo y junio son mis favoritos. Buen tiempo y días largos.",
+    "clave": [],
+    "ini": 15.62,
+    "fin": 19.28,
+    "palabras": [
+     {
+      "t": "Mayo",
+      "ini": 15.62,
+      "fin": 15.82
+     },
+     {
+      "t": "y",
+      "ini": 15.82,
+      "fin": 15.94
+     },
+     {
+      "t": "junio",
+      "ini": 15.94,
+      "fin": 16.24
+     },
+     {
+      "t": "son",
+      "ini": 16.24,
+      "fin": 16.52
+     },
+     {
+      "t": "mis",
+      "ini": 16.52,
+      "fin": 16.68
+     },
+     {
+      "t": "favoritos.",
+      "ini": 16.68,
+      "fin": 17.18
+     },
+     {
+      "t": "Buen",
+      "ini": 17.68,
+      "fin": 17.92
+     },
+     {
+      "t": "tiempo",
+      "ini": 17.92,
+      "fin": 18.26
+     },
+     {
+      "t": "y",
+      "ini": 18.26,
+      "fin": 18.6
+     },
+     {
+      "t": "días",
+      "ini": 18.6,
+      "fin": 18.82
+     },
+     {
+      "t": "largos.",
+      "ini": 18.82,
+      "fin": 19.28
+     }
+    ]
+   },
+   {
+    "voz": "Eso sí, mayo, junio y septiembre son los primeros meses en llenarse y",
+    "clave": [],
+    "ini": 19.36,
+    "fin": 24.16,
+    "palabras": [
+     {
+      "t": "Eso",
+      "ini": 19.36,
+      "fin": 19.6
+     },
+     {
+      "t": "sí,",
+      "ini": 19.6,
+      "fin": 19.8
+     },
+     {
+      "t": "mayo,",
+      "ini": 20.26,
+      "fin": 20.46
+     },
+     {
+      "t": "junio",
+      "ini": 20.76,
+      "fin": 21.08
+     },
+     {
+      "t": "y",
+      "ini": 21.08,
+      "fin": 21.3
+     },
+     {
+      "t": "septiembre",
+      "ini": 21.3,
+      "fin": 21.86
+     },
+     {
+      "t": "son",
+      "ini": 21.86,
+      "fin": 22.5
+     },
+     {
+      "t": "los",
+      "ini": 22.5,
+      "fin": 22.64
+     },
+     {
+      "t": "primeros",
+      "ini": 22.64,
+      "fin": 23.04
+     },
+     {
+      "t": "meses",
+      "ini": 23.04,
+      "fin": 23.18
+     },
+     {
+      "t": "en",
+      "ini": 23.18,
+      "fin": 23.46
+     },
+     {
+      "t": "llenarse",
+      "ini": 23.46,
+      "fin": 23.78
+     },
+     {
+      "t": "y",
+      "ini": 23.78,
+      "fin": 24.16
+     }
+    ]
+   },
+   {
+    "voz": "en julio el 25 cae en domingo, el día grande del Año Santo.",
+    "clave": [],
+    "ini": 24.16,
+    "fin": 28.64,
+    "palabras": [
+     {
+      "t": "en",
+      "ini": 24.16,
+      "fin": 24.28
+     },
+     {
+      "t": "julio",
+      "ini": 24.28,
+      "fin": 24.98
+     },
+     {
+      "t": "el",
+      "ini": 24.98,
+      "fin": 25.16
+     },
+     {
+      "t": "25",
+      "ini": 25.16,
+      "fin": 25.66
+     },
+     {
+      "t": "cae",
+      "ini": 25.66,
+      "fin": 26.36
+     },
+     {
+      "t": "en",
+      "ini": 26.36,
+      "fin": 26.46
+     },
+     {
+      "t": "domingo,",
+      "ini": 26.46,
+      "fin": 26.84
+     },
+     {
+      "t": "el",
+      "ini": 27.28,
+      "fin": 27.36
+     },
+     {
+      "t": "día",
+      "ini": 27.36,
+      "fin": 27.56
+     },
+     {
+      "t": "grande",
+      "ini": 27.56,
+      "fin": 27.88
+     },
+     {
+      "t": "del",
+      "ini": 27.88,
+      "fin": 28.1
+     },
+     {
+      "t": "Año",
+      "ini": 28.1,
+      "fin": 28.3
+     },
+     {
+      "t": "Santo.",
+      "ini": 28.3,
+      "fin": 28.64
+     }
+    ]
+   },
+   {
+    "voz": "Guárdalo y dime en comentarios. ¿Cuál es tu mes?",
+    "clave": [],
+    "ini": 28.64,
+    "fin": 31.1,
+    "palabras": [
+     {
+      "t": "Guárdalo",
+      "ini": 28.64,
+      "fin": 29.24
+     },
+     {
+      "t": "y",
+      "ini": 29.24,
+      "fin": 29.42
+     },
+     {
+      "t": "dime",
+      "ini": 29.42,
+      "fin": 29.54
+     },
+     {
+      "t": "en",
+      "ini": 29.54,
+      "fin": 29.68
+     },
+     {
+      "t": "comentarios.",
+      "ini": 29.68,
+      "fin": 30.12
+     },
+     {
+      "t": "¿Cuál",
+      "ini": 30.52,
+      "fin": 30.74
+     },
+     {
+      "t": "es",
+      "ini": 30.74,
+      "fin": 30.86
+     },
+     {
+      "t": "tu",
+      "ini": 30.86,
+      "fin": 30.94
+     },
+     {
+      "t": "mes?",
+      "ini": 30.94,
+      "fin": 31.1
+     }
+    ]
+   },
+   {
+    "voz": "¡Buen Camino!",
+    "clave": [],
+    "ini": 31.42,
+    "fin": 31.76,
+    "palabras": [
+     {
+      "t": "¡Buen",
+      "ini": 31.42,
+      "fin": 31.58
+     },
+     {
+      "t": "Camino!",
+      "ini": 31.58,
+      "fin": 31.76
+     }
+    ]
+   }
+  ]
+ },
+ "cierre": "¡Síguenos!",
+ "cartelas": [
+  {
+   "texto": "[Invierno]\nel Camino es tuyo",
+   "ini": 4.0,
+   "fin": 9.35
+  },
+  {
+   "texto": "[Marzo]\nllega la primavera",
+   "ini": 9.45,
+   "fin": 12.3
+  },
+  {
+   "texto": "Semana Santa\n[21 al 28 de marzo]",
+   "ini": 12.35,
+   "fin": 15.5
+  }
+ ],
+ "planos": [
+  {
+   "src": "enero/clips/vertical-v08.mp4",
+   "ini": 3.65,
+   "fin": 9.7
+  },
+  {
+   "src": "enero/clips/vertical-v196.mp4",
+   "ini": 9.5,
+   "fin": 15.75
+  },
+  {
+   "src": "enero/clips/vertical-v190.mp4",
+   "ini": 23.7,
+   "fin": 29.0
+  }
+ ],
+ "escenas": [
+  {
+   "tipo": "tachado",
+   "ini": 0.0,
+   "fin": 3.85,
+   "props": {
+    "antes": "La mejor época no es",
+    "palabra": "el verano"
+   }
+  },
+  {
+   "tipo": "nieve",
+   "ini": 3.8,
+   "fin": 9.6
+  },
+  {
+   "tipo": "sol-meses",
+   "ini": 15.6,
+   "fin": 19.2,
+   "props": {
+    "meses": [
+     "MAYO",
+     "JUNIO"
+    ]
+   }
+  },
+  {
+   "tipo": "llenado",
+   "ini": 19.05,
+   "fin": 24.0,
+   "props": {
+    "titulo": "Los primeros\nen llenarse",
+    "meses": [
+     "Mayo",
+     "Junio",
+     "Septiembre"
+    ]
+   }
+  },
+  {
+   "tipo": "dia-rodeado",
+   "ini": 24.0,
+   "fin": 28.9,
+   "props": {
+    "mes": "Julio 2027",
+    "dia": 25,
+    "primerDia": 3,
+    "dias": 31,
+    "nota": "Día del Apóstol en domingo"
+   }
+  },
+  {
+   "tipo": "tu-mes",
+   "ini": 28.75,
+   "fin": 33.9,
+   "props": {
+    "arriba": "Guárdalo",
+    "pregunta": "¿Cuál es tu mes?"
+   }
+  }
+ ]
+}
