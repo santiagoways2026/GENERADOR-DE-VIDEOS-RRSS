@@ -640,7 +640,7 @@
   {
    "tipo": "tu-mes",
    "ini": 28.75,
-   "fin": 33.9,
+   "fin": 34.5,
    "props": {
     "arriba": "Guárdalo",
     "pregunta": "¿Cuál es tu mes?"
