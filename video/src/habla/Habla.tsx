@@ -21,6 +21,7 @@ const ESCENAS: Record<string, React.FC<any>> = {
 import calendario from "../../public/habla/calendario-datos.json";
 import leyendas from "../../public/habla/leyendas-datos.json";
 import mejorEpoca from "../../public/habla/mejor-epoca-datos.json";
+import mejorEpocaEn from "../../public/habla/mejor-epoca-en-datos.json";
 
 /**
  * Piezas habladas a cámara: la toma ya cortada (cortar_toma.py), cartelas
@@ -102,7 +103,7 @@ export const Habla: React.FC<{ datos: DatosHabla }> = ({ datos }) => (
   </AbsoluteFill>
 );
 
-const PIEZAS = [{ ...calendario, id: "calendario" }, { ...leyendas, id: "leyendas" }, { ...mejorEpoca, id: "mejor-epoca" }] as unknown as DatosHabla[];
+const PIEZAS = [{ ...calendario, id: "calendario" }, { ...leyendas, id: "leyendas" }, { ...mejorEpoca, id: "mejor-epoca" }, { ...mejorEpocaEn, id: "mejor-epoca-en" }] as unknown as DatosHabla[];
 
 export const ComposicionesHabla: React.FC = () => (
   <>

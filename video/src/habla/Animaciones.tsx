@@ -125,8 +125,8 @@ export const Llenado: React.FC<{ titulo: string; meses: string[] }> = ({ titulo,
 };
 
 /** Tarjeta de calendario con el día rodeado a mano. */
-export const DiaRodeado: React.FC<{ mes: string; dia: number; primerDia: number; dias: number; nota: string }> = ({
-  mes, dia, primerDia, dias, nota,
+export const DiaRodeado: React.FC<{ mes: string; dia: number; primerDia: number; dias: number; nota: string; semana?: string[] }> = ({
+  mes, dia, primerDia, dias, nota, semana = ["L", "M", "X", "J", "V", "S", "D"],
 }) => {
   const { f, o, t } = useEntrada();
   const traza = interpolate(f, [22, 44], [0, 1], { ...cl, easing: ease });
@@ -136,8 +136,8 @@ export const DiaRodeado: React.FC<{ mes: string; dia: number; primerDia: number;
       <div style={{ backgroundColor: c.blanco, borderRadius: 22, padding: "26px 30px", boxShadow: sombra, transform: `translateY(${(1 - t) * 30}px) rotate(-2deg)`, width: 600 }}>
         <div style={{ fontSize: 46, fontWeight: 800, color: c.verdeOscuro, marginBottom: 12 }}>{mes}</div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(7, 1fr)", rowGap: 8, textAlign: "center" }}>
-          {["L", "M", "X", "J", "V", "S", "D"].map((d) => (
-            <div key={d} style={{ fontSize: 24, fontWeight: 800, color: d === "D" ? c.verde : "#8A8A86" }}>{d}</div>
+          {semana.map((d, k) => (
+            <div key={k} style={{ fontSize: 24, fontWeight: 800, color: k === 6 ? c.verde : "#8A8A86" }}>{d}</div>
           ))}
           {celdas.map((n, i) => (
             <div key={i} style={{ position: "relative", fontSize: 30, fontWeight: n === dia ? 800 : 600, color: n === dia ? c.grafito : "#55554F", height: 46, lineHeight: "46px" }}>
@@ -157,9 +157,12 @@ export const DiaRodeado: React.FC<{ mes: string; dia: number; primerDia: number;
 };
 
 /** Pantalla final: guárdalo y los doce meses saltando para elegir. */
-export const TuMes: React.FC<{ arriba: string; pregunta: string }> = ({ arriba, pregunta }) => {
+export const TuMes: React.FC<{ arriba: string; pregunta: string; meses?: string[] }> = ({
+  arriba,
+  pregunta,
+  meses = ["ENE", "FEB", "MAR", "ABR", "MAY", "JUN", "JUL", "AGO", "SEP", "OCT", "NOV", "DIC"],
+}) => {
   const { f, o, t } = useEntrada();
-  const meses = ["ENE", "FEB", "MAR", "ABR", "MAY", "JUN", "JUL", "AGO", "SEP", "OCT", "NOV", "DIC"];
   const foco = Math.floor(f / 5) % 12;
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: c.verde, alignItems: "center", fontFamily: fuente }}>

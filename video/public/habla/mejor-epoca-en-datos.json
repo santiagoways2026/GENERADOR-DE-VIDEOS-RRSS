@@ -1,0 +1,649 @@
+{
+ "voz": {
+  "duracion": 30.95,
+  "segmentos": [
+   {
+    "voz": "This is your sign to walk the Camino in 2027,",
+    "clave": [],
+    "ini": 0.0,
+    "fin": 2.58,
+    "palabras": [
+     {
+      "t": "This",
+      "ini": 0.0,
+      "fin": 0.2
+     },
+     {
+      "t": "is",
+      "ini": 0.2,
+      "fin": 0.32
+     },
+     {
+      "t": "your",
+      "ini": 0.32,
+      "fin": 0.44
+     },
+     {
+      "t": "sign",
+      "ini": 0.44,
+      "fin": 0.74
+     },
+     {
+      "t": "to",
+      "ini": 0.74,
+      "fin": 0.98
+     },
+     {
+      "t": "walk",
+      "ini": 0.98,
+      "fin": 1.14
+     },
+     {
+      "t": "the",
+      "ini": 1.14,
+      "fin": 1.3
+     },
+     {
+      "t": "Camino",
+      "ini": 1.3,
+      "fin": 1.58
+     },
+     {
+      "t": "in",
+      "ini": 1.58,
+      "fin": 1.74
+     },
+     {
+      "t": "2027,",
+      "ini": 1.74,
+      "fin": 2.58
+     }
+    ]
+   },
+   {
+    "voz": "but which month?",
+    "clave": [],
+    "ini": 2.82,
+    "fin": 3.86,
+    "palabras": [
+     {
+      "t": "but",
+      "ini": 2.82,
+      "fin": 3.18
+     },
+     {
+      "t": "which",
+      "ini": 3.18,
+      "fin": 3.6
+     },
+     {
+      "t": "month?",
+      "ini": 3.6,
+      "fin": 3.86
+     }
+    ]
+   },
+   {
+    "voz": "Winter, quiet trails, misty forests,",
+    "clave": [],
+    "ini": 4.24,
+    "fin": 6.84,
+    "palabras": [
+     {
+      "t": "Winter,",
+      "ini": 4.24,
+      "fin": 4.4
+     },
+     {
+      "t": "quiet",
+      "ini": 4.9,
+      "fin": 5.24
+     },
+     {
+      "t": "trails,",
+      "ini": 5.24,
+      "fin": 5.66
+     },
+     {
+      "t": "misty",
+      "ini": 6.12,
+      "fin": 6.56
+     },
+     {
+      "t": "forests,",
+      "ini": 6.56,
+      "fin": 6.84
+     }
+    ]
+   },
+   {
+    "voz": "and the Camino almost to yourself.",
+    "clave": [],
+    "ini": 7.14,
+    "fin": 8.94,
+    "palabras": [
+     {
+      "t": "and",
+      "ini": 7.14,
+      "fin": 7.22
+     },
+     {
+      "t": "the",
+      "ini": 7.22,
+      "fin": 7.36
+     },
+     {
+      "t": "Camino",
+      "ini": 7.36,
+      "fin": 7.72
+     },
+     {
+      "t": "almost",
+      "ini": 7.72,
+      "fin": 8.3
+     },
+     {
+      "t": "to",
+      "ini": 8.3,
+      "fin": 8.54
+     },
+     {
+      "t": "yourself.",
+      "ini": 8.54,
+      "fin": 8.94
+     }
+    ]
+   },
+   {
+    "voz": "March, spring arrives, and Easter in the Holy Year falls on March 28th.",
+    "clave": [],
+    "ini": 9.22,
+    "fin": 15.06,
+    "palabras": [
+     {
+      "t": "March,",
+      "ini": 9.22,
+      "fin": 9.38
+     },
+     {
+      "t": "spring",
+      "ini": 9.72,
+      "fin": 10.06
+     },
+     {
+      "t": "arrives,",
+      "ini": 10.06,
+      "fin": 10.66
+     },
+     {
+      "t": "and",
+      "ini": 11.28,
+      "fin": 11.4
+     },
+     {
+      "t": "Easter",
+      "ini": 11.4,
+      "fin": 11.8
+     },
+     {
+      "t": "in",
+      "ini": 11.8,
+      "fin": 12.42
+     },
+     {
+      "t": "the",
+      "ini": 12.42,
+      "fin": 12.56
+     },
+     {
+      "t": "Holy",
+      "ini": 12.56,
+      "fin": 12.8
+     },
+     {
+      "t": "Year",
+      "ini": 12.8,
+      "fin": 13.14
+     },
+     {
+      "t": "falls",
+      "ini": 13.14,
+      "fin": 13.54
+     },
+     {
+      "t": "on",
+      "ini": 13.54,
+      "fin": 13.88
+     },
+     {
+      "t": "March",
+      "ini": 13.88,
+      "fin": 14.1
+     },
+     {
+      "t": "28th.",
+      "ini": 14.1,
+      "fin": 15.06
+     }
+    ]
+   },
+   {
+    "voz": "May and June are long days and perfect weather,",
+    "clave": [],
+    "ini": 15.1,
+    "fin": 18.24,
+    "palabras": [
+     {
+      "t": "May",
+      "ini": 15.1,
+      "fin": 15.32
+     },
+     {
+      "t": "and",
+      "ini": 15.32,
+      "fin": 15.58
+     },
+     {
+      "t": "June",
+      "ini": 15.58,
+      "fin": 15.86
+     },
+     {
+      "t": "are",
+      "ini": 15.86,
+      "fin": 16.38
+     },
+     {
+      "t": "long",
+      "ini": 16.38,
+      "fin": 16.76
+     },
+     {
+      "t": "days",
+      "ini": 16.76,
+      "fin": 17.08
+     },
+     {
+      "t": "and",
+      "ini": 17.08,
+      "fin": 17.46
+     },
+     {
+      "t": "perfect",
+      "ini": 17.46,
+      "fin": 17.86
+     },
+     {
+      "t": "weather,",
+      "ini": 17.86,
+      "fin": 18.24
+     }
+    ]
+   },
+   {
+    "voz": "but just so you know,",
+    "clave": [],
+    "ini": 18.4,
+    "fin": 19.12,
+    "palabras": [
+     {
+      "t": "but",
+      "ini": 18.4,
+      "fin": 18.48
+     },
+     {
+      "t": "just",
+      "ini": 18.48,
+      "fin": 18.64
+     },
+     {
+      "t": "so",
+      "ini": 18.64,
+      "fin": 18.84
+     },
+     {
+      "t": "you",
+      "ini": 18.84,
+      "fin": 18.92
+     },
+     {
+      "t": "know,",
+      "ini": 18.92,
+      "fin": 19.12
+     }
+    ]
+   },
+   {
+    "voz": "May and June are the fastest months to fill up.",
+    "clave": [],
+    "ini": 19.56,
+    "fin": 22.16,
+    "palabras": [
+     {
+      "t": "May",
+      "ini": 19.56,
+      "fin": 19.72
+     },
+     {
+      "t": "and",
+      "ini": 19.72,
+      "fin": 20.0
+     },
+     {
+      "t": "June",
+      "ini": 20.0,
+      "fin": 20.3
+     },
+     {
+      "t": "are",
+      "ini": 20.3,
+      "fin": 20.68
+     },
+     {
+      "t": "the",
+      "ini": 20.68,
+      "fin": 20.82
+     },
+     {
+      "t": "fastest",
+      "ini": 20.82,
+      "fin": 21.16
+     },
+     {
+      "t": "months",
+      "ini": 21.16,
+      "fin": 21.52
+     },
+     {
+      "t": "to",
+      "ini": 21.52,
+      "fin": 21.78
+     },
+     {
+      "t": "fill",
+      "ini": 21.78,
+      "fin": 21.98
+     },
+     {
+      "t": "up.",
+      "ini": 21.98,
+      "fin": 22.16
+     }
+    ]
+   },
+   {
+    "voz": "July, July 25th falls on a Sunday,",
+    "clave": [],
+    "ini": 22.44,
+    "fin": 25.42,
+    "palabras": [
+     {
+      "t": "July,",
+      "ini": 22.44,
+      "fin": 22.76
+     },
+     {
+      "t": "July",
+      "ini": 23.26,
+      "fin": 23.6
+     },
+     {
+      "t": "25th",
+      "ini": 23.6,
+      "fin": 24.4
+     },
+     {
+      "t": "falls",
+      "ini": 24.4,
+      "fin": 24.66
+     },
+     {
+      "t": "on",
+      "ini": 24.66,
+      "fin": 25.04
+     },
+     {
+      "t": "a",
+      "ini": 25.04,
+      "fin": 25.16
+     },
+     {
+      "t": "Sunday,",
+      "ini": 25.16,
+      "fin": 25.42
+     }
+    ]
+   },
+   {
+    "voz": "the biggest day of the Holy Year.",
+    "clave": [],
+    "ini": 25.8,
+    "fin": 27.68,
+    "palabras": [
+     {
+      "t": "the",
+      "ini": 25.8,
+      "fin": 26.02
+     },
+     {
+      "t": "biggest",
+      "ini": 26.02,
+      "fin": 26.26
+     },
+     {
+      "t": "day",
+      "ini": 26.26,
+      "fin": 26.62
+     },
+     {
+      "t": "of",
+      "ini": 26.62,
+      "fin": 26.86
+     },
+     {
+      "t": "the",
+      "ini": 26.86,
+      "fin": 26.98
+     },
+     {
+      "t": "Holy",
+      "ini": 26.98,
+      "fin": 27.3
+     },
+     {
+      "t": "Year.",
+      "ini": 27.3,
+      "fin": 27.68
+     }
+    ]
+   },
+   {
+    "voz": "Send this to the person you will walk with and tell me your month.",
+    "clave": [],
+    "ini": 27.82,
+    "fin": 30.8,
+    "palabras": [
+     {
+      "t": "Send",
+      "ini": 27.82,
+      "fin": 28.02
+     },
+     {
+      "t": "this",
+      "ini": 28.02,
+      "fin": 28.22
+     },
+     {
+      "t": "to",
+      "ini": 28.22,
+      "fin": 28.36
+     },
+     {
+      "t": "the",
+      "ini": 28.36,
+      "fin": 28.46
+     },
+     {
+      "t": "person",
+      "ini": 28.46,
+      "fin": 28.76
+     },
+     {
+      "t": "you",
+      "ini": 28.76,
+      "fin": 29.06
+     },
+     {
+      "t": "will",
+      "ini": 29.06,
+      "fin": 29.22
+     },
+     {
+      "t": "walk",
+      "ini": 29.22,
+      "fin": 29.52
+     },
+     {
+      "t": "with",
+      "ini": 29.52,
+      "fin": 29.74
+     },
+     {
+      "t": "and",
+      "ini": 29.74,
+      "fin": 30.16
+     },
+     {
+      "t": "tell",
+      "ini": 30.16,
+      "fin": 30.36
+     },
+     {
+      "t": "me",
+      "ini": 30.36,
+      "fin": 30.52
+     },
+     {
+      "t": "your",
+      "ini": 30.52,
+      "fin": 30.64
+     },
+     {
+      "t": "month.",
+      "ini": 30.64,
+      "fin": 30.8
+     }
+    ]
+   }
+  ]
+ },
+ "etiqueta": "HOLY YEAR 2027",
+ "cartelas": [
+  {
+   "texto": "Your sign to walk\nthe Camino in [2027]",
+   "ini": 0,
+   "fin": 4.0
+  },
+  {
+   "texto": "[Winter]\nthe Camino is yours",
+   "ini": 4.2,
+   "fin": 9.0
+  },
+  {
+   "texto": "[March]\nspring arrives",
+   "ini": 9.2,
+   "fin": 11.2
+  },
+  {
+   "texto": "Easter Sunday\n[March 28]",
+   "ini": 11.3,
+   "fin": 15.0
+  }
+ ],
+ "planos": [
+  {
+   "src": "enero/clips/vertical-v08.mp4",
+   "ini": 3.8,
+   "fin": 9.4
+  },
+  {
+   "src": "enero/clips/vertical-v196.mp4",
+   "ini": 9.1,
+   "fin": 15.3
+  }
+ ],
+ "escenas": [
+  {
+   "tipo": "nieve",
+   "ini": 3.9,
+   "fin": 9.2
+  },
+  {
+   "tipo": "sol-meses",
+   "ini": 15.0,
+   "fin": 18.7,
+   "props": {
+    "meses": [
+     "MAY",
+     "JUNE"
+    ]
+   }
+  },
+  {
+   "tipo": "llenado",
+   "ini": 18.55,
+   "fin": 22.6,
+   "props": {
+    "titulo": "The first\nto fill up",
+    "meses": [
+     "May",
+     "June"
+    ]
+   }
+  },
+  {
+   "tipo": "dia-rodeado",
+   "ini": 22.45,
+   "fin": 27.95,
+   "props": {
+    "mes": "July 2027",
+    "dia": 25,
+    "primerDia": 3,
+    "dias": 31,
+    "nota": "Apostle's Day on a Sunday",
+    "semana": [
+     "M",
+     "T",
+     "W",
+     "T",
+     "F",
+     "S",
+     "S"
+    ]
+   }
+  },
+  {
+   "tipo": "tu-mes",
+   "ini": 27.75,
+   "fin": 32.0,
+   "props": {
+    "arriba": "Save this",
+    "pregunta": "Which month is yours?",
+    "meses": [
+     "JAN",
+     "FEB",
+     "MAR",
+     "APR",
+     "MAY",
+     "JUN",
+     "JUL",
+     "AUG",
+     "SEP",
+     "OCT",
+     "NOV",
+     "DEC"
+    ]
+   }
+  }
+ ]
+}
