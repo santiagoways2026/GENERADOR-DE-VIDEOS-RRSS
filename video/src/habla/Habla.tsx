@@ -59,6 +59,12 @@ const Plano: React.FC<{ dura: number; src: string; encuadre?: string; velocidad?
   );
 };
 
+/** Mientras está el titular (o la escena de apertura) no hay subtítulos: empiezan cuando se va. */
+const sinTitulo = (d: DatosHabla): Voz => {
+  const titular = d.cartelas.find((c) => c.ini === 0)?.fin ?? (d.escenas ?? []).find((e) => e.ini === 0)?.fin ?? 0;
+  return { ...d.voz, segmentos: d.voz.segmentos.filter((s) => s.ini >= titular - 0.1) };
+};
+
 export const Habla: React.FC<{ datos: DatosHabla }> = ({ datos }) => (
   <AbsoluteFill style={{ backgroundColor: "#2E2E2D", fontFamily: fuente }}>
     <OffthreadVideo
@@ -89,7 +95,7 @@ export const Habla: React.FC<{ datos: DatosHabla }> = ({ datos }) => (
         )}
       </Sequence>
     ))}
-    <SubtitulosKaraoke voz={datos.voz} arriba={1240} tam={54} />
+    <SubtitulosKaraoke voz={sinTitulo(datos)} arriba={1240} tam={54} />
     <Sequence from={s2f(datos.voz.duracion + 0.4)} name="Cierre de marca">
       <CierreMarca {...(datos.cierre ? { texto: datos.cierre } : {})} />
     </Sequence>
