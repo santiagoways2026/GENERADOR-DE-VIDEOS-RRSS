@@ -1,0 +1,1459 @@
+{
+ "id": "v4-guia",
+ "base": "s4/base.mp4",
+ "intro": 3,
+ "total": 749.03,
+ "cola": 5.0,
+ "titulo": [
+  "Camino de Santiago",
+  "the complete guide"
+ ],
+ "piezas": [
+  {
+   "tipo": "recurso",
+   "en": 4.44,
+   "dur": 3.68,
+   "src": "s2/b/santiago-plaza-obradoiro-gente-abrazandose.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "recurso",
+   "en": 10.48,
+   "dur": 0.88,
+   "src": "brutos/interior-velas.mp4",
+   "desde": 0.0,
+   "ventana": "h",
+   "tamano": 0.8,
+   "fijo": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 11.36,
+   "dur": 1.02,
+   "src": "s4/r/yt-subida.mp4",
+   "desde": 0.0,
+   "ventana": "h",
+   "tamano": 0.8,
+   "fijo": true,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 12.38,
+   "dur": 1.9,
+   "src": "brutos/contraluz.mp4",
+   "desde": 0.0,
+   "velocidad": 0.728,
+   "ventana": "h",
+   "tamano": 0.8,
+   "fijo": true,
+   "sinEntrada": true
+  },
+  {
+   "tipo": "lista",
+   "en": 18.84,
+   "dur": 12.16,
+   "titulo": "In this guide",
+   "items": [
+    [
+     "Choosing your route",
+     0.4
+    ],
+    [
+     "How many days you need",
+     2.22
+    ],
+    [
+     "The 2027 Holy Year",
+     4.82
+    ],
+    [
+     "Common mistakes",
+     8.54
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 18.89,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 33.4,
+   "dur": 3.04,
+   "src": "s4/r/yt-grupo-amanecer.mp4",
+   "desde": 0.0,
+   "velocidad": 0.681,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 36.04,
+   "dur": 2.4,
+   "src": "s2/b/capiteles-portico.mp4",
+   "desde": 0.0,
+   "velocidad": 0.674
+  },
+  {
+   "tipo": "recurso",
+   "en": 43.64,
+   "dur": 2.54,
+   "src": "brutos/catedral-a.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "recurso",
+   "en": 47.62,
+   "dur": 1.72,
+   "src": "brutos/camino-abierto.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "recurso",
+   "en": 51.58,
+   "dur": 2.03,
+   "src": "brutos/iglesia-exterior.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "recurso",
+   "en": 59.12,
+   "dur": 1.72,
+   "src": "brutos/grupo-mimosas.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 61.22,
+   "dur": 1.77,
+   "src": "brutos/escaleras.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 63.1,
+   "dur": 1.26,
+   "src": "s4/r/yt-gaiteros.mp4",
+   "desde": 0.0,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 64.36,
+   "dur": 1.41,
+   "src": "brutos/brazos-alto.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65,
+   "sinEntrada": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 75.2,
+   "dur": 2.59,
+   "src": "s4/r/yt-pareja-mayor.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "recurso",
+   "en": 80.98,
+   "dur": 2.54,
+   "src": "brutos/compostela.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "dato",
+   "en": 87.22,
+   "dur": 6.0,
+   "antetitulo": "The Compostela",
+   "cifra": "100 km",
+   "texto": "the minimum on foot, with two stamps a day"
+  },
+  {
+   "tipo": "sonido",
+   "en": 87.27,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 91.68,
+   "dur": 1.56,
+   "src": "brutos/credencial.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "recurso",
+   "en": 98.34,
+   "dur": 1.86,
+   "src": "s2/b/sellando-credencial.mp4",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 99.8,
+   "dur": 2.38,
+   "src": "brutos/manos-sellando.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "recurso",
+   "en": 114.58,
+   "dur": 1.86,
+   "src": "brutos/piernas.mp4",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "sonido",
+   "en": 115.89,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 116.04,
+   "dur": 14.02,
+   "src": "s4/m/generico.mp4",
+   "desde": 0.0,
+   "velocidad": 1.264,
+   "mapa": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "sonido",
+   "en": 129.51,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 129.66,
+   "dur": 14.55,
+   "src": "s4/m/frances.mp4",
+   "desde": 0.0,
+   "velocidad": 1.412,
+   "mapa": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 143.81,
+   "dur": 3.0,
+   "src": "s4/r/yt-burgos.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "dos",
+   "en": 149.92,
+   "dur": 7.5,
+   "opciones": [
+    {
+     "titulo": "Saint-Jean",
+     "lineas": [
+      "Around 763 km",
+      "Just over a month"
+     ]
+    },
+    {
+     "titulo": "Sarria",
+     "lineas": [
+      "Around 111 km",
+      "About a week"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 149.97,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 157.56,
+   "dur": 3.2,
+   "src": "s2/b/211.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "sonido",
+   "en": 162.75,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 162.9,
+   "dur": 14.21,
+   "src": "s4/m/portugues.mp4",
+   "desde": 0.0,
+   "velocidad": 1.446,
+   "mapa": true
+  },
+  {
+   "tipo": "dos",
+   "en": 177.26,
+   "dur": 5.64,
+   "opciones": [
+    {
+     "titulo": "Porto",
+     "lineas": [
+      "Around 240 km",
+      "Or from Lisbon"
+     ]
+    },
+    {
+     "titulo": "Tui",
+     "lineas": [
+      "Around 120 km",
+      "On the Spanish border"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 177.31,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "sonido",
+   "en": 182.85,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 183.0,
+   "dur": 12.09,
+   "src": "s4/m/costa.mp4",
+   "desde": 0.0,
+   "velocidad": 1.7,
+   "mapa": true
+  },
+  {
+   "tipo": "banda",
+   "en": 195.24,
+   "dur": 2.8,
+   "antetitulo": "Portuguese Coastal Way",
+   "titulo": "Porto or Baiona",
+   "texto": "Beaches and fishing villages"
+  },
+  {
+   "tipo": "sonido",
+   "en": 195.29,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "sonido",
+   "en": 197.93,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 198.08,
+   "dur": 10.69,
+   "src": "s4/m/ingles.mp4",
+   "desde": 0.0,
+   "velocidad": 1.922,
+   "mapa": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 208.37,
+   "dur": 1.21,
+   "src": "brutos/tunel-vegetacion.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "dato",
+   "en": 211.86,
+   "dur": 3.8,
+   "antetitulo": "English Way",
+   "cifra": "115 km",
+   "texto": "From Ferrol: short and quiet"
+  },
+  {
+   "tipo": "sonido",
+   "en": 211.91,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "sonido",
+   "en": 215.55,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 215.7,
+   "dur": 11.57,
+   "src": "s4/m/norte.mp4",
+   "desde": 0.0,
+   "velocidad": 1.776,
+   "mapa": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 227.42,
+   "dur": 2.5,
+   "src": "hilary1v/playas-acantilados.mp4",
+   "desde": 0.0,
+   "ventana": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 229.92,
+   "dur": 1.87,
+   "src": "brutos/vieiras.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "dato",
+   "en": 230.92,
+   "dur": 8.0,
+   "antetitulo": "Northern Way",
+   "cifra": "824 km",
+   "texto": "From Irún: coast and mountains"
+  },
+  {
+   "tipo": "sonido",
+   "en": 230.97,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "sonido",
+   "en": 239.15,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 239.3,
+   "dur": 13.49,
+   "src": "s4/m/primitivo.mp4",
+   "desde": 0.0,
+   "velocidad": 1.523,
+   "mapa": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 252.39,
+   "dur": 3.31,
+   "src": "s4/r/yt-sendero-monte.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "dato",
+   "en": 257.72,
+   "dur": 3.64,
+   "antetitulo": "Primitive Way",
+   "cifra": "316 km",
+   "texto": "From Oviedo: mountains"
+  },
+  {
+   "tipo": "sonido",
+   "en": 257.77,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "sonido",
+   "en": 261.31,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 261.46,
+   "dur": 14.87,
+   "src": "s4/m/plata.mp4",
+   "desde": 0.0,
+   "velocidad": 1.382,
+   "mapa": true
+  },
+  {
+   "tipo": "dato",
+   "en": 276.48,
+   "dur": 6.88,
+   "antetitulo": "Vía de la Plata",
+   "cifra": "100 km",
+   "texto": "From Ourense: 5 or 6 days"
+  },
+  {
+   "tipo": "sonido",
+   "en": 276.53,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 278.48,
+   "dur": 3.0,
+   "src": "s4/r/yt-puente-pueblo.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "sonido",
+   "en": 283.31,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 283.46,
+   "dur": 6.87,
+   "src": "s4/m/finisterre.mp4",
+   "desde": 6.0,
+   "velocidad": 2.118,
+   "mapa": true
+  },
+  {
+   "tipo": "dato",
+   "en": 290.48,
+   "dur": 4.8,
+   "antetitulo": "Finisterre and Muxía",
+   "cifra": "114 km",
+   "texto": "more, on the Atlantic coast"
+  },
+  {
+   "tipo": "sonido",
+   "en": 290.53,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 299.18,
+   "dur": 3.8,
+   "src": "xacobeo/stock/atardecer.mp4",
+   "desde": 0.0,
+   "velocidad": 0.697
+  },
+  {
+   "tipo": "lista",
+   "en": 304.84,
+   "dur": 24.73,
+   "titulo": "Which Camino is for you?",
+   "items": [
+    [
+     "First time: French Way",
+     1.56
+    ],
+    [
+     "Green and gentle: Portuguese",
+     6.48
+    ],
+    [
+     "The sea: Coastal Way",
+     10.41
+    ],
+    [
+     "A quiet week: English Way",
+     12.53
+    ],
+    [
+     "Adventure: Northern, Primitive",
+     17.63
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 304.89,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "lista",
+   "en": 329.87,
+   "dur": 20.02,
+   "titulo": "How many days?",
+   "items": [
+    [
+     "1 week: 100 to 160 km",
+     2.8
+    ],
+    [
+     "8 to 15 days: longer sections",
+     9.88
+    ],
+    [
+     "Several weeks: a full route",
+     15.88
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 329.92,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 345.75,
+   "dur": 3.0,
+   "src": "s4/r/yt-mapa-papel.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "banda",
+   "en": 350.19,
+   "dur": 6.5,
+   "antetitulo": "Most stages",
+   "titulo": "About 20 km a day",
+   "texto": "Always adapted to your pace"
+  },
+  {
+   "tipo": "sonido",
+   "en": 350.24,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 357.05,
+   "dur": 2.49,
+   "src": "brutos/campo-flores.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "banda",
+   "en": 357.05,
+   "dur": 5.8,
+   "antetitulo": "Spring",
+   "titulo": "Mild and green",
+   "texto": "But the weather can change"
+  },
+  {
+   "tipo": "sonido",
+   "en": 357.1,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 363.39,
+   "dur": 3.0,
+   "src": "xacobeo/stock/multitud-calle.mp4",
+   "desde": 0.0,
+   "velocidad": 0.917
+  },
+  {
+   "tipo": "banda",
+   "en": 363.39,
+   "dur": 4.4,
+   "antetitulo": "Summer",
+   "titulo": "Long days",
+   "texto": "Hotter and busier"
+  },
+  {
+   "tipo": "sonido",
+   "en": 363.44,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 368.03,
+   "dur": 3.0,
+   "src": "s2/b/219.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "banda",
+   "en": 368.03,
+   "dur": 6.8,
+   "antetitulo": "Autumn",
+   "titulo": "Quieter",
+   "texto": "Beautiful colours, shorter days"
+  },
+  {
+   "tipo": "sonido",
+   "en": 368.08,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 375.05,
+   "dur": 4.0,
+   "src": "s2/b/fuego.mp4",
+   "desde": 0.5
+  },
+  {
+   "tipo": "banda",
+   "en": 375.05,
+   "dur": 5.0,
+   "antetitulo": "Winter",
+   "titulo": "The most peaceful",
+   "texto": "Colder, and some services close"
+  },
+  {
+   "tipo": "sonido",
+   "en": 375.1,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "banda",
+   "en": 380.37,
+   "dur": 4.5,
+   "antetitulo": "The perfect balance",
+   "titulo": "Spring and early autumn"
+  },
+  {
+   "tipo": "sonido",
+   "en": 380.42,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "dato",
+   "en": 388.69,
+   "dur": 7.84,
+   "antetitulo": "Holy Year",
+   "cifra": "2027",
+   "texto": "25 July, St James’ Day, is a Sunday. Next: 2032"
+  },
+  {
+   "tipo": "sonido",
+   "en": 388.74,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 396.83,
+   "dur": 2.54,
+   "src": "brutos/catedral-b.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "aviso",
+   "en": 396.83,
+   "dur": 6.8,
+   "antetitulo": "The Holy Door",
+   "titulo": "Opens on 31 December 2026",
+   "texto": "On the Quintana side of the cathedral"
+  },
+  {
+   "tipo": "sonido",
+   "en": 396.88,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 403.75,
+   "dur": 3.0,
+   "src": "s4/r/yt-grupo-calle.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 412.47,
+   "dur": 2.6,
+   "src": "s2/b/santiago-plaza-obradoiro-gente.mp4",
+   "desde": 0.0,
+   "velocidad": 0.688
+  },
+  {
+   "tipo": "banda",
+   "en": 417.89,
+   "dur": 3.4,
+   "antetitulo": "Holy Year 2027",
+   "titulo": "Book early"
+  },
+  {
+   "tipo": "sonido",
+   "en": 417.94,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 425.43,
+   "dur": 7.98,
+   "src": "s2/b/litera-albergue.mp4",
+   "desde": 0.0,
+   "ventana": true
+  },
+  {
+   "tipo": "aviso",
+   "en": 433.71,
+   "dur": 7.5,
+   "antetitulo": "Albergues",
+   "titulo": "First come, first served",
+   "texto": "Most public ones can’t be booked"
+  },
+  {
+   "tipo": "sonido",
+   "en": 433.76,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 444.07,
+   "dur": 1.72,
+   "src": "brutos/casa-rural.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 445.39,
+   "dur": 3.0,
+   "src": "s2/b/35.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "servicio",
+   "en": 447.61,
+   "dur": 4.0,
+   "icono": "casa",
+   "antetitulo": "Book ahead",
+   "titulo": "Your own room",
+   "texto": "Guesthouses, rural houses and hotels"
+  },
+  {
+   "tipo": "sonido",
+   "en": 447.66,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 454.71,
+   "dur": 3.0,
+   "src": "s4/r/yt-maletas.mp4",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 457.31,
+   "dur": 1.52,
+   "src": "s2/b/chciha-poneidno-mochila-con-logo-snatiagoways.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 460.35,
+   "dur": 3.0,
+   "src": "s4/r/yt-mochila.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "lista",
+   "en": 465.39,
+   "dur": 13.32,
+   "titulo": "What we do for you",
+   "items": [
+    [
+     "Hotels we chose ourselves",
+     2.74
+    ],
+    [
+     "Your luggage moved daily",
+     5.56
+    ],
+    [
+     "Navigation app",
+     7.82
+    ],
+    [
+     "24/7 support",
+     11.2
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 465.44,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 481.15,
+   "dur": 3.0,
+   "src": "s2/b/chicha-acostada-mirando-movil.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "banda",
+   "en": 483.09,
+   "dur": 5.0,
+   "antetitulo": "Free quote",
+   "titulo": "Link in the description"
+  },
+  {
+   "tipo": "sonido",
+   "en": 483.14,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "lista",
+   "en": 488.29,
+   "dur": 28.38,
+   "titulo": "Five common mistakes",
+   "items": [
+    [
+     "Planning only by km",
+     2.54
+    ],
+    [
+     "Choosing by days, not by wish",
+     7.36
+    ],
+    [
+     "Carrying too much",
+     14.74
+    ],
+    [
+     "Expecting services everywhere",
+     16.9
+    ],
+    [
+     "First and last day logistics",
+     20.14
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 488.34,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "consejo",
+   "en": 516.97,
+   "dur": 6.94,
+   "antetitulo": "Our favourite advice",
+   "titulo": "Don’t look for the perfect Camino"
+  },
+  {
+   "tipo": "sonido",
+   "en": 517.02,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 524.11,
+   "dur": 1.94,
+   "src": "brutos/brindis.mp4",
+   "desde": 0.0,
+   "velocidad": 0.75,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 525.65,
+   "dur": 2.6,
+   "src": "s2/b/201.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 529.99,
+   "dur": 2.2,
+   "src": "s2/b/botas.mp4",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 531.79,
+   "dur": 3.4,
+   "src": "s2/b/atando-botas.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "lista",
+   "en": 535.77,
+   "dur": 5.6,
+   "titulo": "What to bring",
+   "items": [
+    [
+     "Good socks",
+     0.2
+    ],
+    [
+     "Something for blisters",
+     1.8
+    ],
+    [
+     "A rain jacket",
+     0.2
+    ],
+    [
+     "Hat and sunscreen",
+     4.06
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 535.82,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "dato",
+   "en": 541.65,
+   "dur": 5.2,
+   "antetitulo": "Your backpack",
+   "cifra": "10%",
+   "texto": "of your body weight, at most"
+  },
+  {
+   "tipo": "sonido",
+   "en": 541.7,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 552.81,
+   "dur": 3.4,
+   "src": "s4/r/yt-piernas-baston.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 559.65,
+   "dur": 3.0,
+   "src": "s4/r/yt-botas-hierba.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "pregunta",
+   "en": 563.07,
+   "dur": 3.8,
+   "antetitulo": "Your questions",
+   "titulo": "Can I do it by bike?",
+   "texto": "Yes, you can"
+  },
+  {
+   "tipo": "sonido",
+   "en": 563.12,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "dato",
+   "en": 567.09,
+   "dur": 5.6,
+   "antetitulo": "By bike",
+   "cifra": "200 km",
+   "texto": "the minimum for the Compostela"
+  },
+  {
+   "tipo": "sonido",
+   "en": 567.14,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 570.49,
+   "dur": 2.6,
+   "src": "s2/b/compostela-sellada.mp4",
+   "desde": 0.0,
+   "velocidad": 0.873
+  },
+  {
+   "tipo": "banda",
+   "en": 583.47,
+   "dur": 4.4,
+   "antetitulo": "By bike",
+   "titulo": "50 to 60 km a day"
+  },
+  {
+   "tipo": "sonido",
+   "en": 583.52,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 586.45,
+   "dur": 2.8,
+   "src": "s2/b/186.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "pregunta",
+   "en": 590.53,
+   "dur": 1.46,
+   "antetitulo": "Your questions",
+   "titulo": "Alone or in a group?",
+   "texto": "All three work beautifully"
+  },
+  {
+   "tipo": "sonido",
+   "en": 590.58,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 592.19,
+   "dur": 2.49,
+   "src": "s4/r/yt-sendero.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "recurso",
+   "en": 599.91,
+   "dur": 2.58,
+   "src": "s4/r/yt-pareja-contraluz.mp4",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 602.09,
+   "dur": 3.0,
+   "src": "s2/b/217.mp4",
+   "desde": 0.0,
+   "velocidad": 0.877
+  },
+  {
+   "tipo": "pregunta",
+   "en": 610.65,
+   "dur": 2.28,
+   "antetitulo": "Your questions",
+   "titulo": "How much does it cost?"
+  },
+  {
+   "tipo": "sonido",
+   "en": 610.7,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "lista",
+   "en": 613.13,
+   "dur": 11.78,
+   "titulo": "It depends on",
+   "items": [
+    [
+     "How many days",
+     0.3
+    ],
+    [
+     "Type of accommodation",
+     2.86
+    ],
+    [
+     "Dinner included or not",
+     4.12
+    ],
+    [
+     "Luggage transfer",
+     6.72
+    ],
+    [
+     "Getting there and back",
+     7.98
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 613.18,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "banda",
+   "en": 625.21,
+   "dur": 9.0,
+   "antetitulo": "Free quote",
+   "titulo": "Your personalised quote",
+   "texto": "Link in the description"
+  },
+  {
+   "tipo": "sonido",
+   "en": 625.26,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "pregunta",
+   "en": 639.03,
+   "dur": 6.8,
+   "titulo": "Am I too old?",
+   "texto": "No: people in their 60s, 70s and 80s walk it"
+  },
+  {
+   "tipo": "sonido",
+   "en": 639.08,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 642.39,
+   "dur": 3.4,
+   "src": "s4/r/yt-peregrinas-mayores.mp4",
+   "desde": 0.0,
+   "velocidad": 0.662
+  },
+  {
+   "tipo": "pregunta",
+   "en": 650.63,
+   "dur": 10.0,
+   "titulo": "Best Camino for beginners?",
+   "texto": "Sarria or Tui, in about a week"
+  },
+  {
+   "tipo": "sonido",
+   "en": 650.68,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "pregunta",
+   "en": 661.35,
+   "dur": 6.8,
+   "titulo": "Safe to walk alone?",
+   "texto": "Widely considered a safe route"
+  },
+  {
+   "tipo": "sonido",
+   "en": 661.4,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 670.75,
+   "dur": 3.0,
+   "src": "s4/r/yt-sendero-grupo.mp4",
+   "desde": 0.0,
+   "velocidad": 0.872
+  },
+  {
+   "tipo": "consejo",
+   "en": 672.01,
+   "dur": 12.54,
+   "antetitulo": "Safety",
+   "titulo": "AlertCops app",
+   "texto": "Emergencies in Spain: 112"
+  },
+  {
+   "tipo": "sonido",
+   "en": 672.06,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "pregunta",
+   "en": 684.85,
+   "dur": 2.2,
+   "titulo": "Will I get lost?",
+   "texto": "Very unlikely"
+  },
+  {
+   "tipo": "sonido",
+   "en": 684.9,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 688.43,
+   "dur": 1.2,
+   "src": "brutos/flecha.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 689.23,
+   "dur": 2.6,
+   "src": "s2/b/pareja-mayor-mojon.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "pregunta",
+   "en": 697.23,
+   "dur": 5.8,
+   "titulo": "Do I need Spanish?",
+   "texto": "No, you’ll manage in English"
+  },
+  {
+   "tipo": "sonido",
+   "en": 697.28,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "pregunta",
+   "en": 703.39,
+   "dur": 4.0,
+   "titulo": "Do I have to be religious?",
+   "texto": "Not at all"
+  },
+  {
+   "tipo": "sonido",
+   "en": 703.44,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 707.59,
+   "dur": 2.4,
+   "src": "s2/b/plaza-peregrinos.mp4",
+   "desde": 0.0,
+   "velocidad": 0.701
+  },
+  {
+   "tipo": "pregunta",
+   "en": 708.83,
+   "dur": 6.0,
+   "titulo": "Can I pay by card?",
+   "texto": "Almost everywhere: carry some cash"
+  },
+  {
+   "tipo": "sonido",
+   "en": 708.88,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "pregunta",
+   "en": 715.15,
+   "dur": 7.2,
+   "titulo": "Injured or tired?",
+   "texto": "Rest day, shorter stage or a taxi"
+  },
+  {
+   "tipo": "sonido",
+   "en": 715.2,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 730.13,
+   "dur": 2.62,
+   "src": "s4/r/yt-atardecer-grupo.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "pregunta",
+   "en": 732.75,
+   "dur": 12.24,
+   "antetitulo": "Your turn",
+   "titulo": "Which one would you choose?",
+   "texto": "Tell us in the comments"
+  },
+  {
+   "tipo": "sonido",
+   "en": 732.8,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  }
+ ]
+}

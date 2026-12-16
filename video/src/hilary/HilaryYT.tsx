@@ -7,6 +7,7 @@ import v1rb from "./v1-recursos-brandbook.json";
 import v1p from "./v1-parches.json";
 import v1m from "./v1-marco.json";
 import v2t from "./v2-tui.json";
+import v4g from "./v4-guia.json";
 
 /**
  * Vídeos horizontales de YouTube de Hilary (1920x1080).
@@ -646,7 +647,7 @@ export const CapasHilary: React.FC<{ e: Edicion }> = ({ e }) => {
   );
 };
 
-const EDICIONES = [v1 as unknown as Edicion, v1r as unknown as Edicion, v1rb as unknown as Edicion, v1p as unknown as Edicion, v1m as unknown as Edicion, v2t as unknown as Edicion];
+const EDICIONES = [v1 as unknown as Edicion, v1r as unknown as Edicion, v1rb as unknown as Edicion, v1p as unknown as Edicion, v1m as unknown as Edicion, v2t as unknown as Edicion, v4g as unknown as Edicion];
 
 export const ComposicionesHilaryYT: React.FC = () => (
   <>
