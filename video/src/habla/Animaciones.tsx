@@ -96,7 +96,7 @@ export const SolMeses: React.FC<{ meses: string[] }> = ({ meses }) => {
 };
 
 /** Barras que se llenan: los meses que se agotan antes. Pantalla completa. */
-export const Llenado: React.FC<{ titulo: string; meses: string[] }> = ({ titulo, meses }) => {
+export const Llenado: React.FC<{ titulo: string; meses: string[]; completo?: string }> = ({ titulo, meses, completo = "completo" }) => {
   const { f, o, t } = useEntrada();
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: c.verdeOscuro, alignItems: "center", fontFamily: fuente }}>
@@ -111,7 +111,7 @@ export const Llenado: React.FC<{ titulo: string; meses: string[] }> = ({ titulo,
             <div key={m}>
               <div style={{ display: "flex", justifyContent: "space-between", fontSize: 44, fontWeight: 800, color: c.blanco, marginBottom: 12 }}>
                 <span>{m}</span>
-                <span style={{ color: ok ? c.brote : "rgba(255,255,255,0.7)", fontSize: 36 }}>{ok ? "completo" : `${Math.round(lleno * 100)} %`}</span>
+                <span style={{ color: ok ? c.brote : "rgba(255,255,255,0.7)", fontSize: 36 }}>{ok ? completo : `${Math.round(lleno * 100)} %`}</span>
               </div>
               <div style={{ height: 40, borderRadius: 20, backgroundColor: "rgba(255,255,255,0.22)", overflow: "hidden" }}>
                 <div style={{ height: "100%", width: `${lleno * 100}%`, borderRadius: 20, backgroundColor: c.blanco }} />
@@ -180,6 +180,30 @@ export const TuMes: React.FC<{ arriba: string; pregunta: string; meses?: string[
           return (
             <div key={m} style={{ transform: `scale(${s * (on ? 1.08 : 1)})`, backgroundColor: on ? c.grafito : c.blanco, color: on ? c.blanco : c.grafito, borderRadius: 18, textAlign: "center", padding: "22px 0", fontSize: 50, fontWeight: 800, boxShadow: sombra }}>
               {m}
+            </div>
+          );
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** Capas de ropa que se apilan una a una cuando se nombran (segundos desde el inicio de la escena). */
+export const Capas: React.FC<{ titulo: string; capas: { t: string; en: number }[] }> = ({ titulo, capas }) => {
+  const { f, o, t } = useEntrada();
+  const { fps } = useVideoConfig();
+  return (
+    <AbsoluteFill style={{ opacity: o, backgroundColor: c.verdeOscuro, alignItems: "center", fontFamily: fuente }}>
+      <div style={{ marginTop: 300, fontSize: 64, fontWeight: 800, color: c.blanco, textAlign: "center", lineHeight: 1.2, transform: `translateY(${(1 - t) * 20}px)` }}>
+        {titulo.split("\n").map((l, i) => <div key={i}>{l}</div>)}
+      </div>
+      <div style={{ marginTop: 80, display: "flex", flexDirection: "column-reverse", gap: 24, width: 760 }}>
+        {capas.map((k, i) => {
+          const e = interpolate(f, [k.en * fps - 4, k.en * fps + 8], [0, 1], { ...cl, easing: ease });
+          return (
+            <div key={k.t} style={{ opacity: e, transform: `translateY(${(1 - e) * 40}px)`, display: "flex", alignItems: "center", gap: 24, backgroundColor: i === capas.length - 1 ? c.verde : c.blanco, color: i === capas.length - 1 ? c.blanco : c.grafito, borderRadius: 20, padding: "26px 36px", fontSize: 50, fontWeight: 800, boxShadow: sombra }}>
+              <span style={{ fontSize: 36, opacity: 0.6 }}>{i + 1}</span>
+              {k.t}
             </div>
           );
         })}

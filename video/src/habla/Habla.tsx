@@ -7,7 +7,7 @@ import { CierreMarca, DURACION_CIERRE } from "../enero/CierreMarca";
 import { CartelaEntrada, SubtitulosKaraoke, TitularEditorial } from "../webinar/Estilo";
 import type { Voz } from "../enero/subtitulos";
 import { PeregrinoCirculo } from "./PeregrinoCirculo";
-import { DiaRodeado, Llenado, Nieve, SolMeses, Tachado, TuMes } from "./Animaciones";
+import { Capas, DiaRodeado, Llenado, Nieve, SolMeses, Tachado, TuMes } from "./Animaciones";
 
 const ESCENAS: Record<string, React.FC<any>> = {
   "peregrino-circulo": PeregrinoCirculo,
@@ -17,11 +17,13 @@ const ESCENAS: Record<string, React.FC<any>> = {
   llenado: Llenado,
   "dia-rodeado": DiaRodeado,
   "tu-mes": TuMes,
+  capas: Capas,
 };
 import calendario from "../../public/habla/calendario-datos.json";
 import leyendas from "../../public/habla/leyendas-datos.json";
 import mejorEpoca from "../../public/habla/mejor-epoca-datos.json";
 import mejorEpocaEn from "../../public/habla/mejor-epoca-en-datos.json";
+import inviernoEn from "../../public/habla/invierno-en-datos.json";
 
 /**
  * Piezas habladas a cámara: la toma ya cortada (cortar_toma.py), cartelas
@@ -103,7 +105,7 @@ export const Habla: React.FC<{ datos: DatosHabla }> = ({ datos }) => (
   </AbsoluteFill>
 );
 
-const PIEZAS = [{ ...calendario, id: "calendario" }, { ...leyendas, id: "leyendas" }, { ...mejorEpoca, id: "mejor-epoca" }, { ...mejorEpocaEn, id: "mejor-epoca-en" }] as unknown as DatosHabla[];
+const PIEZAS = [{ ...calendario, id: "calendario" }, { ...leyendas, id: "leyendas" }, { ...mejorEpoca, id: "mejor-epoca" }, { ...mejorEpocaEn, id: "mejor-epoca-en" }, { ...inviernoEn, id: "invierno-en" }] as unknown as DatosHabla[];
 
 export const ComposicionesHabla: React.FC = () => (
   <>
