@@ -551,7 +551,6 @@
    }
   ]
  },
- "cierre": "¡Síguenos!",
  "cartelas": [
   {
    "texto": "[Invierno]\nel Camino es tuyo",
@@ -646,5 +645,6 @@
     "pregunta": "¿Cuál es tu mes?"
    }
   }
- ]
+ ],
+ "etiqueta": "CAMINO DE SANTIAGO"
 }

@@ -4,7 +4,7 @@ import "../fuentes";
 import { curva, FPS, fuente, s2f } from "../enero/marca";
 import { Montaje, Velo } from "../enero/Montaje";
 import { CierreMarca, DURACION_CIERRE } from "../enero/CierreMarca";
-import { CartelaEntrada, SubtitulosKaraoke } from "../webinar/Estilo";
+import { CartelaEntrada, SubtitulosKaraoke, TitularEditorial } from "../webinar/Estilo";
 import type { Voz } from "../enero/subtitulos";
 import { PeregrinoCirculo } from "./PeregrinoCirculo";
 import { DiaRodeado, Llenado, Nieve, SolMeses, Tachado, TuMes } from "./Animaciones";
@@ -34,13 +34,15 @@ export type DatosHabla = {
   /** Cartelas: texto con [clave] y \n, inicio y fin en segundos. */
   cartelas: { texto: string; ini: number; fin: number }[];
   /** Planos encima de la toma: archivo en public, inicio y fin en segundos. */
-  planos: { src: string; ini: number; fin: number; encuadre?: string }[];
+  planos: { src: string; ini: number; fin: number; encuadre?: string; velocidad?: number }[];
   cierre?: string;
+  /** Antetítulo del titular de apertura (la cartela que empieza en 0). */
+  etiqueta?: string;
   /** Ilustraciones animadas a pantalla completa. */
   escenas?: { tipo: string; ini: number; fin: number; props?: Record<string, unknown> }[];
 };
 
-const Plano: React.FC<{ dura: number; src: string; encuadre?: string }> = ({ dura, src, encuadre }) => {
+const Plano: React.FC<{ dura: number; src: string; encuadre?: string; velocidad?: number }> = ({ dura, src, encuadre, velocidad = 0.85 }) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill
@@ -52,7 +54,7 @@ const Plano: React.FC<{ dura: number; src: string; encuadre?: string }> = ({ dur
         }),
       }}
     >
-      <Montaje tomas={[{ src, ini: 0, fin: dura / FPS, velocidad: 0.85, encuadre, zoom: [1.08, 1.0] }]} />
+      <Montaje tomas={[{ src, ini: 0, fin: dura / FPS, velocidad, encuadre, zoom: [1.08, 1.0] }]} />
     </AbsoluteFill>
   );
 };
@@ -66,7 +68,7 @@ export const Habla: React.FC<{ datos: DatosHabla }> = ({ datos }) => (
     />
     {datos.planos.map((p, j) => (
       <Sequence key={j} from={s2f(p.ini)} durationInFrames={s2f(p.fin) - s2f(p.ini)} name={`Plano ${j + 1}`}>
-        <Plano dura={s2f(p.fin) - s2f(p.ini)} src={p.src} encuadre={p.encuadre} />
+        <Plano dura={s2f(p.fin) - s2f(p.ini)} src={p.src} encuadre={p.encuadre} velocidad={p.velocidad} />
       </Sequence>
     ))}
     <Velo fuerza={0.6} />
@@ -80,12 +82,16 @@ export const Habla: React.FC<{ datos: DatosHabla }> = ({ datos }) => (
     })}
     {datos.cartelas.map((c, j) => (
       <Sequence key={j} from={s2f(c.ini)} durationInFrames={s2f(c.fin) - s2f(c.ini)} name={`Cartela ${j + 1}`}>
-        <CartelaEntrada texto={c.texto} hasta={s2f(c.fin) - s2f(c.ini)} tam={58} centrado arriba={250} />
+        {c.ini === 0 ? (
+          <TitularEditorial etiqueta={datos.etiqueta ?? "CAMINO DE SANTIAGO"} texto={c.texto} hasta={s2f(c.fin)} tam={72} />
+        ) : (
+          <CartelaEntrada texto={c.texto} hasta={s2f(c.fin) - s2f(c.ini)} tam={58} centrado arriba={250} />
+        )}
       </Sequence>
     ))}
     <SubtitulosKaraoke voz={datos.voz} arriba={1240} tam={54} />
     <Sequence from={s2f(datos.voz.duracion + 0.4)} name="Cierre de marca">
-      <CierreMarca texto={datos.cierre ?? "¡Síguenos!"} />
+      <CierreMarca {...(datos.cierre ? { texto: datos.cierre } : {})} />
     </Sequence>
   </AbsoluteFill>
 );

@@ -284,7 +284,6 @@
    }
   ]
  },
- "cierre": "¡Síguenos!",
  "cartelas": [
   {
    "texto": "Todas las fechas del\n[Año Santo] 2027",
@@ -324,5 +323,6 @@
    "fin": 12.9,
    "encuadre": "50% 60%"
   }
- ]
+ ],
+ "etiqueta": "AÑO SANTO 2027"
 }

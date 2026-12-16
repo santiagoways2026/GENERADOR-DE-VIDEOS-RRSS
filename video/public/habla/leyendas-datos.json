@@ -1,6 +1,6 @@
 {
  "voz": {
-  "duracion": 24.75,
+  "duracion": 26.75,
   "segmentos": [
    {
     "voz": "En Galicia hay una procesión de almas que recorre los caminos de noche.",
@@ -224,215 +224,214 @@
    {
     "voz": "En O Cebreiro cuentan que, en plena tormenta de nieve,",
     "clave": [],
-    "ini": 12.88,
-    "fin": 16.02,
+    "ini": 13.88,
+    "fin": 17.02,
     "palabras": [
      {
       "t": "En",
-      "ini": 12.88,
-      "fin": 12.98
+      "ini": 13.88,
+      "fin": 13.98
      },
      {
       "t": "O",
-      "ini": 12.98,
-      "fin": 13.04
+      "ini": 13.98,
+      "fin": 14.04
      },
      {
       "t": "Cebreiro",
-      "ini": 13.04,
-      "fin": 13.5
+      "ini": 14.04,
+      "fin": 14.5
      },
      {
       "t": "cuentan",
-      "ini": 13.5,
-      "fin": 14.02
-     },
-     {
-      "t": "que,",
-      "ini": 14.02,
-      "fin": 14.22
-     },
-     {
-      "t": "en",
-      "ini": 14.64,
-      "fin": 14.72
-     },
-     {
-      "t": "plena",
-      "ini": 14.72,
+      "ini": 14.5,
       "fin": 15.02
      },
      {
-      "t": "tormenta",
+      "t": "que,",
       "ini": 15.02,
-      "fin": 15.58
+      "fin": 15.22
+     },
+     {
+      "t": "en",
+      "ini": 15.64,
+      "fin": 15.72
+     },
+     {
+      "t": "plena",
+      "ini": 15.72,
+      "fin": 16.02
+     },
+     {
+      "t": "tormenta",
+      "ini": 16.02,
+      "fin": 16.58
      },
      {
       "t": "de",
-      "ini": 15.58,
-      "fin": 15.68
+      "ini": 16.58,
+      "fin": 16.68
      },
      {
       "t": "nieve,",
-      "ini": 15.68,
-      "fin": 16.02
+      "ini": 16.68,
+      "fin": 17.02
      }
     ]
    },
    {
     "voz": "el pan y el vino se convirtieron en carne y sangre ante un monje que no creía.",
     "clave": [],
-    "ini": 16.16,
-    "fin": 21.08,
+    "ini": 17.16,
+    "fin": 22.08,
     "palabras": [
      {
       "t": "el",
-      "ini": 16.16,
-      "fin": 16.24
+      "ini": 17.16,
+      "fin": 17.24
      },
      {
       "t": "pan",
-      "ini": 16.24,
-      "fin": 16.48
+      "ini": 17.24,
+      "fin": 17.48
      },
      {
       "t": "y",
-      "ini": 16.48,
-      "fin": 16.62
+      "ini": 17.48,
+      "fin": 17.62
      },
      {
       "t": "el",
-      "ini": 16.62,
-      "fin": 16.72
+      "ini": 17.62,
+      "fin": 17.72
      },
      {
       "t": "vino",
-      "ini": 16.72,
-      "fin": 16.88
+      "ini": 17.72,
+      "fin": 17.88
      },
      {
       "t": "se",
-      "ini": 16.88,
-      "fin": 17.08
+      "ini": 17.88,
+      "fin": 18.08
      },
      {
       "t": "convirtieron",
-      "ini": 17.08,
-      "fin": 17.74
+      "ini": 18.08,
+      "fin": 18.74
      },
      {
       "t": "en",
-      "ini": 17.74,
-      "fin": 18.12
+      "ini": 18.74,
+      "fin": 19.12
      },
      {
       "t": "carne",
-      "ini": 18.12,
-      "fin": 18.5
+      "ini": 19.12,
+      "fin": 19.5
      },
      {
       "t": "y",
-      "ini": 18.5,
-      "fin": 18.64
+      "ini": 19.5,
+      "fin": 19.64
      },
      {
       "t": "sangre",
-      "ini": 18.64,
-      "fin": 18.98
+      "ini": 19.64,
+      "fin": 19.98
      },
      {
       "t": "ante",
-      "ini": 18.98,
-      "fin": 19.66
+      "ini": 19.98,
+      "fin": 20.66
      },
      {
       "t": "un",
-      "ini": 19.66,
-      "fin": 19.86
+      "ini": 20.66,
+      "fin": 20.86
      },
      {
       "t": "monje",
-      "ini": 19.86,
-      "fin": 20.24
+      "ini": 20.86,
+      "fin": 21.24
      },
      {
       "t": "que",
-      "ini": 20.24,
-      "fin": 20.5
+      "ini": 21.24,
+      "fin": 21.5
      },
      {
       "t": "no",
-      "ini": 20.5,
-      "fin": 20.68
+      "ini": 21.5,
+      "fin": 21.68
      },
      {
       "t": "creía.",
-      "ini": 20.68,
-      "fin": 21.08
+      "ini": 21.68,
+      "fin": 22.08
      }
     ]
    },
    {
     "voz": "Las piedras siguen ahí. ¿Qué leyenda del Camino conoces tú?",
     "clave": [],
-    "ini": 21.3,
-    "fin": 24.58,
+    "ini": 23.3,
+    "fin": 26.58,
     "palabras": [
      {
       "t": "Las",
-      "ini": 21.3,
-      "fin": 21.44
+      "ini": 23.3,
+      "fin": 23.44
      },
      {
       "t": "piedras",
-      "ini": 21.44,
-      "fin": 21.9
-     },
-     {
-      "t": "siguen",
-      "ini": 21.9,
-      "fin": 22.8
-     },
-     {
-      "t": "ahí.",
-      "ini": 22.8,
-      "fin": 22.96
-     },
-     {
-      "t": "¿Qué",
-      "ini": 23.18,
-      "fin": 23.2
-     },
-     {
-      "t": "leyenda",
-      "ini": 23.2,
-      "fin": 23.54
-     },
-     {
-      "t": "del",
-      "ini": 23.54,
-      "fin": 23.7
-     },
-     {
-      "t": "Camino",
-      "ini": 23.7,
+      "ini": 23.44,
       "fin": 23.9
      },
      {
-      "t": "conoces",
+      "t": "siguen",
       "ini": 23.9,
-      "fin": 24.38
+      "fin": 24.8
+     },
+     {
+      "t": "ahí.",
+      "ini": 24.8,
+      "fin": 24.96
+     },
+     {
+      "t": "¿Qué",
+      "ini": 25.18,
+      "fin": 25.2
+     },
+     {
+      "t": "leyenda",
+      "ini": 25.2,
+      "fin": 25.54
+     },
+     {
+      "t": "del",
+      "ini": 25.54,
+      "fin": 25.7
+     },
+     {
+      "t": "Camino",
+      "ini": 25.7,
+      "fin": 25.9
+     },
+     {
+      "t": "conoces",
+      "ini": 25.9,
+      "fin": 26.38
      },
      {
       "t": "tú?",
-      "ini": 24.38,
-      "fin": 24.58
+      "ini": 26.38,
+      "fin": 26.58
      }
     ]
    }
   ]
  },
- "cierre": "¡Síguenos!",
  "cartelas": [
   {
    "texto": "Leyendas del\n[Camino]",
@@ -446,13 +445,13 @@
   },
   {
    "texto": "El milagro de\n[O Cebreiro]",
-   "ini": 12.9,
-   "fin": 21.2
+   "ini": 13.9,
+   "fin": 22.2
   },
   {
    "texto": "¿Qué leyenda\n[conoces tú]?",
-   "ini": 23.1,
-   "fin": 24.75
+   "ini": 25.1,
+   "fin": 26.75
   }
  ],
  "planos": [
@@ -464,20 +463,22 @@
   },
   {
    "src": "enero/clips/vertical-v21.mp4",
-   "ini": 12.2,
-   "fin": 16.4
+   "ini": 13.7,
+   "fin": 17.0
   },
   {
    "src": "enero/clips/vertical-v195.mp4",
-   "ini": 21.0,
-   "fin": 23.0
+   "ini": 22.0,
+   "fin": 25.0,
+   "velocidad": 0.7
   }
  ],
  "escenas": [
   {
    "tipo": "peregrino-circulo",
    "ini": 8.0,
-   "fin": 12.75
+   "fin": 13.9
   }
- ]
+ ],
+ "etiqueta": "CAMINO DE SANTIAGO"
 }
