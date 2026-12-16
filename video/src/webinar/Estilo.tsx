@@ -197,3 +197,49 @@ export const SubtitulosKaraoke: React.FC<{
     </div>
   );
 };
+
+/**
+ * Titular editorial (propuesta A): etiqueta verde pequeña, titular grande en
+ * blanco sin caja y la palabra clave subrayada con un trazo verde que se dibuja.
+ */
+export const TitularEditorial: React.FC<{
+  etiqueta: string;
+  texto: string;
+  hasta: number;
+  arriba?: number;
+  tam?: number;
+}> = ({ etiqueta, texto, hasta, arriba = 230, tam = 84 }) => {
+  const f = useCurrentFrame();
+  const t = interpolate(f, [0, 10], [0, 1], { ...clamp, easing: ease });
+  const t2 = interpolate(f, [5, 15], [0, 1], { ...clamp, easing: ease });
+  const raya = interpolate(f, [14, 28], [0, 1], { ...clamp, easing: ease });
+  const sale = interpolate(f, [hasta - 8, hasta], [1, 0], clamp);
+  return (
+    <>
+      <div style={{ position: "absolute", inset: 0, background: "linear-gradient(rgba(46,46,45,0.72), rgba(46,46,45,0) 42%)", opacity: t * sale }} />
+      <div style={{ position: "absolute", top: arriba, left: 72, right: 72, fontFamily: fuente, opacity: sale }}>
+        <div style={{ display: "inline-block", backgroundColor: c.verde, color: c.blanco, fontWeight: 800, fontSize: 30, letterSpacing: 3, padding: "8px 18px", borderRadius: 8, opacity: t, transform: `translateY(${(1 - t) * 14}px)` }}>
+          {etiqueta}
+        </div>
+        <div style={{ marginTop: 22, color: c.blanco, fontWeight: 900, fontSize: tam, lineHeight: 1.08, textShadow: "0 4px 18px rgba(0,0,0,0.35)", opacity: t2, transform: `translateY(${(1 - t2) * 18}px)` }}>
+          {texto.split("\n").map((linea, l) => (
+            <div key={l}>
+              {marcar(linea).map((p, i) => (
+                <React.Fragment key={i}>
+                  {i > 0 ? " " : ""}
+                  {p.clave ? (
+                    <span style={{ backgroundImage: `linear-gradient(transparent 58%, ${c.verde} 58%, ${c.verde} 92%, transparent 92%)`, backgroundRepeat: "no-repeat", backgroundSize: `${raya * 100}% 100%` }}>
+                      {p.texto}
+                    </span>
+                  ) : (
+                    p.texto
+                  )}
+                </React.Fragment>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+    </>
+  );
+};
