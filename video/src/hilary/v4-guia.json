@@ -1,8 +1,199 @@
 {
  "id": "v4-guia",
+ "cortes": [
+  6.1,
+  8.0,
+  10.37,
+  18.79,
+  31.3,
+  38.97,
+  55.53,
+  67.1,
+  78.5,
+  85.69,
+  95.33,
+  96.57,
+  105.1,
+  115.9,
+  130.0,
+  149.43,
+  149.83,
+  162.87,
+  183.3,
+  195.03,
+  197.97,
+  203.17,
+  215.07,
+  230.87,
+  238.97,
+  246.49,
+  262.0,
+  283.23,
+  290.43,
+  304.67,
+  315.13,
+  329.37,
+  339.7,
+  349.93,
+  356.73,
+  367.98,
+  375.0,
+  384.63,
+  396.78,
+  411.57,
+  417.7,
+  420.97,
+  433.66,
+  442.08,
+  449.87,
+  460.3,
+  468.08,
+  478.96,
+  487.5,
+  495.6,
+  502.7,
+  505.13,
+  514.04,
+  521.48,
+  528.67,
+  535.97,
+  546.7,
+  555.72,
+  563.27,
+  573.1,
+  581.52,
+  590.48,
+  599.83,
+  610.47,
+  625.0,
+  634.6,
+  642.34,
+  650.58,
+  661.13,
+  663.47,
+  671.96,
+  680.57,
+  684.67,
+  697.13,
+  708.63,
+  714.97,
+  729.53,
+  744.6
+ ],
+ "zooms": [
+  [
+   17.54,
+   20.14
+  ],
+  [
+   36.44,
+   39.44
+  ],
+  [
+   66.04,
+   68.44
+  ],
+  [
+   70.54,
+   73.34
+  ],
+  [
+   82.94,
+   85.94
+  ],
+  [
+   159.22,
+   162.62
+  ],
+  [
+   208.92,
+   211.72
+  ],
+  [
+   232.66,
+   235.26
+  ],
+  [
+   281.06,
+   283.46
+  ],
+  [
+   297.52,
+   300.52
+  ],
+  [
+   302.34,
+   305.34
+  ],
+  [
+   327.41,
+   330.41
+  ],
+  [
+   450.15,
+   453.15
+  ],
+  [
+   481.15,
+   483.75
+  ],
+  [
+   526.05,
+   528.65
+  ],
+  [
+   528.81,
+   532.01
+  ],
+  [
+   550.13,
+   552.33
+  ],
+  [
+   581.57,
+   583.97
+  ],
+  [
+   597.49,
+   600.09
+  ],
+  [
+   606.69,
+   610.29
+  ],
+  [
+   631.67,
+   634.67
+  ],
+  [
+   646.25,
+   649.85
+  ],
+  [
+   666.17,
+   668.57
+  ],
+  [
+   707.59,
+   709.79
+  ],
+  [
+   727.67,
+   730.07
+  ],
+  [
+   731.53,
+   733.53
+  ],
+  [
+   742.41,
+   745.01
+  ]
+ ],
+ "cara": "50% 30%",
  "base": "s4/base.mp4",
  "intro": 3,
- "total": 749.03,
+ "total": 749.033,
  "cola": 5.0,
  "titulo": [
   "Camino de Santiago",
@@ -53,6 +244,19 @@
    "sinEntrada": true
   },
   {
+   "tipo": "frase",
+   "en": 17.54,
+   "dur": 2.6,
+   "texto": "This one’s [for you]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 17.59,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "lista",
    "en": 18.84,
    "dur": 12.16,
@@ -101,6 +305,19 @@
    "velocidad": 0.674
   },
   {
+   "tipo": "frase",
+   "en": 36.44,
+   "dur": 3.0,
+   "texto": "More than [1,000 years]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 36.49,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "recurso",
    "en": 43.64,
    "dur": 2.54,
@@ -110,8 +327,8 @@
   },
   {
    "tipo": "recurso",
-   "en": 47.62,
-   "dur": 1.72,
+   "en": 46.18,
+   "dur": 3.16,
    "src": "brutos/camino-abierto.mp4",
    "desde": 0.0,
    "velocidad": 0.65
@@ -135,8 +352,8 @@
   },
   {
    "tipo": "recurso",
-   "en": 61.22,
-   "dur": 1.77,
+   "en": 60.84,
+   "dur": 2.15,
    "src": "brutos/escaleras.mp4",
    "desde": 0.0,
    "velocidad": 0.65,
@@ -145,8 +362,8 @@
   },
   {
    "tipo": "recurso",
-   "en": 63.1,
-   "dur": 1.26,
+   "en": 62.99,
+   "dur": 1.37,
    "src": "s4/r/yt-gaiteros.mp4",
    "desde": 0.0,
    "sinEntrada": true,
@@ -160,6 +377,32 @@
    "desde": 0.0,
    "velocidad": 0.65,
    "sinEntrada": true
+  },
+  {
+   "tipo": "frase",
+   "en": 66.04,
+   "dur": 2.4,
+   "texto": "A [turning point]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 66.09,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 70.54,
+   "dur": 2.8,
+   "texto": "You just need [to want it]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 70.59,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -176,6 +419,19 @@
    "src": "brutos/compostela.mp4",
    "desde": 0.0,
    "velocidad": 0.65
+  },
+  {
+   "tipo": "frase",
+   "en": 82.94,
+   "dur": 3.0,
+   "texto": "Your [Compostela]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 82.99,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
   },
   {
    "tipo": "dato",
@@ -266,6 +522,13 @@
    "desde": 0.0
   },
   {
+   "tipo": "recurso",
+   "en": 149.32,
+   "dur": 3.2,
+   "src": "s2/b/perosna-spro-el-cmaino-sonriendo.mp4",
+   "desde": 0.0
+  },
+  {
    "tipo": "dos",
    "en": 149.92,
    "dur": 7.5,
@@ -299,6 +562,19 @@
    "dur": 3.2,
    "src": "s2/b/211.mp4",
    "desde": 0.0
+  },
+  {
+   "tipo": "frase",
+   "en": 159.22,
+   "dur": 3.4,
+   "texto": "Very social, [lots of services]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 159.27,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
   },
   {
    "tipo": "sonido",
@@ -401,6 +677,19 @@
    "velocidad": 0.65
   },
   {
+   "tipo": "frase",
+   "en": 208.92,
+   "dur": 2.8,
+   "texto": "Short, quiet, [authentic]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 208.97,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "dato",
    "en": 211.86,
    "dur": 3.8,
@@ -458,6 +747,19 @@
   {
    "tipo": "sonido",
    "en": 230.97,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 232.66,
+   "dur": 2.6,
+   "texto": "One of the [most beautiful]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 232.71,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
@@ -541,6 +843,19 @@
    "desde": 0.0
   },
   {
+   "tipo": "frase",
+   "en": 281.06,
+   "dur": 2.4,
+   "texto": "A [hidden gem]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 281.11,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "sonido",
    "en": 283.31,
    "dur": 1.5,
@@ -572,12 +887,38 @@
    "vol": 0.3
   },
   {
+   "tipo": "frase",
+   "en": 297.52,
+   "dur": 3.0,
+   "texto": "The [end of the world]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 297.57,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "recurso",
    "en": 299.18,
    "dur": 3.8,
    "src": "xacobeo/stock/atardecer.mp4",
    "desde": 0.0,
    "velocidad": 0.697
+  },
+  {
+   "tipo": "frase",
+   "en": 302.34,
+   "dur": 3.0,
+   "texto": "You’ll [never forget] it"
+  },
+  {
+   "tipo": "sonido",
+   "en": 302.39,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
   },
   {
    "tipo": "lista",
@@ -610,6 +951,19 @@
   {
    "tipo": "sonido",
    "en": 304.89,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 327.41,
+   "dur": 3.0,
+   "texto": "That’s what [we’re here for]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 327.46,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
@@ -891,6 +1245,19 @@
    "vol": 0.3
   },
   {
+   "tipo": "frase",
+   "en": 450.15,
+   "dur": 3.0,
+   "texto": "Don’t carry [everything]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 450.2,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "recurso",
    "en": 454.71,
    "dur": 3.0,
@@ -901,7 +1268,7 @@
   {
    "tipo": "recurso",
    "en": 457.31,
-   "dur": 1.52,
+   "dur": 3.04,
    "src": "s2/b/chciha-poneidno-mochila-con-logo-snatiagoways.mp4",
    "desde": 0.0
   },
@@ -949,6 +1316,19 @@
    "dur": 3.0,
    "src": "s2/b/chicha-acostada-mirando-movil.mp4",
    "desde": 0.0
+  },
+  {
+   "tipo": "frase",
+   "en": 481.15,
+   "dur": 2.6,
+   "texto": "You can [really rest]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 481.2,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
   },
   {
    "tipo": "banda",
@@ -1030,6 +1410,32 @@
    "desde": 0.0
   },
   {
+   "tipo": "frase",
+   "en": 526.05,
+   "dur": 2.6,
+   "texto": "That’s where [the magic] is"
+  },
+  {
+   "tipo": "sonido",
+   "en": 526.1,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 528.81,
+   "dur": 3.2,
+   "texto": "Golden rule: [no new shoes]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 528.86,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "recurso",
    "en": 529.99,
    "dur": 2.2,
@@ -1091,6 +1497,19 @@
    "vol": 0.3
   },
   {
+   "tipo": "frase",
+   "en": 550.13,
+   "dur": 2.2,
+   "texto": "Every [gram] counts"
+  },
+  {
+   "tipo": "sonido",
+   "en": 550.18,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "recurso",
    "en": 552.81,
    "dur": 3.4,
@@ -1143,6 +1562,19 @@
    "velocidad": 0.873
   },
   {
+   "tipo": "frase",
+   "en": 581.57,
+   "dur": 2.4,
+   "texto": "More distance, [less time]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 581.62,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "banda",
    "en": 583.47,
    "dur": 4.4,
@@ -1187,6 +1619,19 @@
    "velocidad": 0.65
   },
   {
+   "tipo": "frase",
+   "en": 597.49,
+   "dur": 2.6,
+   "texto": "Never [really alone]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 597.54,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "recurso",
    "en": 599.91,
    "dur": 2.58,
@@ -1201,6 +1646,19 @@
    "src": "s2/b/217.mp4",
    "desde": 0.0,
    "velocidad": 0.877
+  },
+  {
+   "tipo": "frase",
+   "en": 606.69,
+   "dur": 3.6,
+   "texto": "Choose what makes you [comfortable]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 606.74,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
   },
   {
    "tipo": "pregunta",
@@ -1267,6 +1725,19 @@
    "vol": 0.3
   },
   {
+   "tipo": "frase",
+   "en": 631.67,
+   "dur": 3.0,
+   "texto": "It’s [free]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 631.72,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "pregunta",
    "en": 639.03,
    "dur": 6.8,
@@ -1287,6 +1758,19 @@
    "src": "s4/r/yt-peregrinas-mayores.mp4",
    "desde": 0.0,
    "velocidad": 0.662
+  },
+  {
+   "tipo": "frase",
+   "en": 646.25,
+   "dur": 3.6,
+   "texto": "The right route, [the right pace]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 646.3,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
   },
   {
    "tipo": "pregunta",
@@ -1312,6 +1796,19 @@
   {
    "tipo": "sonido",
    "en": 661.4,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 666.17,
+   "dur": 2.4,
+   "texto": "Use [common sense]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 666.22,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
@@ -1406,6 +1903,19 @@
    "velocidad": 0.701
   },
   {
+   "tipo": "frase",
+   "en": 707.59,
+   "dur": 2.2,
+   "texto": "Everyone is [welcome]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 707.64,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "pregunta",
    "en": 708.83,
    "dur": 6.0,
@@ -1434,11 +1944,37 @@
    "vol": 0.3
   },
   {
+   "tipo": "frase",
+   "en": 727.67,
+   "dur": 2.4,
+   "texto": "It’s [your Camino]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 727.72,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "recurso",
    "en": 730.13,
    "dur": 2.62,
    "src": "s4/r/yt-atardecer-grupo.mp4",
    "desde": 0.0
+  },
+  {
+   "tipo": "frase",
+   "en": 731.53,
+   "dur": 2.0,
+   "texto": "There’s [yours]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 731.58,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
   },
   {
    "tipo": "pregunta",
@@ -1451,6 +1987,19 @@
   {
    "tipo": "sonido",
    "en": 732.8,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 742.41,
+   "dur": 2.6,
+   "texto": "We answer [every one]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 742.46,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3

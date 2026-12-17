@@ -79,6 +79,8 @@ rec(t('its about the journey'), 2.2, BR + 'piernas.mp4')
 mapa(t('there isnt just one'), t('the french way is') - 0.15, 'generico')
 mapa(t('the french way is') - 0.1, t('many people start in') - 0.15, 'frances')
 rec(t('pamplona'), 3.0, R + 'yt-burgos.mp4')
+# arranque de toma con Hilary pegada a la cámara: se tapa con un plano del Camino
+rec(t('but most people start in sarria') - 0.6, 3.2, B + 'perosna-spro-el-cmaino-sonriendo.mp4')
 rec(t('its the busiest route'), 3.2, B + '211.mp4')
 mapa(t('the portuguese way is the second') - 0.1, t('its green gentle') - 0.15, 'portugues')
 mapa(t('the portuguese coastal way is') - 0.1, t('if you love the sea this') - 0.15, 'costa')
@@ -274,12 +276,67 @@ CART = [c for c in CART if not c.get('quitar')]
 for p in limpias:
     if p.get('ventana') == 'h' and any(c['tipo'] in IZQ and choca(p, c) for c in CART):
         p['lado'] = 'der'; p['tamano'] = min(p.get('tamano', 1), 0.68)
-piezas = limpias + CART
+# Sin destellos de Hilary entre dos recursos a pantalla completa: el hueco se cierra
+full = sorted([p for p in limpias if p['tipo'] == 'recurso' and not p.get('ventana')], key=lambda p: p['en'])
+for a, b in zip(full, full[1:]):
+    hueco = b['en'] - (a['en'] + a['dur'])
+    if 0.02 < hueco < 1.6:
+        resto = (dur(a['src']) - a['desde']) / a.get('velocidad', 1.0) - a['dur']
+        if resto > hueco + 0.05: a['dur'] = round(a['dur'] + hueco, 2)
+        else: b['dur'] = round(b['dur'] + hueco, 2); b['en'] = round(a['en'] + a['dur'], 2)
+        print('HUECO CERRADO', a['src'].split('/')[-1], '->', b['src'].split('/')[-1], round(hueco, 2))
+
+# Frases clave a la derecha (texto sobre vídeo, subrayado SW); nunca con las dos opciones ni con un mapa
+FRASES = [
+    ('this ones for you', 2.6, "This one’s [for you]"),
+    ('more than a thousand years', 3.0, 'More than [1,000 years]'),
+    ('a turning point', 2.4, 'A [turning point]'),
+    ('you just need to want', 2.8, 'You just need [to want it]'),
+    ('the official certificate', 3.0, 'Your [Compostela]'),
+    ('its about the journey', 2.4, 'It’s about [the journey]'),
+    ('very social with lots', 3.4, 'Very social, [lots of services]'),
+    ('perfect for a first camino', 2.6, 'Perfect for a [first Camino]'),
+    ('a great choice for a first', 2.2, 'Great for [first-timers]'),
+    ('short quiet and', 2.8, 'Short, quiet, [authentic]'),
+    ('one of the most beautiful', 2.6, 'One of the [most beautiful]'),
+    ('a hidden gem', 2.4, 'A [hidden gem]'),
+    ('the end of the world', 3.0, 'The [end of the world]'),
+    ('something youll never forget', 3.0, 'You’ll [never forget] it'),
+    ('thats exactly what', 3.0, 'That’s what [we’re here for]'),
+    ('you dont have to carry', 3.0, 'Don’t carry [everything]'),
+    ('you can really rest', 2.6, 'You can [really rest]'),
+    ('thats where the magic is', 2.6, 'That’s where [the magic] is'),
+    ('the golden rule never', 3.2, 'Golden rule: [no new shoes]'),
+    ('every gram counts', 2.2, 'Every [gram] counts'),
+    ('you cover more distance', 2.4, 'More distance, [less time]'),
+    ('youre never really alone', 2.6, 'Never [really alone]'),
+    ('the important thing is', 3.6, 'Choose what makes you [comfortable]'),
+    ('its free and', 3.0, 'It’s [free]'),
+    ('the key is choosing', 3.6, 'The right route, [the right pace]'),
+    ('use common sense', 2.4, 'Use [common sense]'),
+    ('everyone is welcome', 2.2, 'Everyone is [welcome]'),
+    ('its your camino', 2.4, 'It’s [your Camino]'),
+    ('theres yours', 2.0, 'There’s [yours]'),
+    ('we answer every single', 2.6, 'We answer [every one]'),
+]
+FR = []
+for frase, d, texto in FRASES:
+    try:
+        en = t(frase)
+    except SystemExit:
+        print('FRASE NO ENCONTRADA', frase); continue
+    c = {'tipo': 'frase', 'en': round(en, 2), 'dur': d, 'texto': texto}
+    # a la derecha convive con las cartelas de la izquierda; no con las dos opciones (ocupan los dos lados) ni con un mapa
+    if any(choca(c, x) for x in CART if x['tipo'] == 'dos') or any(choca(c, m) for m in MAPAS):
+        print('FRASE FUERA (dos opciones o mapa)', texto); continue
+    FR.append(c)
+print(len(FR), 'frases clave')
+piezas = limpias + CART + FR
 # Efectos: whoosh solo al entrar un mapa; pop suave (30 %) al entrar cada cartela
 SFX = []
 for p in piezas:
     if p.get('mapa'): SFX.append({'tipo': 'sonido', 'en': round(max(0, p['en'] - 0.15), 2), 'dur': 1.5, 'src': 'sfx/whoosh.wav', 'vol': 0.6})
-    elif p['tipo'] in IZQ: SFX.append({'tipo': 'sonido', 'en': round(p['en'] + 0.05, 2), 'dur': 0.8, 'src': 'sfx/pop.wav', 'vol': 0.3})
+    elif p['tipo'] in IZQ or p['tipo'] == 'frase': SFX.append({'tipo': 'sonido', 'en': round(p['en'] + 0.05, 2), 'dur': 0.8, 'src': 'sfx/pop.wav', 'vol': 0.3})
 piezas += SFX
 piezas.sort(key=lambda p: p['en'])
 
@@ -297,7 +354,18 @@ for a, b in vis:
 if TOTAL - ult > 15: huecos.append((round(ult, 1), TOTAL))
 print('HUECOS > 15 s:', huecos)
 
-ed = {'id': 'v4-guia', 'base': 's4/base.mp4', 'intro': 3, 'total': round(TOTAL, 3), 'cola': 5.0,
+# Encuadre que alterna en cada unión de tomas y, en tramos largos solo de Hilary, cada 7 s al empezar frase
+TROZOS = json.load(open('/home/user/trabajo/s4/trozos.json'))
+cortes = [round(x['en'], 2) for x in TROZOS[1:]]
+inicios = [W[i][0] for i in range(1, len(W)) if W[i - 1][2].strip().endswith(('.', '?', '!'))]
+for x in inicios:
+    if all(abs(x - c) > 7 for c in cortes): cortes.append(round(x - 0.05, 2))
+cortes.sort()
+# Acercamiento suave en cada frase clave
+zooms = [[c['en'], round(c['en'] + c['dur'], 2)] for c in FR]
+print(len(cortes), 'cambios de encuadre,', len(zooms), 'acercamientos')
+
+ed = {'id': 'v4-guia', 'cortes': cortes, 'zooms': zooms, 'cara': '50% 30%', 'base': 's4/base.mp4', 'intro': 3, 'total': round(TOTAL, 3), 'cola': 5.0,
       'titulo': ['Camino de Santiago', 'the complete guide'], 'piezas': piezas}
 json.dump(ed, open('/home/user/GENERADOR-DE-VIDEOS-RRSS/video/src/hilary/v4-guia.json', 'w'), ensure_ascii=False, indent=1)
 print(len(piezas), 'piezas,', len(CART), 'cartelas,', len(SFX), 'efectos')

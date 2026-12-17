@@ -588,7 +588,48 @@ const Web: React.FC<{ p: Pieza }> = ({ p }) => {
   );
 };
 
+/**
+ * Frase clave sobre el vídeo (brandbook, "texto sobre vídeo"): a la derecha,
+ * blanca con contorno grafito, palabra a palabra con desenfoque, y la parte
+ * entre corchetes en placa verde Ways que se despliega de izquierda a derecha.
+ */
+const FraseClave: React.FC<{ p: Pieza }> = ({ p }) => {
+  const f = useCurrentFrame();
+  const a = useAnim(p.dur, "der");
+  const partes = String(p.texto ?? "").split(/(\[[^\]]+\])/).filter(Boolean);
+  let k = 0;
+  return (
+    <div style={{ position: "absolute", right: M, top: (p.arriba as number) ?? 120, maxWidth: 820, textAlign: "right", fontFamily, fontSize: (p.tam as number) ?? 66, fontWeight: 800, lineHeight: 1.2, color: paleta.blanco, opacity: a.opacity, transform: a.transform }}>
+      {partes.map((t, n) => {
+        if (t.startsWith("[")) {
+          const d = 6 + k * 3;
+          k += 1;
+          const placa = interpolate(f, [d, d + 12], [0, 1], { ...clamp, easing: curva });
+          const letra = interpolate(f, [d + 5, d + 14], [0, 1], { ...clamp, easing: curva });
+          return (
+            <span key={n} style={{ display: "inline-block", position: "relative", padding: "2px 20px 8px", margin: "4px 0 0 0" }}>
+              <span style={{ position: "absolute", inset: 0, background: paleta.verdeWays, borderRadius: 12, transform: `scaleX(${placa})`, transformOrigin: "left center" }} />
+              <span style={{ position: "relative", opacity: letra }}>{t.slice(1, -1)}</span>
+            </span>
+          );
+        }
+        return t.split(" ").filter(Boolean).map((w, j) => {
+          const d = 6 + k * 3;
+          k += 1;
+          const e = interpolate(f, [d, d + 14], [0, 1], { ...clamp, easing: curva });
+          return (
+            <span key={`${n}-${j}`} style={{ display: "inline-block", whiteSpace: "pre", opacity: e, filter: `blur(${(1 - e) * 10}px)`, transform: `translateY(${(1 - e) * 18}px)`, WebkitTextStroke: `3px ${paleta.grafito}`, paintOrder: "stroke fill", textShadow: "0 4px 18px rgba(46,46,45,0.35)" }}>
+              {w}{" "}
+            </span>
+          );
+        });
+      })}
+    </div>
+  );
+};
+
 const PIEZAS: Record<string, React.FC<{ p: Pieza }>> = {
+  frase: FraseClave,
   rotulo: Rotulo,
   chip: Chip,
   etapa: Etapa,
