@@ -17,20 +17,44 @@ const V = voz as Voz;
 const ease = Easing.bezier(...curva);
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const PREGUNTA = 3;
+const TITULAR = 4.2;
 const FIN = V.duracion + 0.2 + PREGUNTA;
 export const DURACION_F01 = s2f(FIN) + DURACION_CIERRE;
 const palabra = (t: string) => V.segmentos.flatMap((s) => s.palabras).find((p) => p.t.includes(t))!;
 
 const TOMAS: Toma[] = [
-  { src: "enero/fotos/puerta-santa.jpg", ini: 0, fin: 2.6, encuadre: "50% 60%", zoom: [1.18, 1.06] },
-  { src: "enero/clips/vertical-v24.mp4", ini: 2.4, fin: 5.0, velocidad: 0.8, zoom: [1.02, 1.1] },
-  { src: "enero/clips/vertical-v190.mp4", ini: 5.0, fin: 7.9, velocidad: 0.85 },
-  { src: "enero/clips/vertical-v22.mp4", ini: 7.9, fin: 10.0, velocidad: 0.9 },
-  { src: "enero/clips/santiago-153.mp4", ini: 10.0, fin: 12.6, velocidad: 0.85, encuadre: "46% 50%" },
-  { src: "enero/clips/santiago-159.mp4", ini: 12.6, fin: 15.6, velocidad: 0.75, encuadre: "64% 50%" },
-  { src: "enero/fotos/pinaculos.jpg", ini: 15.6, fin: V.duracion + 0.2, encuadre: "40% 50%", zoom: [1.12, 1.0] },
-  { src: "enero/fotos/puerta-santa.jpg", ini: V.duracion + 0.2, fin: FIN + 0.5, encuadre: "50% 55%", zoom: [1.0, 1.1] },
+  { src: "febrero/banco/f0446.jpg", ini: 0, fin: 2.6, encuadre: "50% 55%", zoom: [1.2, 1.06] },
+  { src: "febrero/banco/f178.jpg", ini: 2.4, fin: 4.2, encuadre: "50% 40%", zoom: [1.18, 1.04] },
+  { src: "febrero/banco/s301.mp4", ini: 4.2, fin: 5.9, encuadre: "50% 50%", zoom: [1.15, 1.03] },
+  { src: "febrero/banco/catedral-quintana.mp4", ini: 5.9, fin: 7.6, velocidad: 0.9, zoom: [1.15, 1.02] },
+  { src: "febrero/banco/soportales-obradoiro.mp4", ini: 7.6, fin: 9.2, zoom: [1.15, 1.03] },
+  { src: "febrero/banco/s151.mp4", ini: 9.2, fin: 10.6, encuadre: "55% 50%", zoom: [1.15, 1.03] },
+  { src: "febrero/banco/s152.mp4", ini: 10.6, fin: 12.6, encuadre: "60% 50%", zoom: [1.15, 1.02] },
+  { src: "febrero/banco/s149.mp4", ini: 12.6, fin: 14.4, encuadre: "45% 50%", zoom: [1.15, 1.02] },
+  { src: "febrero/banco/catedral-berenguela.mp4", ini: 14.4, fin: 15.8, zoom: [1.15, 1.03] },
+  { src: "febrero/banco/s303.mp4", ini: 15.8, fin: V.duracion + 0.2, encuadre: "50% 50%", zoom: [1.16, 1.0] },
+  { src: "febrero/banco/plaza-obradoiro.mp4", ini: V.duracion + 0.2, fin: FIN + 0.5, velocidad: 0.68, zoom: [1.0, 1.1] },
 ];
+
+/** Segundos de cada corte: ahí entra el destello y suena el golpe de aire. */
+export const CORTES_F01 = TOMAS.slice(1).map((t) => t.ini);
+
+/** Destello cálido en cada corte, como una fuga de luz de cámara. */
+const Destellos: React.FC = () => {
+  const f = useCurrentFrame();
+  const o = Math.max(0, ...CORTES_F01.map((t, i) => interpolate(f, [s2f(t) - 5, s2f(t), s2f(t) + 9], [0, 1, 0], cl) * (i % 2 ? 0.55 : 0.8)));
+  const x = (Math.floor(f / 7) * 37) % 100;
+  return (
+    <AbsoluteFill
+      style={{
+        pointerEvents: "none",
+        opacity: o,
+        mixBlendMode: "screen",
+        background: `radial-gradient(ellipse 70% 55% at ${x}% 40%, rgba(255,220,160,0.95), rgba(255,170,90,0.35) 50%, transparent 75%)`,
+      }}
+    />
+  );
+};
 
 /** La puerta cerrada: dos hojas de piedra que se separan con un barrido de luz. */
 const Apertura: React.FC = () => {
@@ -98,23 +122,34 @@ const Hasta2032: React.FC = () => {
 };
 
 export const Feb01: React.FC = () => {
-  const sinHook: Voz = { ...V, segmentos: V.segmentos.filter((s) => s.ini > 2) };
+  // Sin subtítulos mientras está el titular: empiezan cuando se va.
+  const sinHook: Voz = {
+    ...V,
+    segmentos: V.segmentos
+      .map((s) => ({ ...s, palabras: s.palabras.filter((p) => p.ini >= TITULAR - 0.1) }))
+      .filter((s) => s.palabras.length > 0)
+      .map((s) => ({ ...s, ini: s.palabras[0].ini, voz: s.palabras.map((p) => p.t).join(" ") })),
+  };
   return (
     <AbsoluteFill style={{ backgroundColor: c.grafito, fontFamily: fuente }}>
       <Montaje tomas={TOMAS} fundido={12} />
       <Velo />
+      <Destellos />
       <Sequence durationInFrames={s2f(2.6)} name="Apertura">
         <Apertura />
       </Sequence>
-      <Sequence durationInFrames={s2f(2.4)} name="Titular">
-        <TitularEditorial etiqueta="AÑO SANTO 2027" texto={"Ya está\n[abierta]"} hasta={s2f(2.4)} tam={92} />
+      <Sequence durationInFrames={s2f(TITULAR)} name="Titular">
+        <TitularEditorial etiqueta="AÑO SANTO 2027" texto={"Esto acaba de abrirse:\nla [Puerta Santa]\nse ha abierto"} hasta={s2f(TITULAR)} tam={76} />
+      </Sequence>
+      <Sequence from={s2f(V.segmentos[3].ini)} durationInFrames={s2f(FIN - V.segmentos[3].ini)} name="Degradado negro">
+        <AbsoluteFill style={{ background: "linear-gradient(to bottom, rgba(0,0,0,0.65), rgba(0,0,0,0.25) 55%, rgba(0,0,0,0.5))" }} />
       </Sequence>
       <Sequence from={s2f(V.segmentos[3].ini)} durationInFrames={s2f(V.duracion + 0.2 - V.segmentos[3].ini)} name="2027 a 2032">
         <Hasta2032 />
       </Sequence>
       <SubtitulosKaraoke voz={sinHook} arriba={1240} tam={56} />
       <Sequence from={s2f(V.duracion + 0.2)} durationInFrames={s2f(PREGUNTA)} name="Pregunta">
-        <TitularEditorial etiqueta="PUERTA SANTA" texto={"¿La cruzas\n[este año?]"} hasta={s2f(PREGUNTA)} arriba={620} tam={96} />
+        <TitularEditorial etiqueta="PUERTA SANTA" texto={"Está abierta todo 2027.\n¿La cruzas\n[este año?]"} hasta={s2f(PREGUNTA)} tam={76} />
       </Sequence>
       <Sequence from={s2f(FIN)} name="Cierre de marca">
         <CierreMarca />
