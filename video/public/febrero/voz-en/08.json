@@ -1,0 +1,280 @@
+{
+ "duracion": 17.952,
+ "segmentos": [
+  {
+   "voz": "Eight days. And they go faster than any other week of the year.",
+   "clave": [
+    "Eight days"
+   ],
+   "ini": 0.05,
+   "fin": 4.655,
+   "palabras": [
+    {
+     "t": "Eight",
+     "ini": 0.083,
+     "fin": 0.323
+    },
+    {
+     "t": "days",
+     "ini": 0.336,
+     "fin": 0.894
+    },
+    {
+     "t": "And",
+     "ini": 1.815,
+     "fin": 1.935
+    },
+    {
+     "t": "they",
+     "ini": 1.948,
+     "fin": 2.068
+    },
+    {
+     "t": "go",
+     "ini": 2.081,
+     "fin": 2.281
+    },
+    {
+     "t": "faster",
+     "ini": 2.294,
+     "fin": 2.746
+    },
+    {
+     "t": "than",
+     "ini": 2.759,
+     "fin": 2.906
+    },
+    {
+     "t": "any",
+     "ini": 2.919,
+     "fin": 3.145
+    },
+    {
+     "t": "other",
+     "ini": 3.158,
+     "fin": 3.358
+    },
+    {
+     "t": "week",
+     "ini": 3.371,
+     "fin": 3.637
+    },
+    {
+     "t": "of",
+     "ini": 3.65,
+     "fin": 3.743
+    },
+    {
+     "t": "the",
+     "ini": 3.757,
+     "fin": 3.85
+    },
+    {
+     "t": "year",
+     "ini": 3.863,
+     "fin": 4.355
+    }
+   ]
+  },
+  {
+   "voz": "Easter falls from 21 to 28 March.",
+   "clave": [
+    "21 to 28 March"
+   ],
+   "ini": 5.155,
+   "fin": 8.547,
+   "palabras": [
+    {
+     "t": "Easter",
+     "ini": 5.188,
+     "fin": 5.521
+    },
+    {
+     "t": "falls",
+     "ini": 5.534,
+     "fin": 5.906
+    },
+    {
+     "t": "from",
+     "ini": 5.92,
+     "fin": 6.092
+    },
+    {
+     "t": "21",
+     "ini": 6.106,
+     "fin": 6.744
+    },
+    {
+     "t": "to",
+     "ini": 6.757,
+     "fin": 6.85
+    },
+    {
+     "t": "28 March",
+     "ini": 6.864,
+     "fin": 8.247
+    }
+   ]
+  },
+  {
+   "voz": "It is the first big week of the Holy Year: more pilgrims and hotels that sell out sooner.",
+   "clave": [
+    "sell out sooner"
+   ],
+   "ini": 9.047,
+   "fin": 14.26,
+   "palabras": [
+    {
+     "t": "It",
+     "ini": 9.08,
+     "fin": 9.226
+    },
+    {
+     "t": "is",
+     "ini": 9.239,
+     "fin": 9.359
+    },
+    {
+     "t": "the",
+     "ini": 9.372,
+     "fin": 9.479
+    },
+    {
+     "t": "first",
+     "ini": 9.492,
+     "fin": 9.878
+    },
+    {
+     "t": "big",
+     "ini": 9.891,
+     "fin": 10.064
+    },
+    {
+     "t": "week",
+     "ini": 10.077,
+     "fin": 10.33
+    },
+    {
+     "t": "of",
+     "ini": 10.343,
+     "fin": 10.423
+    },
+    {
+     "t": "the",
+     "ini": 10.436,
+     "fin": 10.516
+    },
+    {
+     "t": "Holy",
+     "ini": 10.529,
+     "fin": 10.849
+    },
+    {
+     "t": "Year",
+     "ini": 10.862,
+     "fin": 11.234
+    },
+    {
+     "t": "more",
+     "ini": 11.394,
+     "fin": 11.567
+    },
+    {
+     "t": "pilgrims",
+     "ini": 11.58,
+     "fin": 12.138
+    },
+    {
+     "t": "and",
+     "ini": 12.152,
+     "fin": 12.245
+    },
+    {
+     "t": "hotels",
+     "ini": 12.258,
+     "fin": 12.79
+    },
+    {
+     "t": "that",
+     "ini": 12.803,
+     "fin": 12.976
+    },
+    {
+     "t": "sell",
+     "ini": 12.989,
+     "fin": 13.255
+    },
+    {
+     "t": "out",
+     "ini": 13.269,
+     "fin": 13.468
+    },
+    {
+     "t": "sooner",
+     "ini": 13.481,
+     "fin": 13.96
+    }
+   ]
+  },
+  {
+   "voz": "Leave it until next February and you are too late.",
+   "clave": [
+    "too late"
+   ],
+   "ini": 14.76,
+   "fin": 17.913,
+   "palabras": [
+    {
+     "t": "Leave",
+     "ini": 14.793,
+     "fin": 15.086
+    },
+    {
+     "t": "it",
+     "ini": 15.099,
+     "fin": 15.246
+    },
+    {
+     "t": "until",
+     "ini": 15.259,
+     "fin": 15.605
+    },
+    {
+     "t": "next",
+     "ini": 15.618,
+     "fin": 15.924
+    },
+    {
+     "t": "February",
+     "ini": 15.937,
+     "fin": 16.456
+    },
+    {
+     "t": "and",
+     "ini": 16.469,
+     "fin": 16.575
+    },
+    {
+     "t": "you",
+     "ini": 16.589,
+     "fin": 16.748
+    },
+    {
+     "t": "are",
+     "ini": 16.761,
+     "fin": 16.881
+    },
+    {
+     "t": "too",
+     "ini": 16.894,
+     "fin": 17.147
+    },
+    {
+     "t": "late",
+     "ini": 17.16,
+     "fin": 17.613
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "duracion": 23.52,
+ "segmentos": [
+  {
+   "voz": "These three months are already filling up.",
+   "clave": [
+    "filling up"
+   ],
+   "ini": 0.05,
+   "fin": 2.491,
+   "palabras": [
+    {
+     "t": "These",
+     "ini": 0.082,
+     "fin": 0.369
+    },
+    {
+     "t": "three",
+     "ini": 0.382,
+     "fin": 0.603
+    },
+    {
+     "t": "months",
+     "ini": 0.616,
+     "fin": 0.968
+    },
+    {
+     "t": "are",
+     "ini": 0.981,
+     "fin": 1.098
+    },
+    {
+     "t": "already",
+     "ini": 1.111,
+     "fin": 1.54
+    },
+    {
+     "t": "filling",
+     "ini": 1.553,
+     "fin": 1.918
+    },
+    {
+     "t": "up",
+     "ini": 1.931,
+     "fin": 2.191
+    }
+   ]
+  },
+  {
+   "voz": "May, June and September are the first months to fill up. If your Camino lands there, it is now.",
+   "clave": [
+    "it is now"
+   ],
+   "ini": 2.991,
+   "fin": 9.914,
+   "palabras": [
+    {
+     "t": "May",
+     "ini": 3.024,
+     "fin": 3.362
+    },
+    {
+     "t": "June",
+     "ini": 3.609,
+     "fin": 3.948
+    },
+    {
+     "t": "and",
+     "ini": 4.052,
+     "fin": 4.182
+    },
+    {
+     "t": "September",
+     "ini": 4.195,
+     "fin": 4.768
+    },
+    {
+     "t": "are",
+     "ini": 4.781,
+     "fin": 4.899
+    },
+    {
+     "t": "the",
+     "ini": 4.912,
+     "fin": 5.029
+    },
+    {
+     "t": "first",
+     "ini": 5.042,
+     "fin": 5.393
+    },
+    {
+     "t": "months",
+     "ini": 5.406,
+     "fin": 5.719
+    },
+    {
+     "t": "to",
+     "ini": 5.732,
+     "fin": 5.81
+    },
+    {
+     "t": "fill",
+     "ini": 5.823,
+     "fin": 6.057
+    },
+    {
+     "t": "up",
+     "ini": 6.07,
+     "fin": 6.331
+    },
+    {
+     "t": "If",
+     "ini": 7.231,
+     "fin": 7.414
+    },
+    {
+     "t": "your",
+     "ini": 7.427,
+     "fin": 7.596
+    },
+    {
+     "t": "Camino",
+     "ini": 7.609,
+     "fin": 8.091
+    },
+    {
+     "t": "lands",
+     "ini": 8.104,
+     "fin": 8.481
+    },
+    {
+     "t": "there",
+     "ini": 8.494,
+     "fin": 8.69
+    },
+    {
+     "t": "it",
+     "ini": 8.911,
+     "fin": 9.015
+    },
+    {
+     "t": "is",
+     "ini": 9.028,
+     "fin": 9.171
+    },
+    {
+     "t": "now",
+     "ini": 9.184,
+     "fin": 9.614
+    }
+   ]
+  },
+  {
+   "voz": "July and August, before March. September, before April.",
+   "clave": [
+    "before March"
+   ],
+   "ini": 10.414,
+   "fin": 15.592,
+   "palabras": [
+    {
+     "t": "July",
+     "ini": 10.446,
+     "fin": 10.889
+    },
+    {
+     "t": "and",
+     "ini": 10.902,
+     "fin": 11.058
+    },
+    {
+     "t": "August",
+     "ini": 11.071,
+     "fin": 11.553
+    },
+    {
+     "t": "before",
+     "ini": 11.735,
+     "fin": 12.1
+    },
+    {
+     "t": "March",
+     "ini": 12.113,
+     "fin": 12.66
+    },
+    {
+     "t": "September",
+     "ini": 13.573,
+     "fin": 14.224
+    },
+    {
+     "t": "before",
+     "ini": 14.407,
+     "fin": 14.784
+    },
+    {
+     "t": "April",
+     "ini": 14.797,
+     "fin": 15.292
+    }
+   ]
+  },
+  {
+   "voz": "Autumn gives you more room, but in a Holy Year everything moves earlier.",
+   "clave": [
+    "Holy Year"
+   ],
+   "ini": 16.092,
+   "fin": 20.161,
+   "palabras": [
+    {
+     "t": "Autumn",
+     "ini": 16.124,
+     "fin": 16.489
+    },
+    {
+     "t": "gives",
+     "ini": 16.502,
+     "fin": 16.762
+    },
+    {
+     "t": "you",
+     "ini": 16.775,
+     "fin": 16.866
+    },
+    {
+     "t": "more",
+     "ini": 16.879,
+     "fin": 17.088
+    },
+    {
+     "t": "room",
+     "ini": 17.101,
+     "fin": 17.452
+    },
+    {
+     "t": "but",
+     "ini": 17.674,
+     "fin": 17.804
+    },
+    {
+     "t": "in",
+     "ini": 17.817,
+     "fin": 17.908
+    },
+    {
+     "t": "a",
+     "ini": 17.921,
+     "fin": 17.947
+    },
+    {
+     "t": "Holy",
+     "ini": 17.96,
+     "fin": 18.286
+    },
+    {
+     "t": "Year",
+     "ini": 18.299,
+     "fin": 18.624
+    },
+    {
+     "t": "everything",
+     "ini": 18.637,
+     "fin": 19.08
+    },
+    {
+     "t": "moves",
+     "ini": 19.093,
+     "fin": 19.431
+    },
+    {
+     "t": "earlier",
+     "ini": 19.445,
+     "fin": 19.861
+    }
+   ]
+  },
+  {
+   "voz": "Tell us your month and we will tell you what is free.",
+   "clave": [
+    "your month"
+   ],
+   "ini": 20.661,
+   "fin": 23.493,
+   "palabras": [
+    {
+     "t": "Tell",
+     "ini": 20.693,
+     "fin": 20.915
+    },
+    {
+     "t": "us",
+     "ini": 20.928,
+     "fin": 21.045
+    },
+    {
+     "t": "your",
+     "ini": 21.058,
+     "fin": 21.24
+    },
+    {
+     "t": "month",
+     "ini": 21.253,
+     "fin": 21.566
+    },
+    {
+     "t": "and",
+     "ini": 21.579,
+     "fin": 21.67
+    },
+    {
+     "t": "we",
+     "ini": 21.683,
+     "fin": 21.787
+    },
+    {
+     "t": "will",
+     "ini": 21.8,
+     "fin": 21.995
+    },
+    {
+     "t": "tell",
+     "ini": 22.008,
+     "fin": 22.23
+    },
+    {
+     "t": "you",
+     "ini": 22.243,
+     "fin": 22.36
+    },
+    {
+     "t": "what",
+     "ini": 22.373,
+     "fin": 22.581
+    },
+    {
+     "t": "is",
+     "ini": 22.594,
+     "fin": 22.725
+    },
+    {
+     "t": "free",
+     "ini": 22.738,
+     "fin": 23.193
+    }
+   ]
+  }
+ ]
+}

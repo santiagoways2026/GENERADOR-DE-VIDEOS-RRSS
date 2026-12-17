@@ -8,6 +8,8 @@ import { ComposicionesPropuestas } from "./habla/Propuestas";
 import { ComposicionesFebrero } from "./febrero/Feb01";
 import { ComposicionFeb02 } from "./febrero/Feb02";
 import { ComposicionesSerie } from "./febrero/FebSerie";
+import { ComposicionFeb01EN } from "./febrero/Feb01EN";
+import { ComposicionFeb02EN } from "./febrero/Feb02EN";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -21,6 +23,8 @@ export const RemotionRoot: React.FC = () => {
       <ComposicionesFebrero />
       <ComposicionFeb02 />
       <ComposicionesSerie />
+      <ComposicionFeb01EN />
+      <ComposicionFeb02EN />
     </>
   );
 };

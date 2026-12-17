@@ -1,0 +1,199 @@
+{
+ "voz": "en-GB-RyanNeural",
+ "videos": {
+  "01": {
+   "rate": "-10%",
+   "pausa": 0.55,
+   "segmentos": [
+    {
+     "voz": "This just opened.",
+     "clave": [
+      "opened"
+     ]
+    },
+    {
+     "voz": "The Holy Door of Santiago Cathedral opened on 31 December.",
+     "clave": [
+      "31 December"
+     ]
+    },
+    {
+     "voz": "It only opens in a Holy Year, and you walk through it the day you arrive.",
+     "clave": [
+      "Holy Year"
+     ]
+    },
+    {
+     "voz": "It stays open all of 2027. After that, 2032.",
+     "clave": [
+      "2032"
+     ]
+    }
+   ]
+  },
+  "02": {
+   "voz": "en-GB-SoniaNeural",
+   "rate": "-4%",
+   "pausa": 0.5,
+   "segmentos": [
+    {
+     "voz": "Some gifts end up in a drawer.",
+     "clave": [
+      "drawer"
+     ]
+    },
+    {
+     "voz": "And some get talked about for years.",
+     "clave": [
+      "years"
+     ]
+    },
+    {
+     "voz": "Five days walking, hotels picked one by one, bags moved door to door.",
+     "clave": [
+      "door to door"
+     ]
+    },
+    {
+     "voz": "We organise all of it.",
+     "clave": [
+      "all of it"
+     ]
+    }
+   ]
+  },
+  "03": {
+   "rate": "-6%",
+   "pausa": 0.5,
+   "segmentos": [
+    {
+     "voz": "February in Santiago has three dates circled.",
+     "clave": [
+      "three dates"
+     ]
+    },
+    {
+     "voz": "A diocesan pilgrimage on four Saturdays in a row, along the Camino del Norte.",
+     "clave": [
+      "four Saturdays"
+     ]
+    },
+    {
+     "voz": "On the 11th, a BachCompostela concert in the Cathedral.",
+     "clave": [
+      "BachCompostela"
+     ]
+    },
+    {
+     "voz": "And from the 19th, theatre in the city until March.",
+     "clave": [
+      "theatre"
+     ]
+    },
+    {
+     "voz": "March is coming at the end of the month.",
+     "clave": [
+      "March"
+     ]
+    }
+   ]
+  },
+  "06": {
+   "voz": "en-GB-SoniaNeural",
+   "rate": "+4%",
+   "pausa": 0.45,
+   "segmentos": [
+    {
+     "voz": "This is everything you carry. Nothing else.",
+     "clave": [
+      "Nothing else"
+     ]
+    },
+    {
+     "voz": "A twenty litre pack, water, a light rain jacket and the credencial.",
+     "clave": [
+      "credencial"
+     ]
+    },
+    {
+     "voz": "Boots already broken in, never new. And two poles, which your knees will thank you for.",
+     "clave": [
+      "poles"
+     ]
+    },
+    {
+     "voz": "The rest of your luggage goes to the next hotel with us.",
+     "clave": [
+      "luggage"
+     ]
+    }
+   ]
+  },
+  "07": {
+   "rate": "-4%",
+   "pausa": 0.5,
+   "segmentos": [
+    {
+     "voz": "These three months are already filling up.",
+     "clave": [
+      "filling up"
+     ]
+    },
+    {
+     "voz": "May, June and September are the first months to fill up. If your Camino lands there, it is now.",
+     "clave": [
+      "it is now"
+     ]
+    },
+    {
+     "voz": "July and August, before March. September, before April.",
+     "clave": [
+      "before March"
+     ]
+    },
+    {
+     "voz": "Autumn gives you more room, but in a Holy Year everything moves earlier.",
+     "clave": [
+      "Holy Year"
+     ]
+    },
+    {
+     "voz": "Tell us your month and we will tell you what is free.",
+     "clave": [
+      "your month"
+     ]
+    }
+   ]
+  },
+  "08": {
+   "rate": "-6%",
+   "pausa": 0.5,
+   "segmentos": [
+    {
+     "voz": "Eight days. And they go faster than any other week of the year.",
+     "clave": [
+      "Eight days"
+     ]
+    },
+    {
+     "voz": "Easter falls from 21 to 28 March.",
+     "clave": [
+      "21 to 28 March"
+     ]
+    },
+    {
+     "voz": "It is the first big week of the Holy Year: more pilgrims and hotels that sell out sooner.",
+     "clave": [
+      "sell out sooner"
+     ]
+    },
+    {
+     "voz": "Leave it until next February and you are too late.",
+     "clave": [
+      "too late"
+     ]
+    }
+   ]
+  }
+ }
+}
