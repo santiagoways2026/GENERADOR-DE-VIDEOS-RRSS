@@ -80,6 +80,37 @@ Al adaptar piezas antiguas al brandbook: cambiar lo mínimo. Mismo montaje,
 cortes, planos y textos; solo tipografía, color, mayúsculas, subrayado SW,
 logo y cierre.
 
+## Shorts: plantilla obligatoria (diciembre de 2026, manda sobre el estilo de noviembre)
+
+Todo short que se pida sale **siempre igual** que la referencia "Un pueblo
+trasladado piedra a piedra" (Portomarín), siguiendo el brandbook. Hoja de
+fotogramas y detalle en `docs/referencias/short-portomarin-*.jpg`. Lo que no
+salga aquí se rige por el brandbook y por el estilo de noviembre de abajo.
+
+- **Formato:** 1080x1920, 30 fps, 20-30 s. La persona a cámara en plano real,
+  con un sitio reconocible detrás. Voz del propio plano.
+- **Titular de apertura (0-3 s):** tarjeta blanca redondeada arriba a la
+  izquierda, sobre la persona hablando. Tres líneas en Montserrat ExtraBold,
+  minúscula de frase, grafito; la palabra clave en placa verde Ways con letra
+  blanca ("Un pueblo / trasladado / piedra a piedra"). Sin subtítulos mientras
+  está.
+- **Recurso en grande:** en cuanto la voz cuenta algo que se puede ver
+  (embalse, puente, piedras, habitación), plano a pantalla completa de eso
+  mismo, cortes secos, una toma por idea, ninguna repetida. Se vuelve a la
+  persona para la frase de cierre y el CTA.
+- **Cartela de lugar:** barra verde sendero `#506718` arriba, a lo ancho
+  dentro de la zona segura, con antetítulo pequeño en blanco ("Trasladado
+  piedra a piedra") y el nombre en blanco ExtraBold ("Portomarín"). Sale al
+  nombrar el sitio, sobre recurso, y dura unos segundos.
+- **Subtítulos:** palabra a palabra (una a tres palabras en pantalla), a media
+  altura del encuadre (y ≈ 600-700), Montserrat ExtraBold blanco con sombra
+  suave; la palabra que suena en placa verde Ways con letra blanca. Nunca
+  sobre una cara: si la persona está en plano, van por encima de su cabeza.
+- **CTA:** uno solo, el que dice en voz ("¡Síguenos ...!"), sobre la persona.
+- **Final:** sin cartela ni logo; acaba 0,25 s después de la última palabra.
+- **Antes de entregar:** hoja de fotogramas cada segundo y comparar con la de
+  referencia lado a lado.
+
 ## Estilo de los shorts (aprobado en noviembre de 2026, se aplica siempre)
 
 La referencia es el short "How do you actually get the Compostela?"
