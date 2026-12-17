@@ -643,7 +643,7 @@ const Fondo: React.FC = () => {
   );
 };
 
-export const Video02VP: React.FC = () => {
+export const Video02VP: React.FC<{ limpio?: boolean }> = ({ limpio = false }) => {
   const bloques: [React.FC, string | null][] = [
     [Gancho, null],
     [Calendario, "Solo si el 25 de julio cae en domingo"],
@@ -654,7 +654,7 @@ export const Video02VP: React.FC = () => {
   ];
   return (
     <AbsoluteFill style={{ backgroundColor: c.grafito, fontFamily: fuente }}>
-      <VozEnOff id="02" carpeta="voz-propia" />
+      {!limpio && <VozEnOff id="02" carpeta="voz-propia" />}
       {/* Base chill propia, sin derechos (herramientas/scripts/musica_chill.py). */}
       <Audio src={staticFile("enero/audio/chill-02.wav")} volume={0.16} />
       <Fondo />
@@ -674,7 +674,7 @@ export const Video02VP: React.FC = () => {
           </Sequence>
         );
       })}
-      <SubtitulosKaraoke voz={sinTitular(V, V.segmentos[1].ini - 0.1)} arriba={1240} tam={54} />
+      {!limpio && <SubtitulosKaraoke voz={sinTitular(V, V.segmentos[1].ini - 0.1)} arriba={1240} tam={54} />}
       <Sequence from={DURACION_02_VP - DURACION_CIERRE} name="Cierre de marca">
         <CierreMarca />
       </Sequence>
