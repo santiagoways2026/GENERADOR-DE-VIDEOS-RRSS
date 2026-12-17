@@ -9,6 +9,7 @@ import { ComposicionesWebinar } from "./webinar/Webinar";
 import { ComposicionesYtWebinar } from "./ytweb/Ventanas";
 import { ComposicionesHilaryYT } from "./hilary/HilaryYT";
 import { ComposicionesPortadaYT, ComposicionPortadaCanal, ComposicionPortadaPaula, ComposicionesPortadaPeregrina } from "./ytweb/PortadaYT";
+import { ComposicionGraciasEquipo } from "./navidad/GraciasEquipo";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -26,6 +27,7 @@ export const RemotionRoot: React.FC = () => {
       <ComposicionPortadaCanal />
       <ComposicionPortadaPaula />
       <ComposicionesPortadaPeregrina />
+      <ComposicionGraciasEquipo />
     </>
   );
 };
