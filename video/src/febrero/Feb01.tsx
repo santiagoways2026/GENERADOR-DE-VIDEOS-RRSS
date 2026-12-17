@@ -121,7 +121,7 @@ const Hasta2032: React.FC = () => {
   );
 };
 
-export const Feb01: React.FC = () => {
+export const Feb01: React.FC<{ limpio?: boolean }> = ({ limpio = false }) => {
   // Sin subtítulos mientras está el titular: empiezan cuando se va.
   const sinHook: Voz = {
     ...V,
@@ -147,7 +147,7 @@ export const Feb01: React.FC = () => {
       <Sequence from={s2f(V.segmentos[3].ini)} durationInFrames={s2f(V.duracion + 0.2 - V.segmentos[3].ini)} name="2027 a 2032">
         <Hasta2032 />
       </Sequence>
-      <SubtitulosKaraoke voz={sinHook} arriba={1240} tam={56} />
+      {!limpio && <SubtitulosKaraoke voz={sinHook} arriba={1240} tam={56} />}
       <Sequence from={s2f(V.duracion + 0.2)} durationInFrames={s2f(PREGUNTA)} name="Pregunta">
         <CartelaEntrada texto={"¿La cruzas [este año?]"} hasta={s2f(PREGUNTA)} tam={56} centrado arriba={880} />
       </Sequence>
