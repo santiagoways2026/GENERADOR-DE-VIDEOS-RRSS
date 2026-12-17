@@ -1,0 +1,260 @@
+{
+ "duracion": 19.032,
+ "segmentos": [
+  {
+   "voz": "Los dos tienen mar. No son el mismo camino.",
+   "clave": [
+    "mar"
+   ],
+   "ini": 0.05,
+   "fin": 3.939,
+   "palabras": [
+    {
+     "t": "Los",
+     "ini": 0.082,
+     "fin": 0.356
+    },
+    {
+     "t": "dos",
+     "ini": 0.356,
+     "fin": 0.59
+    },
+    {
+     "t": "tienen",
+     "ini": 0.59,
+     "fin": 0.994
+    },
+    {
+     "t": "mar.",
+     "ini": 0.994,
+     "fin": 1.267
+    },
+    {
+     "t": "No",
+     "ini": 2.285,
+     "fin": 2.519
+    },
+    {
+     "t": "son",
+     "ini": 2.519,
+     "fin": 2.753
+    },
+    {
+     "t": "el",
+     "ini": 2.753,
+     "fin": 2.884
+    },
+    {
+     "t": "mismo",
+     "ini": 2.884,
+     "fin": 3.222
+    },
+    {
+     "t": "camino",
+     "ini": 3.222,
+     "fin": 3.639
+    }
+   ]
+  },
+  {
+   "voz": "El Portugués por la Costa es llano, luminoso y fácil de caminar.",
+   "clave": [
+    "llano"
+   ],
+   "ini": 4.439,
+   "fin": 8.391,
+   "palabras": [
+    {
+     "t": "El",
+     "ini": 4.471,
+     "fin": 4.601
+    },
+    {
+     "t": "Portugués",
+     "ini": 4.601,
+     "fin": 5.135
+    },
+    {
+     "t": "por",
+     "ini": 5.135,
+     "fin": 5.304
+    },
+    {
+     "t": "la",
+     "ini": 5.304,
+     "fin": 5.421
+    },
+    {
+     "t": "Costa",
+     "ini": 5.421,
+     "fin": 5.799
+    },
+    {
+     "t": "es",
+     "ini": 5.799,
+     "fin": 5.916
+    },
+    {
+     "t": "llano",
+     "ini": 5.916,
+     "fin": 6.281
+    },
+    {
+     "t": "luminoso",
+     "ini": 6.515,
+     "fin": 7.114
+    },
+    {
+     "t": "y",
+     "ini": 7.114,
+     "fin": 7.192
+    },
+    {
+     "t": "fácil",
+     "ini": 7.192,
+     "fin": 7.557
+    },
+    {
+     "t": "de",
+     "ini": 7.557,
+     "fin": 7.661
+    },
+    {
+     "t": "caminar",
+     "ini": 7.661,
+     "fin": 8.091
+    }
+   ]
+  },
+  {
+   "voz": "El Norte sube y baja todo el día, y caminas solo durante horas.",
+   "clave": [
+    "solo"
+   ],
+   "ini": 8.891,
+   "fin": 13.064,
+   "palabras": [
+    {
+     "t": "El",
+     "ini": 8.923,
+     "fin": 9.079
+    },
+    {
+     "t": "Norte",
+     "ini": 9.079,
+     "fin": 9.457
+    },
+    {
+     "t": "sube",
+     "ini": 9.457,
+     "fin": 9.808
+    },
+    {
+     "t": "y",
+     "ini": 9.808,
+     "fin": 9.886
+    },
+    {
+     "t": "baja",
+     "ini": 9.886,
+     "fin": 10.173
+    },
+    {
+     "t": "todo",
+     "ini": 10.173,
+     "fin": 10.433
+    },
+    {
+     "t": "el",
+     "ini": 10.433,
+     "fin": 10.537
+    },
+    {
+     "t": "día",
+     "ini": 10.537,
+     "fin": 10.811
+    },
+    {
+     "t": "y",
+     "ini": 11.097,
+     "fin": 11.149
+    },
+    {
+     "t": "caminas",
+     "ini": 11.162,
+     "fin": 11.657
+    },
+    {
+     "t": "solo",
+     "ini": 11.657,
+     "fin": 11.957
+    },
+    {
+     "t": "durante",
+     "ini": 11.957,
+     "fin": 12.386
+    },
+    {
+     "t": "horas",
+     "ini": 12.386,
+     "fin": 12.764
+    }
+   ]
+  },
+  {
+   "voz": "Uno es fácil. El otro es espectacular. ¿Cuál eliges?",
+   "clave": [
+    "eliges"
+   ],
+   "ini": 13.564,
+   "fin": 18.989,
+   "palabras": [
+    {
+     "t": "Uno",
+     "ini": 13.596,
+     "fin": 13.896
+    },
+    {
+     "t": "es",
+     "ini": 13.896,
+     "fin": 14.065
+    },
+    {
+     "t": "fácil",
+     "ini": 14.065,
+     "fin": 14.469
+    },
+    {
+     "t": "El",
+     "ini": 15.499,
+     "fin": 15.655
+    },
+    {
+     "t": "otro",
+     "ini": 15.655,
+     "fin": 15.968
+    },
+    {
+     "t": "es",
+     "ini": 15.968,
+     "fin": 16.15
+    },
+    {
+     "t": "espectacular",
+     "ini": 16.15,
+     "fin": 16.958
+    },
+    {
+     "t": "Cuál",
+     "ini": 17.96,
+     "fin": 18.182
+    },
+    {
+     "t": "eliges",
+     "ini": 18.182,
+     "fin": 18.689
+    }
+   ]
+  }
+ ]
+}

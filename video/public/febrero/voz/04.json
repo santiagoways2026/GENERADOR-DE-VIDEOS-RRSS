@@ -1,0 +1,70 @@
+{
+ "duracion": 4.8,
+ "segmentos": [
+  {
+   "voz": "114 kilómetros.",
+   "clave": [
+    "114"
+   ],
+   "ini": 0.05,
+   "fin": 2.201,
+   "palabras": [
+    {
+     "t": "114 kilómetros.",
+     "ini": 0.08,
+     "fin": 1.901
+    }
+   ]
+  },
+  {
+   "voz": "Esto es todo lo que vas a ver.",
+   "clave": [
+    "todo"
+   ],
+   "ini": 2.601,
+   "fin": 4.767,
+   "palabras": [
+    {
+     "t": "Esto",
+     "ini": 2.633,
+     "fin": 3.027
+    },
+    {
+     "t": "es",
+     "ini": 3.04,
+     "fin": 3.19
+    },
+    {
+     "t": "todo",
+     "ini": 3.204,
+     "fin": 3.462
+    },
+    {
+     "t": "lo",
+     "ini": 3.475,
+     "fin": 3.584
+    },
+    {
+     "t": "que",
+     "ini": 3.597,
+     "fin": 3.72
+    },
+    {
+     "t": "vas",
+     "ini": 3.733,
+     "fin": 3.964
+    },
+    {
+     "t": "a",
+     "ini": 3.978,
+     "fin": 4.019
+    },
+    {
+     "t": "ver",
+     "ini": 4.032,
+     "fin": 4.467
+    }
+   ]
+  }
+ ]
+}

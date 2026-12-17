@@ -1,0 +1,215 @@
+{
+ "duracion": 13.344,
+ "segmentos": [
+  {
+   "voz": "Hay regalos que acaban en un cajón.",
+   "clave": [
+    "cajón"
+   ],
+   "ini": 0.05,
+   "fin": 2.322,
+   "palabras": [
+    {
+     "t": "Hay",
+     "ini": 0.082,
+     "fin": 0.316
+    },
+    {
+     "t": "regalos",
+     "ini": 0.316,
+     "fin": 0.837
+    },
+    {
+     "t": "que",
+     "ini": 0.837,
+     "fin": 0.967
+    },
+    {
+     "t": "acaban",
+     "ini": 0.968,
+     "fin": 1.384
+    },
+    {
+     "t": "en",
+     "ini": 1.384,
+     "fin": 1.501
+    },
+    {
+     "t": "un",
+     "ini": 1.501,
+     "fin": 1.619
+    },
+    {
+     "t": "cajón",
+     "ini": 1.619,
+     "fin": 2.022
+    }
+   ]
+  },
+  {
+   "voz": "Y hay regalos que se cuentan durante años.",
+   "clave": [
+    "durante años"
+   ],
+   "ini": 2.822,
+   "fin": 5.433,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 2.854,
+     "fin": 2.919
+    },
+    {
+     "t": "hay",
+     "ini": 2.984,
+     "fin": 3.141
+    },
+    {
+     "t": "regalos",
+     "ini": 3.141,
+     "fin": 3.662
+    },
+    {
+     "t": "que",
+     "ini": 3.662,
+     "fin": 3.766
+    },
+    {
+     "t": "se",
+     "ini": 3.779,
+     "fin": 3.909
+    },
+    {
+     "t": "cuentan",
+     "ini": 3.909,
+     "fin": 4.326
+    },
+    {
+     "t": "durante",
+     "ini": 4.326,
+     "fin": 4.742
+    },
+    {
+     "t": "años",
+     "ini": 4.742,
+     "fin": 5.133
+    }
+   ]
+  },
+  {
+   "voz": "Cinco días caminando, hoteles elegidos uno a uno y el equipaje de hotel a hotel.",
+   "clave": [
+    "Cinco días"
+   ],
+   "ini": 5.933,
+   "fin": 10.692,
+   "palabras": [
+    {
+     "t": "Cinco",
+     "ini": 5.965,
+     "fin": 6.395
+    },
+    {
+     "t": "días",
+     "ini": 6.395,
+     "fin": 6.681
+    },
+    {
+     "t": "caminando",
+     "ini": 6.681,
+     "fin": 7.306
+    },
+    {
+     "t": "hoteles",
+     "ini": 7.319,
+     "fin": 7.775
+    },
+    {
+     "t": "elegidos",
+     "ini": 7.775,
+     "fin": 8.309
+    },
+    {
+     "t": "uno",
+     "ini": 8.309,
+     "fin": 8.53
+    },
+    {
+     "t": "a",
+     "ini": 8.53,
+     "fin": 8.634
+    },
+    {
+     "t": "uno",
+     "ini": 8.634,
+     "fin": 8.895
+    },
+    {
+     "t": "y",
+     "ini": 8.895,
+     "fin": 8.973
+    },
+    {
+     "t": "el",
+     "ini": 8.973,
+     "fin": 9.077
+    },
+    {
+     "t": "equipaje",
+     "ini": 9.077,
+     "fin": 9.572
+    },
+    {
+     "t": "de",
+     "ini": 9.572,
+     "fin": 9.676
+    },
+    {
+     "t": "hotel",
+     "ini": 9.676,
+     "fin": 9.975
+    },
+    {
+     "t": "a",
+     "ini": 9.975,
+     "fin": 10.028
+    },
+    {
+     "t": "hotel",
+     "ini": 10.028,
+     "fin": 10.392
+    }
+   ]
+  },
+  {
+   "voz": "Nosotros lo organizamos todo.",
+   "clave": [
+    "todo"
+   ],
+   "ini": 11.192,
+   "fin": 13.308,
+   "palabras": [
+    {
+     "t": "Nosotros",
+     "ini": 11.224,
+     "fin": 11.875
+    },
+    {
+     "t": "lo",
+     "ini": 11.875,
+     "fin": 11.992
+    },
+    {
+     "t": "organizamos",
+     "ini": 11.992,
+     "fin": 12.67
+    },
+    {
+     "t": "todo",
+     "ini": 12.683,
+     "fin": 13.008
+    }
+   ]
+  }
+ ]
+}

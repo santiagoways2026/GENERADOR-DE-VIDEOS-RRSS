@@ -94,6 +94,6 @@ async def main():
     os.makedirs(salida, exist_ok=True)
     ids = sys.argv[3:] or list(guiones["videos"])
     for vid in ids:
-        await video(vid, guiones["videos"][vid], guiones["voz"], salida)
+        await video(vid, guiones["videos"][vid], guiones["videos"][vid].get("voz", guiones["voz"]), salida)
 
 asyncio.run(main())

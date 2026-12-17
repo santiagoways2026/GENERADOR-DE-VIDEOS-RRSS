@@ -1,0 +1,285 @@
+{
+ "duracion": 20.976,
+ "segmentos": [
+  {
+   "voz": "Febrero en Santiago tiene tres cosas marcadas.",
+   "clave": [
+    "tres cosas"
+   ],
+   "ini": 0.05,
+   "fin": 3.451,
+   "palabras": [
+    {
+     "t": "Febrero",
+     "ini": 0.08,
+     "fin": 0.664
+    },
+    {
+     "t": "en",
+     "ini": 0.678,
+     "fin": 0.787
+    },
+    {
+     "t": "Santiago",
+     "ini": 0.8,
+     "fin": 1.412
+    },
+    {
+     "t": "tiene",
+     "ini": 1.425,
+     "fin": 1.724
+    },
+    {
+     "t": "tres",
+     "ini": 1.738,
+     "fin": 2.009
+    },
+    {
+     "t": "cosas",
+     "ini": 2.023,
+     "fin": 2.363
+    },
+    {
+     "t": "marcadas",
+     "ini": 2.376,
+     "fin": 3.151
+    }
+   ]
+  },
+  {
+   "voz": "Peregrinación diocesana del Xacobeo cuatro sábados seguidos, por el Camino del Norte.",
+   "clave": [
+    "cuatro sábados"
+   ],
+   "ini": 3.951,
+   "fin": 9.337,
+   "palabras": [
+    {
+     "t": "Peregrinación",
+     "ini": 3.983,
+     "fin": 4.73
+    },
+    {
+     "t": "diocesana",
+     "ini": 4.744,
+     "fin": 5.301
+    },
+    {
+     "t": "del",
+     "ini": 5.314,
+     "fin": 5.464
+    },
+    {
+     "t": "Xacobeo",
+     "ini": 5.477,
+     "fin": 5.98
+    },
+    {
+     "t": "cuatro",
+     "ini": 5.994,
+     "fin": 6.361
+    },
+    {
+     "t": "sábados",
+     "ini": 6.374,
+     "fin": 6.795
+    },
+    {
+     "t": "seguidos",
+     "ini": 6.809,
+     "fin": 7.393
+    },
+    {
+     "t": "por",
+     "ini": 7.651,
+     "fin": 7.814
+    },
+    {
+     "t": "el",
+     "ini": 7.828,
+     "fin": 7.923
+    },
+    {
+     "t": "Camino",
+     "ini": 7.937,
+     "fin": 8.303
+    },
+    {
+     "t": "del",
+     "ini": 8.317,
+     "fin": 8.467
+    },
+    {
+     "t": "Norte",
+     "ini": 8.48,
+     "fin": 9.037
+    }
+   ]
+  },
+  {
+   "voz": "El 11, concierto de BachCompostela en la Catedral.",
+   "clave": [
+    "BachCompostela"
+   ],
+   "ini": 9.837,
+   "fin": 13.512,
+   "palabras": [
+    {
+     "t": "El",
+     "ini": 9.869,
+     "fin": 10.114
+    },
+    {
+     "t": "11",
+     "ini": 10.128,
+     "fin": 10.535
+    },
+    {
+     "t": "concierto",
+     "ini": 10.807,
+     "fin": 11.35
+    },
+    {
+     "t": "de",
+     "ini": 11.364,
+     "fin": 11.459
+    },
+    {
+     "t": "BachCompostela",
+     "ini": 11.473,
+     "fin": 12.301
+    },
+    {
+     "t": "en",
+     "ini": 12.315,
+     "fin": 12.383
+    },
+    {
+     "t": "la",
+     "ini": 12.397,
+     "fin": 12.478
+    },
+    {
+     "t": "Catedral",
+     "ini": 12.492,
+     "fin": 13.212
+    }
+   ]
+  },
+  {
+   "voz": "Y desde el 19, teatro en la ciudad hasta marzo.",
+   "clave": [
+    "teatro"
+   ],
+   "ini": 14.012,
+   "fin": 17.673,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 14.044,
+     "fin": 14.234
+    },
+    {
+     "t": "desde",
+     "ini": 14.248,
+     "fin": 14.519
+    },
+    {
+     "t": "el",
+     "ini": 14.533,
+     "fin": 14.615
+    },
+    {
+     "t": "19",
+     "ini": 14.628,
+     "fin": 15.28
+    },
+    {
+     "t": "teatro",
+     "ini": 15.552,
+     "fin": 15.933
+    },
+    {
+     "t": "en",
+     "ini": 15.946,
+     "fin": 16.014
+    },
+    {
+     "t": "la",
+     "ini": 16.028,
+     "fin": 16.136
+    },
+    {
+     "t": "ciudad",
+     "ini": 16.15,
+     "fin": 16.517
+    },
+    {
+     "t": "hasta",
+     "ini": 16.53,
+     "fin": 16.748
+    },
+    {
+     "t": "marzo",
+     "ini": 16.761,
+     "fin": 17.373
+    }
+   ]
+  },
+  {
+   "voz": "Lo de marzo lo contamos a final de mes.",
+   "clave": [
+    "marzo"
+   ],
+   "ini": 18.173,
+   "fin": 20.948,
+   "palabras": [
+    {
+     "t": "Lo",
+     "ini": 18.203,
+     "fin": 18.488
+    },
+    {
+     "t": "de",
+     "ini": 18.502,
+     "fin": 18.61
+    },
+    {
+     "t": "marzo",
+     "ini": 18.624,
+     "fin": 18.964
+    },
+    {
+     "t": "lo",
+     "ini": 18.977,
+     "fin": 19.072
+    },
+    {
+     "t": "contamos",
+     "ini": 19.086,
+     "fin": 19.643
+    },
+    {
+     "t": "a",
+     "ini": 19.657,
+     "fin": 19.711
+    },
+    {
+     "t": "final",
+     "ini": 19.725,
+     "fin": 20.037
+    },
+    {
+     "t": "de",
+     "ini": 20.051,
+     "fin": 20.146
+    },
+    {
+     "t": "mes",
+     "ini": 20.159,
+     "fin": 20.648
+    }
+   ]
+  }
+ ]
+}

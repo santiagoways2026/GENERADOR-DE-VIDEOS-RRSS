@@ -1,15 +1,248 @@
 {
-  "voz": "es-ES-AlvaroNeural",
-  "videos": {
-    "01": {
-      "rate": "-12%",
-      "pausa": 0.55,
-      "segmentos": [
-        {"voz": "Esto acaba de abrirse.", "clave": ["abrirse"]},
-        {"voz": "La Puerta Santa de la Catedral de Santiago se abrió el 31 de diciembre.", "clave": ["31 de diciembre"]},
-        {"voz": "Solo se abre en Año Santo, y se cruza el día que llegas.", "clave": ["Año Santo"]},
-        {"voz": "Está abierta todo 2027. Después, hasta 2032.", "clave": ["2032"]}
-      ]
+ "voz": "es-ES-AlvaroNeural",
+ "videos": {
+  "01": {
+   "rate": "-12%",
+   "pausa": 0.55,
+   "segmentos": [
+    {
+     "voz": "Esto acaba de abrirse.",
+     "clave": [
+      "abrirse"
+     ]
+    },
+    {
+     "voz": "La Puerta Santa de la Catedral de Santiago se abrió el 31 de diciembre.",
+     "clave": [
+      "31 de diciembre"
+     ]
+    },
+    {
+     "voz": "Solo se abre en Año Santo, y se cruza el día que llegas.",
+     "clave": [
+      "Año Santo"
+     ]
+    },
+    {
+     "voz": "Está abierta todo 2027. Después, hasta 2032.",
+     "clave": [
+      "2032"
+     ]
     }
+   ]
+  },
+  "02": {
+   "voz": "es-ES-ElviraNeural",
+   "rate": "-4%",
+   "pausa": 0.5,
+   "segmentos": [
+    {
+     "voz": "Hay regalos que acaban en un cajón.",
+     "clave": [
+      "cajón"
+     ]
+    },
+    {
+     "voz": "Y hay regalos que se cuentan durante años.",
+     "clave": [
+      "durante años"
+     ]
+    },
+    {
+     "voz": "Cinco días caminando, hoteles elegidos uno a uno y el equipaje de hotel a hotel.",
+     "clave": [
+      "Cinco días"
+     ]
+    },
+    {
+     "voz": "Nosotros lo organizamos todo.",
+     "clave": [
+      "todo"
+     ]
+    }
+   ]
+  },
+  "03": {
+   "rate": "-8%",
+   "pausa": 0.5,
+   "segmentos": [
+    {
+     "voz": "Febrero en Santiago tiene tres cosas marcadas.",
+     "clave": [
+      "tres cosas"
+     ]
+    },
+    {
+     "voz": "Peregrinación diocesana del Xacobeo cuatro sábados seguidos, por el Camino del Norte.",
+     "clave": [
+      "cuatro sábados"
+     ]
+    },
+    {
+     "voz": "El 11, concierto de BachCompostela en la Catedral.",
+     "clave": [
+      "BachCompostela"
+     ]
+    },
+    {
+     "voz": "Y desde el 19, teatro en la ciudad hasta marzo.",
+     "clave": [
+      "teatro"
+     ]
+    },
+    {
+     "voz": "Lo de marzo lo contamos a final de mes.",
+     "clave": [
+      "marzo"
+     ]
+    }
+   ]
+  },
+  "04": {
+   "rate": "-8%",
+   "pausa": 0.4,
+   "segmentos": [
+    {
+     "voz": "114 kilómetros.",
+     "clave": [
+      "114"
+     ]
+    },
+    {
+     "voz": "Esto es todo lo que vas a ver.",
+     "clave": [
+      "todo"
+     ]
+    }
+   ]
+  },
+  "05": {
+   "voz": "es-ES-ElviraNeural",
+   "rate": "-4%",
+   "pausa": 0.5,
+   "segmentos": [
+    {
+     "voz": "Los dos tienen mar. No son el mismo camino.",
+     "clave": [
+      "mar"
+     ]
+    },
+    {
+     "voz": "El Portugués por la Costa es llano, luminoso y fácil de caminar.",
+     "clave": [
+      "llano"
+     ]
+    },
+    {
+     "voz": "El Norte sube y baja todo el día, y caminas solo durante horas.",
+     "clave": [
+      "solo"
+     ]
+    },
+    {
+     "voz": "Uno es fácil. El otro es espectacular. ¿Cuál eliges?",
+     "clave": [
+      "eliges"
+     ]
+    }
+   ]
+  },
+  "06": {
+   "voz": "es-ES-ElviraNeural",
+   "rate": "+4%",
+   "pausa": 0.45,
+   "segmentos": [
+    {
+     "voz": "Esto es todo lo que llevas encima. Nada más.",
+     "clave": [
+      "Nada más"
+     ]
+    },
+    {
+     "voz": "Mochila de veinte litros, agua, chubasquero fino y la credencial.",
+     "clave": [
+      "credencial"
+     ]
+    },
+    {
+     "voz": "Botas ya domadas, nunca estrenadas. Y dos bastones, que las rodillas lo agradecen.",
+     "clave": [
+      "bastones"
+     ]
+    },
+    {
+     "voz": "El resto del equipaje lo llevamos nosotros al siguiente hotel.",
+     "clave": [
+      "equipaje"
+     ]
+    }
+   ]
+  },
+  "07": {
+   "rate": "-6%",
+   "pausa": 0.5,
+   "segmentos": [
+    {
+     "voz": "Estos tres meses ya se están llenando.",
+     "clave": [
+      "llenando"
+     ]
+    },
+    {
+     "voz": "Mayo, junio y septiembre son los primeros meses en llenarse. Si tu Camino cae ahí, es ahora.",
+     "clave": [
+      "es ahora"
+     ]
+    },
+    {
+     "voz": "Julio y agosto, antes de marzo. Septiembre, antes de abril.",
+     "clave": [
+      "antes de marzo"
+     ]
+    },
+    {
+     "voz": "El otoño da más margen, pero en Año Santo todo se mueve antes de lo normal.",
+     "clave": [
+      "Año Santo"
+     ]
+    },
+    {
+     "voz": "Dinos tu mes y te decimos qué queda.",
+     "clave": [
+      "tu mes"
+     ]
+    }
+   ]
+  },
+  "08": {
+   "rate": "-8%",
+   "pausa": 0.5,
+   "segmentos": [
+    {
+     "voz": "Ocho días. Y son los que más vuelan del año.",
+     "clave": [
+      "Ocho días"
+     ]
+    },
+    {
+     "voz": "Semana Santa cae del 21 al 28 de marzo.",
+     "clave": [
+      "21 al 28 de marzo"
+     ]
+    },
+    {
+     "voz": "Es la primera semana grande del Año Santo: más gente y hoteles que se agotan antes.",
+     "clave": [
+      "se agotan antes"
+     ]
+    },
+    {
+     "voz": "Quien lo deja para febrero del año que viene, llega tarde.",
+     "clave": [
+      "llega tarde"
+     ]
+    }
+   ]
   }
+ }
 }
