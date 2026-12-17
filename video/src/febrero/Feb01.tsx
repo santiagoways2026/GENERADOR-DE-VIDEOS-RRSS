@@ -5,7 +5,7 @@ import voz from "../../public/febrero/voz/01.json";
 import { c, curva, FPS, fuente, s2f } from "../enero/marca";
 import { Montaje, type Toma, Velo } from "../enero/Montaje";
 import { CierreMarca, DURACION_CIERRE } from "../enero/CierreMarca";
-import { SubtitulosKaraoke, TitularEditorial } from "../webinar/Estilo";
+import { CartelaEntrada, SubtitulosKaraoke, TitularEditorial } from "../webinar/Estilo";
 import type { Voz } from "../enero/subtitulos";
 
 /**
@@ -139,7 +139,7 @@ export const Feb01: React.FC = () => {
         <Apertura />
       </Sequence>
       <Sequence durationInFrames={s2f(TITULAR)} name="Titular">
-        <TitularEditorial etiqueta="AÑO SANTO 2027" texto={"Esto acaba de abrirse:\nla [Puerta Santa]\nse ha abierto"} hasta={s2f(TITULAR)} tam={76} />
+        <TitularEditorial etiqueta="AÑO SANTO 2027" texto={"Acaba de abrirse\nla [Puerta Santa]"} hasta={s2f(TITULAR)} tam={76} />
       </Sequence>
       <Sequence from={s2f(V.segmentos[3].ini)} durationInFrames={s2f(FIN - V.segmentos[3].ini)} name="Degradado negro">
         <AbsoluteFill style={{ background: "linear-gradient(to bottom, rgba(0,0,0,0.65), rgba(0,0,0,0.25) 55%, rgba(0,0,0,0.5))" }} />
@@ -149,7 +149,7 @@ export const Feb01: React.FC = () => {
       </Sequence>
       <SubtitulosKaraoke voz={sinHook} arriba={1240} tam={56} />
       <Sequence from={s2f(V.duracion + 0.2)} durationInFrames={s2f(PREGUNTA)} name="Pregunta">
-        <TitularEditorial etiqueta="PUERTA SANTA" texto={"Está abierta todo 2027.\n¿La cruzas\n[este año?]"} hasta={s2f(PREGUNTA)} tam={76} />
+        <CartelaEntrada texto={"¿La cruzas [este año?]"} hasta={s2f(PREGUNTA)} tam={56} centrado arriba={880} />
       </Sequence>
       <Sequence from={s2f(FIN)} name="Cierre de marca">
         <CierreMarca />
