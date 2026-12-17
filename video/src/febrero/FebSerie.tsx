@@ -227,7 +227,7 @@ const Rejilla: React.FC<{ voz: Voz }> = ({ voz }) => {
   const baja = interpolate(f, [s2f(S[1].ini) - 8, s2f(S[1].ini) + 10], [0, 1], { ...cl, easing: ease });
   return (
     <AbsoluteFill style={{ opacity: aparece * sale }}>
-      <div style={{ position: "absolute", left: 90, width: 900, top: 820 + baja * 360, display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 16 }}>
+      <div style={{ position: "absolute", left: 90, width: 900, top: 820 + baja * 180, display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 16 }}>
         {MESES.map((m, i) => {
           const marca = lleno.includes(i) ? interpolate(f, [s2f(1.3) + lleno.indexOf(i) * 4, s2f(1.3) + lleno.indexOf(i) * 4 + 6], [0, 1], cl) : 0;
           const z = Math.max(0, ...tramos.filter((t) => t.m.includes(i)).map((t) => interpolate(f, [s2f(t.d), s2f(t.d) + 8, s2f(t.h) - 4, s2f(t.h) + 4], [0, 1, 1, 0], cl)));
