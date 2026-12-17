@@ -5,21 +5,62 @@ import { brand, EFECTOS, easeOut, paleta } from "../brand/theme";
 
 /**
  * Vídeo de Navidad de agradecimiento al equipo (diciembre de 2026).
- * Misma estructura y música que el vídeo de Canva "¿Cuántos sueños crees que
- * puedes cumplir?" (el audio trae el aplauso real del equipo en el segundo 20),
- * rehecho con el brandbook 2027: Montserrat, minúscula de frase, subrayado SW,
- * blanco y verdes, logo verde al cierre. Hilo: peregrinos dibujados con gorro
- * de Navidad que se van sumando al Camino con cada reseña y acaban formando un
- * árbol con el isotipo de estrella.
+ * El vídeo es un Camino: un peregrino dibujado (con gorro de Navidad) recorre
+ * un paisaje verde de principio a fin; con cada reseña se le suma un compañero,
+ * los mojones van contando los kilómetros y, en cada tramo, aparecen los
+ * recuerdos (clientes, el equipo de growth haciendo el Camino, la carrera, la
+ * nueva oficina, la foto de grupo). Llegan a Santiago en el km 0: "Buen Camino,
+ * gracias por acompañarnos".
+ * Música: la del vídeo de Canva "¿Cuántos sueños crees que puedes cumplir?",
+ * alargada a 85 s repitiendo su parte tranquila; el aplauso real del equipo
+ * cae en el segundo 60. Brandbook 2027: Montserrat, minúscula de frase,
+ * subrayado SW, blanco y verdes, concha blanca sobre foto, logo verde al cierre.
  */
 
 const FPS = 30;
-const TOTAL = Math.round(44.86 * FPS);
+const TOTAL = Math.round(84.94 * FPS);
 const W = 1920;
 const H = 1080;
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const salida = Easing.bezier(...easeOut);
 const s = (seg: number) => Math.round(seg * FPS);
+
+/** Tramos del vídeo, en segundos. */
+const T = {
+  titulo: [0, 4.5],
+  resenas: [4.5, 13.5],
+  consigues: [13.5, 16.5],
+  clientes: [16.5, 25.5],
+  growth: [25.5, 33.5],
+  vividos: [33.5, 42.5],
+  oficina: [42.5, 52.0],
+  grupo: [52.0, 60.0],
+  aplauso: [60.0, 69.0],
+  fiestas: [69.0, 73.5],
+  llegada: [73.5, 80.6],
+  cierre: [80.6, 84.94],
+} as const;
+type Tramo = keyof typeof T;
+
+/* ------------------------------------------------------------------ *
+ * La marcha: cuánto avanza el Camino en cada fotograma
+ * ------------------------------------------------------------------ */
+
+const VEL = 250; // px/s del suelo
+/** 1 andando, 0 parados: arrancan, se paran a aplaudir y se paran al llegar a Santiago. */
+const marcha = (seg: number) =>
+  Math.min(
+    interpolate(seg, [0.6, 1.4], [0, 1], clamp),
+    interpolate(seg, [59.3, 60.1, 68.7, 69.4], [1, 0, 0, 1], clamp),
+    interpolate(seg, [76.0, 77.2], [1, 0], clamp),
+  );
+const DIST: number[] = [0];
+for (let f = 1; f <= TOTAL + 2; f++) DIST.push(DIST[f - 1] + (marcha((f - 1) / FPS) * VEL) / FPS);
+const dist = (f: number) => DIST[Math.max(0, Math.min(DIST.length - 1, Math.round(f)))];
+const distEn = (seg: number) => dist(seg * FPS);
+
+/** Aplausos: en el aplauso real del audio y al llegar a Santiago. */
+const aplausoEn = (seg: number) => Math.max(interpolate(seg, [60.1, 60.4, 68.4, 68.8], [0, 1, 1, 0], clamp), interpolate(seg, [77.5, 77.8, 79.8, 80.2], [0, 1, 1, 0], clamp));
 
 /* ------------------------------------------------------------------ *
  * Peregrino dibujado
@@ -88,6 +129,7 @@ const Peregrino: React.FC<{ x: number; y: number; esc?: number; fase: number; an
   );
 };
 
+
 /* ------------------------------------------------------------------ *
  * Textos
  * ------------------------------------------------------------------ */
@@ -126,45 +168,223 @@ const Frase: React.FC<{ texto: string; dur: number; top?: number; tam?: number }
   );
 };
 
-/* ------------------------------------------------------------------ *
- * Escena del Camino: la línea y los peregrinos que se van sumando
- * ------------------------------------------------------------------ */
 
-const SUELO = 960;
-/** Cuándo entra cada peregrino (s) y dónde se para (x). */
-const LLEGADAS = [0.2, 2.6, 3.9, 5.2, 6.5, 7.8, 9.1].map((t, i) => ({ t, x: 1600 - i * 215, esc: [1.4, 1.3, 1.45, 1.25, 1.38, 1.3, 1.42][i], baston: i % 3 !== 1 }));
-const VEL = 420; // px/s
-
-const estadoPeregrino = (i: number, seg: number) => {
-  const { t, x } = LLEGADAS[i];
-  const dt = seg - t;
-  if (dt < 0) return null;
-  const recorrido = x + 120;
-  const dur = recorrido / VEL;
-  const avance = Math.min(1, dt / dur);
-  const px = -120 + recorrido * avance;
-  // frena los últimos 0,35 s para no pararse en seco
-  const anda = interpolate(dt, [dur - 0.35, dur], [1, 0], clamp);
-  return { px, anda, fase: dt * 8 + i * 1.3 };
+const Entrada: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const f = useCurrentFrame();
+  const e = interpolate(f, [0, 14], [0, 1], { ...clamp, easing: salida });
+  return <div style={{ opacity: e, translate: `0px ${(1 - e) * 24}px` }}>{children}</div>;
 };
 
-const Camino: React.FC<{ desde: number; aplauso?: [number, number]; lineaDesde?: number }> = ({ desde, aplauso, lineaDesde = 0 }) => {
-  const f = useCurrentFrame() + desde;
+
+/* ------------------------------------------------------------------ *
+ * El paisaje del Camino
+ * ------------------------------------------------------------------ */
+
+const SUELO = 860; // donde empieza la tierra
+const SENDA = [900, 976]; // la senda por la que andan
+
+const altura = (wx: number, base: number, amp: number, per: number, semilla: number) => base - amp * (0.6 * Math.sin(wx / per + semilla) + 0.4 * Math.sin(wx / (per * 0.43) + semilla * 2.1));
+const colina = (off: number, base: number, amp: number, per: number, semilla: number) => {
+  let d = `M 0 ${H}`;
+  for (let x = 0; x <= W + 24; x += 24) d += ` L ${x} ${altura(x + off, base, amp, per, semilla).toFixed(1)}`;
+  return `${d} L ${W + 24} ${H} Z`;
+};
+const azar = (n: number) => {
+  const v = Math.sin(n * 127.1 + 311.7) * 43758.5453;
+  return v - Math.floor(v);
+};
+
+/** Pino de verde sendero con nieve en las puntas. */
+const Pino: React.FC<{ x: number; y: number; alto: number }> = ({ x, y, alto }) => {
+  const a = alto;
+  const capa = (k: number) => {
+    const top = y - a + k * a * 0.26;
+    const ancho = a * (0.28 + k * 0.12);
+    return `${x},${top} ${x - ancho},${top + a * 0.42} ${x + ancho},${top + a * 0.42}`;
+  };
+  return (
+    <g>
+      <rect x={x - a * 0.05} y={y - a * 0.12} width={a * 0.1} height={a * 0.16} fill={paleta.sendero} />
+      {[0, 1, 2].map((k) => (
+        <polygon key={k} points={capa(k)} fill={paleta.sendero} />
+      ))}
+      <polygon points={`${x},${y - a} ${x - a * 0.1},${y - a * 0.86} ${x + a * 0.1},${y - a * 0.86}`} fill={brand.white} />
+    </g>
+  );
+};
+
+/** Mojón del Camino: piedra clara con la concha blanca sobre verde sendero y los km. */
+const Mojon: React.FC<{ x: number; km: number }> = ({ x, km }) => (
+  <div style={{ position: "absolute", left: x - 60, top: SENDA[0] - 168, width: 120, height: 172, backgroundColor: paleta.niebla, borderRadius: "16px 16px 4px 4px", boxShadow: "0 8px 32px rgba(46, 46, 45, 0.12)", display: "flex", flexDirection: "column", alignItems: "center", paddingTop: 14, gap: 12 }}>
+    <div style={{ width: 70, height: 70, borderRadius: 8, backgroundColor: paleta.sendero, display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <Img src={staticFile("logo/isotipo-verde.png")} style={{ height: 50, filter: "brightness(0) invert(1)" }} />
+    </div>
+    <div style={{ fontSize: 28, fontWeight: 800, color: paleta.grafito, lineHeight: 1, whiteSpace: "nowrap" }}>km {km}</div>
+  </div>
+);
+
+/** Mojones: en qué segundo pasa cada uno por delante (x 1250) y qué km marca. */
+const MOJONES = [
+  { t: 2.4, km: 100 },
+  { t: 7.2, km: 88 },
+  { t: 14.8, km: 72 },
+  { t: 21.0, km: 61 },
+  { t: 29.0, km: 47 },
+  { t: 38.0, km: 33 },
+  { t: 47.0, km: 21 },
+  { t: 71.6, km: 6 },
+];
+const PARADA = 77.2; // llegan a Santiago
+const CATEDRAL_X = distEn(PARADA) + 1150;
+const KM0_X = distEn(PARADA) + 930;
+
+/** Catedral dibujada, en verde sendero con ventanas blancas y nieve en lo alto. */
+const Catedral: React.FC<{ x: number; luz: number }> = ({ x, luz }) => {
+  const torre = (x0: number) => (
+    <g>
+      <rect x={x0} y={150} width={130} height={410} />
+      <rect x={x0 + 15} y={90} width={100} height={62} />
+      <rect x={x0 + 30} y={42} width={70} height={50} />
+      <polygon points={`${x0 + 65},-14 ${x0 + 34},42 ${x0 + 96},42`} />
+    </g>
+  );
+  const ventana = (x0: number, y0: number, w: number, h: number) => <path d={`M ${x0} ${y0 + h} L ${x0} ${y0 + w / 2} A ${w / 2} ${w / 2} 0 0 1 ${x0 + w} ${y0 + w / 2} L ${x0 + w} ${y0 + h} Z`} />;
+  return (
+    <svg viewBox="0 -30 560 600" width={504} height={540} style={{ position: "absolute", left: x, top: SUELO + 20 - 540 + 27, overflow: "visible" }}>
+      <g fill={paleta.sendero}>
+        {torre(40)}
+        {torre(390)}
+        <rect x={170} y={262} width={220} height={298} />
+        <polygon points="160,266 280,168 400,266" />
+        <rect x={255} y={116} width={50} height={60} />
+        <polygon points="280,70 252,118 308,118" />
+        <rect x={10} y={540} width={540} height={24} rx={4} />
+      </g>
+      <g fill={brand.white} opacity={0.75 + 0.25 * luz}>
+        {ventana(85, 200, 40, 70)}
+        {ventana(435, 200, 40, 70)}
+        {ventana(85, 320, 40, 70)}
+        {ventana(435, 320, 40, 70)}
+        {ventana(86, 100, 30, 40)}
+        {ventana(446, 100, 30, 40)}
+        {ventana(240, 300, 80, 120)}
+        {ventana(250, 456, 60, 84)}
+        <circle cx={280} cy={226} r={18} />
+      </g>
+      {/* nieve en las cornisas */}
+      <g stroke={brand.white} strokeWidth={6} strokeLinecap="round">
+        <line x1={44} y1={150} x2={166} y2={150} />
+        <line x1={394} y1={150} x2={516} y2={150} />
+        <line x1={58} y1={90} x2={152} y2={90} />
+        <line x1={408} y1={90} x2={502} y2={90} />
+        <line x1={174} y1={264} x2={386} y2={264} />
+      </g>
+    </svg>
+  );
+};
+
+const Paisaje: React.FC = () => {
+  const f = useCurrentFrame();
   const seg = f / FPS;
-  const linea = interpolate(seg, [lineaDesde, lineaDesde + 1.4], [0, 1], { ...clamp, easing: salida });
-  const ap = aplauso ? Math.min(interpolate(seg, [aplauso[0], aplauso[0] + 0.3], [0, 1], clamp), interpolate(seg, [aplauso[1] - 0.3, aplauso[1]], [1, 0], clamp)) : 0;
+  const d = dist(f);
+  const lejos = d * 0.12;
+  const medio = d * 0.35;
+  const cerca = d * 1.3;
+  // pinos sobre las colinas medias
+  const PASO = 330;
+  const k0 = Math.floor((medio - 200) / PASO);
+  const pinos = Array.from({ length: 9 }).map((_, i) => {
+    const k = k0 + i;
+    if (azar(k) < 0.3) return null;
+    const wx = k * PASO + azar(k + 7) * 160;
+    const x = wx - medio;
+    return <Pino key={k} x={x} y={altura(wx, 772, 42, 180, 1.3) + 6} alto={90 + azar(k + 3) * 60} />;
+  });
+  // matas del primer plano
+  const PASO2 = 720;
+  const j0 = Math.floor((cerca - 300) / PASO2);
+  const matas = Array.from({ length: 5 }).map((_, i) => {
+    const k = j0 + i;
+    const x = k * PASO2 + azar(k + 11) * 300 - cerca;
+    return <ellipse key={k} cx={x} cy={H + 18} rx={150 + azar(k) * 80} ry={60 + azar(k + 5) * 20} fill={paleta.sendero} opacity={0.9} />;
+  });
+  const luz = 0.5 + 0.5 * Math.sin(seg * 3);
   return (
     <AbsoluteFill>
       <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-        <line x1={0} y1={SUELO + 2} x2={W * linea} y2={SUELO + 2} stroke={paleta.sendero} strokeWidth={5} strokeLinecap="round" strokeDasharray="2 18" />
+        <defs>
+          <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0.45" stopColor={brand.white} />
+            <stop offset="0.8" stopColor={paleta.brote} />
+          </linearGradient>
+          <linearGradient id="tierra" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#7AA606" />
+            <stop offset="1" stopColor="#628A04" />
+          </linearGradient>
+        </defs>
+        <rect width={W} height={H} fill="url(#cielo)" />
+        <path d={colina(lejos, 660, 64, 260, 0.4)} fill={paleta.verdeWays} opacity={0.16} />
+        <path d={colina(medio, 772, 42, 180, 1.3)} fill={paleta.verdeWays} opacity={0.38} />
+        {pinos}
       </svg>
-      {LLEGADAS.map((_, i) => {
-        const e = estadoPeregrino(i, seg);
-        if (!e) return null;
-        return <Peregrino key={i} x={e.px} y={SUELO} esc={LLEGADAS[i].esc} baston={LLEGADAS[i].baston} fase={e.fase + (ap ? seg * 4 + i * 0.7 : 0)} anda={e.anda * (1 - ap)} aplaude={ap} />;
+      {/* la catedral, que solo asoma al final */}
+      {CATEDRAL_X - d < W + 40 ? <Catedral x={CATEDRAL_X - d} luz={luz} /> : null}
+      <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+        <rect y={SUELO} width={W} height={H - SUELO} fill="url(#tierra)" />
+        <rect y={SENDA[0]} width={W} height={SENDA[1] - SENDA[0]} fill={paleta.brote} />
+        <line x1={0} y1={SENDA[0]} x2={W} y2={SENDA[0]} stroke={paleta.sendero} strokeWidth={3} strokeDasharray="4 26" strokeDashoffset={d} opacity={0.5} />
+        <line x1={0} y1={SENDA[1]} x2={W} y2={SENDA[1]} stroke={paleta.sendero} strokeWidth={3} strokeDasharray="4 26" strokeDashoffset={d} opacity={0.5} />
+      </svg>
+      {MOJONES.map((m) => {
+        const x = distEn(m.t) + 1250 - d;
+        return x > -120 && x < W + 120 ? <Mojon key={m.km} x={x} km={m.km} /> : null;
       })}
+      {KM0_X - d < W + 120 ? <Mojon x={KM0_X - d} km={0} /> : null}
+      <Peregrinos />
+      <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+        {matas}
+      </svg>
     </AbsoluteFill>
   );
+};
+
+/* ------------------------------------------------------------------ *
+ * El grupo: el peregrino y los compañeros que se le suman
+ * ------------------------------------------------------------------ */
+
+const LIDER = { x: 560, y: 948, esc: 1.0 };
+/** Un compañero por reseña: segundo en que entra y su sitio en el grupo. */
+const COMPANEROS = [
+  { x: 455, y: 918, esc: 0.84 },
+  { x: 405, y: 972, esc: 1.02 },
+  { x: 340, y: 918, esc: 0.84 },
+  { x: 280, y: 972, esc: 1.02 },
+  { x: 215, y: 918, esc: 0.84 },
+  { x: 150, y: 972, esc: 1.02 },
+].map((c, i) => ({ ...c, t: T.resenas[0] + 0.15 + i * 1.5, baston: i % 3 !== 1 }));
+const ALCANCE = 330; // px/s con los que alcanzan al grupo
+
+const Peregrinos: React.FC = () => {
+  const f = useCurrentFrame();
+  const seg = f / FPS;
+  const d = dist(f);
+  const m = marcha(seg);
+  const ap = aplausoEn(seg);
+  const extra = ap > 0 ? seg * 6 : 0;
+  const lista: { y: number; el: React.ReactNode }[] = [];
+  lista.push({ y: LIDER.y, el: <Peregrino key="lider" x={LIDER.x} y={LIDER.y} esc={LIDER.esc} fase={d / 26 + extra} anda={m * (1 - ap)} aplaude={ap} /> });
+  COMPANEROS.forEach((c, i) => {
+    const dt = seg - c.t;
+    if (dt < 0) return;
+    const recorrido = c.x + 160;
+    const dur = recorrido / ALCANCE;
+    const av = Math.min(1, dt / dur);
+    const px = -160 + recorrido * av;
+    const anda = av < 1 ? 1 : m;
+    const fase = (d + Math.min(dt, dur) * ALCANCE) / 26 + i * 1.3 + extra;
+    lista.push({ y: c.y, el: <Peregrino key={i} x={px} y={c.y} esc={c.esc} baston={c.baston} fase={fase} anda={anda * (1 - ap)} aplaude={ap} /> });
+  });
+  return <>{lista.sort((a, b) => a.y - b.y).map((p) => p.el)}</>;
 };
 
 /* ------------------------------------------------------------------ *
@@ -203,19 +423,10 @@ const Resena: React.FC<{ r: (typeof RESENAS)[number]; dur: number }> = ({ r, dur
   );
 };
 
-/* ------------------------------------------------------------------ *
- * Fotos y vídeos
- * ------------------------------------------------------------------ */
 
-const Foto: React.FC<{ src: string; dur: number; pos?: string }> = ({ src, dur, pos = "50% 40%" }) => {
-  const f = useCurrentFrame();
-  const z = interpolate(f, [0, dur], [1.03, 1.1]);
-  return (
-    <AbsoluteFill style={{ overflow: "hidden" }}>
-      <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: pos, scale: String(z) }} />
-    </AbsoluteFill>
-  );
-};
+/* ------------------------------------------------------------------ *
+ * Recuerdos: fotos y vídeos en el cielo del Camino
+ * ------------------------------------------------------------------ */
 
 /** Clip vertical de móvil en ventana redondeada (pequeño, para que no se vea pixelado). */
 const Ventana: React.FC<{ src: string; x: number; w: number; dur: number; retraso?: number; desde?: number; arriba?: number }> = ({ src, x, w, dur, retraso = 0, desde = 0, arriba }) => {
@@ -250,14 +461,69 @@ const Ventana: React.FC<{ src: string; x: number; w: number; dur: number; retras
   );
 };
 
-/** Fondo de las ventanas: brote muy suave con nieve verde cayendo. */
+
+/** Peregrinos de verdad: clientes y Camino, en una postal grande. */
+const CLIENTES: { src: string; pos?: string }[] = [
+  { src: "s2/b/pareja-sendero.mp4" },
+  { src: "navidad/cli-95.jpg" },
+  { src: "navidad/fuente.mp4" },
+  { src: "navidad/cli-188.jpg" },
+  { src: "navidad/cli-203.jpg", pos: "50% 35%" },
+  { src: "xacobeo/stock/bosque-peregrinos.mp4" },
+  { src: "navidad/cli-44.jpg" },
+  { src: "navidad/cli-37.jpg", pos: "50% 45%" },
+  { src: "navidad/cli-78.jpg" },
+  { src: "navidad/cli-155.jpg", pos: "50% 40%" },
+];
+
+const Postal: React.FC<{ dur: number }> = ({ dur }) => {
+  const f = useCurrentFrame();
+  const e = interpolate(f, [0, 16], [0, 1], { ...clamp, easing: salida });
+  const sal = interpolate(f, [dur - 12, dur], [1, 0], clamp);
+  const cada = dur / CLIENTES.length;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 650,
+        top: 80,
+        width: 1120,
+        height: 630,
+        borderRadius: 22,
+        overflow: "hidden",
+        border: `8px solid ${brand.white}`,
+        boxShadow: "0 8px 32px rgba(46, 46, 45, 0.12)",
+        opacity: Math.min(e, sal),
+        translate: `0px ${(1 - e) * 30}px`,
+        rotate: `${-1.2 + e * 0.6}deg`,
+        backgroundColor: paleta.niebla,
+      }}
+    >
+      {CLIENTES.map((c, i) => {
+        const desde = Math.round(i * cada);
+        const hasta = Math.round((i + 1) * cada);
+        if (f < desde || f >= hasta) return null;
+        const z = interpolate(f, [desde, hasta], [1.03, 1.1]);
+        return c.src.endsWith(".mp4") ? (
+          <Sequence key={i} from={desde} durationInFrames={hasta - desde} layout="none">
+            <OffthreadVideo src={staticFile(c.src)} muted style={{ width: "100%", height: "100%", objectFit: "cover", scale: String(z) }} />
+          </Sequence>
+        ) : (
+          <Img key={i} src={staticFile(c.src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: c.pos ?? "50% 50%", scale: String(z) }} />
+        );
+      })}
+      <Img src={staticFile("logo/isotipo-verde.png")} style={{ position: "absolute", top: 26, right: 30, height: 58, filter: "brightness(0) invert(1) drop-shadow(0 2px 8px rgba(46,46,45,0.35))" }} />
+    </div>
+  );
+};
+
+/** Nieve verde muy suave, cayendo sobre todo el Camino. */
 const Nieve: React.FC<{ n?: number; color?: string; opacidad?: number }> = ({ n = 46, color = paleta.verdeWays, opacidad = 0.35 }) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       {Array.from({ length: n }).map((_, i) => {
-        const semilla = (i * 9301 + 49297) % 233280;
-        const r = semilla / 233280;
+        const r = azar(i + 1);
         const x = (r * 1.7 * W + i * 137) % W;
         const vel = 0.9 + ((i * 7) % 10) / 10;
         const tam = 6 + ((i * 13) % 9);
@@ -270,115 +536,18 @@ const Nieve: React.FC<{ n?: number; color?: string; opacidad?: number }> = ({ n 
 };
 
 /* ------------------------------------------------------------------ *
- * Árbol: el Camino dibuja un árbol de Navidad y los peregrinos lo llenan
- * ------------------------------------------------------------------ */
-
-const ARBOL: [number, number][] = [
-  [600, 800],
-  [1320, 720],
-  [690, 630],
-  [1230, 550],
-  [780, 470],
-  [1140, 390],
-  [870, 310],
-  [1050, 240],
-  [960, 190],
-];
-const largo = (pts: [number, number][]) => pts.slice(1).reduce((a, p, i) => a + Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1]), 0);
-const LARGO = largo(ARBOL);
-const puntoEn = (frac: number): [number, number] => {
-  let d = frac * LARGO;
-  for (let i = 1; i < ARBOL.length; i++) {
-    const [ax, ay] = ARBOL[i - 1];
-    const [bx, by] = ARBOL[i];
-    const l = Math.hypot(bx - ax, by - ay);
-    if (d <= l) return [ax + ((bx - ax) * d) / l, ay + ((by - ay) * d) / l];
-    d -= l;
-  }
-  return ARBOL[ARBOL.length - 1];
-};
-
-const Arbol: React.FC<{ dur: number }> = ({ dur }) => {
-  const f = useCurrentFrame();
-  const seg = f / FPS;
-  const dib = interpolate(seg, [0, 1.6], [0, 1], { ...clamp, easing: salida });
-  const estrella = interpolate(seg, [1.5, 2.1], [0, 1], { ...clamp, easing: salida });
-  const brillo = 0.5 + 0.5 * Math.sin(seg * 3);
-  const salidaTodo = interpolate(f, [dur - 10, dur], [1, 0], clamp);
-  const N = 9;
-  return (
-    <AbsoluteFill style={{ opacity: salidaTodo }}>
-      <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-        <polyline
-          points={ARBOL.map((p) => p.join(",")).join(" ")}
-          fill="none"
-          stroke={paleta.sendero}
-          strokeWidth={9}
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeDasharray={`${LARGO * dib} ${LARGO}`}
-        />
-        {Array.from({ length: 22 }).map((_, k) => {
-          const fr = (k + 0.5) / 22;
-          if (dib < fr) return null;
-          const [lx, ly] = puntoEn(fr);
-          const parp = 0.55 + 0.45 * Math.sin(seg * 4 + k * 1.7);
-          return <circle key={k} cx={lx} cy={ly + 12} r={8} fill={k % 2 ? paleta.verdeWays : paleta.sendero} opacity={parp} />;
-        })}
-        {/* tronco */}
-        <line x1={960} y1={812} x2={960} y2={860} stroke={paleta.sendero} strokeWidth={14} strokeLinecap="round" opacity={dib} />
-      </svg>
-      {Array.from({ length: N }).map((_, i) => {
-        const frac = 0.03 + (i / (N - 1)) * 0.86;
-        if (dib < frac) return null;
-        const [x, y] = puntoEn(frac);
-        const t = seg - frac * 1.6;
-        const e = interpolate(t, [0, 0.35], [0, 1], { ...clamp, easing: salida });
-        return <Peregrino key={i} x={x} y={y + 8 - (1 - e) * 16} esc={0.72 - frac * 0.22} fase={seg * 5 + i} anda={0.35} opacidad={e} />;
-      })}
-      <div
-        style={{
-          position: "absolute",
-          left: 960 - 60,
-          top: 92,
-          width: 120,
-          height: 120,
-          opacity: estrella,
-          scale: String(0.85 + 0.15 * estrella),
-          filter: `drop-shadow(0 0 ${18 + brillo * 18}px rgba(122,166,6,${0.35 + brillo * 0.25}))`,
-        }}
-      >
-        <Img src={staticFile("logo/isotipo-verde.png")} style={{ width: "100%", height: "100%", objectFit: "contain" }} />
-      </div>
-      <Sequence from={s(1.9)}>
-        <div style={{ position: "absolute", top: 900, left: 0, right: 0 }}>
-          <Entrada>
-            <Titular texto="Gracias por hacer [cada Camino] posible" tam={64} />
-          </Entrada>
-        </div>
-      </Sequence>
-    </AbsoluteFill>
-  );
-};
-
-const Entrada: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const f = useCurrentFrame();
-  const e = interpolate(f, [0, 14], [0, 1], { ...clamp, easing: salida });
-  return <div style={{ opacity: e, translate: `0px ${(1 - e) * 24}px` }}>{children}</div>;
-};
-
-/* ------------------------------------------------------------------ *
  * Cierre: logo verde sobre blanco
  * ------------------------------------------------------------------ */
 
 const Cierre: React.FC = () => {
   const f = useCurrentFrame();
-  const e = interpolate(f, [0, 18], [0, 1], { ...clamp, easing: salida });
-  const t = interpolate(f, [14, 30], [0, 1], { ...clamp, easing: salida });
+  const fondo = interpolate(f, [0, 14], [0, 1], clamp);
+  const e = interpolate(f, [10, 28], [0, 1], { ...clamp, easing: salida });
+  const t = interpolate(f, [24, 40], [0, 1], { ...clamp, easing: salida });
   return (
-    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", gap: 40 }}>
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", gap: 40, backgroundColor: `rgba(255,255,255,${fondo})` }}>
       <Img src={staticFile("logo/santiago-ways-verde.png")} style={{ height: 150, opacity: e, translate: `0px ${(1 - e) * 20}px` }} />
-      <div style={{ fontSize: 40, fontWeight: 700, color: paleta.sendero, opacity: t, translate: `0px ${(1 - t) * 16}px` }}>Feliz Navidad y feliz 2027</div>
+      <div style={{ fontSize: 44, fontWeight: 700, color: paleta.sendero, opacity: t, translate: `0px ${(1 - t) * 16}px` }}>Feliz Navidad y feliz 2027</div>
     </AbsoluteFill>
   );
 };
@@ -394,51 +563,63 @@ const Fundido: React.FC<{ dur: number; children: React.ReactNode; entra?: number
   return <AbsoluteFill style={{ opacity: o }}>{children}</AbsoluteFill>;
 };
 
-/** Peregrinos de verdad: clientes y Camino. Duración en segundos; los .mp4 son vídeo. */
-const FOTOS: { src: string; seg: number; pos?: string; desde?: number }[] = [
-  { src: "s2/b/pareja-sendero.mp4", seg: 1.0 },
-  { src: "navidad/cli-95.jpg", seg: 0.8 },
-  { src: "navidad/fuente.mp4", seg: 1.1 },
-  { src: "navidad/cli-203.jpg", seg: 0.8, pos: "50% 35%" },
-  { src: "xacobeo/stock/bosque-peregrinos.mp4", seg: 1.0 },
-  { src: "navidad/cli-44.jpg", seg: 0.8 },
-  { src: "navidad/cli-78.jpg", seg: 0.8 },
-];
 
 /** Concha blanca pequeña arriba a la derecha, sobre foto o vídeo (brandbook). */
 const ConchaBlanca: React.FC = () => (
   <Img src={staticFile("logo/isotipo-verde.png")} style={{ position: "absolute", top: 56, right: 64, height: 72, filter: "brightness(0) invert(1) drop-shadow(0 2px 8px rgba(46,46,45,0.35))" }} />
 );
 
+
+/** Efecto de sonido suave en un segundo concreto. */
+const Sfx: React.FC<{ en: number; src: string; vol: number }> = ({ en, src, vol }) => (
+  <Sequence from={s(en)} durationInFrames={s(3.5)} layout="none">
+    <Audio src={staticFile(`sfx/${src}`)} volume={vol * EFECTOS} />
+  </Sequence>
+);
+
+const Titulo: React.FC<{ texto: string; tramo: Tramo; top?: number; tam?: number; desde?: number }> = ({ texto, tramo, top = 52, tam = 62, desde = 0 }) => (
+  <Sequence from={s(T[tramo][0] + desde)} durationInFrames={s(T[tramo][1]) - s(T[tramo][0] + desde)} name={`Título ${tramo}`}>
+    <Frase texto={texto} dur={s(T[tramo][1]) - s(T[tramo][0] + desde)} top={top} tam={tam} />
+  </Sequence>
+);
+
 export const GraciasEquipo: React.FC = () => {
-  const T = {
-    titulo: [0, 2.6],
-    resenas: [2.6, 10.4],
-    consigues: [10.4, 12.2],
-    fotos: [12.2, 18.5],
-    aplauso: [18.5, 20.0],
-    equipo1: [20.0, 24.5],
-    equipo2: [24.5, 29.0],
-    fiestas: [29.0, 31.0],
-    grupo: [31.0, 38.0],
-    arbol: [38.0, 41.9],
-    cierre: [41.9, 44.86],
-  } as const;
-  const seq = (k: keyof typeof T) => ({ from: s(T[k][0]), durationInFrames: s(T[k][1]) - s(T[k][0]) });
-  const dur = (k: keyof typeof T) => s(T[k][1]) - s(T[k][0]);
-  const resDur = s(1.3);
-  const fotoIni = FOTOS.map((_, i) => s(FOTOS.slice(0, i).reduce((a, p) => a + p.seg, 0)));
+  const seq = (k: Tramo) => ({ from: s(T[k][0]), durationInFrames: s(T[k][1]) - s(T[k][0]) });
+  const dur = (k: Tramo) => s(T[k][1]) - s(T[k][0]);
+  const resDur = s(1.5);
+  const g = s(1.2); // cadencia de las polaroids
+  const v = s(1.25);
+
+  // sonidos: pops en los textos, whoosh en los cambios de tramo, papel al caer cada foto, campanillas
+  const pops = [0.1, ...RESENAS.map((_, i) => T.resenas[0] + i * 1.5), T.consigues[0], T.growth[0], T.vividos[0], T.oficina[0], T.aplauso[0], T.fiestas[0]];
+  const whoosh = [T.clientes[0], T.growth[0], T.vividos[0], T.oficina[0], T.grupo[0]];
+  const papel = [...[0, 1, 2, 3, 4, 5].map((i) => T.growth[0] + 0.5 + i * 1.2), ...[0, 1, 2, 3, 4, 5].map((i) => T.vividos[0] + 0.5 + i * 1.25)];
 
   return (
     <AbsoluteFill style={{ backgroundColor: brand.white, fontFamily: "Montserrat, sans-serif" }}>
-      <Audio src={staticFile("navidad/audio.m4a")} />
+      <Audio src={staticFile("navidad/musica-larga.m4a")} />
+      {pops.map((t, i) => (
+        <Sfx key={`p${i}`} en={t} src="pop.wav" vol={0.45} />
+      ))}
+      {whoosh.map((t, i) => (
+        <Sfx key={`w${i}`} en={t - 0.15} src="whoosh-corto.wav" vol={0.35} />
+      ))}
+      {papel.map((t, i) => (
+        <Sfx key={`pa${i}`} en={t} src="papel.wav" vol={0.5} />
+      ))}
+      <Sfx en={0.4} src="campanas.wav" vol={0.35} />
+      <Sfx en={T.fiestas[0] + 0.1} src="campanas.wav" vol={0.3} />
+      <Sfx en={PARADA + 0.1} src="campanas.wav" vol={0.45} />
+      <Sfx en={T.llegada[0] + 5.0} src="campanilla.wav" vol={0.3} />
 
-      {/* 1. Pregunta y el primer peregrino echando a andar */}
-      <Sequence {...seq("titulo")} name="Pregunta">
-        <Frase texto="¿Cuántos [sueños] puedes llegar a cumplir?" dur={dur("titulo")} top={300} />
-      </Sequence>
+      {/* El Camino entero, de fondo, con el peregrino y su grupo */}
+      <Paisaje />
+      <Nieve n={40} opacidad={0.22} />
 
-      {/* 2. Reseñas: con cada una se suma un peregrino al Camino */}
+      {/* 1. Pregunta: el peregrino echa a andar */}
+      <Titulo texto="¿Cuántos [sueños] puedes llegar a cumplir?" tramo="titulo" top={250} tam={84} />
+
+      {/* 2. Reseñas: con cada una se suma un compañero */}
       {RESENAS.map((r, i) => (
         <Sequence key={i} from={s(T.resenas[0]) + i * resDur} durationInFrames={resDur} name={`Reseña ${i + 1}`}>
           <Resena r={r} dur={resDur} />
@@ -446,100 +627,100 @@ export const GraciasEquipo: React.FC = () => {
       ))}
 
       {/* 3. Consigues que esto pase */}
-      <Sequence {...seq("consigues")} name="Consigues">
-        <Frase texto="Consigues que [esto pase]" dur={dur("consigues")} top={330} />
+      <Titulo texto="Consigues que [esto pase]" tramo="consigues" top={280} tam={84} />
+
+      {/* 4. Los peregrinos de verdad, en una postal */}
+      <Sequence {...seq("clientes")} name="Clientes">
+        <Postal dur={dur("clientes")} />
       </Sequence>
 
-      {/* El Camino vive debajo de los bloques 1 a 3 */}
-      <Sequence from={0} durationInFrames={s(T.consigues[1])} name="Camino">
-        <Camino desde={0} />
-      </Sequence>
-
-      {/* 4. Peregrinos de verdad */}
-      <Sequence {...seq("fotos")} name="Fotos">
-        {FOTOS.map((p, i) => {
-          const d = (i === FOTOS.length - 1 ? dur("fotos") : fotoIni[i + 1]) - fotoIni[i];
-          return (
-            <Sequence key={i} from={fotoIni[i]} durationInFrames={d}>
-              {p.src.endsWith(".mp4") ? (
-                <AbsoluteFill>
-                  <OffthreadVideo src={staticFile(p.src)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-                </AbsoluteFill>
-              ) : (
-                <Foto src={p.src} pos={p.pos} dur={d} />
-              )}
-            </Sequence>
-          );
-        })}
-        <ConchaBlanca />
-      </Sequence>
-
-      {/* 5. Aplauso: los peregrinos se paran y aplauden */}
-      <Sequence {...seq("aplauso")} name="Aplauso">
-        <Fundido dur={dur("aplauso")} sale={4}>
-          <AbsoluteFill style={{ backgroundColor: paleta.brote }} />
-          <Nieve />
-          <Frase texto="Así que mereces un [gran aplauso]" dur={dur("aplauso") + 20} top={96} tam={72} />
-          <Ventana src="navidad/aplauso-puerta.mp4" x={(W - 400) / 2} w={400} dur={dur("aplauso") + 20} arriba={250} />
+      {/* 5. El equipo de growth haciendo el Camino */}
+      <Titulo texto="Y algunos lo [caminamos]" tramo="growth" />
+      <Sequence {...seq("growth")} name="Growth">
+        <Fundido dur={dur("growth")} entra={1} sale={10}>
+          <Polaroid src="navidad/growth-botas.jpg" desde={s(0.5)} giro={-4} dx={150} dy={0} ancho={640} top={170} aspecto="4 / 3" />
+          <Polaroid src="navidad/growth-mochila.jpg" desde={s(0.5) + g} giro={3} dx={330} dy={0} ancho={400} top={150} aspecto="3 / 4" pos="50% 40%" />
+          <Polaroid src="navidad/growth-burro-mojon.jpg" desde={s(0.5) + 2 * g} giro={-2} dx={20} dy={0} ancho={400} top={160} aspecto="3 / 4" />
+          <Polaroid src="navidad/growth-burro.jpg" desde={s(0.5) + 3 * g} giro={5} dx={280} dy={0} ancho={640} top={190} aspecto="4 / 3" pos="55% 50%" />
+          <Polaroid src="navidad/growth-descanso.jpg" desde={s(0.5) + 4 * g} giro={-3} dx={120} dy={0} ancho={660} top={175} aspecto="4 / 3" pos="60% 50%" />
+          <Polaroid src="navidad/growth-catedral.jpg" desde={s(0.5) + 5 * g} giro={2} dx={210} dy={0} ancho={420} top={140} aspecto="3 / 4" pos="50% 60%" />
         </Fundido>
       </Sequence>
 
-      {/* 6. El equipo, en ventanas (los vídeos de móvil son pequeños) */}
-      <Sequence {...seq("equipo1")} name="Equipo 1">
-        <Fundido dur={dur("equipo1")} entra={4} sale={1}>
-          <AbsoluteFill style={{ backgroundColor: paleta.brote }} />
-          <Nieve />
-          <Frase texto="Por los momentos [vividos]" dur={dur("equipo1") + 20} top={96} tam={72} />
-          {/* la carrera de las empresas, en polaroids que caen una a una */}
-          <Polaroid src="navidad/carrera-corriendo.jpg" desde={s(0.1)} giro={-6} dx={-560} dy={0} ancho={520} top={250} aspecto="4 / 3" />
-          <Polaroid src="navidad/webinar-v.jpg" desde={s(0.7)} giro={4} dx={-120} dy={0} ancho={360} top={270} aspecto="3 / 4" pos="50% 40%" />
-          <Polaroid src="navidad/carrera-amigas.jpg" desde={s(1.3)} giro={5} dx={570} dy={0} ancho={520} top={240} aspecto="4 / 3" pos="50% 30%" />
-          <Polaroid src="navidad/aenaga.jpg" desde={s(1.9)} giro={-3} dx={420} dy={0} ancho={560} top={620} aspecto="16 / 9" pos="82% 40%" />
-          <Polaroid src="navidad/webinar-h.jpg" desde={s(2.5)} giro={3} dx={-470} dy={0} ancho={520} top={600} aspecto="4 / 3" pos="50% 60%" />
-          <Polaroid src="navidad/carrera-grupo.jpg" desde={s(3.1)} giro={-1.5} dx={0} dy={0} ancho={700} top={380} aspecto="4 / 3" />
-        </Fundido>
-      </Sequence>
-      <Sequence {...seq("equipo2")} name="Equipo 2">
-        <Fundido dur={dur("equipo2")} entra={1} sale={8}>
-          <AbsoluteFill style={{ backgroundColor: paleta.brote }} />
-          <Nieve />
-          <Frase texto="y los que viviremos en la [nueva oficina]" dur={dur("equipo2")} top={96} tam={72} />
-          <Ventana src="navidad/recepcion-cinta.jpg" x={310} w={400} dur={dur("equipo2")} retraso={6} arriba={250} />
-          <Ventana src="navidad/cinta.mp4" x={760} w={400} dur={dur("equipo2")} arriba={250} />
-          <Ventana src="navidad/brindis.mp4" x={1210} w={400} dur={dur("equipo2")} retraso={10} arriba={250} />
+      {/* 6. Los momentos vividos: la carrera de las empresas, el webinar, AENAGA */}
+      <Titulo texto="Por los momentos [vividos]" tramo="vividos" />
+      <Sequence {...seq("vividos")} name="Vividos">
+        <Fundido dur={dur("vividos")} entra={1} sale={10}>
+          <Polaroid src="navidad/carrera-corriendo.jpg" desde={s(0.5)} giro={-5} dx={-200} dy={0} ancho={520} top={170} aspecto="4 / 3" />
+          <Polaroid src="navidad/webinar-v.jpg" desde={s(0.5) + v} giro={4} dx={300} dy={0} ancho={330} top={150} aspecto="3 / 4" pos="50% 40%" />
+          <Polaroid src="navidad/carrera-amigas.jpg" desde={s(0.5) + 2 * v} giro={5} dx={590} dy={0} ancho={480} top={210} aspecto="4 / 3" pos="50% 30%" />
+          <Polaroid src="navidad/aenaga.jpg" desde={s(0.5) + 3 * v} giro={-3} dx={420} dy={0} ancho={560} top={380} aspecto="16 / 9" pos="82% 40%" />
+          <Polaroid src="navidad/webinar-h.jpg" desde={s(0.5) + 4 * v} giro={3} dx={-260} dy={0} ancho={480} top={330} aspecto="4 / 3" pos="50% 60%" />
+          <Polaroid src="navidad/carrera-grupo.jpg" desde={s(0.5) + 5 * v} giro={-1.5} dx={130} dy={0} ancho={620} top={220} aspecto="4 / 3" />
         </Fundido>
       </Sequence>
 
-      {/* 7. Durante estas fiestas y siempre */}
-      <Sequence {...seq("fiestas")} name="Fiestas">
-        <Nieve n={60} opacidad={0.5} />
-        <Frase texto="Durante estas fiestas [y siempre]" dur={dur("fiestas")} top={440} />
+      {/* 7. La nueva oficina, en ventanas (los vídeos de móvil van pequeños) */}
+      <Titulo texto="Y los que viviremos en la [nueva oficina]" tramo="oficina" />
+      <Sequence from={s(T.oficina[0])} durationInFrames={s(4.8)} name="Oficina 1">
+        <Ventana src="navidad/recepcion-cinta.jpg" x={660} w={290} dur={s(4.8)} arriba={170} />
+        <Ventana src="navidad/cinta.mp4" x={1010} w={290} dur={s(4.8)} retraso={6} arriba={170} />
+        <Ventana src="navidad/brindis.mp4" x={1360} w={290} dur={s(4.8)} retraso={12} arriba={170} />
+      </Sequence>
+      <Sequence from={s(T.oficina[0] + 4.8)} durationInFrames={s(T.oficina[1]) - s(T.oficina[0] + 4.8)} name="Oficina 2">
+        <Ventana src="navidad/tarta.mp4" x={830} w={290} dur={s(T.oficina[1]) - s(T.oficina[0] + 4.8)} arriba={170} />
+        <Ventana src="navidad/llegada.mp4" x={1190} w={290} dur={s(T.oficina[1]) - s(T.oficina[0] + 4.8)} retraso={6} arriba={170} />
       </Sequence>
 
-      {/* 8. Todo el equipo */}
+      {/* 8. Todo el equipo: la foto que se revela y las polaroids */}
       <Sequence {...seq("grupo")} name="Grupo">
-        <Fundido dur={dur("grupo")} entra={1} sale={10}>
+        <Fundido dur={dur("grupo")} entra={6} sale={10}>
           <GrupoEquipo dur={dur("grupo")} />
         </Fundido>
         <Audio src={staticFile("sfx/click.wav")} volume={0.6 * EFECTOS} />
-        <Sequence from={POLA[0]}>
-          <Audio src={staticFile("sfx/click.wav")} volume={0.6 * EFECTOS} />
-        </Sequence>
-        <Sequence from={POLA[1]}>
-          <Audio src={staticFile("sfx/click.wav")} volume={0.6 * EFECTOS} />
-        </Sequence>
-        <Sequence from={POLA[2]}>
-          <Audio src={staticFile("sfx/click.wav")} volume={0.6 * EFECTOS} />
-        </Sequence>
+        {POLA.map((p) => (
+          <Sequence key={p} from={p} layout="none">
+            <Audio src={staticFile("sfx/click.wav")} volume={0.6 * EFECTOS} />
+            <Sequence from={6} layout="none">
+              <Audio src={staticFile("sfx/papel.wav")} volume={0.45 * EFECTOS} />
+            </Sequence>
+          </Sequence>
+        ))}
       </Sequence>
 
-      {/* 9. El árbol que dibuja el Camino */}
-      <Sequence {...seq("arbol")} name="Árbol">
-        <Nieve n={40} opacidad={0.3} />
-        <Arbol dur={dur("arbol")} />
+      {/* 9. El aplauso: el grupo se para y aplaude (el aplauso real va en la música) */}
+      <Titulo texto="Así que mereces un [gran aplauso]" tramo="aplauso" />
+      <Sequence from={s(T.aplauso[0])} durationInFrames={s(6.3)} name="Aplauso">
+        <Ventana src="navidad/foto-equipo.mp4" x={660} w={290} dur={s(6.3)} retraso={8} arriba={170} />
+        <Ventana src="navidad/aplauso-puerta.mp4" x={1010} w={290} dur={s(6.3)} arriba={170} />
+        <Ventana src="navidad/saludo.mp4" x={1360} w={290} dur={s(6.3)} retraso={14} arriba={170} />
       </Sequence>
 
-      {/* 10. Cierre */}
+      {/* 10. Durante estas fiestas y siempre: vuelven a andar, nieva más */}
+      <Sequence {...seq("fiestas")} name="Nieve fiestas">
+        <Fundido dur={dur("fiestas")} entra={20} sale={20}>
+          <Nieve n={50} opacidad={0.3} />
+        </Fundido>
+      </Sequence>
+      <Titulo texto="Durante estas fiestas [y siempre]" tramo="fiestas" top={270} tam={84} />
+
+      {/* 11. Llegada a Santiago, km 0 */}
+      <Sequence from={s(PARADA + 0.2)} durationInFrames={s(T.llegada[1]) - s(PARADA + 0.2) + 20} name="Buen Camino">
+        <div style={{ position: "absolute", top: 70, left: 0, right: 0 }}>
+          <Entrada>
+            <Titular texto="Buen [Camino]" tam={128} />
+          </Entrada>
+        </div>
+      </Sequence>
+      <Sequence from={s(PARADA + 1.1)} durationInFrames={s(T.llegada[1]) - s(PARADA + 1.1) + 20} name="Gracias">
+        <div style={{ position: "absolute", top: 262, left: 0, right: 0 }}>
+          <Entrada>
+            <Titular texto="Gracias por acompañarnos" tam={60} color={paleta.sendero} />
+          </Entrada>
+        </div>
+      </Sequence>
+
+      {/* 12. Cierre */}
       <Sequence {...seq("cierre")} name="Cierre">
         <Cierre />
       </Sequence>
@@ -620,6 +801,7 @@ const GrupoEquipo: React.FC<{ dur: number }> = ({ dur }) => {
     </AbsoluteFill>
   );
 };
+
 
 export const ComposicionGraciasEquipo: React.FC = () => (
   <Composition id="GraciasEquipo" component={GraciasEquipo} durationInFrames={TOTAL} fps={FPS} width={W} height={H} />
