@@ -5,6 +5,7 @@ import { ComposicionesEnero } from "./enero/Composiciones";
 import { ComposicionesWebinar } from "./webinar/Composiciones";
 import { ComposicionesHabla } from "./habla/Habla";
 import { ComposicionesPropuestas } from "./habla/Propuestas";
+import { ComposicionesFebrero } from "./febrero/Feb01";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -15,6 +16,7 @@ export const RemotionRoot: React.FC = () => {
       <ComposicionesWebinar />
       <ComposicionesHabla />
       <ComposicionesPropuestas />
+      <ComposicionesFebrero />
     </>
   );
 };

@@ -1,0 +1,235 @@
+{
+ "duracion": 19.032,
+ "segmentos": [
+  {
+   "voz": "Esto acaba de abrirse.",
+   "clave": [
+    "abrirse"
+   ],
+   "ini": 0.05,
+   "fin": 1.903,
+   "palabras": [
+    {
+     "t": "Esto",
+     "ini": 0.083,
+     "fin": 0.481
+    },
+    {
+     "t": "acaba",
+     "ini": 0.495,
+     "fin": 0.836
+    },
+    {
+     "t": "de",
+     "ini": 0.85,
+     "fin": 0.936
+    },
+    {
+     "t": "abrirse",
+     "ini": 0.95,
+     "fin": 1.603
+    }
+   ]
+  },
+  {
+   "voz": "La Puerta Santa de la Catedral de Santiago se abrió el 31 de diciembre.",
+   "clave": [
+    "31 de diciembre"
+   ],
+   "ini": 2.453,
+   "fin": 7.386,
+   "palabras": [
+    {
+     "t": "La",
+     "ini": 2.483,
+     "fin": 2.782
+    },
+    {
+     "t": "Puerta",
+     "ini": 2.796,
+     "fin": 3.137
+    },
+    {
+     "t": "Santa",
+     "ini": 3.151,
+     "fin": 3.506
+    },
+    {
+     "t": "de",
+     "ini": 3.52,
+     "fin": 3.605
+    },
+    {
+     "t": "la",
+     "ini": 3.62,
+     "fin": 3.719
+    },
+    {
+     "t": "Catedral",
+     "ini": 3.733,
+     "fin": 4.23
+    },
+    {
+     "t": "de",
+     "ini": 4.245,
+     "fin": 4.344
+    },
+    {
+     "t": "Santiago",
+     "ini": 4.358,
+     "fin": 5.04
+    },
+    {
+     "t": "se",
+     "ini": 5.054,
+     "fin": 5.211
+    },
+    {
+     "t": "abrió",
+     "ini": 5.225,
+     "fin": 5.452
+    },
+    {
+     "t": "el",
+     "ini": 5.466,
+     "fin": 5.566
+    },
+    {
+     "t": "31",
+     "ini": 5.58,
+     "fin": 6.205
+    },
+    {
+     "t": "de",
+     "ini": 6.219,
+     "fin": 6.318
+    },
+    {
+     "t": "diciembre",
+     "ini": 6.333,
+     "fin": 7.086
+    }
+   ]
+  },
+  {
+   "voz": "Solo se abre en Año Santo, y se cruza el día que llegas.",
+   "clave": [
+    "Año Santo"
+   ],
+   "ini": 7.936,
+   "fin": 12.044,
+   "palabras": [
+    {
+     "t": "Solo",
+     "ini": 7.966,
+     "fin": 8.448
+    },
+    {
+     "t": "se",
+     "ini": 8.463,
+     "fin": 8.633
+    },
+    {
+     "t": "abre",
+     "ini": 8.647,
+     "fin": 8.875
+    },
+    {
+     "t": "en",
+     "ini": 8.889,
+     "fin": 9.002
+    },
+    {
+     "t": "Año",
+     "ini": 9.017,
+     "fin": 9.23
+    },
+    {
+     "t": "Santo",
+     "ini": 9.244,
+     "fin": 9.77
+    },
+    {
+     "t": "y",
+     "ini": 10.025,
+     "fin": 10.068
+    },
+    {
+     "t": "se",
+     "ini": 10.082,
+     "fin": 10.224
+    },
+    {
+     "t": "cruza",
+     "ini": 10.238,
+     "fin": 10.579
+    },
+    {
+     "t": "el",
+     "ini": 10.593,
+     "fin": 10.693
+    },
+    {
+     "t": "día",
+     "ini": 10.707,
+     "fin": 10.92
+    },
+    {
+     "t": "que",
+     "ini": 10.934,
+     "fin": 11.062
+    },
+    {
+     "t": "llegas",
+     "ini": 11.076,
+     "fin": 11.744
+    }
+   ]
+  },
+  {
+   "voz": "Está abierta todo 2027. Después, hasta 2032.",
+   "clave": [
+    "2032"
+   ],
+   "ini": 12.594,
+   "fin": 18.985,
+   "palabras": [
+    {
+     "t": "Está",
+     "ini": 12.627,
+     "fin": 13.011
+    },
+    {
+     "t": "abierta",
+     "ini": 13.025,
+     "fin": 13.465
+    },
+    {
+     "t": "todo",
+     "ini": 13.48,
+     "fin": 13.749
+    },
+    {
+     "t": "2027",
+     "ini": 13.764,
+     "fin": 15.056
+    },
+    {
+     "t": "Después",
+     "ini": 16.043,
+     "fin": 16.796
+    },
+    {
+     "t": "hasta",
+     "ini": 17.066,
+     "fin": 17.364
+    },
+    {
+     "t": "2032",
+     "ini": 17.378,
+     "fin": 18.685
+    }
+   ]
+  }
+ ]
+}

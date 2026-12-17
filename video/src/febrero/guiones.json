@@ -1,0 +1,15 @@
+{
+  "voz": "es-ES-AlvaroNeural",
+  "videos": {
+    "01": {
+      "rate": "-12%",
+      "pausa": 0.55,
+      "segmentos": [
+        {"voz": "Esto acaba de abrirse.", "clave": ["abrirse"]},
+        {"voz": "La Puerta Santa de la Catedral de Santiago se abrió el 31 de diciembre.", "clave": ["31 de diciembre"]},
+        {"voz": "Solo se abre en Año Santo, y se cruza el día que llegas.", "clave": ["Año Santo"]},
+        {"voz": "Está abierta todo 2027. Después, hasta 2032.", "clave": ["2032"]}
+      ]
+    }
+  }
+}
