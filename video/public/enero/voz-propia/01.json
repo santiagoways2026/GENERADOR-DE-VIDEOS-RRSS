@@ -1,0 +1,365 @@
+{
+ "duracion": 20.645,
+ "segmentos": [
+  {
+   "voz": "Esta puerta solo se abre en Año Santo, y desde hoy está abierta.",
+   "clave": [
+    "Año Santo"
+   ],
+   "ini": 0.19,
+   "fin": 4.05,
+   "palabras": [
+    {
+     "t": "Esta",
+     "ini": 0.19,
+     "fin": 0.19
+    },
+    {
+     "t": "puerta",
+     "ini": 0.19,
+     "fin": 0.45
+    },
+    {
+     "t": "solo",
+     "ini": 0.45,
+     "fin": 0.91
+    },
+    {
+     "t": "se",
+     "ini": 0.91,
+     "fin": 1.09
+    },
+    {
+     "t": "abre",
+     "ini": 1.09,
+     "fin": 1.25
+    },
+    {
+     "t": "en",
+     "ini": 1.25,
+     "fin": 1.57
+    },
+    {
+     "t": "Año",
+     "ini": 1.57,
+     "fin": 1.77
+    },
+    {
+     "t": "Santo,",
+     "ini": 1.77,
+     "fin": 2.11
+    },
+    {
+     "t": "y",
+     "ini": 2.31,
+     "fin": 2.57
+    },
+    {
+     "t": "desde",
+     "ini": 2.57,
+     "fin": 2.71
+    },
+    {
+     "t": "hoy",
+     "ini": 2.71,
+     "fin": 3.01
+    },
+    {
+     "t": "está",
+     "ini": 3.01,
+     "fin": 3.55
+    },
+    {
+     "t": "abierta.",
+     "ini": 3.55,
+     "fin": 4.05
+    }
+   ]
+  },
+  {
+   "voz": "El Año Santo llega cuando el 25 de julio cae en domingo. La última vez fue en 2021.",
+   "clave": [
+    "domingo"
+   ],
+   "ini": 4.35,
+   "fin": 9.51,
+   "palabras": [
+    {
+     "t": "El",
+     "ini": 4.35,
+     "fin": 4.51
+    },
+    {
+     "t": "Año",
+     "ini": 4.51,
+     "fin": 4.67
+    },
+    {
+     "t": "Santo",
+     "ini": 4.67,
+     "fin": 4.99
+    },
+    {
+     "t": "llega",
+     "ini": 4.99,
+     "fin": 5.25
+    },
+    {
+     "t": "cuando",
+     "ini": 5.25,
+     "fin": 5.49
+    },
+    {
+     "t": "el",
+     "ini": 5.49,
+     "fin": 5.63
+    },
+    {
+     "t": "25",
+     "ini": 5.63,
+     "fin": 5.99
+    },
+    {
+     "t": "de",
+     "ini": 5.99,
+     "fin": 6.31
+    },
+    {
+     "t": "julio",
+     "ini": 6.31,
+     "fin": 6.67
+    },
+    {
+     "t": "cae",
+     "ini": 6.67,
+     "fin": 6.97
+    },
+    {
+     "t": "en",
+     "ini": 6.97,
+     "fin": 7.07
+    },
+    {
+     "t": "domingo.",
+     "ini": 7.07,
+     "fin": 7.49
+    },
+    {
+     "t": "La",
+     "ini": 7.91,
+     "fin": 8.05
+    },
+    {
+     "t": "última",
+     "ini": 8.05,
+     "fin": 8.29
+    },
+    {
+     "t": "vez",
+     "ini": 8.29,
+     "fin": 8.61
+    },
+    {
+     "t": "fue",
+     "ini": 8.61,
+     "fin": 8.97
+    },
+    {
+     "t": "en",
+     "ini": 8.97,
+     "fin": 9.07
+    },
+    {
+     "t": "2021.",
+     "ini": 9.07,
+     "fin": 9.51
+    }
+   ]
+  },
+  {
+   "voz": "Cruzar la Puerta Santa es el final del Camino para miles de peregrinos, y en 2027 vuelve a tocar: un año entero para caminar hasta aquí.",
+   "clave": [
+    "2027"
+   ],
+   "ini": 10.35,
+   "fin": 18.57,
+   "palabras": [
+    {
+     "t": "Cruzar",
+     "ini": 10.35,
+     "fin": 10.77
+    },
+    {
+     "t": "la",
+     "ini": 10.77,
+     "fin": 10.85
+    },
+    {
+     "t": "Puerta",
+     "ini": 10.85,
+     "fin": 11.07
+    },
+    {
+     "t": "Santa",
+     "ini": 11.07,
+     "fin": 11.45
+    },
+    {
+     "t": "es",
+     "ini": 11.45,
+     "fin": 11.75
+    },
+    {
+     "t": "el",
+     "ini": 11.75,
+     "fin": 11.87
+    },
+    {
+     "t": "final",
+     "ini": 11.87,
+     "fin": 12.11
+    },
+    {
+     "t": "del",
+     "ini": 12.11,
+     "fin": 12.29
+    },
+    {
+     "t": "Camino",
+     "ini": 12.29,
+     "fin": 12.65
+    },
+    {
+     "t": "para",
+     "ini": 12.65,
+     "fin": 12.87
+    },
+    {
+     "t": "miles",
+     "ini": 12.87,
+     "fin": 13.13
+    },
+    {
+     "t": "de",
+     "ini": 13.13,
+     "fin": 13.33
+    },
+    {
+     "t": "peregrinos,",
+     "ini": 13.33,
+     "fin": 13.87
+    },
+    {
+     "t": "y",
+     "ini": 14.11,
+     "fin": 14.35
+    },
+    {
+     "t": "en",
+     "ini": 14.35,
+     "fin": 14.45
+    },
+    {
+     "t": "2027",
+     "ini": 14.45,
+     "fin": 15.27
+    },
+    {
+     "t": "vuelve",
+     "ini": 15.27,
+     "fin": 15.93
+    },
+    {
+     "t": "a",
+     "ini": 15.93,
+     "fin": 16.03
+    },
+    {
+     "t": "tocar:",
+     "ini": 16.03,
+     "fin": 16.29
+    },
+    {
+     "t": "un",
+     "ini": 16.73,
+     "fin": 16.99
+    },
+    {
+     "t": "año",
+     "ini": 16.99,
+     "fin": 17.19
+    },
+    {
+     "t": "entero",
+     "ini": 17.19,
+     "fin": 17.51
+    },
+    {
+     "t": "para",
+     "ini": 17.51,
+     "fin": 17.75
+    },
+    {
+     "t": "caminar",
+     "ini": 17.75,
+     "fin": 18.09
+    },
+    {
+     "t": "hasta",
+     "ini": 18.09,
+     "fin": 18.33
+    },
+    {
+     "t": "aquí.",
+     "ini": 18.33,
+     "fin": 18.57
+    }
+   ]
+  },
+  {
+   "voz": "¿Qué le pides a este Año Santo?",
+   "clave": [
+    "Año Santo"
+   ],
+   "ini": 18.93,
+   "fin": 20.19,
+   "palabras": [
+    {
+     "t": "¿Qué",
+     "ini": 18.93,
+     "fin": 19.05
+    },
+    {
+     "t": "le",
+     "ini": 19.05,
+     "fin": 19.17
+    },
+    {
+     "t": "pides",
+     "ini": 19.17,
+     "fin": 19.39
+    },
+    {
+     "t": "a",
+     "ini": 19.39,
+     "fin": 19.51
+    },
+    {
+     "t": "este",
+     "ini": 19.51,
+     "fin": 19.67
+    },
+    {
+     "t": "Año",
+     "ini": 19.67,
+     "fin": 19.85
+    },
+    {
+     "t": "Santo?",
+     "ini": 19.85,
+     "fin": 20.19
+    }
+   ]
+  }
+ ]
+}

@@ -10,7 +10,7 @@ bloques.json: lista de {"texto": "...", "clave": ["..."]} con el guion por bloqu
 - Corta solo pausas entre frases que sean silencio de verdad, con fundido corto.
 - Repara saturación y normaliza. Escribe salida.mp3 y salida.json.
 """
-import difflib, json, re, subprocess, sys
+import difflib, json, os, re, subprocess, sys
 import numpy as np
 from faster_whisper import WhisperModel
 
@@ -21,7 +21,8 @@ raw = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-ac", "1", "-ar", s
                       "-f", "f32le", "-"], capture_output=True).stdout
 a = np.frombuffer(raw, np.float32).copy()
 norm = lambda s: re.sub(r"[^\w]", "", s.lower())
-num = {"1": "one", "2": "two", "3": "three", "4": "four", "5": "five"}
+IDIOMA = os.environ.get("VOZ_IDIOMA", "en")
+num = {"1": "uno", "2": "dos", "3": "tres", "4": "cuatro", "5": "cinco"} if IDIOMA == "es" else {"1": "one", "2": "two", "3": "three", "4": "four", "5": "five"}
 clave_n = lambda s: num.get(norm(s), norm(s))
 
 G = []  # palabras del guion: (texto, bloque)
@@ -33,7 +34,7 @@ m = WhisperModel("small", device="cpu", compute_type="int8")
 mejor = None
 libre = None  # pasada sin guion: no se inventa palabras del guion
 for pista in (None, " ".join(b["texto"] for b in bloques)):
-    segs, _ = m.transcribe(a[::3].copy(), language="en", word_timestamps=True,
+    segs, _ = m.transcribe(a[::3].copy(), language=IDIOMA, word_timestamps=True,
                            initial_prompt=pista, condition_on_previous_text=False)
     W = [[w.start, w.end, w.word.strip()] for s in segs for w in s.words if w.word.strip()]
     sm = difflib.SequenceMatcher(None, [clave_n(w[2]) for w in W], gn, autojunk=False)
