@@ -218,7 +218,7 @@ const Rejilla: React.FC<{ voz: Voz }> = ({ voz }) => {
   const S = voz.segmentos;
   const lleno = [4, 5, 8];
   const tramos: { m: number[]; d: number; h: number }[] = [
-    { m: [3, 4, 5], d: S[1].ini, h: S[2].ini },
+    { m: [4, 5, 8], d: S[1].ini, h: S[2].ini },
     { m: [6, 7, 8], d: S[2].ini, h: S[3].ini },
     { m: [9, 10, 11], d: S[3].ini, h: S[4].ini },
   ];
@@ -233,7 +233,7 @@ const Rejilla: React.FC<{ voz: Voz }> = ({ voz }) => {
           const z = Math.max(0, ...tramos.filter((t) => t.m.includes(i)).map((t) => interpolate(f, [s2f(t.d), s2f(t.d) + 8, s2f(t.h) - 4, s2f(t.h) + 4], [0, 1, 1, 0], cl)));
           const dim = tramos.some((t) => f >= s2f(t.d) && f < s2f(t.h)) ? 0.55 + z * 0.45 : 1;
           return (
-            <div key={m} style={{ height: 120, borderRadius: 18, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 900, fontSize: 40, opacity: dim, transform: `scale(${1 + z * 0.12})`, backgroundColor: marca > 0.5 ? c.verde : "rgba(255,255,255,0.94)", color: c.grafito, boxShadow: z > 0 ? `0 0 0 ${z * 5}px ${c.verde}` : "0 10px 24px rgba(0,0,0,0.25)" }}>
+            <div key={m} style={{ height: 120, borderRadius: 18, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 900, fontSize: 40, opacity: dim, transform: `scale(${1 + z * 0.12})`, backgroundColor: marca > 0.5 ? c.verde : "rgba(255,255,255,0.94)", color: c.grafito, boxShadow: z > 0 ? `0 0 0 ${z * 6}px ${c.blanco}, 0 0 ${z * 30}px rgba(255,255,255,0.6)` : "0 10px 24px rgba(0,0,0,0.25)" }}>
               {m.toUpperCase()}
             </div>
           );
