@@ -1,0 +1,345 @@
+{
+ "duracion": 24.768,
+ "segmentos": [
+  {
+   "voz": "Estos tres meses ya se están llenando.",
+   "clave": [
+    "llenando"
+   ],
+   "ini": 0.05,
+   "fin": 2.72,
+   "palabras": [
+    {
+     "t": "Estos",
+     "ini": 0.08,
+     "fin": 0.506
+    },
+    {
+     "t": "tres",
+     "ini": 0.519,
+     "fin": 0.745
+    },
+    {
+     "t": "meses",
+     "ini": 0.758,
+     "fin": 1.131
+    },
+    {
+     "t": "ya",
+     "ini": 1.144,
+     "fin": 1.303
+    },
+    {
+     "t": "se",
+     "ini": 1.317,
+     "fin": 1.463
+    },
+    {
+     "t": "están",
+     "ini": 1.476,
+     "fin": 1.756
+    },
+    {
+     "t": "llenando",
+     "ini": 1.769,
+     "fin": 2.42
+    }
+   ]
+  },
+  {
+   "voz": "Mayo, junio y septiembre son los primeros meses en llenarse. Si tu Camino cae ahí, es ahora.",
+   "clave": [
+    "es ahora"
+   ],
+   "ini": 3.22,
+   "fin": 10.681,
+   "palabras": [
+    {
+     "t": "Mayo",
+     "ini": 3.252,
+     "fin": 3.811
+    },
+    {
+     "t": "junio",
+     "ini": 4.023,
+     "fin": 4.342
+    },
+    {
+     "t": "y",
+     "ini": 4.356,
+     "fin": 4.409
+    },
+    {
+     "t": "septiembre",
+     "ini": 4.422,
+     "fin": 4.967
+    },
+    {
+     "t": "son",
+     "ini": 4.981,
+     "fin": 5.18
+    },
+    {
+     "t": "los",
+     "ini": 5.194,
+     "fin": 5.353
+    },
+    {
+     "t": "primeros",
+     "ini": 5.366,
+     "fin": 5.805
+    },
+    {
+     "t": "meses",
+     "ini": 5.819,
+     "fin": 6.178
+    },
+    {
+     "t": "en",
+     "ini": 6.191,
+     "fin": 6.284
+    },
+    {
+     "t": "llenarse",
+     "ini": 6.297,
+     "fin": 6.975
+    },
+    {
+     "t": "Si",
+     "ini": 7.895,
+     "fin": 8.214
+    },
+    {
+     "t": "tu",
+     "ini": 8.227,
+     "fin": 8.347
+    },
+    {
+     "t": "Camino",
+     "ini": 8.36,
+     "fin": 8.746
+    },
+    {
+     "t": "cae",
+     "ini": 8.759,
+     "fin": 9.065
+    },
+    {
+     "t": "ahí",
+     "ini": 9.078,
+     "fin": 9.344
+    },
+    {
+     "t": "es",
+     "ini": 9.743,
+     "fin": 9.889
+    },
+    {
+     "t": "ahora",
+     "ini": 9.903,
+     "fin": 10.381
+    }
+   ]
+  },
+  {
+   "voz": "Julio y agosto, antes de marzo. Septiembre, antes de abril.",
+   "clave": [
+    "antes de marzo"
+   ],
+   "ini": 11.181,
+   "fin": 16.596,
+   "palabras": [
+    {
+     "t": "Julio",
+     "ini": 11.211,
+     "fin": 11.69
+    },
+    {
+     "t": "y",
+     "ini": 11.703,
+     "fin": 11.77
+    },
+    {
+     "t": "agosto",
+     "ini": 11.783,
+     "fin": 12.248
+    },
+    {
+     "t": "antes",
+     "ini": 12.488,
+     "fin": 12.82
+    },
+    {
+     "t": "de",
+     "ini": 12.834,
+     "fin": 12.913
+    },
+    {
+     "t": "marzo",
+     "ini": 12.927,
+     "fin": 13.498
+    },
+    {
+     "t": "Septiembre",
+     "ini": 14.421,
+     "fin": 15.165
+    },
+    {
+     "t": "antes",
+     "ini": 15.445,
+     "fin": 15.737
+    },
+    {
+     "t": "de",
+     "ini": 15.751,
+     "fin": 15.817
+    },
+    {
+     "t": "abril",
+     "ini": 15.83,
+     "fin": 16.296
+    }
+   ]
+  },
+  {
+   "voz": "El otoño da más margen, pero en Año Santo todo se mueve antes de lo normal.",
+   "clave": [
+    "Año Santo"
+   ],
+   "ini": 17.096,
+   "fin": 21.816,
+   "palabras": [
+    {
+     "t": "El",
+     "ini": 17.127,
+     "fin": 17.34
+    },
+    {
+     "t": "otoño",
+     "ini": 17.353,
+     "fin": 17.686
+    },
+    {
+     "t": "da",
+     "ini": 17.699,
+     "fin": 17.792
+    },
+    {
+     "t": "más",
+     "ini": 17.806,
+     "fin": 17.992
+    },
+    {
+     "t": "margen",
+     "ini": 18.005,
+     "fin": 18.51
+    },
+    {
+     "t": "pero",
+     "ini": 18.736,
+     "fin": 18.949
+    },
+    {
+     "t": "en",
+     "ini": 18.963,
+     "fin": 19.056
+    },
+    {
+     "t": "Año",
+     "ini": 19.069,
+     "fin": 19.282
+    },
+    {
+     "t": "Santo",
+     "ini": 19.295,
+     "fin": 19.654
+    },
+    {
+     "t": "todo",
+     "ini": 19.667,
+     "fin": 19.947
+    },
+    {
+     "t": "se",
+     "ini": 19.96,
+     "fin": 20.106
+    },
+    {
+     "t": "mueve",
+     "ini": 20.119,
+     "fin": 20.385
+    },
+    {
+     "t": "antes",
+     "ini": 20.399,
+     "fin": 20.691
+    },
+    {
+     "t": "de",
+     "ini": 20.705,
+     "fin": 20.771
+    },
+    {
+     "t": "lo",
+     "ini": 20.784,
+     "fin": 20.864
+    },
+    {
+     "t": "normal",
+     "ini": 20.877,
+     "fin": 21.516
+    }
+   ]
+  },
+  {
+   "voz": "Dinos tu mes y te decimos qué queda.",
+   "clave": [
+    "tu mes"
+   ],
+   "ini": 22.316,
+   "fin": 24.733,
+   "palabras": [
+    {
+     "t": "Dinos",
+     "ini": 22.346,
+     "fin": 22.811
+    },
+    {
+     "t": "tu",
+     "ini": 22.824,
+     "fin": 22.917
+    },
+    {
+     "t": "mes",
+     "ini": 22.931,
+     "fin": 23.17
+    },
+    {
+     "t": "y",
+     "ini": 23.183,
+     "fin": 23.237
+    },
+    {
+     "t": "te",
+     "ini": 23.25,
+     "fin": 23.356
+    },
+    {
+     "t": "decimos",
+     "ini": 23.37,
+     "fin": 23.848
+    },
+    {
+     "t": "qué",
+     "ini": 23.862,
+     "fin": 23.955
+    },
+    {
+     "t": "queda",
+     "ini": 23.968,
+     "fin": 24.433
+    }
+   ]
+  }
+ ]
+}

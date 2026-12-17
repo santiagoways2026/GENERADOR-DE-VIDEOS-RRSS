@@ -1,0 +1,625 @@
+{
+ "duracion": 45.385,
+ "segmentos": [
+  {
+   "voz": "115 kilómetros, 5 etapas y la Compostela al final. Así se hace el Camino desde Sarria.",
+   "clave": [
+    "5 etapas"
+   ],
+   "ini": 0.155,
+   "fin": 5.635,
+   "palabras": [
+    {
+     "t": "115",
+     "ini": 0.155,
+     "fin": 0.675
+    },
+    {
+     "t": "kilómetros,",
+     "ini": 0.675,
+     "fin": 1.195
+    },
+    {
+     "t": "5",
+     "ini": 1.415,
+     "fin": 1.595
+    },
+    {
+     "t": "etapas",
+     "ini": 1.595,
+     "fin": 2.075
+    },
+    {
+     "t": "y",
+     "ini": 2.075,
+     "fin": 2.275
+    },
+    {
+     "t": "la",
+     "ini": 2.275,
+     "fin": 2.395
+    },
+    {
+     "t": "Compostela",
+     "ini": 2.395,
+     "fin": 2.955
+    },
+    {
+     "t": "al",
+     "ini": 2.955,
+     "fin": 3.095
+    },
+    {
+     "t": "final.",
+     "ini": 3.095,
+     "fin": 3.295
+    },
+    {
+     "t": "Así",
+     "ini": 3.835,
+     "fin": 4.095
+    },
+    {
+     "t": "se",
+     "ini": 4.095,
+     "fin": 4.295
+    },
+    {
+     "t": "hace",
+     "ini": 4.295,
+     "fin": 4.475
+    },
+    {
+     "t": "el",
+     "ini": 4.475,
+     "fin": 4.615
+    },
+    {
+     "t": "Camino",
+     "ini": 4.615,
+     "fin": 4.955
+    },
+    {
+     "t": "desde",
+     "ini": 4.955,
+     "fin": 5.135
+    },
+    {
+     "t": "Sarria.",
+     "ini": 5.135,
+     "fin": 5.635
+    }
+   ]
+  },
+  {
+   "voz": "Etapa 1: Sarria a Portomarín. 22 kilómetros, bosque, aldeas de piedra y el hito del kilómetro 100.",
+   "clave": [
+    "Portomarín"
+   ],
+   "ini": 6.355,
+   "fin": 13.215,
+   "palabras": [
+    {
+     "t": "Etapa",
+     "ini": 6.355,
+     "fin": 6.675
+    },
+    {
+     "t": "1:",
+     "ini": 6.675,
+     "fin": 6.995
+    },
+    {
+     "t": "Sarria",
+     "ini": 7.675,
+     "fin": 7.875
+    },
+    {
+     "t": "a",
+     "ini": 7.875,
+     "fin": 8.055
+    },
+    {
+     "t": "Portomarín.",
+     "ini": 8.055,
+     "fin": 8.595
+    },
+    {
+     "t": "22",
+     "ini": 8.795,
+     "fin": 9.075
+    },
+    {
+     "t": "kilómetros,",
+     "ini": 9.075,
+     "fin": 9.675
+    },
+    {
+     "t": "bosque,",
+     "ini": 10.075,
+     "fin": 10.695
+    },
+    {
+     "t": "aldeas",
+     "ini": 10.895,
+     "fin": 11.195
+    },
+    {
+     "t": "de",
+     "ini": 11.195,
+     "fin": 11.315
+    },
+    {
+     "t": "piedra",
+     "ini": 11.315,
+     "fin": 11.775
+    },
+    {
+     "t": "y",
+     "ini": 11.775,
+     "fin": 11.975
+    },
+    {
+     "t": "el",
+     "ini": 11.975,
+     "fin": 12.135
+    },
+    {
+     "t": "hito",
+     "ini": 12.135,
+     "fin": 12.355
+    },
+    {
+     "t": "del",
+     "ini": 12.355,
+     "fin": 12.475
+    },
+    {
+     "t": "kilómetro",
+     "ini": 12.475,
+     "fin": 12.935
+    },
+    {
+     "t": "100.",
+     "ini": 12.935,
+     "fin": 13.215
+    }
+   ]
+  },
+  {
+   "voz": "Etapa 2: Portomarín a Palas de Rei. 25 kilómetros, la subida más larga del tramo y la que mejor sabe al llegar.",
+   "clave": [
+    "Palas de Rei"
+   ],
+   "ini": 13.935,
+   "fin": 20.935,
+   "palabras": [
+    {
+     "t": "Etapa",
+     "ini": 13.935,
+     "fin": 14.315
+    },
+    {
+     "t": "2:",
+     "ini": 14.315,
+     "fin": 14.635
+    },
+    {
+     "t": "Portomarín",
+     "ini": 15.255,
+     "fin": 15.775
+    },
+    {
+     "t": "a",
+     "ini": 15.775,
+     "fin": 15.995
+    },
+    {
+     "t": "Palas",
+     "ini": 15.995,
+     "fin": 16.275
+    },
+    {
+     "t": "de",
+     "ini": 16.275,
+     "fin": 16.375
+    },
+    {
+     "t": "Rei.",
+     "ini": 16.375,
+     "fin": 16.595
+    },
+    {
+     "t": "25",
+     "ini": 16.715,
+     "fin": 17.075
+    },
+    {
+     "t": "kilómetros,",
+     "ini": 17.075,
+     "fin": 17.875
+    },
+    {
+     "t": "la",
+     "ini": 17.995,
+     "fin": 18.055
+    },
+    {
+     "t": "subida",
+     "ini": 18.055,
+     "fin": 18.375
+    },
+    {
+     "t": "más",
+     "ini": 18.375,
+     "fin": 18.575
+    },
+    {
+     "t": "larga",
+     "ini": 18.575,
+     "fin": 18.915
+    },
+    {
+     "t": "del",
+     "ini": 18.915,
+     "fin": 19.095
+    },
+    {
+     "t": "tramo",
+     "ini": 19.095,
+     "fin": 19.515
+    },
+    {
+     "t": "y",
+     "ini": 19.515,
+     "fin": 19.875
+    },
+    {
+     "t": "la",
+     "ini": 19.875,
+     "fin": 19.955
+    },
+    {
+     "t": "que",
+     "ini": 19.955,
+     "fin": 20.075
+    },
+    {
+     "t": "mejor",
+     "ini": 20.075,
+     "fin": 20.315
+    },
+    {
+     "t": "sabe",
+     "ini": 20.315,
+     "fin": 20.635
+    },
+    {
+     "t": "al",
+     "ini": 20.635,
+     "fin": 20.775
+    },
+    {
+     "t": "llegar.",
+     "ini": 20.775,
+     "fin": 20.935
+    }
+   ]
+  },
+  {
+   "voz": "Etapa 3: Palas de Rei a Arzúa. 29 kilómetros, la más dura, pero pasas por Melide a comer pulpo.",
+   "clave": [
+    "Melide"
+   ],
+   "ini": 21.835,
+   "fin": 28.615,
+   "palabras": [
+    {
+     "t": "Etapa",
+     "ini": 21.835,
+     "fin": 22.175
+    },
+    {
+     "t": "3:",
+     "ini": 22.175,
+     "fin": 22.475
+    },
+    {
+     "t": "Palas",
+     "ini": 23.155,
+     "fin": 23.355
+    },
+    {
+     "t": "de",
+     "ini": 23.355,
+     "fin": 23.495
+    },
+    {
+     "t": "Rei",
+     "ini": 23.495,
+     "fin": 23.695
+    },
+    {
+     "t": "a",
+     "ini": 23.695,
+     "fin": 23.875
+    },
+    {
+     "t": "Arzúa.",
+     "ini": 23.875,
+     "fin": 24.235
+    },
+    {
+     "t": "29",
+     "ini": 24.555,
+     "fin": 24.815
+    },
+    {
+     "t": "kilómetros,",
+     "ini": 24.815,
+     "fin": 25.555
+    },
+    {
+     "t": "la",
+     "ini": 25.795,
+     "fin": 25.875
+    },
+    {
+     "t": "más",
+     "ini": 25.875,
+     "fin": 26.035
+    },
+    {
+     "t": "dura,",
+     "ini": 26.035,
+     "fin": 26.275
+    },
+    {
+     "t": "pero",
+     "ini": 26.455,
+     "fin": 26.595
+    },
+    {
+     "t": "pasas",
+     "ini": 26.595,
+     "fin": 27.035
+    },
+    {
+     "t": "por",
+     "ini": 27.035,
+     "fin": 27.235
+    },
+    {
+     "t": "Melide",
+     "ini": 27.235,
+     "fin": 27.575
+    },
+    {
+     "t": "a",
+     "ini": 27.575,
+     "fin": 27.855
+    },
+    {
+     "t": "comer",
+     "ini": 27.855,
+     "fin": 28.115
+    },
+    {
+     "t": "pulpo.",
+     "ini": 28.115,
+     "fin": 28.615
+    }
+   ]
+  },
+  {
+   "voz": "Etapa 4: Arzúa a O Pedrouzo. 19 kilómetros, eucaliptos y una etapa tranquila antes del final.",
+   "clave": [
+    "O Pedrouzo"
+   ],
+   "ini": 29.535,
+   "fin": 36.355,
+   "palabras": [
+    {
+     "t": "Etapa",
+     "ini": 29.535,
+     "fin": 30.215
+    },
+    {
+     "t": "4:",
+     "ini": 30.215,
+     "fin": 30.575
+    },
+    {
+     "t": "Arzúa",
+     "ini": 30.975,
+     "fin": 31.415
+    },
+    {
+     "t": "a",
+     "ini": 31.415,
+     "fin": 31.775
+    },
+    {
+     "t": "O",
+     "ini": 31.775,
+     "fin": 32.085
+    },
+    {
+     "t": "Pedrouzo.",
+     "ini": 32.085,
+     "fin": 32.395
+    },
+    {
+     "t": "19",
+     "ini": 32.495,
+     "fin": 32.855
+    },
+    {
+     "t": "kilómetros,",
+     "ini": 32.855,
+     "fin": 33.455
+    },
+    {
+     "t": "eucaliptos",
+     "ini": 33.855,
+     "fin": 34.575
+    },
+    {
+     "t": "una",
+     "ini": 34.655,
+     "fin": 34.795
+    },
+    {
+     "t": "etapa",
+     "ini": 34.795,
+     "fin": 35.015
+    },
+    {
+     "t": "tranquila",
+     "ini": 35.015,
+     "fin": 35.695
+    },
+    {
+     "t": "antes",
+     "ini": 35.695,
+     "fin": 35.955
+    },
+    {
+     "t": "del",
+     "ini": 35.955,
+     "fin": 36.135
+    },
+    {
+     "t": "final.",
+     "ini": 36.135,
+     "fin": 36.355
+    }
+   ]
+  },
+  {
+   "voz": "Etapa 5: O Pedrouzo a Santiago. 20 kilómetros y entras en el Obradoiro.",
+   "clave": [
+    "Obradoiro"
+   ],
+   "ini": 37.175,
+   "fin": 42.215,
+   "palabras": [
+    {
+     "t": "Etapa",
+     "ini": 37.175,
+     "fin": 37.495
+    },
+    {
+     "t": "5:",
+     "ini": 37.495,
+     "fin": 37.875
+    },
+    {
+     "t": "O",
+     "ini": 38.215,
+     "fin": 38.515
+    },
+    {
+     "t": "Pedrouzo",
+     "ini": 38.515,
+     "fin": 38.815
+    },
+    {
+     "t": "a",
+     "ini": 38.815,
+     "fin": 38.935
+    },
+    {
+     "t": "Santiago.",
+     "ini": 38.935,
+     "fin": 39.335
+    },
+    {
+     "t": "20",
+     "ini": 39.655,
+     "fin": 39.855
+    },
+    {
+     "t": "kilómetros",
+     "ini": 39.855,
+     "fin": 40.495
+    },
+    {
+     "t": "y",
+     "ini": 40.495,
+     "fin": 40.755
+    },
+    {
+     "t": "entras",
+     "ini": 40.755,
+     "fin": 41.155
+    },
+    {
+     "t": "en",
+     "ini": 41.155,
+     "fin": 41.435
+    },
+    {
+     "t": "el",
+     "ini": 41.435,
+     "fin": 41.575
+    },
+    {
+     "t": "Obradoiro.",
+     "ini": 41.575,
+     "fin": 42.215
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuál crees que se te haría más dura?",
+   "clave": [
+    "más dura"
+   ],
+   "ini": 43.175,
+   "fin": 44.875,
+   "palabras": [
+    {
+     "t": "¿Cuál",
+     "ini": 43.175,
+     "fin": 43.855
+    },
+    {
+     "t": "crees",
+     "ini": 43.855,
+     "fin": 44.095
+    },
+    {
+     "t": "que",
+     "ini": 44.095,
+     "fin": 44.155
+    },
+    {
+     "t": "se",
+     "ini": 44.155,
+     "fin": 44.275
+    },
+    {
+     "t": "te",
+     "ini": 44.275,
+     "fin": 44.375
+    },
+    {
+     "t": "haría",
+     "ini": 44.375,
+     "fin": 44.535
+    },
+    {
+     "t": "más",
+     "ini": 44.535,
+     "fin": 44.675
+    },
+    {
+     "t": "dura?",
+     "ini": 44.675,
+     "fin": 44.875
+    }
+   ]
+  }
+ ]
+}

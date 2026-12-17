@@ -1,0 +1,563 @@
+{
+ "duracion": 38.95,
+ "segmentos": [
+  {
+   "voz": "Only have a week off? That's enough to walk the Camino. Pick one of these four.",
+   "clave": [
+    "a week"
+   ],
+   "ini": 0,
+   "fin": 3.88,
+   "palabras": [
+    {
+     "t": "Only",
+     "ini": 0,
+     "fin": 0.26
+    },
+    {
+     "t": "have",
+     "ini": 0.26,
+     "fin": 0.38
+    },
+    {
+     "t": "a",
+     "ini": 0.38,
+     "fin": 0.48
+    },
+    {
+     "t": "week",
+     "ini": 0.48,
+     "fin": 0.62
+    },
+    {
+     "t": "off?",
+     "ini": 0.62,
+     "fin": 0.88
+    },
+    {
+     "t": "That's",
+     "ini": 1.38,
+     "fin": 1.6
+    },
+    {
+     "t": "enough",
+     "ini": 1.6,
+     "fin": 1.78
+    },
+    {
+     "t": "to",
+     "ini": 1.78,
+     "fin": 1.92
+    },
+    {
+     "t": "walk",
+     "ini": 1.92,
+     "fin": 2.0
+    },
+    {
+     "t": "the",
+     "ini": 2.0,
+     "fin": 2.14
+    },
+    {
+     "t": "Camino.",
+     "ini": 2.14,
+     "fin": 2.4
+    },
+    {
+     "t": "Pick",
+     "ini": 2.92,
+     "fin": 3.16
+    },
+    {
+     "t": "one",
+     "ini": 3.16,
+     "fin": 3.36
+    },
+    {
+     "t": "of",
+     "ini": 3.36,
+     "fin": 3.46
+    },
+    {
+     "t": "these",
+     "ini": 3.46,
+     "fin": 3.66
+    },
+    {
+     "t": "four.",
+     "ini": 3.66,
+     "fin": 3.88
+    }
+   ]
+  },
+  {
+   "voz": "One: the French Way from Sarria. The classic, the liveliest, and it earns you the Compostela in just five stages.",
+   "clave": [
+    "French Way"
+   ],
+   "ini": 4.98,
+   "fin": 11.4,
+   "palabras": [
+    {
+     "t": "One:",
+     "ini": 4.98,
+     "fin": 5.16
+    },
+    {
+     "t": "the",
+     "ini": 5.72,
+     "fin": 5.88
+    },
+    {
+     "t": "French",
+     "ini": 5.88,
+     "fin": 6.08
+    },
+    {
+     "t": "Way",
+     "ini": 6.08,
+     "fin": 6.36
+    },
+    {
+     "t": "from",
+     "ini": 6.36,
+     "fin": 6.8
+    },
+    {
+     "t": "Sarria.",
+     "ini": 6.8,
+     "fin": 7.22
+    },
+    {
+     "t": "The",
+     "ini": 7.48,
+     "fin": 7.52
+    },
+    {
+     "t": "classic,",
+     "ini": 7.52,
+     "fin": 7.88
+    },
+    {
+     "t": "the",
+     "ini": 8.12,
+     "fin": 8.16
+    },
+    {
+     "t": "liveliest,",
+     "ini": 8.16,
+     "fin": 8.68
+    },
+    {
+     "t": "and",
+     "ini": 8.9,
+     "fin": 8.96
+    },
+    {
+     "t": "it",
+     "ini": 8.96,
+     "fin": 9.06
+    },
+    {
+     "t": "earns",
+     "ini": 9.06,
+     "fin": 9.28
+    },
+    {
+     "t": "you",
+     "ini": 9.28,
+     "fin": 9.5
+    },
+    {
+     "t": "the",
+     "ini": 9.5,
+     "fin": 9.72
+    },
+    {
+     "t": "Compostela",
+     "ini": 9.72,
+     "fin": 10.32
+    },
+    {
+     "t": "in",
+     "ini": 10.32,
+     "fin": 10.64
+    },
+    {
+     "t": "just",
+     "ini": 10.64,
+     "fin": 10.82
+    },
+    {
+     "t": "five",
+     "ini": 10.82,
+     "fin": 11.06
+    },
+    {
+     "t": "stages.",
+     "ini": 11.06,
+     "fin": 11.4
+    }
+   ]
+  },
+  {
+   "voz": "Two: the English Way from Ferrol. Estuaries, fishing harbours and very few people. Perfect if you want peace and quiet.",
+   "clave": [
+    "English Way"
+   ],
+   "ini": 11.78,
+   "fin": 19.06,
+   "palabras": [
+    {
+     "t": "Two:",
+     "ini": 11.78,
+     "fin": 12.02
+    },
+    {
+     "t": "the",
+     "ini": 12.6,
+     "fin": 12.72
+    },
+    {
+     "t": "English",
+     "ini": 12.72,
+     "fin": 12.94
+    },
+    {
+     "t": "Way",
+     "ini": 12.94,
+     "fin": 13.24
+    },
+    {
+     "t": "from",
+     "ini": 13.24,
+     "fin": 13.48
+    },
+    {
+     "t": "Ferrol.",
+     "ini": 13.48,
+     "fin": 13.86
+    },
+    {
+     "t": "Estuaries,",
+     "ini": 14.6,
+     "fin": 15.08
+    },
+    {
+     "t": "fishing",
+     "ini": 15.28,
+     "fin": 15.44
+    },
+    {
+     "t": "harbours",
+     "ini": 15.44,
+     "fin": 15.9
+    },
+    {
+     "t": "and",
+     "ini": 15.9,
+     "fin": 15.98
+    },
+    {
+     "t": "very",
+     "ini": 15.98,
+     "fin": 16.22
+    },
+    {
+     "t": "few",
+     "ini": 16.22,
+     "fin": 16.4
+    },
+    {
+     "t": "people.",
+     "ini": 16.4,
+     "fin": 16.72
+    },
+    {
+     "t": "Perfect",
+     "ini": 17.24,
+     "fin": 17.6
+    },
+    {
+     "t": "if",
+     "ini": 17.6,
+     "fin": 18.12
+    },
+    {
+     "t": "you",
+     "ini": 18.12,
+     "fin": 18.22
+    },
+    {
+     "t": "want",
+     "ini": 18.22,
+     "fin": 18.4
+    },
+    {
+     "t": "peace",
+     "ini": 18.4,
+     "fin": 18.62
+    },
+    {
+     "t": "and",
+     "ini": 18.62,
+     "fin": 18.8
+    },
+    {
+     "t": "quiet.",
+     "ini": 18.8,
+     "fin": 19.06
+    }
+   ]
+  },
+  {
+   "voz": "Three: Santiago to Finisterre. You start where everyone else finishes and end at the sea, where the world once ended.",
+   "clave": [
+    "Finisterre"
+   ],
+   "ini": 20.2,
+   "fin": 28.5,
+   "palabras": [
+    {
+     "t": "Three:",
+     "ini": 20.2,
+     "fin": 20.68
+    },
+    {
+     "t": "Santiago",
+     "ini": 21.3,
+     "fin": 21.76
+    },
+    {
+     "t": "to",
+     "ini": 21.76,
+     "fin": 22.24
+    },
+    {
+     "t": "Finisterre.",
+     "ini": 22.24,
+     "fin": 23.04
+    },
+    {
+     "t": "You",
+     "ini": 23.76,
+     "fin": 23.98
+    },
+    {
+     "t": "start",
+     "ini": 23.98,
+     "fin": 24.26
+    },
+    {
+     "t": "where",
+     "ini": 24.26,
+     "fin": 24.48
+    },
+    {
+     "t": "everyone",
+     "ini": 24.48,
+     "fin": 24.78
+    },
+    {
+     "t": "else",
+     "ini": 24.78,
+     "fin": 25.0
+    },
+    {
+     "t": "finishes",
+     "ini": 25.0,
+     "fin": 25.34
+    },
+    {
+     "t": "and",
+     "ini": 25.34,
+     "fin": 26.16
+    },
+    {
+     "t": "end",
+     "ini": 26.16,
+     "fin": 26.56
+    },
+    {
+     "t": "at",
+     "ini": 26.56,
+     "fin": 26.66
+    },
+    {
+     "t": "the",
+     "ini": 26.66,
+     "fin": 26.76
+    },
+    {
+     "t": "sea,",
+     "ini": 26.76,
+     "fin": 27.04
+    },
+    {
+     "t": "where",
+     "ini": 27.14,
+     "fin": 27.34
+    },
+    {
+     "t": "the",
+     "ini": 27.34,
+     "fin": 27.44
+    },
+    {
+     "t": "world",
+     "ini": 27.44,
+     "fin": 27.7
+    },
+    {
+     "t": "once",
+     "ini": 27.7,
+     "fin": 28.14
+    },
+    {
+     "t": "ended.",
+     "ini": 28.14,
+     "fin": 28.5
+    }
+   ]
+  },
+  {
+   "voz": "Four: the Primitive Way from Lugo. The oldest Camino, through inland Galicia, among hills and villages.",
+   "clave": [
+    "Primitive Way"
+   ],
+   "ini": 29.44,
+   "fin": 35.88,
+   "palabras": [
+    {
+     "t": "Four:",
+     "ini": 29.44,
+     "fin": 30.02
+    },
+    {
+     "t": "the",
+     "ini": 30.74,
+     "fin": 30.82
+    },
+    {
+     "t": "Primitive",
+     "ini": 30.82,
+     "fin": 31.12
+    },
+    {
+     "t": "Way",
+     "ini": 31.12,
+     "fin": 31.36
+    },
+    {
+     "t": "from",
+     "ini": 31.66,
+     "fin": 31.72
+    },
+    {
+     "t": "Lugo.",
+     "ini": 31.72,
+     "fin": 31.96
+    },
+    {
+     "t": "The",
+     "ini": 32.3,
+     "fin": 32.38
+    },
+    {
+     "t": "oldest",
+     "ini": 32.38,
+     "fin": 32.6
+    },
+    {
+     "t": "Camino,",
+     "ini": 32.6,
+     "fin": 32.96
+    },
+    {
+     "t": "through",
+     "ini": 32.96,
+     "fin": 33.42
+    },
+    {
+     "t": "inland",
+     "ini": 33.42,
+     "fin": 33.74
+    },
+    {
+     "t": "Galicia,",
+     "ini": 33.74,
+     "fin": 34.18
+    },
+    {
+     "t": "among",
+     "ini": 34.8,
+     "fin": 34.96
+    },
+    {
+     "t": "hills",
+     "ini": 34.96,
+     "fin": 35.34
+    },
+    {
+     "t": "and",
+     "ini": 35.34,
+     "fin": 35.6
+    },
+    {
+     "t": "villages.",
+     "ini": 35.6,
+     "fin": 35.88
+    }
+   ]
+  },
+  {
+   "voz": "Comment your number and we'll tell you more.",
+   "clave": [],
+   "ini": 36.7,
+   "fin": 38.56,
+   "palabras": [
+    {
+     "t": "Comment",
+     "ini": 36.7,
+     "fin": 37.16
+    },
+    {
+     "t": "your",
+     "ini": 37.16,
+     "fin": 37.36
+    },
+    {
+     "t": "number",
+     "ini": 37.36,
+     "fin": 37.58
+    },
+    {
+     "t": "and",
+     "ini": 37.58,
+     "fin": 37.94
+    },
+    {
+     "t": "we'll",
+     "ini": 37.94,
+     "fin": 38.08
+    },
+    {
+     "t": "tell",
+     "ini": 38.08,
+     "fin": 38.24
+    },
+    {
+     "t": "you",
+     "ini": 38.24,
+     "fin": 38.38
+    },
+    {
+     "t": "more.",
+     "ini": 38.38,
+     "fin": 38.56
+    }
+   ]
+  }
+ ]
+}

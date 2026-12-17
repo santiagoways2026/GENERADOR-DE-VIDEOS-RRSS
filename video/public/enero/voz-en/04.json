@@ -1,0 +1,575 @@
+{
+ "duracion": 41.305,
+ "segmentos": [
+  {
+   "voz": "Walking the Camino from Sarria? Here are its five stages, one by one, so you know what's ahead.",
+   "clave": [
+    "five stages"
+   ],
+   "ini": 0,
+   "fin": 5.72,
+   "palabras": [
+    {
+     "t": "Walking",
+     "ini": 0,
+     "fin": 0.34
+    },
+    {
+     "t": "the",
+     "ini": 0.34,
+     "fin": 0.56
+    },
+    {
+     "t": "Camino",
+     "ini": 0.56,
+     "fin": 0.86
+    },
+    {
+     "t": "from",
+     "ini": 0.86,
+     "fin": 1.08
+    },
+    {
+     "t": "Sarria?",
+     "ini": 1.08,
+     "fin": 1.52
+    },
+    {
+     "t": "Here",
+     "ini": 2.26,
+     "fin": 2.46
+    },
+    {
+     "t": "are",
+     "ini": 2.46,
+     "fin": 2.58
+    },
+    {
+     "t": "its",
+     "ini": 2.58,
+     "fin": 2.7
+    },
+    {
+     "t": "five",
+     "ini": 2.7,
+     "fin": 2.94
+    },
+    {
+     "t": "stages,",
+     "ini": 2.94,
+     "fin": 3.42
+    },
+    {
+     "t": "one",
+     "ini": 3.7,
+     "fin": 3.92
+    },
+    {
+     "t": "by",
+     "ini": 3.92,
+     "fin": 4.1
+    },
+    {
+     "t": "one,",
+     "ini": 4.1,
+     "fin": 4.38
+    },
+    {
+     "t": "so",
+     "ini": 4.54,
+     "fin": 4.76
+    },
+    {
+     "t": "you",
+     "ini": 4.76,
+     "fin": 4.92
+    },
+    {
+     "t": "know",
+     "ini": 4.92,
+     "fin": 5.08
+    },
+    {
+     "t": "what's",
+     "ini": 5.08,
+     "fin": 5.5
+    },
+    {
+     "t": "ahead.",
+     "ini": 5.5,
+     "fin": 5.72
+    }
+   ]
+  },
+  {
+   "voz": "Sarria to Portomarín: 14 miles of villages, meadows and country lanes.",
+   "clave": [
+    "14 miles"
+   ],
+   "ini": 7.0,
+   "fin": 11.4,
+   "palabras": [
+    {
+     "t": "Sarria",
+     "ini": 7.0,
+     "fin": 7.52
+    },
+    {
+     "t": "to",
+     "ini": 7.52,
+     "fin": 7.8
+    },
+    {
+     "t": "Portomarín:",
+     "ini": 7.8,
+     "fin": 8.38
+    },
+    {
+     "t": "14",
+     "ini": 8.66,
+     "fin": 9.02
+    },
+    {
+     "t": "miles",
+     "ini": 9.02,
+     "fin": 9.3
+    },
+    {
+     "t": "of",
+     "ini": 9.3,
+     "fin": 9.54
+    },
+    {
+     "t": "villages,",
+     "ini": 9.54,
+     "fin": 9.78
+    },
+    {
+     "t": "meadows",
+     "ini": 10.12,
+     "fin": 10.36
+    },
+    {
+     "t": "and",
+     "ini": 10.36,
+     "fin": 10.72
+    },
+    {
+     "t": "country",
+     "ini": 10.72,
+     "fin": 11.06
+    },
+    {
+     "t": "lanes.",
+     "ini": 11.06,
+     "fin": 11.4
+    }
+   ]
+  },
+  {
+   "voz": "Portomarín to Palas de Rei, with gentle climbs, woodland and small villages.",
+   "clave": [
+    "Palas de Rei"
+   ],
+   "ini": 12.76,
+   "fin": 16.56,
+   "palabras": [
+    {
+     "t": "Portomarín",
+     "ini": 12.76,
+     "fin": 13.28
+    },
+    {
+     "t": "to",
+     "ini": 13.28,
+     "fin": 13.46
+    },
+    {
+     "t": "Palas",
+     "ini": 13.46,
+     "fin": 13.72
+    },
+    {
+     "t": "de",
+     "ini": 13.72,
+     "fin": 13.82
+    },
+    {
+     "t": "Rei,",
+     "ini": 13.82,
+     "fin": 14.04
+    },
+    {
+     "t": "with",
+     "ini": 14.22,
+     "fin": 14.3
+    },
+    {
+     "t": "gentle",
+     "ini": 14.3,
+     "fin": 14.54
+    },
+    {
+     "t": "climbs,",
+     "ini": 14.54,
+     "fin": 14.92
+    },
+    {
+     "t": "woodland",
+     "ini": 15.36,
+     "fin": 15.72
+    },
+    {
+     "t": "and",
+     "ini": 15.72,
+     "fin": 15.98
+    },
+    {
+     "t": "small",
+     "ini": 15.98,
+     "fin": 16.22
+    },
+    {
+     "t": "villages.",
+     "ini": 16.22,
+     "fin": 16.56
+    }
+   ]
+  },
+  {
+   "voz": "Palas de Rei to Arzúa, the longest. If you'd rather take it easy, split it with a night in Melide, famous for its octopus.",
+   "clave": [
+    "the longest"
+   ],
+   "ini": 17.82,
+   "fin": 24.42,
+   "palabras": [
+    {
+     "t": "Palas",
+     "ini": 17.82,
+     "fin": 18.34
+    },
+    {
+     "t": "de",
+     "ini": 18.34,
+     "fin": 18.46
+    },
+    {
+     "t": "Rei",
+     "ini": 18.46,
+     "fin": 18.68
+    },
+    {
+     "t": "to",
+     "ini": 18.68,
+     "fin": 18.98
+    },
+    {
+     "t": "Arzúa,",
+     "ini": 18.98,
+     "fin": 19.38
+    },
+    {
+     "t": "the",
+     "ini": 19.8,
+     "fin": 19.88
+    },
+    {
+     "t": "longest.",
+     "ini": 19.88,
+     "fin": 20.14
+    },
+    {
+     "t": "If",
+     "ini": 20.5,
+     "fin": 20.62
+    },
+    {
+     "t": "you'd",
+     "ini": 20.62,
+     "fin": 20.78
+    },
+    {
+     "t": "rather",
+     "ini": 20.78,
+     "fin": 20.92
+    },
+    {
+     "t": "take",
+     "ini": 20.92,
+     "fin": 21.18
+    },
+    {
+     "t": "it",
+     "ini": 21.18,
+     "fin": 21.26
+    },
+    {
+     "t": "easy,",
+     "ini": 21.26,
+     "fin": 21.54
+    },
+    {
+     "t": "split",
+     "ini": 21.84,
+     "fin": 21.98
+    },
+    {
+     "t": "it",
+     "ini": 21.98,
+     "fin": 22.16
+    },
+    {
+     "t": "with",
+     "ini": 22.16,
+     "fin": 22.26
+    },
+    {
+     "t": "a",
+     "ini": 22.26,
+     "fin": 22.38
+    },
+    {
+     "t": "night",
+     "ini": 22.38,
+     "fin": 22.52
+    },
+    {
+     "t": "in",
+     "ini": 22.52,
+     "fin": 22.68
+    },
+    {
+     "t": "Melide,",
+     "ini": 22.68,
+     "fin": 22.98
+    },
+    {
+     "t": "famous",
+     "ini": 23.38,
+     "fin": 23.72
+    },
+    {
+     "t": "for",
+     "ini": 23.72,
+     "fin": 23.98
+    },
+    {
+     "t": "its",
+     "ini": 23.98,
+     "fin": 24.1
+    },
+    {
+     "t": "octopus.",
+     "ini": 24.1,
+     "fin": 24.42
+    }
+   ]
+  },
+  {
+   "voz": "Arzúa to A Rúa, through eucalyptus woods and quiet hamlets.",
+   "clave": [
+    "A Rúa"
+   ],
+   "ini": 26.4,
+   "fin": 30.52,
+   "palabras": [
+    {
+     "t": "Arzúa",
+     "ini": 26.4,
+     "fin": 26.92
+    },
+    {
+     "t": "to",
+     "ini": 26.92,
+     "fin": 27.26
+    },
+    {
+     "t": "A",
+     "ini": 27.26,
+     "fin": 27.44
+    },
+    {
+     "t": "Rúa,",
+     "ini": 27.44,
+     "fin": 27.62
+    },
+    {
+     "t": "through",
+     "ini": 28.0,
+     "fin": 28.14
+    },
+    {
+     "t": "eucalyptus",
+     "ini": 28.14,
+     "fin": 28.96
+    },
+    {
+     "t": "woods",
+     "ini": 28.96,
+     "fin": 29.24
+    },
+    {
+     "t": "and",
+     "ini": 29.24,
+     "fin": 29.62
+    },
+    {
+     "t": "quiet",
+     "ini": 29.62,
+     "fin": 29.98
+    },
+    {
+     "t": "hamlets.",
+     "ini": 29.98,
+     "fin": 30.52
+    }
+   ]
+  },
+  {
+   "voz": "And A Rúa to Santiago, the most emotional stage, all the way to the Cathedral.",
+   "clave": [
+    "Santiago"
+   ],
+   "ini": 30.52,
+   "fin": 36.18,
+   "palabras": [
+    {
+     "t": "And",
+     "ini": 30.52,
+     "fin": 31.64
+    },
+    {
+     "t": "A",
+     "ini": 31.64,
+     "fin": 31.833
+    },
+    {
+     "t": "Rúa",
+     "ini": 31.833,
+     "fin": 32.027
+    },
+    {
+     "t": "to",
+     "ini": 32.027,
+     "fin": 32.22
+    },
+    {
+     "t": "Santiago,",
+     "ini": 32.22,
+     "fin": 32.72
+    },
+    {
+     "t": "the",
+     "ini": 32.72,
+     "fin": 33.18
+    },
+    {
+     "t": "most",
+     "ini": 33.18,
+     "fin": 33.46
+    },
+    {
+     "t": "emotional",
+     "ini": 33.46,
+     "fin": 33.9
+    },
+    {
+     "t": "stage,",
+     "ini": 33.9,
+     "fin": 34.42
+    },
+    {
+     "t": "all",
+     "ini": 34.42,
+     "fin": 35.14
+    },
+    {
+     "t": "the",
+     "ini": 35.14,
+     "fin": 35.28
+    },
+    {
+     "t": "way",
+     "ini": 35.28,
+     "fin": 35.5
+    },
+    {
+     "t": "to",
+     "ini": 35.5,
+     "fin": 35.68
+    },
+    {
+     "t": "the",
+     "ini": 35.68,
+     "fin": 35.78
+    },
+    {
+     "t": "Cathedral.",
+     "ini": 35.78,
+     "fin": 36.18
+    }
+   ]
+  },
+  {
+   "voz": "69 miles and your Compostela. Save this for your Camino.",
+   "clave": [
+    "Compostela"
+   ],
+   "ini": 36.18,
+   "fin": 40.88,
+   "palabras": [
+    {
+     "t": "69",
+     "ini": 36.18,
+     "fin": 37.56
+    },
+    {
+     "t": "miles",
+     "ini": 37.56,
+     "fin": 38.0
+    },
+    {
+     "t": "and",
+     "ini": 38.0,
+     "fin": 38.34
+    },
+    {
+     "t": "your",
+     "ini": 38.34,
+     "fin": 38.44
+    },
+    {
+     "t": "Compostela.",
+     "ini": 38.44,
+     "fin": 39.06
+    },
+    {
+     "t": "Save",
+     "ini": 39.06,
+     "fin": 39.86
+    },
+    {
+     "t": "this",
+     "ini": 39.86,
+     "fin": 40.14
+    },
+    {
+     "t": "for",
+     "ini": 40.14,
+     "fin": 40.4
+    },
+    {
+     "t": "your",
+     "ini": 40.4,
+     "fin": 40.52
+    },
+    {
+     "t": "Camino.",
+     "ini": 40.52,
+     "fin": 40.88
+    }
+   ]
+  }
+ ]
+}

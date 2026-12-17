@@ -1,0 +1,205 @@
+{
+ "duracion": 13.368,
+ "segmentos": [
+  {
+   "voz": "Some gifts end up in a drawer.",
+   "clave": [
+    "drawer"
+   ],
+   "ini": 0.05,
+   "fin": 2.309,
+   "palabras": [
+    {
+     "t": "Some",
+     "ini": 0.082,
+     "fin": 0.408
+    },
+    {
+     "t": "gifts",
+     "ini": 0.421,
+     "fin": 0.837
+    },
+    {
+     "t": "end",
+     "ini": 0.85,
+     "fin": 1.085
+    },
+    {
+     "t": "up",
+     "ini": 1.098,
+     "fin": 1.28
+    },
+    {
+     "t": "in",
+     "ini": 1.293,
+     "fin": 1.384
+    },
+    {
+     "t": "a",
+     "ini": 1.397,
+     "fin": 1.462
+    },
+    {
+     "t": "drawer",
+     "ini": 1.475,
+     "fin": 2.009
+    }
+   ]
+  },
+  {
+   "voz": "And some get talked about for years.",
+   "clave": [
+    "years"
+   ],
+   "ini": 2.809,
+   "fin": 5.251,
+   "palabras": [
+    {
+     "t": "And",
+     "ini": 2.841,
+     "fin": 3.011
+    },
+    {
+     "t": "some",
+     "ini": 3.024,
+     "fin": 3.297
+    },
+    {
+     "t": "get",
+     "ini": 3.31,
+     "fin": 3.557
+    },
+    {
+     "t": "talked",
+     "ini": 3.57,
+     "fin": 3.909
+    },
+    {
+     "t": "about",
+     "ini": 3.922,
+     "fin": 4.195
+    },
+    {
+     "t": "for",
+     "ini": 4.208,
+     "fin": 4.313
+    },
+    {
+     "t": "years",
+     "ini": 4.326,
+     "fin": 4.951
+    }
+   ]
+  },
+  {
+   "voz": "Five days walking, hotels picked one by one, bags moved door to door.",
+   "clave": [
+    "door to door"
+   ],
+   "ini": 5.751,
+   "fin": 10.992,
+   "palabras": [
+    {
+     "t": "Five",
+     "ini": 5.783,
+     "fin": 6.186
+    },
+    {
+     "t": "days",
+     "ini": 6.199,
+     "fin": 6.46
+    },
+    {
+     "t": "walking",
+     "ini": 6.473,
+     "fin": 6.994
+    },
+    {
+     "t": "hotels",
+     "ini": 7.254,
+     "fin": 7.762
+    },
+    {
+     "t": "picked",
+     "ini": 7.775,
+     "fin": 8.087
+    },
+    {
+     "t": "one",
+     "ini": 8.1,
+     "fin": 8.374
+    },
+    {
+     "t": "by",
+     "ini": 8.387,
+     "fin": 8.543
+    },
+    {
+     "t": "one",
+     "ini": 8.556,
+     "fin": 8.96
+    },
+    {
+     "t": "bags",
+     "ini": 9.22,
+     "fin": 9.572
+    },
+    {
+     "t": "moved",
+     "ini": 9.585,
+     "fin": 9.923
+    },
+    {
+     "t": "door",
+     "ini": 9.936,
+     "fin": 10.132
+    },
+    {
+     "t": "to",
+     "ini": 10.145,
+     "fin": 10.275
+    },
+    {
+     "t": "door",
+     "ini": 10.288,
+     "fin": 10.692
+    }
+   ]
+  },
+  {
+   "voz": "We organise all of it.",
+   "clave": [
+    "all of it"
+   ],
+   "ini": 11.492,
+   "fin": 13.321,
+   "palabras": [
+    {
+     "t": "We",
+     "ini": 11.524,
+     "fin": 11.706
+    },
+    {
+     "t": "organise",
+     "ini": 11.719,
+     "fin": 12.292
+    },
+    {
+     "t": "all",
+     "ini": 12.305,
+     "fin": 12.552
+    },
+    {
+     "t": "of",
+     "ini": 12.565,
+     "fin": 12.67
+    },
+    {
+     "t": "it",
+     "ini": 12.683,
+     "fin": 13.021
+    }
+   ]
+  }
+ ]
+}

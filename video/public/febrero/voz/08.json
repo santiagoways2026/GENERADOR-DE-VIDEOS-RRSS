@@ -1,0 +1,250 @@
+{
+ "duracion": 18.504,
+ "segmentos": [
+  {
+   "voz": "Ocho días. Y son los que más vuelan del año.",
+   "clave": [
+    "Ocho días"
+   ],
+   "ini": 0.05,
+   "fin": 4.232,
+   "palabras": [
+    {
+     "t": "Ocho",
+     "ini": 0.08,
+     "fin": 0.488
+    },
+    {
+     "t": "días",
+     "ini": 0.501,
+     "fin": 1.072
+    },
+    {
+     "t": "Y",
+     "ini": 2.016,
+     "fin": 2.192
+    },
+    {
+     "t": "son",
+     "ini": 2.206,
+     "fin": 2.437
+    },
+    {
+     "t": "los",
+     "ini": 2.451,
+     "fin": 2.614
+    },
+    {
+     "t": "que",
+     "ini": 2.627,
+     "fin": 2.736
+    },
+    {
+     "t": "más",
+     "ini": 2.75,
+     "fin": 2.953
+    },
+    {
+     "t": "vuelan",
+     "ini": 2.967,
+     "fin": 3.266
+    },
+    {
+     "t": "del",
+     "ini": 3.279,
+     "fin": 3.429
+    },
+    {
+     "t": "año",
+     "ini": 3.442,
+     "fin": 3.932
+    }
+   ]
+  },
+  {
+   "voz": "Semana Santa cae del 21 al 28 de marzo.",
+   "clave": [
+    "21 al 28 de marzo"
+   ],
+   "ini": 4.732,
+   "fin": 8.338,
+   "palabras": [
+    {
+     "t": "Semana",
+     "ini": 4.764,
+     "fin": 5.307
+    },
+    {
+     "t": "Santa",
+     "ini": 5.321,
+     "fin": 5.701
+    },
+    {
+     "t": "cae",
+     "ini": 5.715,
+     "fin": 5.973
+    },
+    {
+     "t": "del 21 al 28 de marzo",
+     "ini": 5.987,
+     "fin": 8.038
+    }
+   ]
+  },
+  {
+   "voz": "Es la primera semana grande del Año Santo: más gente y hoteles que se agotan antes.",
+   "clave": [
+    "se agotan antes"
+   ],
+   "ini": 8.838,
+   "fin": 14.114,
+   "palabras": [
+    {
+     "t": "Es",
+     "ini": 8.868,
+     "fin": 9.113
+    },
+    {
+     "t": "la",
+     "ini": 9.126,
+     "fin": 9.235
+    },
+    {
+     "t": "primera",
+     "ini": 9.249,
+     "fin": 9.615
+    },
+    {
+     "t": "semana",
+     "ini": 9.629,
+     "fin": 10.037
+    },
+    {
+     "t": "grande",
+     "ini": 10.05,
+     "fin": 10.363
+    },
+    {
+     "t": "del",
+     "ini": 10.376,
+     "fin": 10.539
+    },
+    {
+     "t": "Año",
+     "ini": 10.553,
+     "fin": 10.77
+    },
+    {
+     "t": "Santo",
+     "ini": 10.784,
+     "fin": 11.219
+    },
+    {
+     "t": "más",
+     "ini": 11.545,
+     "fin": 11.762
+    },
+    {
+     "t": "gente",
+     "ini": 11.776,
+     "fin": 12.088
+    },
+    {
+     "t": "y",
+     "ini": 12.102,
+     "fin": 12.17
+    },
+    {
+     "t": "hoteles",
+     "ini": 12.183,
+     "fin": 12.632
+    },
+    {
+     "t": "que",
+     "ini": 12.645,
+     "fin": 12.754
+    },
+    {
+     "t": "se",
+     "ini": 12.768,
+     "fin": 12.863
+    },
+    {
+     "t": "agotan",
+     "ini": 12.876,
+     "fin": 13.202
+    },
+    {
+     "t": "antes",
+     "ini": 13.216,
+     "fin": 13.814
+    }
+   ]
+  },
+  {
+   "voz": "Quien lo deja para febrero del año que viene, llega tarde.",
+   "clave": [
+    "llega tarde"
+   ],
+   "ini": 14.614,
+   "fin": 18.463,
+   "palabras": [
+    {
+     "t": "Quien",
+     "ini": 14.644,
+     "fin": 14.916
+    },
+    {
+     "t": "lo",
+     "ini": 14.929,
+     "fin": 15.038
+    },
+    {
+     "t": "deja",
+     "ini": 15.052,
+     "fin": 15.378
+    },
+    {
+     "t": "para",
+     "ini": 15.391,
+     "fin": 15.609
+    },
+    {
+     "t": "febrero",
+     "ini": 15.622,
+     "fin": 16.043
+    },
+    {
+     "t": "del",
+     "ini": 16.057,
+     "fin": 16.22
+    },
+    {
+     "t": "año",
+     "ini": 16.234,
+     "fin": 16.451
+    },
+    {
+     "t": "que",
+     "ini": 16.465,
+     "fin": 16.587
+    },
+    {
+     "t": "viene",
+     "ini": 16.6,
+     "fin": 16.967
+    },
+    {
+     "t": "llega",
+     "ini": 17.321,
+     "fin": 17.592
+    },
+    {
+     "t": "tarde",
+     "ini": 17.606,
+     "fin": 18.163
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "duracion": 18.24,
+ "segmentos": [
+  {
+   "voz": "This just opened.",
+   "clave": [
+    "opened"
+   ],
+   "ini": 0.05,
+   "fin": 1.455,
+   "palabras": [
+    {
+     "t": "This",
+     "ini": 0.086,
+     "fin": 0.308
+    },
+    {
+     "t": "just",
+     "ini": 0.322,
+     "fin": 0.586
+    },
+    {
+     "t": "opened",
+     "ini": 0.599,
+     "fin": 1.155
+    }
+   ]
+  },
+  {
+   "voz": "The Holy Door of Santiago Cathedral opened on 31 December.",
+   "clave": [
+    "31 December"
+   ],
+   "ini": 2.005,
+   "fin": 6.688,
+   "palabras": [
+    {
+     "t": "The",
+     "ini": 2.041,
+     "fin": 2.166
+    },
+    {
+     "t": "Holy",
+     "ini": 2.179,
+     "fin": 2.541
+    },
+    {
+     "t": "Door",
+     "ini": 2.554,
+     "fin": 2.832
+    },
+    {
+     "t": "of",
+     "ini": 2.846,
+     "fin": 2.929
+    },
+    {
+     "t": "Santiago",
+     "ini": 2.943,
+     "fin": 3.638
+    },
+    {
+     "t": "Cathedral",
+     "ini": 3.652,
+     "fin": 4.235
+    },
+    {
+     "t": "opened",
+     "ini": 4.249,
+     "fin": 4.624
+    },
+    {
+     "t": "on",
+     "ini": 4.638,
+     "fin": 4.777
+    },
+    {
+     "t": "31 December",
+     "ini": 4.791,
+     "fin": 6.388
+    }
+   ]
+  },
+  {
+   "voz": "It only opens in a Holy Year, and you walk through it the day you arrive.",
+   "clave": [
+    "Holy Year"
+   ],
+   "ini": 7.238,
+   "fin": 11.698,
+   "palabras": [
+    {
+     "t": "It",
+     "ini": 7.273,
+     "fin": 7.454
+    },
+    {
+     "t": "only",
+     "ini": 7.468,
+     "fin": 7.746
+    },
+    {
+     "t": "opens",
+     "ini": 7.759,
+     "fin": 8.19
+    },
+    {
+     "t": "in",
+     "ini": 8.204,
+     "fin": 8.315
+    },
+    {
+     "t": "a",
+     "ini": 8.329,
+     "fin": 8.357
+    },
+    {
+     "t": "Holy",
+     "ini": 8.371,
+     "fin": 8.732
+    },
+    {
+     "t": "Year",
+     "ini": 8.746,
+     "fin": 9.107
+    },
+    {
+     "t": "and",
+     "ini": 9.301,
+     "fin": 9.384
+    },
+    {
+     "t": "you",
+     "ini": 9.398,
+     "fin": 9.509
+    },
+    {
+     "t": "walk",
+     "ini": 9.523,
+     "fin": 9.843
+    },
+    {
+     "t": "through",
+     "ini": 9.857,
+     "fin": 10.093
+    },
+    {
+     "t": "it",
+     "ini": 10.107,
+     "fin": 10.218
+    },
+    {
+     "t": "the",
+     "ini": 10.232,
+     "fin": 10.329
+    },
+    {
+     "t": "day",
+     "ini": 10.343,
+     "fin": 10.551
+    },
+    {
+     "t": "you",
+     "ini": 10.565,
+     "fin": 10.732
+    },
+    {
+     "t": "arrive",
+     "ini": 10.746,
+     "fin": 11.398
+    }
+   ]
+  },
+  {
+   "voz": "It stays open all of 2027. After that, 2032.",
+   "clave": [
+    "2032"
+   ],
+   "ini": 12.248,
+   "fin": 18.201,
+   "palabras": [
+    {
+     "t": "It",
+     "ini": 12.284,
+     "fin": 12.478
+    },
+    {
+     "t": "stays",
+     "ini": 12.492,
+     "fin": 12.867
+    },
+    {
+     "t": "open",
+     "ini": 12.881,
+     "fin": 13.214
+    },
+    {
+     "t": "all",
+     "ini": 13.228,
+     "fin": 13.437
+    },
+    {
+     "t": "of",
+     "ini": 13.451,
+     "fin": 13.548
+    },
+    {
+     "t": "2027",
+     "ini": 13.562,
+     "fin": 14.784
+    },
+    {
+     "t": "After",
+     "ini": 15.748,
+     "fin": 16.081
+    },
+    {
+     "t": "that",
+     "ini": 16.095,
+     "fin": 16.414
+    },
+    {
+     "t": "2032",
+     "ini": 16.623,
+     "fin": 17.901
+    }
+   ]
+  }
+ ]
+}

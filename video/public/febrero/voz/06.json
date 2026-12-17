@@ -1,0 +1,255 @@
+{
+ "duracion": 18.0,
+ "segmentos": [
+  {
+   "voz": "Esto es todo lo que llevas encima. Nada más.",
+   "clave": [
+    "Nada más"
+   ],
+   "ini": 0.05,
+   "fin": 3.645,
+   "palabras": [
+    {
+     "t": "Esto",
+     "ini": 0.078,
+     "fin": 0.391
+    },
+    {
+     "t": "es",
+     "ini": 0.391,
+     "fin": 0.523
+    },
+    {
+     "t": "todo",
+     "ini": 0.523,
+     "fin": 0.835
+    },
+    {
+     "t": "lo",
+     "ini": 0.835,
+     "fin": 0.919
+    },
+    {
+     "t": "que",
+     "ini": 0.919,
+     "fin": 1.064
+    },
+    {
+     "t": "llevas",
+     "ini": 1.064,
+     "fin": 1.4
+    },
+    {
+     "t": "encima",
+     "ini": 1.4,
+     "fin": 1.821
+    },
+    {
+     "t": "Nada",
+     "ini": 2.756,
+     "fin": 3.093
+    },
+    {
+     "t": "más",
+     "ini": 3.093,
+     "fin": 3.345
+    }
+   ]
+  },
+  {
+   "voz": "Mochila de veinte litros, agua, chubasquero fino y la credencial.",
+   "clave": [
+    "credencial"
+   ],
+   "ini": 4.095,
+   "fin": 7.813,
+   "palabras": [
+    {
+     "t": "Mochila",
+     "ini": 4.123,
+     "fin": 4.604
+    },
+    {
+     "t": "de",
+     "ini": 4.604,
+     "fin": 4.724
+    },
+    {
+     "t": "veinte",
+     "ini": 4.724,
+     "fin": 5.037
+    },
+    {
+     "t": "litros",
+     "ini": 5.037,
+     "fin": 5.458
+    },
+    {
+     "t": "agua",
+     "ini": 5.578,
+     "fin": 5.866
+    },
+    {
+     "t": "chubasquero",
+     "ini": 5.89,
+     "fin": 6.467
+    },
+    {
+     "t": "fino",
+     "ini": 6.467,
+     "fin": 6.768
+    },
+    {
+     "t": "y",
+     "ini": 6.768,
+     "fin": 6.816
+    },
+    {
+     "t": "la",
+     "ini": 6.816,
+     "fin": 6.924
+    },
+    {
+     "t": "credencial",
+     "ini": 6.924,
+     "fin": 7.513
+    }
+   ]
+  },
+  {
+   "voz": "Botas ya domadas, nunca estrenadas. Y dos bastones, que las rodillas lo agradecen.",
+   "clave": [
+    "bastones"
+   ],
+   "ini": 8.263,
+   "fin": 14.13,
+   "palabras": [
+    {
+     "t": "Botas",
+     "ini": 8.291,
+     "fin": 8.676
+    },
+    {
+     "t": "ya",
+     "ini": 8.688,
+     "fin": 8.832
+    },
+    {
+     "t": "domadas",
+     "ini": 8.844,
+     "fin": 9.325
+    },
+    {
+     "t": "nunca",
+     "ini": 9.373,
+     "fin": 9.685
+    },
+    {
+     "t": "estrenadas",
+     "ini": 9.697,
+     "fin": 10.346
+    },
+    {
+     "t": "Y",
+     "ini": 11.294,
+     "fin": 11.354
+    },
+    {
+     "t": "dos",
+     "ini": 11.39,
+     "fin": 11.618
+    },
+    {
+     "t": "bastones",
+     "ini": 11.618,
+     "fin": 12.195
+    },
+    {
+     "t": "que",
+     "ini": 12.279,
+     "fin": 12.364
+    },
+    {
+     "t": "las",
+     "ini": 12.436,
+     "fin": 12.58
+    },
+    {
+     "t": "rodillas",
+     "ini": 12.58,
+     "fin": 13.085
+    },
+    {
+     "t": "lo",
+     "ini": 13.085,
+     "fin": 13.229
+    },
+    {
+     "t": "agradecen",
+     "ini": 13.229,
+     "fin": 13.83
+    }
+   ]
+  },
+  {
+   "voz": "El resto del equipaje lo llevamos nosotros al siguiente hotel.",
+   "clave": [
+    "equipaje"
+   ],
+   "ini": 14.58,
+   "fin": 17.973,
+   "palabras": [
+    {
+     "t": "El",
+     "ini": 14.608,
+     "fin": 14.776
+    },
+    {
+     "t": "resto",
+     "ini": 14.776,
+     "fin": 15.089
+    },
+    {
+     "t": "del",
+     "ini": 15.101,
+     "fin": 15.257
+    },
+    {
+     "t": "equipaje",
+     "ini": 15.257,
+     "fin": 15.738
+    },
+    {
+     "t": "lo",
+     "ini": 15.738,
+     "fin": 15.846
+    },
+    {
+     "t": "llevamos",
+     "ini": 15.846,
+     "fin": 16.279
+    },
+    {
+     "t": "nosotros",
+     "ini": 16.279,
+     "fin": 16.82
+    },
+    {
+     "t": "al",
+     "ini": 16.82,
+     "fin": 16.916
+    },
+    {
+     "t": "siguiente",
+     "ini": 16.916,
+     "fin": 17.36
+    },
+    {
+     "t": "hotel",
+     "ini": 17.36,
+     "fin": 17.673
+    }
+   ]
+  }
+ ]
+}

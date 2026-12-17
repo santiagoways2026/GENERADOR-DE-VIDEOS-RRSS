@@ -1,0 +1,435 @@
+{
+ "duracion": 25.955,
+ "segmentos": [
+  {
+   "voz": "Si quieres llegar a Santiago en la Semana Santa del Año Santo, este es el momento de reservar.",
+   "clave": [
+    "Semana Santa"
+   ],
+   "ini": 0.15,
+   "fin": 4.91,
+   "palabras": [
+    {
+     "t": "Si",
+     "ini": 0.15,
+     "fin": 0.71
+    },
+    {
+     "t": "quieres",
+     "ini": 0.71,
+     "fin": 0.95
+    },
+    {
+     "t": "llegar",
+     "ini": 0.95,
+     "fin": 1.15
+    },
+    {
+     "t": "a",
+     "ini": 1.15,
+     "fin": 1.31
+    },
+    {
+     "t": "Santiago",
+     "ini": 1.31,
+     "fin": 1.77
+    },
+    {
+     "t": "en",
+     "ini": 1.77,
+     "fin": 2.03
+    },
+    {
+     "t": "la",
+     "ini": 2.03,
+     "fin": 2.11
+    },
+    {
+     "t": "Semana",
+     "ini": 2.11,
+     "fin": 2.41
+    },
+    {
+     "t": "Santa",
+     "ini": 2.41,
+     "fin": 2.65
+    },
+    {
+     "t": "del",
+     "ini": 2.65,
+     "fin": 2.87
+    },
+    {
+     "t": "Año",
+     "ini": 2.87,
+     "fin": 3.03
+    },
+    {
+     "t": "Santo,",
+     "ini": 3.03,
+     "fin": 3.37
+    },
+    {
+     "t": "este",
+     "ini": 3.67,
+     "fin": 3.81
+    },
+    {
+     "t": "es",
+     "ini": 3.81,
+     "fin": 3.91
+    },
+    {
+     "t": "el",
+     "ini": 3.91,
+     "fin": 3.97
+    },
+    {
+     "t": "momento",
+     "ini": 3.97,
+     "fin": 4.21
+    },
+    {
+     "t": "de",
+     "ini": 4.21,
+     "fin": 4.39
+    },
+    {
+     "t": "reservar.",
+     "ini": 4.39,
+     "fin": 4.91
+    }
+   ]
+  },
+  {
+   "voz": "Mayo, junio y septiembre son los primeros meses en llenarse, y en un Año Santo, Semana Santa va detrás.",
+   "clave": [
+    "Semana Santa"
+   ],
+   "ini": 5.35,
+   "fin": 11.65,
+   "palabras": [
+    {
+     "t": "Mayo,",
+     "ini": 5.35,
+     "fin": 5.67
+    },
+    {
+     "t": "junio",
+     "ini": 5.97,
+     "fin": 6.25
+    },
+    {
+     "t": "y",
+     "ini": 6.25,
+     "fin": 6.41
+    },
+    {
+     "t": "septiembre",
+     "ini": 6.41,
+     "fin": 6.89
+    },
+    {
+     "t": "son",
+     "ini": 6.89,
+     "fin": 7.17
+    },
+    {
+     "t": "los",
+     "ini": 7.17,
+     "fin": 7.29
+    },
+    {
+     "t": "primeros",
+     "ini": 7.29,
+     "fin": 7.67
+    },
+    {
+     "t": "meses",
+     "ini": 7.67,
+     "fin": 7.83
+    },
+    {
+     "t": "en",
+     "ini": 7.83,
+     "fin": 8.07
+    },
+    {
+     "t": "llenarse,",
+     "ini": 8.07,
+     "fin": 8.47
+    },
+    {
+     "t": "y",
+     "ini": 8.83,
+     "fin": 8.99
+    },
+    {
+     "t": "en",
+     "ini": 8.99,
+     "fin": 9.09
+    },
+    {
+     "t": "un",
+     "ini": 9.09,
+     "fin": 9.21
+    },
+    {
+     "t": "Año",
+     "ini": 9.21,
+     "fin": 9.41
+    },
+    {
+     "t": "Santo,",
+     "ini": 9.41,
+     "fin": 9.83
+    },
+    {
+     "t": "Semana",
+     "ini": 10.11,
+     "fin": 10.41
+    },
+    {
+     "t": "Santa",
+     "ini": 10.41,
+     "fin": 10.85
+    },
+    {
+     "t": "va",
+     "ini": 10.85,
+     "fin": 11.25
+    },
+    {
+     "t": "detrás.",
+     "ini": 11.25,
+     "fin": 11.65
+    }
+   ]
+  },
+  {
+   "voz": "Son cinco etapas desde Sarria, con tu habitación reservada cada noche.",
+   "clave": [
+    "habitación"
+   ],
+   "ini": 12.37,
+   "fin": 15.99,
+   "palabras": [
+    {
+     "t": "Son",
+     "ini": 12.37,
+     "fin": 12.85
+    },
+    {
+     "t": "cinco",
+     "ini": 12.85,
+     "fin": 13.19
+    },
+    {
+     "t": "etapas",
+     "ini": 13.19,
+     "fin": 13.51
+    },
+    {
+     "t": "desde",
+     "ini": 13.51,
+     "fin": 13.69
+    },
+    {
+     "t": "Sarria,",
+     "ini": 13.69,
+     "fin": 14.15
+    },
+    {
+     "t": "con",
+     "ini": 14.31,
+     "fin": 14.37
+    },
+    {
+     "t": "tu",
+     "ini": 14.37,
+     "fin": 14.49
+    },
+    {
+     "t": "habitación",
+     "ini": 14.49,
+     "fin": 14.85
+    },
+    {
+     "t": "reservada",
+     "ini": 14.85,
+     "fin": 15.37
+    },
+    {
+     "t": "cada",
+     "ini": 15.37,
+     "fin": 15.57
+    },
+    {
+     "t": "noche.",
+     "ini": 15.57,
+     "fin": 15.99
+    }
+   ]
+  },
+  {
+   "voz": "Tu equipaje viaja por ti de hotel en hotel, y tú llegas al Obradoiro el 28 de marzo.",
+   "clave": [
+    "equipaje"
+   ],
+   "ini": 16.93,
+   "fin": 22.67,
+   "palabras": [
+    {
+     "t": "Tu",
+     "ini": 16.93,
+     "fin": 17.49
+    },
+    {
+     "t": "equipaje",
+     "ini": 17.49,
+     "fin": 17.95
+    },
+    {
+     "t": "viaja",
+     "ini": 17.95,
+     "fin": 18.43
+    },
+    {
+     "t": "por",
+     "ini": 18.43,
+     "fin": 18.65
+    },
+    {
+     "t": "ti",
+     "ini": 18.65,
+     "fin": 18.87
+    },
+    {
+     "t": "de",
+     "ini": 18.87,
+     "fin": 19.15
+    },
+    {
+     "t": "hotel",
+     "ini": 19.15,
+     "fin": 19.37
+    },
+    {
+     "t": "en",
+     "ini": 19.37,
+     "fin": 19.71
+    },
+    {
+     "t": "hotel,",
+     "ini": 19.71,
+     "fin": 19.97
+    },
+    {
+     "t": "y",
+     "ini": 20.19,
+     "fin": 20.25
+    },
+    {
+     "t": "tú",
+     "ini": 20.25,
+     "fin": 20.37
+    },
+    {
+     "t": "llegas",
+     "ini": 20.37,
+     "fin": 20.65
+    },
+    {
+     "t": "al",
+     "ini": 20.65,
+     "fin": 20.79
+    },
+    {
+     "t": "Obradoiro",
+     "ini": 20.79,
+     "fin": 21.27
+    },
+    {
+     "t": "el",
+     "ini": 21.27,
+     "fin": 21.65
+    },
+    {
+     "t": "28",
+     "ini": 21.65,
+     "fin": 21.97
+    },
+    {
+     "t": "de",
+     "ini": 21.97,
+     "fin": 22.29
+    },
+    {
+     "t": "marzo.",
+     "ini": 22.29,
+     "fin": 22.67
+    }
+   ]
+  },
+  {
+   "voz": "Pide tu presupuesto hoy en el enlace de la bio.",
+   "clave": [
+    "presupuesto"
+   ],
+   "ini": 23.11,
+   "fin": 25.59,
+   "palabras": [
+    {
+     "t": "Pide",
+     "ini": 23.11,
+     "fin": 23.39
+    },
+    {
+     "t": "tu",
+     "ini": 23.39,
+     "fin": 23.53
+    },
+    {
+     "t": "presupuesto",
+     "ini": 23.53,
+     "fin": 24.03
+    },
+    {
+     "t": "hoy",
+     "ini": 24.03,
+     "fin": 24.29
+    },
+    {
+     "t": "en",
+     "ini": 24.29,
+     "fin": 24.61
+    },
+    {
+     "t": "el",
+     "ini": 24.61,
+     "fin": 24.73
+    },
+    {
+     "t": "enlace",
+     "ini": 24.73,
+     "fin": 25.03
+    },
+    {
+     "t": "de",
+     "ini": 25.03,
+     "fin": 25.23
+    },
+    {
+     "t": "la",
+     "ini": 25.23,
+     "fin": 25.37
+    },
+    {
+     "t": "bio.",
+     "ini": 25.37,
+     "fin": 25.59
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "duracion": 36.48,
+ "segmentos": [
+  {
+   "voz": "¿Solo tienes una semana? Elige uno de estos cuatro caminos.",
+   "clave": [
+    "cuatro caminos"
+   ],
+   "ini": 0.15,
+   "fin": 3.63,
+   "palabras": [
+    {
+     "t": "¿Solo",
+     "ini": 0.15,
+     "fin": 0.83
+    },
+    {
+     "t": "tienes",
+     "ini": 0.83,
+     "fin": 1.13
+    },
+    {
+     "t": "una",
+     "ini": 1.13,
+     "fin": 1.27
+    },
+    {
+     "t": "semana?",
+     "ini": 1.27,
+     "fin": 1.61
+    },
+    {
+     "t": "Elige",
+     "ini": 2.05,
+     "fin": 2.39
+    },
+    {
+     "t": "uno",
+     "ini": 2.39,
+     "fin": 2.59
+    },
+    {
+     "t": "de",
+     "ini": 2.59,
+     "fin": 2.71
+    },
+    {
+     "t": "estos",
+     "ini": 2.71,
+     "fin": 2.85
+    },
+    {
+     "t": "cuatro",
+     "ini": 2.85,
+     "fin": 3.11
+    },
+    {
+     "t": "caminos.",
+     "ini": 3.11,
+     "fin": 3.63
+    }
+   ]
+  },
+  {
+   "voz": "Uno: de Sarria a Santiago. 115 kilómetros del Camino Francés. El más recorrido y el que más ambiente de peregrinos tiene.",
+   "clave": [
+    "Sarria"
+   ],
+   "ini": 3.87,
+   "fin": 12.13,
+   "palabras": [
+    {
+     "t": "Uno:",
+     "ini": 3.87,
+     "fin": 4.21
+    },
+    {
+     "t": "de",
+     "ini": 4.81,
+     "fin": 4.85
+    },
+    {
+     "t": "Sarria",
+     "ini": 4.85,
+     "fin": 5.21
+    },
+    {
+     "t": "Santiago.",
+     "ini": 5.29,
+     "fin": 5.75
+    },
+    {
+     "t": "115",
+     "ini": 6.21,
+     "fin": 6.59
+    },
+    {
+     "t": "kilómetros",
+     "ini": 6.59,
+     "fin": 7.25
+    },
+    {
+     "t": "del",
+     "ini": 7.25,
+     "fin": 7.47
+    },
+    {
+     "t": "Camino",
+     "ini": 7.47,
+     "fin": 7.75
+    },
+    {
+     "t": "Francés.",
+     "ini": 7.75,
+     "fin": 8.65
+    },
+    {
+     "t": "El",
+     "ini": 8.97,
+     "fin": 9.37
+    },
+    {
+     "t": "más",
+     "ini": 9.37,
+     "fin": 9.57
+    },
+    {
+     "t": "recorrido",
+     "ini": 9.57,
+     "fin": 10.15
+    },
+    {
+     "t": "y",
+     "ini": 10.15,
+     "fin": 10.29
+    },
+    {
+     "t": "el",
+     "ini": 10.29,
+     "fin": 10.41
+    },
+    {
+     "t": "que",
+     "ini": 10.41,
+     "fin": 10.53
+    },
+    {
+     "t": "más",
+     "ini": 10.53,
+     "fin": 10.71
+    },
+    {
+     "t": "ambiente",
+     "ini": 10.71,
+     "fin": 11.09
+    },
+    {
+     "t": "de",
+     "ini": 11.09,
+     "fin": 11.27
+    },
+    {
+     "t": "peregrinos",
+     "ini": 11.27,
+     "fin": 11.71
+    },
+    {
+     "t": "tiene.",
+     "ini": 11.71,
+     "fin": 12.13
+    }
+   ]
+  },
+  {
+   "voz": "Dos: de Ferrol a Santiago. 120 kilómetros del Camino Inglés. Mar, bosque y muy poca gente.",
+   "clave": [
+    "Ferrol"
+   ],
+   "ini": 12.85,
+   "fin": 19.35,
+   "palabras": [
+    {
+     "t": "Dos:",
+     "ini": 12.85,
+     "fin": 13.15
+    },
+    {
+     "t": "de",
+     "ini": 13.73,
+     "fin": 13.83
+    },
+    {
+     "t": "Ferrol",
+     "ini": 13.83,
+     "fin": 14.13
+    },
+    {
+     "t": "a",
+     "ini": 14.13,
+     "fin": 14.25
+    },
+    {
+     "t": "Santiago.",
+     "ini": 14.25,
+     "fin": 14.67
+    },
+    {
+     "t": "120",
+     "ini": 15.03,
+     "fin": 15.37
+    },
+    {
+     "t": "kilómetros",
+     "ini": 15.37,
+     "fin": 15.99
+    },
+    {
+     "t": "del",
+     "ini": 15.99,
+     "fin": 16.23
+    },
+    {
+     "t": "Camino",
+     "ini": 16.23,
+     "fin": 16.47
+    },
+    {
+     "t": "Inglés.",
+     "ini": 16.47,
+     "fin": 16.83
+    },
+    {
+     "t": "Mar,",
+     "ini": 17.21,
+     "fin": 17.57
+    },
+    {
+     "t": "bosque",
+     "ini": 17.95,
+     "fin": 18.29
+    },
+    {
+     "t": "y",
+     "ini": 18.29,
+     "fin": 18.55
+    },
+    {
+     "t": "muy",
+     "ini": 18.55,
+     "fin": 18.77
+    },
+    {
+     "t": "poca",
+     "ini": 18.77,
+     "fin": 19.03
+    },
+    {
+     "t": "gente.",
+     "ini": 19.03,
+     "fin": 19.35
+    }
+   ]
+  },
+  {
+   "voz": "Tres: de Santiago a Finisterre. 90 kilómetros hasta el fin del mundo. El único que termina mirando al Atlántico.",
+   "clave": [
+    "Finisterre"
+   ],
+   "ini": 20.45,
+   "fin": 27.63,
+   "palabras": [
+    {
+     "t": "Tres:",
+     "ini": 20.45,
+     "fin": 21.05
+    },
+    {
+     "t": "de",
+     "ini": 21.43,
+     "fin": 21.49
+    },
+    {
+     "t": "Santiago",
+     "ini": 21.49,
+     "fin": 21.89
+    },
+    {
+     "t": "a",
+     "ini": 21.89,
+     "fin": 22.07
+    },
+    {
+     "t": "Finisterre.",
+     "ini": 22.07,
+     "fin": 22.67
+    },
+    {
+     "t": "90",
+     "ini": 22.83,
+     "fin": 23.07
+    },
+    {
+     "t": "kilómetros",
+     "ini": 23.07,
+     "fin": 23.81
+    },
+    {
+     "t": "hasta",
+     "ini": 23.81,
+     "fin": 24.17
+    },
+    {
+     "t": "el",
+     "ini": 24.17,
+     "fin": 24.35
+    },
+    {
+     "t": "fin",
+     "ini": 24.35,
+     "fin": 24.47
+    },
+    {
+     "t": "del",
+     "ini": 24.47,
+     "fin": 24.65
+    },
+    {
+     "t": "mundo.",
+     "ini": 24.65,
+     "fin": 24.93
+    },
+    {
+     "t": "El",
+     "ini": 25.35,
+     "fin": 25.61
+    },
+    {
+     "t": "único",
+     "ini": 25.61,
+     "fin": 25.91
+    },
+    {
+     "t": "que",
+     "ini": 25.91,
+     "fin": 26.13
+    },
+    {
+     "t": "termina",
+     "ini": 26.13,
+     "fin": 26.59
+    },
+    {
+     "t": "mirando",
+     "ini": 26.59,
+     "fin": 26.95
+    },
+    {
+     "t": "al",
+     "ini": 26.95,
+     "fin": 27.11
+    },
+    {
+     "t": "Atlántico.",
+     "ini": 27.11,
+     "fin": 27.63
+    }
+   ]
+  },
+  {
+   "voz": "Cuatro: de Lugo a Santiago. 100 kilómetros del Camino Primitivo. El más antiguo de todos.",
+   "clave": [
+    "Lugo"
+   ],
+   "ini": 28.23,
+   "fin": 33.53,
+   "palabras": [
+    {
+     "t": "Cuatro:",
+     "ini": 28.23,
+     "fin": 28.61
+    },
+    {
+     "t": "de",
+     "ini": 29.23,
+     "fin": 29.41
+    },
+    {
+     "t": "Lugo",
+     "ini": 29.41,
+     "fin": 29.63
+    },
+    {
+     "t": "a",
+     "ini": 29.63,
+     "fin": 29.73
+    },
+    {
+     "t": "Santiago.",
+     "ini": 29.73,
+     "fin": 30.17
+    },
+    {
+     "t": "100",
+     "ini": 30.47,
+     "fin": 30.61
+    },
+    {
+     "t": "kilómetros",
+     "ini": 30.61,
+     "fin": 30.93
+    },
+    {
+     "t": "del",
+     "ini": 30.93,
+     "fin": 31.33
+    },
+    {
+     "t": "Camino",
+     "ini": 31.33,
+     "fin": 31.63
+    },
+    {
+     "t": "Primitivo.",
+     "ini": 31.63,
+     "fin": 32.21
+    },
+    {
+     "t": "El",
+     "ini": 32.47,
+     "fin": 32.53
+    },
+    {
+     "t": "más",
+     "ini": 32.53,
+     "fin": 32.65
+    },
+    {
+     "t": "antiguo",
+     "ini": 32.65,
+     "fin": 33.13
+    },
+    {
+     "t": "de",
+     "ini": 33.13,
+     "fin": 33.19
+    },
+    {
+     "t": "todos.",
+     "ini": 33.19,
+     "fin": 33.53
+    }
+   ]
+  },
+  {
+   "voz": "Comenta el número del tuyo.",
+   "clave": [
+    "número"
+   ],
+   "ini": 34.41,
+   "fin": 36.09,
+   "palabras": [
+    {
+     "t": "Comenta",
+     "ini": 34.41,
+     "fin": 34.97
+    },
+    {
+     "t": "el",
+     "ini": 34.97,
+     "fin": 35.25
+    },
+    {
+     "t": "número",
+     "ini": 35.25,
+     "fin": 35.47
+    },
+    {
+     "t": "del",
+     "ini": 35.47,
+     "fin": 35.73
+    },
+    {
+     "t": "tuyo.",
+     "ini": 35.73,
+     "fin": 36.09
+    }
+   ]
+  }
+ ]
+}

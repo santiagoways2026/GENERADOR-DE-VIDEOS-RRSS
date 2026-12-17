@@ -1,0 +1,300 @@
+{
+ "duracion": 19.824,
+ "segmentos": [
+  {
+   "voz": "February in Santiago has three dates circled.",
+   "clave": [
+    "three dates"
+   ],
+   "ini": 0.05,
+   "fin": 3.269,
+   "palabras": [
+    {
+     "t": "February",
+     "ini": 0.083,
+     "fin": 0.628
+    },
+    {
+     "t": "in",
+     "ini": 0.642,
+     "fin": 0.788
+    },
+    {
+     "t": "Santiago",
+     "ini": 0.801,
+     "fin": 1.546
+    },
+    {
+     "t": "has",
+     "ini": 1.559,
+     "fin": 1.772
+    },
+    {
+     "t": "three",
+     "ini": 1.785,
+     "fin": 2.051
+    },
+    {
+     "t": "dates",
+     "ini": 2.065,
+     "fin": 2.37
+    },
+    {
+     "t": "circled",
+     "ini": 2.384,
+     "fin": 2.969
+    }
+   ]
+  },
+  {
+   "voz": "A diocesan pilgrimage on four Saturdays in a row, along the Camino del Norte.",
+   "clave": [
+    "four Saturdays"
+   ],
+   "ini": 3.769,
+   "fin": 8.889,
+   "palabras": [
+    {
+     "t": "A",
+     "ini": 3.802,
+     "fin": 3.922
+    },
+    {
+     "t": "diocesan",
+     "ini": 3.935,
+     "fin": 4.533
+    },
+    {
+     "t": "pilgrimage",
+     "ini": 4.547,
+     "fin": 5.079
+    },
+    {
+     "t": "on",
+     "ini": 5.092,
+     "fin": 5.265
+    },
+    {
+     "t": "four",
+     "ini": 5.278,
+     "fin": 5.571
+    },
+    {
+     "t": "Saturdays",
+     "ini": 5.584,
+     "fin": 6.182
+    },
+    {
+     "t": "in",
+     "ini": 6.196,
+     "fin": 6.302
+    },
+    {
+     "t": "a",
+     "ini": 6.315,
+     "fin": 6.369
+    },
+    {
+     "t": "row",
+     "ini": 6.382,
+     "fin": 6.728
+    },
+    {
+     "t": "along",
+     "ini": 6.94,
+     "fin": 7.22
+    },
+    {
+     "t": "the",
+     "ini": 7.233,
+     "fin": 7.313
+    },
+    {
+     "t": "Camino",
+     "ini": 7.326,
+     "fin": 7.818
+    },
+    {
+     "t": "del",
+     "ini": 7.831,
+     "fin": 8.137
+    },
+    {
+     "t": "Norte",
+     "ini": 8.15,
+     "fin": 8.589
+    }
+   ]
+  },
+  {
+   "voz": "On the 11th, a BachCompostela concert in the Cathedral.",
+   "clave": [
+    "BachCompostela"
+   ],
+   "ini": 9.389,
+   "fin": 13.113,
+   "palabras": [
+    {
+     "t": "On",
+     "ini": 9.422,
+     "fin": 9.609
+    },
+    {
+     "t": "the",
+     "ini": 9.622,
+     "fin": 9.742
+    },
+    {
+     "t": "11th",
+     "ini": 9.755,
+     "fin": 10.274
+    },
+    {
+     "t": "a",
+     "ini": 10.46,
+     "fin": 10.526
+    },
+    {
+     "t": "BachCompostela",
+     "ini": 10.539,
+     "fin": 11.523
+    },
+    {
+     "t": "concert",
+     "ini": 11.537,
+     "fin": 11.989
+    },
+    {
+     "t": "in",
+     "ini": 12.002,
+     "fin": 12.095
+    },
+    {
+     "t": "the",
+     "ini": 12.109,
+     "fin": 12.175
+    },
+    {
+     "t": "Cathedral",
+     "ini": 12.188,
+     "fin": 12.813
+    }
+   ]
+  },
+  {
+   "voz": "And from the 19th, theatre in the city until March.",
+   "clave": [
+    "theatre"
+   ],
+   "ini": 13.613,
+   "fin": 17.018,
+   "palabras": [
+    {
+     "t": "And",
+     "ini": 13.647,
+     "fin": 13.833
+    },
+    {
+     "t": "from",
+     "ini": 13.846,
+     "fin": 14.019
+    },
+    {
+     "t": "the",
+     "ini": 14.032,
+     "fin": 14.112
+    },
+    {
+     "t": "19th",
+     "ini": 14.125,
+     "fin": 14.75
+    },
+    {
+     "t": "theatre",
+     "ini": 14.91,
+     "fin": 15.282
+    },
+    {
+     "t": "in",
+     "ini": 15.296,
+     "fin": 15.402
+    },
+    {
+     "t": "the",
+     "ini": 15.415,
+     "fin": 15.495
+    },
+    {
+     "t": "city",
+     "ini": 15.508,
+     "fin": 15.841
+    },
+    {
+     "t": "until",
+     "ini": 15.854,
+     "fin": 16.173
+    },
+    {
+     "t": "March",
+     "ini": 16.186,
+     "fin": 16.718
+    }
+   ]
+  },
+  {
+   "voz": "March is coming at the end of the month.",
+   "clave": [
+    "March"
+   ],
+   "ini": 17.518,
+   "fin": 19.78,
+   "palabras": [
+    {
+     "t": "March",
+     "ini": 17.552,
+     "fin": 17.924
+    },
+    {
+     "t": "is",
+     "ini": 17.937,
+     "fin": 18.057
+    },
+    {
+     "t": "coming",
+     "ini": 18.07,
+     "fin": 18.376
+    },
+    {
+     "t": "at",
+     "ini": 18.389,
+     "fin": 18.482
+    },
+    {
+     "t": "the",
+     "ini": 18.496,
+     "fin": 18.629
+    },
+    {
+     "t": "end",
+     "ini": 18.642,
+     "fin": 18.815
+    },
+    {
+     "t": "of",
+     "ini": 18.828,
+     "fin": 18.908
+    },
+    {
+     "t": "the",
+     "ini": 18.921,
+     "fin": 19.014
+    },
+    {
+     "t": "month",
+     "ini": 19.028,
+     "fin": 19.48
+    }
+   ]
+  }
+ ]
+}

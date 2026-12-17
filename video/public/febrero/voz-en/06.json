@@ -1,0 +1,280 @@
+{
+ "duracion": 18.624,
+ "segmentos": [
+  {
+   "voz": "This is everything you carry. Nothing else.",
+   "clave": [
+    "Nothing else"
+   ],
+   "ini": 0.05,
+   "fin": 3.417,
+   "palabras": [
+    {
+     "t": "This",
+     "ini": 0.078,
+     "fin": 0.27
+    },
+    {
+     "t": "is",
+     "ini": 0.282,
+     "fin": 0.415
+    },
+    {
+     "t": "everything",
+     "ini": 0.427,
+     "fin": 0.859
+    },
+    {
+     "t": "you",
+     "ini": 0.871,
+     "fin": 0.955
+    },
+    {
+     "t": "carry",
+     "ini": 0.968,
+     "fin": 1.4
+    },
+    {
+     "t": "Nothing",
+     "ini": 2.228,
+     "fin": 2.684
+    },
+    {
+     "t": "else",
+     "ini": 2.696,
+     "fin": 3.117
+    }
+   ]
+  },
+  {
+   "voz": "A twenty litre pack, water, a light rain jacket and the credencial.",
+   "clave": [
+    "credencial"
+   ],
+   "ini": 3.867,
+   "fin": 8.246,
+   "palabras": [
+    {
+     "t": "A",
+     "ini": 3.895,
+     "fin": 3.991
+    },
+    {
+     "t": "twenty",
+     "ini": 4.003,
+     "fin": 4.376
+    },
+    {
+     "t": "litre",
+     "ini": 4.388,
+     "fin": 4.676
+    },
+    {
+     "t": "pack",
+     "ini": 4.688,
+     "fin": 5.037
+    },
+    {
+     "t": "water",
+     "ini": 5.241,
+     "fin": 5.674
+    },
+    {
+     "t": "a",
+     "ini": 5.938,
+     "fin": 5.986
+    },
+    {
+     "t": "light",
+     "ini": 5.998,
+     "fin": 6.323
+    },
+    {
+     "t": "rain",
+     "ini": 6.335,
+     "fin": 6.575
+    },
+    {
+     "t": "jacket",
+     "ini": 6.587,
+     "fin": 7.044
+    },
+    {
+     "t": "and",
+     "ini": 7.056,
+     "fin": 7.128
+    },
+    {
+     "t": "the",
+     "ini": 7.14,
+     "fin": 7.224
+    },
+    {
+     "t": "credencial",
+     "ini": 7.236,
+     "fin": 7.946
+    }
+   ]
+  },
+  {
+   "voz": "Boots already broken in, never new. And two poles, which your knees will thank you for.",
+   "clave": [
+    "poles"
+   ],
+   "ini": 8.696,
+   "fin": 14.935,
+   "palabras": [
+    {
+     "t": "Boots",
+     "ini": 8.724,
+     "fin": 9.036
+    },
+    {
+     "t": "already",
+     "ini": 9.048,
+     "fin": 9.481
+    },
+    {
+     "t": "broken",
+     "ini": 9.493,
+     "fin": 9.877
+    },
+    {
+     "t": "in",
+     "ini": 9.889,
+     "fin": 10.13
+    },
+    {
+     "t": "never",
+     "ini": 10.346,
+     "fin": 10.647
+    },
+    {
+     "t": "new",
+     "ini": 10.659,
+     "fin": 11.127
+    },
+    {
+     "t": "And",
+     "ini": 11.955,
+     "fin": 12.123
+    },
+    {
+     "t": "two",
+     "ini": 12.135,
+     "fin": 12.364
+    },
+    {
+     "t": "poles",
+     "ini": 12.376,
+     "fin": 12.868
+    },
+    {
+     "t": "which",
+     "ini": 13.025,
+     "fin": 13.229
+    },
+    {
+     "t": "your",
+     "ini": 13.241,
+     "fin": 13.361
+    },
+    {
+     "t": "knees",
+     "ini": 13.373,
+     "fin": 13.662
+    },
+    {
+     "t": "will",
+     "ini": 13.674,
+     "fin": 13.83
+    },
+    {
+     "t": "thank",
+     "ini": 13.842,
+     "fin": 14.106
+    },
+    {
+     "t": "you",
+     "ini": 14.118,
+     "fin": 14.214
+    },
+    {
+     "t": "for",
+     "ini": 14.226,
+     "fin": 14.635
+    }
+   ]
+  },
+  {
+   "voz": "The rest of your luggage goes to the next hotel with us.",
+   "clave": [
+    "luggage"
+   ],
+   "ini": 15.385,
+   "fin": 18.598,
+   "palabras": [
+    {
+     "t": "The",
+     "ini": 15.413,
+     "fin": 15.533
+    },
+    {
+     "t": "rest",
+     "ini": 15.545,
+     "fin": 15.81
+    },
+    {
+     "t": "of",
+     "ini": 15.822,
+     "fin": 15.906
+    },
+    {
+     "t": "your",
+     "ini": 15.918,
+     "fin": 16.038
+    },
+    {
+     "t": "luggage",
+     "ini": 16.05,
+     "fin": 16.495
+    },
+    {
+     "t": "goes",
+     "ini": 16.507,
+     "fin": 16.747
+    },
+    {
+     "t": "to",
+     "ini": 16.759,
+     "fin": 16.868
+    },
+    {
+     "t": "the",
+     "ini": 16.88,
+     "fin": 16.988
+    },
+    {
+     "t": "next",
+     "ini": 17.0,
+     "fin": 17.312
+    },
+    {
+     "t": "hotel",
+     "ini": 17.324,
+     "fin": 17.745
+    },
+    {
+     "t": "with",
+     "ini": 17.757,
+     "fin": 17.913
+    },
+    {
+     "t": "us",
+     "ini": 17.925,
+     "fin": 18.298
+    }
+   ]
+  }
+ ]
+}

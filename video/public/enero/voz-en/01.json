@@ -1,0 +1,485 @@
+{
+ "duracion": 32.6,
+ "segmentos": [
+  {
+   "voz": "This is the Holy Door of Santiago Cathedral. It stays sealed for years and only opens in a Holy Year. And as of today, it is open.",
+   "clave": [
+    "Holy Door"
+   ],
+   "ini": 0.15,
+   "fin": 9.13,
+   "palabras": [
+    {
+     "t": "This",
+     "ini": 0.15,
+     "fin": 0.67
+    },
+    {
+     "t": "is",
+     "ini": 0.67,
+     "fin": 0.91
+    },
+    {
+     "t": "the",
+     "ini": 0.91,
+     "fin": 1.11
+    },
+    {
+     "t": "Holy",
+     "ini": 1.11,
+     "fin": 1.33
+    },
+    {
+     "t": "Door",
+     "ini": 1.33,
+     "fin": 1.63
+    },
+    {
+     "t": "of",
+     "ini": 1.63,
+     "fin": 1.81
+    },
+    {
+     "t": "Santiago",
+     "ini": 1.81,
+     "fin": 2.25
+    },
+    {
+     "t": "Cathedral.",
+     "ini": 2.25,
+     "fin": 2.87
+    },
+    {
+     "t": "It",
+     "ini": 3.53,
+     "fin": 3.65
+    },
+    {
+     "t": "stays",
+     "ini": 3.65,
+     "fin": 3.87
+    },
+    {
+     "t": "sealed",
+     "ini": 3.87,
+     "fin": 4.27
+    },
+    {
+     "t": "for",
+     "ini": 4.27,
+     "fin": 4.49
+    },
+    {
+     "t": "years",
+     "ini": 4.49,
+     "fin": 4.77
+    },
+    {
+     "t": "and",
+     "ini": 4.77,
+     "fin": 5.09
+    },
+    {
+     "t": "only",
+     "ini": 5.09,
+     "fin": 5.43
+    },
+    {
+     "t": "opens",
+     "ini": 5.43,
+     "fin": 5.81
+    },
+    {
+     "t": "in",
+     "ini": 5.81,
+     "fin": 6.19
+    },
+    {
+     "t": "a",
+     "ini": 6.19,
+     "fin": 6.29
+    },
+    {
+     "t": "Holy",
+     "ini": 6.29,
+     "fin": 6.47
+    },
+    {
+     "t": "Year.",
+     "ini": 6.47,
+     "fin": 6.73
+    },
+    {
+     "t": "And",
+     "ini": 7.37,
+     "fin": 7.55
+    },
+    {
+     "t": "as",
+     "ini": 7.55,
+     "fin": 7.71
+    },
+    {
+     "t": "of",
+     "ini": 7.71,
+     "fin": 7.81
+    },
+    {
+     "t": "today,",
+     "ini": 7.81,
+     "fin": 8.19
+    },
+    {
+     "t": "it",
+     "ini": 8.63,
+     "fin": 8.75
+    },
+    {
+     "t": "is",
+     "ini": 8.75,
+     "fin": 8.87
+    },
+    {
+     "t": "open.",
+     "ini": 8.87,
+     "fin": 9.13
+    }
+   ]
+  },
+  {
+   "voz": "A Holy Year happens when July 25, Saint James' Day, falls on a Sunday. It doesn't come every year, which is why each one feels so special.",
+   "clave": [
+    "Sunday"
+   ],
+   "ini": 10.55,
+   "fin": 19.27,
+   "palabras": [
+    {
+     "t": "A",
+     "ini": 10.55,
+     "fin": 10.67
+    },
+    {
+     "t": "Holy",
+     "ini": 10.67,
+     "fin": 10.89
+    },
+    {
+     "t": "Year",
+     "ini": 10.89,
+     "fin": 11.19
+    },
+    {
+     "t": "happens",
+     "ini": 11.19,
+     "fin": 11.81
+    },
+    {
+     "t": "when",
+     "ini": 11.81,
+     "fin": 12.13
+    },
+    {
+     "t": "July",
+     "ini": 12.13,
+     "fin": 12.51
+    },
+    {
+     "t": "25,",
+     "ini": 12.51,
+     "fin": 12.99
+    },
+    {
+     "t": "Saint",
+     "ini": 13.21,
+     "fin": 13.45
+    },
+    {
+     "t": "James'",
+     "ini": 13.45,
+     "fin": 13.71
+    },
+    {
+     "t": "Day,",
+     "ini": 13.91,
+     "fin": 14.17
+    },
+    {
+     "t": "falls",
+     "ini": 14.51,
+     "fin": 14.81
+    },
+    {
+     "t": "on",
+     "ini": 14.81,
+     "fin": 14.97
+    },
+    {
+     "t": "a",
+     "ini": 14.97,
+     "fin": 15.07
+    },
+    {
+     "t": "Sunday.",
+     "ini": 15.07,
+     "fin": 15.33
+    },
+    {
+     "t": "It",
+     "ini": 15.97,
+     "fin": 16.05
+    },
+    {
+     "t": "doesn't",
+     "ini": 16.05,
+     "fin": 16.33
+    },
+    {
+     "t": "come",
+     "ini": 16.33,
+     "fin": 16.47
+    },
+    {
+     "t": "every",
+     "ini": 16.47,
+     "fin": 16.67
+    },
+    {
+     "t": "year,",
+     "ini": 16.67,
+     "fin": 16.97
+    },
+    {
+     "t": "which",
+     "ini": 17.15,
+     "fin": 17.37
+    },
+    {
+     "t": "is",
+     "ini": 17.37,
+     "fin": 17.51
+    },
+    {
+     "t": "why",
+     "ini": 17.51,
+     "fin": 17.65
+    },
+    {
+     "t": "each",
+     "ini": 17.65,
+     "fin": 18.01
+    },
+    {
+     "t": "one",
+     "ini": 18.01,
+     "fin": 18.23
+    },
+    {
+     "t": "feels",
+     "ini": 18.23,
+     "fin": 18.63
+    },
+    {
+     "t": "so",
+     "ini": 18.63,
+     "fin": 18.89
+    },
+    {
+     "t": "special.",
+     "ini": 18.89,
+     "fin": 19.27
+    }
+   ]
+  },
+  {
+   "voz": "In 2027, it does. Thousands of pilgrims will walk all the way to this square to step through the door at the end of their Camino.",
+   "clave": [
+    "2027"
+   ],
+   "ini": 20.53,
+   "fin": 28.11,
+   "palabras": [
+    {
+     "t": "In",
+     "ini": 20.53,
+     "fin": 21.09
+    },
+    {
+     "t": "2027,",
+     "ini": 21.09,
+     "fin": 21.65
+    },
+    {
+     "t": "it",
+     "ini": 22.01,
+     "fin": 22.07
+    },
+    {
+     "t": "does.",
+     "ini": 22.07,
+     "fin": 22.35
+    },
+    {
+     "t": "Thousands",
+     "ini": 22.77,
+     "fin": 23.21
+    },
+    {
+     "t": "of",
+     "ini": 23.21,
+     "fin": 23.47
+    },
+    {
+     "t": "pilgrims",
+     "ini": 23.47,
+     "fin": 23.97
+    },
+    {
+     "t": "will",
+     "ini": 23.97,
+     "fin": 24.13
+    },
+    {
+     "t": "walk",
+     "ini": 24.13,
+     "fin": 24.31
+    },
+    {
+     "t": "all",
+     "ini": 24.31,
+     "fin": 24.59
+    },
+    {
+     "t": "the",
+     "ini": 24.59,
+     "fin": 24.73
+    },
+    {
+     "t": "way",
+     "ini": 24.73,
+     "fin": 24.95
+    },
+    {
+     "t": "to",
+     "ini": 24.95,
+     "fin": 25.35
+    },
+    {
+     "t": "this",
+     "ini": 25.35,
+     "fin": 25.53
+    },
+    {
+     "t": "square",
+     "ini": 25.53,
+     "fin": 25.91
+    },
+    {
+     "t": "to",
+     "ini": 25.91,
+     "fin": 26.21
+    },
+    {
+     "t": "step",
+     "ini": 26.21,
+     "fin": 26.41
+    },
+    {
+     "t": "through",
+     "ini": 26.41,
+     "fin": 26.59
+    },
+    {
+     "t": "the",
+     "ini": 26.59,
+     "fin": 26.69
+    },
+    {
+     "t": "door",
+     "ini": 26.69,
+     "fin": 26.97
+    },
+    {
+     "t": "at",
+     "ini": 26.97,
+     "fin": 27.35
+    },
+    {
+     "t": "the",
+     "ini": 27.35,
+     "fin": 27.45
+    },
+    {
+     "t": "end",
+     "ini": 27.45,
+     "fin": 27.57
+    },
+    {
+     "t": "of",
+     "ini": 27.57,
+     "fin": 27.67
+    },
+    {
+     "t": "their",
+     "ini": 27.67,
+     "fin": 27.79
+    },
+    {
+     "t": "Camino.",
+     "ini": 27.79,
+     "fin": 28.11
+    }
+   ]
+  },
+  {
+   "voz": "What about you? Is 2027 your Camino year?",
+   "clave": [
+    "Camino year"
+   ],
+   "ini": 28.85,
+   "fin": 32.29,
+   "palabras": [
+    {
+     "t": "What",
+     "ini": 28.85,
+     "fin": 29.27
+    },
+    {
+     "t": "about",
+     "ini": 29.27,
+     "fin": 29.47
+    },
+    {
+     "t": "you?",
+     "ini": 29.47,
+     "fin": 29.75
+    },
+    {
+     "t": "Is",
+     "ini": 30.39,
+     "fin": 30.57
+    },
+    {
+     "t": "2027",
+     "ini": 30.57,
+     "fin": 31.39
+    },
+    {
+     "t": "your",
+     "ini": 31.39,
+     "fin": 31.71
+    },
+    {
+     "t": "Camino",
+     "ini": 31.71,
+     "fin": 32.07
+    },
+    {
+     "t": "year?",
+     "ini": 32.07,
+     "fin": 32.29
+    }
+   ]
+  }
+ ]
+}
