@@ -1,7 +1,7 @@
 import "../fuentes";
 import React from "react";
 import { AbsoluteFill, Audio, Composition, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame } from "remotion";
-import { brand, easeOut, paleta } from "../brand/theme";
+import { brand, EFECTOS, easeOut, paleta } from "../brand/theme";
 
 /**
  * Vídeo de Navidad de agradecimiento al equipo (diciembre de 2026).
@@ -132,7 +132,7 @@ const Frase: React.FC<{ texto: string; dur: number; top?: number; tam?: number }
 
 const SUELO = 960;
 /** Cuándo entra cada peregrino (s) y dónde se para (x). */
-const LLEGADAS = [0.2, 3.0, 4.5, 6.0, 7.5, 9.0, 10.5].map((t, i) => ({ t, x: 1600 - i * 215, esc: [1.4, 1.3, 1.45, 1.25, 1.38, 1.3, 1.42][i], baston: i % 3 !== 1 }));
+const LLEGADAS = [0.2, 2.6, 3.9, 5.2, 6.5, 7.8, 9.1].map((t, i) => ({ t, x: 1600 - i * 215, esc: [1.4, 1.3, 1.45, 1.25, 1.38, 1.3, 1.42][i], baston: i % 3 !== 1 }));
 const VEL = 420; // px/s
 
 const estadoPeregrino = (i: number, seg: number) => {
@@ -218,7 +218,7 @@ const Foto: React.FC<{ src: string; dur: number; pos?: string }> = ({ src, dur, 
 };
 
 /** Clip vertical de móvil en ventana redondeada (pequeño, para que no se vea pixelado). */
-const Ventana: React.FC<{ src: string; x: number; w: number; dur: number; retraso?: number; desde?: number }> = ({ src, x, w, dur, retraso = 0, desde = 0 }) => {
+const Ventana: React.FC<{ src: string; x: number; w: number; dur: number; retraso?: number; desde?: number; arriba?: number }> = ({ src, x, w, dur, retraso = 0, desde = 0, arriba }) => {
   const f = useCurrentFrame() - retraso;
   const e = interpolate(f, [0, 16], [0, 1], { ...clamp, easing: salida });
   const sal = interpolate(f, [dur - retraso - 10, dur - retraso], [1, 0], clamp);
@@ -228,7 +228,7 @@ const Ventana: React.FC<{ src: string; x: number; w: number; dur: number; retras
       style={{
         position: "absolute",
         left: x,
-        top: (H - h) / 2 - 30,
+        top: arriba ?? (H - h) / 2 - 30,
         width: w,
         height: h,
         borderRadius: 28,
@@ -239,7 +239,13 @@ const Ventana: React.FC<{ src: string; x: number; w: number; dur: number; retras
         translate: `0px ${(1 - e) * 30}px`,
       }}
     >
-      {f >= 0 ? <OffthreadVideo src={staticFile(src)} muted trimBefore={desde} style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : null}
+      {f >= 0 ? (
+        src.endsWith(".jpg") ? (
+          <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", scale: String(1.02 + f * 0.0006) }} />
+        ) : (
+          <OffthreadVideo src={staticFile(src)} muted trimBefore={desde} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        )
+      ) : null}
     </div>
   );
 };
@@ -388,21 +394,28 @@ const Fundido: React.FC<{ dur: number; children: React.ReactNode; entra?: number
   return <AbsoluteFill style={{ opacity: o }}>{children}</AbsoluteFill>;
 };
 
-const FOTOS: { src: string; pos?: string }[] = [
-  { src: "navidad/foto-14.1.jpg" },
-  { src: "navidad/foto-14.8.jpg", pos: "50% 30%" },
-  { src: "navidad/sw-56.jpg", pos: "55% 40%" },
-  { src: "navidad/foto-16.7.jpg" },
-  { src: "navidad/sw-39.jpg", pos: "50% 22%" },
-  { src: "navidad/foto-17.4.jpg" },
+/** Peregrinos de verdad: clientes y Camino. Duración en segundos; los .mp4 son vídeo. */
+const FOTOS: { src: string; seg: number; pos?: string; desde?: number }[] = [
+  { src: "s2/b/pareja-sendero.mp4", seg: 1.0 },
+  { src: "navidad/cli-95.jpg", seg: 0.8 },
+  { src: "navidad/fuente.mp4", seg: 1.1 },
+  { src: "navidad/cli-203.jpg", seg: 0.8, pos: "50% 35%" },
+  { src: "xacobeo/stock/bosque-peregrinos.mp4", seg: 1.0 },
+  { src: "navidad/cli-44.jpg", seg: 0.8 },
+  { src: "navidad/cli-78.jpg", seg: 0.8 },
 ];
+
+/** Concha blanca pequeña arriba a la derecha, sobre foto o vídeo (brandbook). */
+const ConchaBlanca: React.FC = () => (
+  <Img src={staticFile("logo/isotipo-verde.png")} style={{ position: "absolute", top: 56, right: 64, height: 72, filter: "brightness(0) invert(1) drop-shadow(0 2px 8px rgba(46,46,45,0.35))" }} />
+);
 
 export const GraciasEquipo: React.FC = () => {
   const T = {
-    titulo: [0, 3.0],
-    resenas: [3.0, 12.0],
-    consigues: [12.0, 14.0],
-    fotos: [14.0, 18.5],
+    titulo: [0, 2.6],
+    resenas: [2.6, 10.4],
+    consigues: [10.4, 12.2],
+    fotos: [12.2, 18.5],
     aplauso: [18.5, 20.0],
     equipo1: [20.0, 24.5],
     equipo2: [24.5, 29.0],
@@ -413,8 +426,8 @@ export const GraciasEquipo: React.FC = () => {
   } as const;
   const seq = (k: keyof typeof T) => ({ from: s(T[k][0]), durationInFrames: s(T[k][1]) - s(T[k][0]) });
   const dur = (k: keyof typeof T) => s(T[k][1]) - s(T[k][0]);
-  const resDur = s(1.5);
-  const fotoDur = Math.round(dur("fotos") / FOTOS.length);
+  const resDur = s(1.3);
+  const fotoIni = FOTOS.map((_, i) => s(FOTOS.slice(0, i).reduce((a, p) => a + p.seg, 0)));
 
   return (
     <AbsoluteFill style={{ backgroundColor: brand.white, fontFamily: "Montserrat, sans-serif" }}>
@@ -444,18 +457,30 @@ export const GraciasEquipo: React.FC = () => {
 
       {/* 4. Peregrinos de verdad */}
       <Sequence {...seq("fotos")} name="Fotos">
-        {FOTOS.map((p, i) => (
-          <Sequence key={i} from={i * fotoDur} durationInFrames={i === FOTOS.length - 1 ? dur("fotos") - i * fotoDur : fotoDur}>
-            <Foto src={p.src} pos={p.pos} dur={fotoDur} />
-          </Sequence>
-        ))}
+        {FOTOS.map((p, i) => {
+          const d = (i === FOTOS.length - 1 ? dur("fotos") : fotoIni[i + 1]) - fotoIni[i];
+          return (
+            <Sequence key={i} from={fotoIni[i]} durationInFrames={d}>
+              {p.src.endsWith(".mp4") ? (
+                <AbsoluteFill>
+                  <OffthreadVideo src={staticFile(p.src)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                </AbsoluteFill>
+              ) : (
+                <Foto src={p.src} pos={p.pos} dur={d} />
+              )}
+            </Sequence>
+          );
+        })}
+        <ConchaBlanca />
       </Sequence>
 
       {/* 5. Aplauso: los peregrinos se paran y aplauden */}
       <Sequence {...seq("aplauso")} name="Aplauso">
         <Fundido dur={dur("aplauso")} sale={4}>
-          <Camino desde={s(T.aplauso[0])} aplauso={[T.aplauso[0] + 0.25, T.aplauso[1] + 1]} lineaDesde={-10} />
-          <Frase texto="Así que mereces un [gran aplauso]" dur={dur("aplauso") + 20} top={330} />
+          <AbsoluteFill style={{ backgroundColor: paleta.brote }} />
+          <Nieve />
+          <Frase texto="Así que mereces un [gran aplauso]" dur={dur("aplauso") + 20} top={96} tam={72} />
+          <Ventana src="navidad/aplauso-puerta.mp4" x={(W - 400) / 2} w={400} dur={dur("aplauso") + 20} arriba={250} />
         </Fundido>
       </Sequence>
 
@@ -464,18 +489,24 @@ export const GraciasEquipo: React.FC = () => {
         <Fundido dur={dur("equipo1")} entra={4} sale={1}>
           <AbsoluteFill style={{ backgroundColor: paleta.brote }} />
           <Nieve />
-          <Ventana src="navidad/llegada.mp4" x={250} w={420} dur={dur("equipo1")} retraso={4} />
-          <Ventana src="navidad/aplauso-puerta.mp4" x={750} w={420} dur={dur("equipo1")} />
-          <Ventana src="navidad/tarta.mp4" x={1250} w={420} dur={dur("equipo1")} retraso={8} />
+          <Frase texto="Por los momentos [vividos]" dur={dur("equipo1") + 20} top={96} tam={72} />
+          {/* la carrera de las empresas, en polaroids que caen una a una */}
+          <Polaroid src="navidad/carrera-corriendo.jpg" desde={s(0.1)} giro={-6} dx={-560} dy={0} ancho={520} top={250} aspecto="4 / 3" />
+          <Polaroid src="navidad/webinar-v.jpg" desde={s(0.7)} giro={4} dx={-120} dy={0} ancho={360} top={270} aspecto="3 / 4" pos="50% 40%" />
+          <Polaroid src="navidad/carrera-amigas.jpg" desde={s(1.3)} giro={5} dx={570} dy={0} ancho={520} top={240} aspecto="4 / 3" pos="50% 30%" />
+          <Polaroid src="navidad/aenaga.jpg" desde={s(1.9)} giro={-3} dx={420} dy={0} ancho={560} top={620} aspecto="16 / 9" pos="82% 40%" />
+          <Polaroid src="navidad/webinar-h.jpg" desde={s(2.5)} giro={3} dx={-470} dy={0} ancho={520} top={600} aspecto="4 / 3" pos="50% 60%" />
+          <Polaroid src="navidad/carrera-grupo.jpg" desde={s(3.1)} giro={-1.5} dx={0} dy={0} ancho={700} top={380} aspecto="4 / 3" />
         </Fundido>
       </Sequence>
       <Sequence {...seq("equipo2")} name="Equipo 2">
         <Fundido dur={dur("equipo2")} entra={1} sale={8}>
           <AbsoluteFill style={{ backgroundColor: paleta.brote }} />
           <Nieve />
-          <Ventana src="navidad/foto-equipo.mp4" x={250} w={420} dur={dur("equipo2")} retraso={6} />
-          <Ventana src="navidad/cinta.mp4" x={750} w={420} dur={dur("equipo2")} />
-          <Ventana src="navidad/brindis.mp4" x={1250} w={420} dur={dur("equipo2")} retraso={10} />
+          <Frase texto="y los que viviremos en la [nueva oficina]" dur={dur("equipo2")} top={96} tam={72} />
+          <Ventana src="navidad/recepcion-cinta.jpg" x={310} w={400} dur={dur("equipo2")} retraso={6} arriba={250} />
+          <Ventana src="navidad/cinta.mp4" x={760} w={400} dur={dur("equipo2")} arriba={250} />
+          <Ventana src="navidad/brindis.mp4" x={1210} w={400} dur={dur("equipo2")} retraso={10} arriba={250} />
         </Fundido>
       </Sequence>
 
@@ -487,9 +518,19 @@ export const GraciasEquipo: React.FC = () => {
 
       {/* 8. Todo el equipo */}
       <Sequence {...seq("grupo")} name="Grupo">
-        <Fundido dur={dur("grupo")} entra={10} sale={10}>
+        <Fundido dur={dur("grupo")} entra={1} sale={10}>
           <GrupoEquipo dur={dur("grupo")} />
         </Fundido>
+        <Audio src={staticFile("sfx/click.wav")} volume={0.6 * EFECTOS} />
+        <Sequence from={POLA[0]}>
+          <Audio src={staticFile("sfx/click.wav")} volume={0.6 * EFECTOS} />
+        </Sequence>
+        <Sequence from={POLA[1]}>
+          <Audio src={staticFile("sfx/click.wav")} volume={0.6 * EFECTOS} />
+        </Sequence>
+        <Sequence from={POLA[2]}>
+          <Audio src={staticFile("sfx/click.wav")} volume={0.6 * EFECTOS} />
+        </Sequence>
       </Sequence>
 
       {/* 9. El árbol que dibuja el Camino */}
@@ -506,14 +547,73 @@ export const GraciasEquipo: React.FC = () => {
   );
 };
 
+/** Momentos (en fotogramas desde el inicio del bloque del grupo) en que se "dispara" cada foto del equipo. */
+const POLA = [s(3.0), s(4.1), s(5.2)];
+
+/** Foto del equipo como polaroid: fogonazo, cae girada y se revela. */
+const Polaroid: React.FC<{ src: string; desde: number; giro: number; dx: number; dy: number; ancho?: number; top?: number; aspecto?: string; pos?: string }> = ({ src, desde, giro, dx, dy, ancho = 1060, top = 150, aspecto = "16 / 9", pos = "50% 50%" }) => {
+  const f = useCurrentFrame() - desde;
+  if (f < 0) return null;
+  const e = interpolate(f, [0, 16], [0, 1], { ...clamp, easing: salida });
+  const rev = interpolate(f, [2, 34], [0, 1], { ...clamp, easing: salida });
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: (W - ancho) / 2 + dx,
+        top: top + dy - (1 - e) * 60,
+        width: ancho,
+        backgroundColor: brand.white,
+        padding: `${ancho * 0.025}px ${ancho * 0.025}px ${ancho * 0.09}px`,
+        borderRadius: 6,
+        boxShadow: "0 18px 48px rgba(46, 46, 45, 0.30)",
+        rotate: `${giro * e + (1 - e) * giro * 2}deg`,
+        scale: String(1.08 - 0.08 * e),
+        opacity: e,
+      }}
+    >
+      <div style={{ width: "100%", aspectRatio: aspecto, overflow: "hidden", backgroundColor: paleta.niebla }}>
+        <Img
+          src={staticFile(src)}
+          style={{
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            objectPosition: pos,
+            filter: `saturate(${0.1 + 0.9 * rev}) contrast(${0.5 + 0.5 * rev}) brightness(${1.7 - 0.7 * rev}) sepia(${0.4 * (1 - rev)})`,
+          }}
+        />
+      </div>
+    </div>
+  );
+};
+
 const GrupoEquipo: React.FC<{ dur: number }> = ({ dur }) => {
   const f = useCurrentFrame();
   const z = interpolate(f, [0, dur], [1.0, 1.08]);
-  const t = interpolate(f, [s(2.4), s(2.4) + 14], [0, 1], { ...clamp, easing: salida });
+  const t = Math.min(interpolate(f, [s(1.4), s(1.4) + 14], [0, 1], { ...clamp, easing: salida }), interpolate(f, [POLA[0] - 8, POLA[0]], [1, 0], clamp));
+  // cámara de fotos: fogonazo y la foto que se revela (de lavada y clara a color pleno)
+  const flash = interpolate(f, [0, 2, 12], [1, 1, 0], clamp);
+  const rev = interpolate(f, [4, 40], [0, 1], { ...clamp, easing: salida });
+  const marco = interpolate(f, [30, 46], [1, 0], { ...clamp, easing: salida });
+  const apartado = interpolate(f, [POLA[0], POLA[0] + 14], [0, 1], { ...clamp, easing: salida });
+  const flash2 = (d: number) => interpolate(f, [d, d + 1, d + 9], [0, 0.9, 0], clamp);
+  const filtro = `saturate(${0.15 + 0.85 * rev}) contrast(${0.55 + 0.45 * rev}) brightness(${1.6 - 0.6 * rev}) sepia(${0.35 * (1 - rev)})`;
   return (
-    <AbsoluteFill style={{ overflow: "hidden" }}>
-      <OffthreadVideo src={staticFile("navidad/grupo.mp4")} muted style={{ width: "100%", height: "100%", objectFit: "cover", scale: String(z) }} />
+    <AbsoluteFill style={{ overflow: "hidden", backgroundColor: brand.white }}>
+      <AbsoluteFill style={{ padding: `${marco * 44}px ${marco * 44}px ${marco * 150}px`, backgroundColor: brand.white }}>
+        <div style={{ width: "100%", height: "100%", overflow: "hidden", borderRadius: marco * 6 }}>
+          <OffthreadVideo src={staticFile("navidad/grupo.mp4")} muted style={{ width: "100%", height: "100%", objectFit: "cover", scale: String(z), filter: filtro }} />
+        </div>
+      </AbsoluteFill>
+      {/* al llegar las polaroids, el vídeo se aparta: desenfocado y algo más claro */}
+      <AbsoluteFill style={{ backdropFilter: `blur(${apartado * 14}px)`, backgroundColor: `rgba(250, 255, 238, ${apartado * 0.35})` }} />
       <Nieve n={50} color={brand.white} opacidad={0.7} />
+      <Polaroid src="navidad/inauguracion.jpg" desde={POLA[0]} giro={2.5} dx={0} dy={20} ancho={1000} aspecto="950 / 394" />
+      <Polaroid src="navidad/equipo-foto1.jpg" desde={POLA[1]} giro={-3} dx={-130} dy={-10} ancho={980} />
+      <Polaroid src="navidad/equipo-foto2.jpg" desde={POLA[2]} giro={4} dx={140} dy={40} ancho={980} />
+      <ConchaBlanca />
+      <AbsoluteFill style={{ backgroundColor: brand.white, opacity: Math.max(flash, flash2(POLA[0]), flash2(POLA[1]), flash2(POLA[2])) }} />
       <div style={{ position: "absolute", top: 90, left: 0, right: 0, opacity: t, translate: `0px ${(1 - t) * 24}px` }}>
         <Titular texto="Gracias, [equipo]" tam={96} color={brand.white} contorno />
       </div>
