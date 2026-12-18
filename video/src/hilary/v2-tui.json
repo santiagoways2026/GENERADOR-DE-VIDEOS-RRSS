@@ -1,5 +1,136 @@
 {
  "id": "v2-tui",
+ "cortes": [
+  3.01,
+  15.49,
+  33.47,
+  41.0,
+  51.42,
+  58.6,
+  68.2,
+  76.77,
+  85.96,
+  94.07,
+  102.68,
+  111.28,
+  120.02,
+  130.07,
+  132.73,
+  147.47,
+  161.33,
+  174.9,
+  182.94,
+  195.03,
+  200.03,
+  211.34,
+  225.77,
+  237.77,
+  253.22,
+  260.42,
+  272.67,
+  274.63,
+  284.03,
+  295.5,
+  307.1,
+  317.22,
+  325.62,
+  333.77,
+  344.43,
+  356.77,
+  366.37,
+  375.35,
+  383.03,
+  391.97,
+  402.11,
+  410.87,
+  420.03,
+  428.47,
+  438.05,
+  455.1,
+  467.77,
+  480.09,
+  490.43,
+  499.57,
+  507.47,
+  515.55,
+  523.77,
+  535.03,
+  542.81,
+  557.9,
+  565.85,
+  572.99
+ ],
+ "zooms": [
+  [
+   69.73,
+   72.93
+  ],
+  [
+   98.89,
+   101.29
+  ],
+  [
+   131.11,
+   133.51
+  ],
+  [
+   158.75,
+   161.35
+  ],
+  [
+   173.17,
+   175.37
+  ],
+  [
+   221.57,
+   224.57
+  ],
+  [
+   253.27,
+   255.87
+  ],
+  [
+   265.27,
+   267.87
+  ],
+  [
+   317.27,
+   320.47
+  ],
+  [
+   377.94,
+   380.14
+  ],
+  [
+   428.52,
+   432.12
+  ],
+  [
+   453.72,
+   455.52
+  ],
+  [
+   480.14,
+   483.14
+  ],
+  [
+   507.96,
+   510.36
+  ],
+  [
+   542.86,
+   544.86
+  ],
+  [
+   553.2,
+   556.4
+  ],
+  [
+   565.9,
+   568.1
+  ]
+ ],
+ "cara": "55% 30%",
  "base": "s2/base.mp4",
  "intro": 3,
  "total": 578.474,
@@ -83,6 +214,19 @@
   {
    "tipo": "sonido",
    "en": 42.14,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 69.73,
+   "dur": 3.2,
+   "texto": "No need to be [an athlete]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 69.78,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
@@ -181,6 +325,19 @@
    "dur": 5.5
   },
   {
+   "tipo": "frase",
+   "en": 98.89,
+   "dur": 2.4,
+   "texto": "An [easy] first day"
+  },
+  {
+   "tipo": "sonido",
+   "en": 98.94,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "sonido",
    "en": 98.94,
    "dur": 0.8,
@@ -265,6 +422,19 @@
    "dur": 2.21,
    "src": "s2/b/planos-recurso-3.mp4",
    "desde": 3.75
+  },
+  {
+   "tipo": "frase",
+   "en": 131.11,
+   "dur": 2.4,
+   "texto": "Famous for its [oysters]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 131.16,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
   },
   {
    "tipo": "etapa",
@@ -364,6 +534,19 @@
    "ventana": "h"
   },
   {
+   "tipo": "frase",
+   "en": 158.75,
+   "dur": 2.6,
+   "texto": "Rest your [tired feet]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 158.8,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "etapa",
    "ruta": "From Tui",
    "num": "05 / 06",
@@ -399,6 +582,19 @@
    "dur": 3.0,
    "src": "s2/b/pimientos-d-epadron.mp4",
    "desde": 0.0
+  },
+  {
+   "tipo": "frase",
+   "en": 173.17,
+   "dur": 2.2,
+   "texto": "Some hot, [some not]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 173.22,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
   },
   {
    "tipo": "etapa",
@@ -572,6 +768,19 @@
    "tamano": 0.68
   },
   {
+   "tipo": "frase",
+   "en": 221.57,
+   "dur": 3.0,
+   "texto": "A lovely [legend]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 221.62,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "etapa",
    "ruta": "From Porto",
    "num": "03 / 05",
@@ -632,6 +841,19 @@
    "vol": 0.3
   },
   {
+   "tipo": "frase",
+   "en": 253.27,
+   "dur": 2.6,
+   "texto": "Take it slowly, [enjoy the views]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 253.32,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "recurso",
    "en": 254.39,
    "dur": 3.0,
@@ -679,6 +901,19 @@
   {
    "tipo": "sonido",
    "en": 264.8,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 265.27,
+   "dur": 2.6,
+   "texto": "Spain: [one hour ahead]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 265.32,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
@@ -742,8 +977,8 @@
   },
   {
    "tipo": "recurso",
-   "en": 307.15,
-   "dur": 2.4,
+   "en": 305.67,
+   "dur": 3.88,
    "src": "s2/b/188.mp4",
    "desde": 0.0,
    "velocidad": 0.929,
@@ -768,7 +1003,7 @@
   {
    "tipo": "recurso",
    "en": 309.15,
-   "dur": 2.3,
+   "dur": 3.6,
    "src": "s2/b/186.mp4",
    "desde": 0.0
   },
@@ -778,6 +1013,19 @@
    "dur": 3.6,
    "src": "s2/b/chciha-poneidno-mochila-con-logo-snatiagoways.mp4",
    "desde": 0.0
+  },
+  {
+   "tipo": "frase",
+   "en": 317.27,
+   "dur": 3.2,
+   "texto": "Enjoy it, [don’t just survive it]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 317.32,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
   },
   {
    "tipo": "recurso",
@@ -891,6 +1139,19 @@
    "titulo": "Leave one day free at the end"
   },
   {
+   "tipo": "frase",
+   "en": 377.94,
+   "dur": 2.2,
+   "texto": "Leave [one day free]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 377.99,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "sonido",
    "en": 377.99,
    "dur": 0.8,
@@ -965,6 +1226,19 @@
    "desde": 0
   },
   {
+   "tipo": "frase",
+   "en": 428.52,
+   "dur": 3.6,
+   "texto": "4 or 5 hours a day? [You can do this]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 428.57,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "recurso",
    "en": 432.82,
    "dur": 3.9,
@@ -973,8 +1247,8 @@
   },
   {
    "tipo": "recurso",
-   "en": 438.1,
-   "dur": 3.0,
+   "en": 436.72,
+   "dur": 4.38,
    "src": "s2/b/botas.mp4",
    "desde": 0.0
   },
@@ -1013,6 +1287,19 @@
   {
    "tipo": "sonido",
    "en": 439.77,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 453.72,
+   "dur": 1.8,
+   "texto": "Less [is more]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 453.77,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
@@ -1131,6 +1418,19 @@
    "desde": 0.0
   },
   {
+   "tipo": "frase",
+   "en": 480.14,
+   "dur": 3.0,
+   "texto": "Look for the [pilgrim’s menu]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 480.19,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "recurso",
    "en": 480.28,
    "dur": 3.2,
@@ -1194,6 +1494,19 @@
   {
    "tipo": "sonido",
    "en": 507.59,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 507.96,
+   "dur": 2.4,
+   "texto": "Very hard to [get lost]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 508.01,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3
@@ -1270,12 +1583,38 @@
    "vol": 0.3
   },
   {
+   "tipo": "frase",
+   "en": 542.86,
+   "dur": 2.0,
+   "texto": "Start [early]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 542.91,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
    "tipo": "recurso",
    "en": 550.54,
    "dur": 2.59,
    "src": "s2/b/plaza-peregrinos.mp4",
    "desde": 0.0,
    "velocidad": 0.65
+  },
+  {
+   "tipo": "frase",
+   "en": 553.2,
+   "dur": 3.2,
+   "texto": "It’s also [those afternoons]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 553.25,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
   },
   {
    "tipo": "pregunta",
@@ -1287,6 +1626,19 @@
   {
    "tipo": "sonido",
    "en": 558.15,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 565.9,
+   "dur": 2.2,
+   "texto": "We answer [every one]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 565.95,
    "dur": 0.8,
    "src": "sfx/pop.wav",
    "vol": 0.3

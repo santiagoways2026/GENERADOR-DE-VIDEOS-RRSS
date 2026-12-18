@@ -272,12 +272,41 @@ for a, b in zip(fotos, fotos[1:]):
 # A la derecha la ventana es más pequeña: Hilary está algo a la derecha del centro y no se le puede tocar el pelo
 for p in fotos:
     if p.get('lado') == 'der': p['tamano'] = min(p.get('tamano', 1), 0.68)
-piezas = limpias + CART
+# Ritmo aprobado en el Script 4 (extras_yt.py): sin destellos, frases clave, encuadre alterno y acercamientos
+import sys
+sys.path.insert(0, '/home/user/GENERADOR-DE-VIDEOS-RRSS/herramientas/scripts/hilary')
+import extras_yt as X
+X.cerrar_huecos(limpias, dur)
+FR = X.frases([
+    ('its the favorite for first', 3.0, 'The favourite for [first-timers]'),
+    ('you dont need to be religious', 3.2, 'No need to be [an athlete]'),
+    ('its an easy first day', 2.4, 'An [easy] first day'),
+    ('take the river', 2.0, 'Take [the river]'),
+    ('famous for its oysters', 2.4, 'Famous for its [oysters]'),
+    ('the perfect place to rest', 2.6, 'Rest your [tired feet]'),
+    ('some are hot and some', 2.2, 'Some hot, [some not]'),
+    ('a lovely legend', 3.0, 'A lovely [legend]'),
+    ('take it slowly', 2.6, 'Take it slowly, [enjoy the views]'),
+    ('spain is one hour ahead', 2.6, 'Spain: [one hour ahead]'),
+    ('thats how you enjoy', 3.2, 'Enjoy it, [don’t just survive it]'),
+    ('leave one day free', 2.2, 'Leave [one day free]'),
+    ('santiago deserves more', 2.8, 'Santiago deserves [more]'),
+    ('if you can walk four', 3.6, '4 or 5 hours a day? [You can do this]'),
+    ('less is more', 1.8, 'Less [is more]'),
+    ('and look for the pilgrims', 3.0, 'Look for the [pilgrim’s menu]'),
+    ('its very hard to get lost', 2.4, 'Very hard to [get lost]'),
+    ('start early', 2.0, 'Start [early]'),
+    ('the camino isnt only walking', 3.2, 'It’s also [those afternoons]'),
+    ('we answer every single', 2.2, 'We answer [every one]'),
+], t, CART, [p for p in limpias if p.get('mapa')])
+UNIONES = [float(x) for x in open('/home/user/trabajo/s2/uniones_base.txt').read().split()]
+CORTES, ZOOMS = X.ritmo(UNIONES, W, FR)
+piezas = limpias + CART + FR
 # Efectos: whoosh solo al entrar un mapa; pop suave (30 %) al entrar cada cartela
 SFX = []
 for p in piezas:
     if p.get('mapa'): SFX.append({'tipo': 'sonido', 'en': round(max(0, p['en'] - 0.15), 2), 'dur': 1.5, 'src': 'sfx/whoosh.wav', 'vol': 0.6})
-    elif p['tipo'] in IZQ: SFX.append({'tipo': 'sonido', 'en': round(p['en'] + 0.05, 2), 'dur': 0.8, 'src': 'sfx/pop.wav', 'vol': 0.3})
+    elif p['tipo'] in IZQ or p['tipo'] == 'frase': SFX.append({'tipo': 'sonido', 'en': round(p['en'] + 0.05, 2), 'dur': 0.8, 'src': 'sfx/pop.wav', 'vol': 0.3})
 piezas += SFX
 piezas.sort(key=lambda p: p['en'])
 
@@ -290,7 +319,7 @@ for a, b in vis:
 if TOTAL - ult > 15: huecos.append((round(ult, 1), TOTAL))
 print('HUECOS > 15 s:', huecos)
 
-ed = {'id': 'v2-tui', 'base': 's2/base.mp4', 'intro': 3, 'total': TOTAL, 'cola': 5.0,
+ed = {'id': 'v2-tui', 'cortes': CORTES, 'zooms': ZOOMS, 'cara': '55% 30%', 'base': 's2/base.mp4', 'intro': 3, 'total': TOTAL, 'cola': 5.0,
       'titulo': ['Portuguese Camino', 'from Tui'], 'piezas': piezas}
 json.dump(ed, open('/home/user/GENERADOR-DE-VIDEOS-RRSS/video/src/hilary/v2-tui.json', 'w'), ensure_ascii=False, indent=1)
 print(len(piezas), 'piezas,', len(CART), 'cartelas,', len(SFX), 'efectos')
