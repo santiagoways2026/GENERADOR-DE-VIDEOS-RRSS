@@ -51,7 +51,7 @@ SHORTS = {
         tramos=[("so where do you sleep", "the link is in the description", 200)],
         titulo=["Where to sleep", "[on the English Way]"],
         cartelas=[("served", 4.0, "Public albergues", "First come, first served"), ("ahead", 4.0, "Book ahead", "Your own room and bathroom")],
-        recursos=[("auberges", B + "litera-albergue", 2.4), ("rural", BR + "casa-rural", 2.2), ("luggage", B + "188", 2.2), ("navigation", B + "app", 2.4)]),
+        recursos=[("albergues", B + "litera-albergue", 2.4), ("rural", BR + "casa-rural", 2.2), ("luggage", B + "188", 2.2), ("navigation", B + "app", 2.4)]),
     "k07-la-parte-dura": dict(
         tramos=[("honest version", "every day is shorter", 246)],
         titulo=["The honest part", "[of this Camino]"],
@@ -61,7 +61,7 @@ SHORTS = {
         tramos=[("english way is perfect if", "start the camino relaxed", 272)],
         titulo=["How many days", "[do you need?]"],
         cartelas=[("seven", 4.0, "In total", "7 days: 5 of walking"), ("45", 4.0, "Closest airports", "A Coruña and Santiago")],
-        recursos=[]),
+        recursos=[("walk", R + "yt-sendero", 2.4), ("spend", BR + "catedral-a", 2.4), ("going", B + "llegada-a-santiago", 2.4)]),
     "k09-que-llevar": dict(
         tramos=[("basic preparation is enough", "a lot of peace", 314)],
         titulo=["What to pack", "[and when to go]"],

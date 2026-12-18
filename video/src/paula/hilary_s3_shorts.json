@@ -1,1 +1,6314 @@
-[]
+[
+ {
+  "id": "k01-ferrol-o-coruna",
+  "titulo": [
+   "Ferrol or",
+   "A Coruña?"
+  ],
+  "tituloCaja": [
+   "Ferrol or",
+   "[A Coruña?]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 42.4,
+  "finVoz": 38.4,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts_s3/k01-ferrol-o-coruna.mp4",
+    "desde": 0,
+    "dur": 38.4,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 8.27,
+    "dur": 2.14,
+    "src": "cesar-v/Vertical/v47.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 20.1,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v48.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 28.58,
+    "dur": 1.82,
+    "src": "s2/b/sellando-credencial.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 33.35,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v49.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "There",
+    "en": 0.05,
+    "fin": 0.17
+   },
+   {
+    "t": "are",
+    "en": 0.17,
+    "fin": 0.31
+   },
+   {
+    "t": "two",
+    "en": 0.31,
+    "fin": 0.45
+   },
+   {
+    "t": "places",
+    "en": 0.45,
+    "fin": 0.83
+   },
+   {
+    "t": "to",
+    "en": 0.83,
+    "fin": 1.09
+   },
+   {
+    "t": "start,",
+    "en": 1.09,
+    "fin": 1.41
+   },
+   {
+    "t": "Ferrol",
+    "en": 1.89,
+    "fin": 2.09
+   },
+   {
+    "t": "and",
+    "en": 2.09,
+    "fin": 2.51
+   },
+   {
+    "t": "A",
+    "en": 2.51,
+    "fin": 2.63
+   },
+   {
+    "t": "Coruña,",
+    "en": 2.63,
+    "fin": 3.47
+   },
+   {
+    "t": "and",
+    "en": 3.87,
+    "fin": 4.35
+   },
+   {
+    "t": "choosing",
+    "en": 4.35,
+    "fin": 4.83
+   },
+   {
+    "t": "the",
+    "en": 4.83,
+    "fin": 5.21
+   },
+   {
+    "t": "wrong",
+    "en": 5.21,
+    "fin": 5.57
+   },
+   {
+    "t": "one",
+    "en": 5.57,
+    "fin": 5.89
+   },
+   {
+    "t": "could",
+    "en": 5.89,
+    "fin": 6.11
+   },
+   {
+    "t": "cost",
+    "en": 6.11,
+    "fin": 6.45
+   },
+   {
+    "t": "you",
+    "en": 6.45,
+    "fin": 6.71
+   },
+   {
+    "t": "your",
+    "en": 6.71,
+    "fin": 6.97
+   },
+   {
+    "t": "Compostela.",
+    "en": 6.97,
+    "fin": 7.69
+   },
+   {
+    "t": "So",
+    "en": 8.37,
+    "fin": 8.55
+   },
+   {
+    "t": "let's",
+    "en": 8.55,
+    "fin": 9.23
+   },
+   {
+    "t": "settle",
+    "en": 9.23,
+    "fin": 9.59
+   },
+   {
+    "t": "that",
+    "en": 9.59,
+    "fin": 9.89
+   },
+   {
+    "t": "first.",
+    "en": 9.89,
+    "fin": 10.63
+   },
+   {
+    "t": "From",
+    "en": 11.06,
+    "fin": 11.2
+   },
+   {
+    "t": "Ferrol",
+    "en": 11.2,
+    "fin": 11.64
+   },
+   {
+    "t": "it's",
+    "en": 11.64,
+    "fin": 12.28
+   },
+   {
+    "t": "115",
+    "en": 12.28,
+    "fin": 13.02
+   },
+   {
+    "t": "kilometers",
+    "en": 13.02,
+    "fin": 13.64
+   },
+   {
+    "t": "which",
+    "en": 13.64,
+    "fin": 14.06
+   },
+   {
+    "t": "is",
+    "en": 14.06,
+    "fin": 14.24
+   },
+   {
+    "t": "enough",
+    "en": 14.24,
+    "fin": 14.64
+   },
+   {
+    "t": "for",
+    "en": 14.64,
+    "fin": 14.86
+   },
+   {
+    "t": "the",
+    "en": 14.86,
+    "fin": 14.98
+   },
+   {
+    "t": "Compostela.",
+    "en": 14.98,
+    "fin": 15.8
+   },
+   {
+    "t": "From",
+    "en": 16.19,
+    "fin": 16.39
+   },
+   {
+    "t": "A",
+    "en": 16.39,
+    "fin": 16.481
+   },
+   {
+    "t": "Coruña",
+    "en": 16.481,
+    "fin": 17.03
+   },
+   {
+    "t": "it's",
+    "en": 17.03,
+    "fin": 17.99
+   },
+   {
+    "t": "only",
+    "en": 17.99,
+    "fin": 18.27
+   },
+   {
+    "t": "about",
+    "en": 18.27,
+    "fin": 18.59
+   },
+   {
+    "t": "75",
+    "en": 18.59,
+    "fin": 19.11
+   },
+   {
+    "t": "kilometers",
+    "en": 19.11,
+    "fin": 19.77
+   },
+   {
+    "t": "and",
+    "en": 19.77,
+    "fin": 20.25
+   },
+   {
+    "t": "that's",
+    "en": 20.25,
+    "fin": 20.83
+   },
+   {
+    "t": "not",
+    "en": 20.83,
+    "fin": 21.01
+   },
+   {
+    "t": "enough.",
+    "en": 21.01,
+    "fin": 21.45
+   },
+   {
+    "t": "That's",
+    "en": 21.55,
+    "fin": 21.91
+   },
+   {
+    "t": "why",
+    "en": 21.91,
+    "fin": 22.01
+   },
+   {
+    "t": "most",
+    "en": 22.01,
+    "fin": 22.31
+   },
+   {
+    "t": "people",
+    "en": 22.31,
+    "fin": 22.51
+   },
+   {
+    "t": "start",
+    "en": 22.51,
+    "fin": 22.89
+   },
+   {
+    "t": "in",
+    "en": 22.89,
+    "fin": 23.09
+   },
+   {
+    "t": "Ferrol.",
+    "en": 23.09,
+    "fin": 23.43
+   },
+   {
+    "t": "And",
+    "en": 23.75,
+    "fin": 23.87
+   },
+   {
+    "t": "remember",
+    "en": 23.87,
+    "fin": 24.29
+   },
+   {
+    "t": "the",
+    "en": 24.29,
+    "fin": 24.81
+   },
+   {
+    "t": "rule",
+    "en": 24.81,
+    "fin": 25.15
+   },
+   {
+    "t": "walk",
+    "en": 25.15,
+    "fin": 25.61
+   },
+   {
+    "t": "at",
+    "en": 25.61,
+    "fin": 25.83
+   },
+   {
+    "t": "least",
+    "en": 25.83,
+    "fin": 26.15
+   },
+   {
+    "t": "the",
+    "en": 26.15,
+    "fin": 26.37
+   },
+   {
+    "t": "last",
+    "en": 26.37,
+    "fin": 26.57
+   },
+   {
+    "t": "100",
+    "en": 26.57,
+    "fin": 26.89
+   },
+   {
+    "t": "kilometers",
+    "en": 26.89,
+    "fin": 27.45
+   },
+   {
+    "t": "and",
+    "en": 27.45,
+    "fin": 27.95
+   },
+   {
+    "t": "collect",
+    "en": 27.95,
+    "fin": 28.31
+   },
+   {
+    "t": "two",
+    "en": 28.31,
+    "fin": 28.73
+   },
+   {
+    "t": "stamps",
+    "en": 28.73,
+    "fin": 29.07
+   },
+   {
+    "t": "a",
+    "en": 29.07,
+    "fin": 29.39
+   },
+   {
+    "t": "day",
+    "en": 29.39,
+    "fin": 29.63
+   },
+   {
+    "t": "in",
+    "en": 29.63,
+    "fin": 29.87
+   },
+   {
+    "t": "your",
+    "en": 29.87,
+    "fin": 30.15
+   },
+   {
+    "t": "pilgrims",
+    "en": 30.15,
+    "fin": 30.55
+   },
+   {
+    "t": "credential.",
+    "en": 30.55,
+    "fin": 31.21
+   },
+   {
+    "t": "Not",
+    "en": 31.63,
+    "fin": 31.77
+   },
+   {
+    "t": "sure",
+    "en": 31.77,
+    "fin": 31.99
+   },
+   {
+    "t": "how",
+    "en": 31.99,
+    "fin": 32.19
+   },
+   {
+    "t": "to",
+    "en": 32.19,
+    "fin": 32.37
+   },
+   {
+    "t": "split",
+    "en": 32.37,
+    "fin": 32.57
+   },
+   {
+    "t": "it",
+    "en": 32.57,
+    "fin": 32.75
+   },
+   {
+    "t": "up?",
+    "en": 32.75,
+    "fin": 33.05
+   },
+   {
+    "t": "Tell",
+    "en": 33.45,
+    "fin": 33.81
+   },
+   {
+    "t": "us",
+    "en": 33.81,
+    "fin": 34.03
+   },
+   {
+    "t": "how",
+    "en": 34.03,
+    "fin": 34.23
+   },
+   {
+    "t": "many",
+    "en": 34.23,
+    "fin": 34.45
+   },
+   {
+    "t": "days",
+    "en": 34.45,
+    "fin": 34.81
+   },
+   {
+    "t": "you",
+    "en": 34.81,
+    "fin": 35.03
+   },
+   {
+    "t": "have",
+    "en": 35.03,
+    "fin": 35.41
+   },
+   {
+    "t": "and",
+    "en": 35.41,
+    "fin": 35.73
+   },
+   {
+    "t": "we'll",
+    "en": 35.73,
+    "fin": 36.09
+   },
+   {
+    "t": "help",
+    "en": 36.09,
+    "fin": 36.41
+   },
+   {
+    "t": "you",
+    "en": 36.41,
+    "fin": 36.63
+   },
+   {
+    "t": "plan",
+    "en": 36.63,
+    "fin": 37.09
+   },
+   {
+    "t": "your",
+    "en": 37.09,
+    "fin": 37.57
+   },
+   {
+    "t": "stages.",
+    "en": 37.57,
+    "fin": 38.13
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 12.28,
+    "dur": 4.0,
+    "principal": "Around 115 km: enough",
+    "secundaria": "From Ferrol"
+   },
+   {
+    "en": 18.59,
+    "dur": 4.0,
+    "principal": "About 75 km: not enough",
+    "secundaria": "From A Coruña"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "k02-por-que-ingles",
+  "titulo": [
+   "Why is it called",
+   "the English Way?"
+  ],
+  "tituloCaja": [
+   "Why is it called",
+   "[the English Way?]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 47.0,
+  "finVoz": 43.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts_s3/k02-por-que-ingles.mp4",
+    "desde": 0,
+    "dur": 43.0,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 3.74,
+    "dur": 2.6,
+    "src": "hilary1v/costa-dron.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 9.53,
+    "dur": 2.18,
+    "src": "cesar-v/Vertical/v44.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 14.26,
+    "dur": 2.2,
+    "src": "s2/b/211.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 23.9,
+    "dur": 1.57,
+    "src": "s2/b/capiteles-portico.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 29.57,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v46.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 35.66,
+    "dur": 2.14,
+    "src": "cesar-v/Vertical/v47.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Centuries",
+    "en": 0.05,
+    "fin": 0.69
+   },
+   {
+    "t": "ago,",
+    "en": 0.69,
+    "fin": 1.07
+   },
+   {
+    "t": "pilgrims",
+    "en": 1.27,
+    "fin": 1.55
+   },
+   {
+    "t": "from",
+    "en": 1.55,
+    "fin": 1.83
+   },
+   {
+    "t": "England",
+    "en": 1.83,
+    "fin": 2.21
+   },
+   {
+    "t": "and",
+    "en": 2.21,
+    "fin": 2.47
+   },
+   {
+    "t": "Ireland",
+    "en": 2.47,
+    "fin": 2.87
+   },
+   {
+    "t": "sailed",
+    "en": 2.87,
+    "fin": 3.35
+   },
+   {
+    "t": "across",
+    "en": 3.35,
+    "fin": 3.67
+   },
+   {
+    "t": "the",
+    "en": 3.67,
+    "fin": 3.89
+   },
+   {
+    "t": "sea",
+    "en": 3.89,
+    "fin": 4.15
+   },
+   {
+    "t": "to",
+    "en": 4.15,
+    "fin": 4.41
+   },
+   {
+    "t": "the",
+    "en": 4.41,
+    "fin": 4.59
+   },
+   {
+    "t": "north",
+    "en": 4.59,
+    "fin": 4.75
+   },
+   {
+    "t": "of",
+    "en": 4.75,
+    "fin": 4.95
+   },
+   {
+    "t": "Spain",
+    "en": 4.95,
+    "fin": 5.35
+   },
+   {
+    "t": "and",
+    "en": 5.35,
+    "fin": 5.69
+   },
+   {
+    "t": "walked",
+    "en": 5.69,
+    "fin": 6.17
+   },
+   {
+    "t": "from",
+    "en": 6.17,
+    "fin": 6.93
+   },
+   {
+    "t": "the",
+    "en": 6.93,
+    "fin": 7.11
+   },
+   {
+    "t": "port",
+    "en": 7.11,
+    "fin": 7.41
+   },
+   {
+    "t": "all",
+    "en": 7.41,
+    "fin": 7.89
+   },
+   {
+    "t": "the",
+    "en": 7.89,
+    "fin": 8.11
+   },
+   {
+    "t": "way",
+    "en": 8.11,
+    "fin": 8.29
+   },
+   {
+    "t": "to",
+    "en": 8.29,
+    "fin": 8.53
+   },
+   {
+    "t": "Santiago.",
+    "en": 8.53,
+    "fin": 9.09
+   },
+   {
+    "t": "Today,",
+    "en": 9.63,
+    "fin": 9.95
+   },
+   {
+    "t": "it's",
+    "en": 10.07,
+    "fin": 10.35
+   },
+   {
+    "t": "one",
+    "en": 10.35,
+    "fin": 10.49
+   },
+   {
+    "t": "of",
+    "en": 10.49,
+    "fin": 10.61
+   },
+   {
+    "t": "the",
+    "en": 10.61,
+    "fin": 10.87
+   },
+   {
+    "t": "shortest",
+    "en": 10.87,
+    "fin": 11.25
+   },
+   {
+    "t": "Caminos",
+    "en": 11.25,
+    "fin": 11.73
+   },
+   {
+    "t": "you",
+    "en": 11.73,
+    "fin": 12.01
+   },
+   {
+    "t": "can",
+    "en": 12.01,
+    "fin": 12.19
+   },
+   {
+    "t": "walk",
+    "en": 12.19,
+    "fin": 12.59
+   },
+   {
+    "t": "and",
+    "en": 12.59,
+    "fin": 13.11
+   },
+   {
+    "t": "far",
+    "en": 13.11,
+    "fin": 13.33
+   },
+   {
+    "t": "quieter",
+    "en": 13.33,
+    "fin": 13.95
+   },
+   {
+    "t": "than",
+    "en": 13.95,
+    "fin": 14.25
+   },
+   {
+    "t": "the",
+    "en": 14.25,
+    "fin": 14.41
+   },
+   {
+    "t": "busy",
+    "en": 14.41,
+    "fin": 14.67
+   },
+   {
+    "t": "routes",
+    "en": 14.67,
+    "fin": 14.99
+   },
+   {
+    "t": "from",
+    "en": 14.99,
+    "fin": 15.35
+   },
+   {
+    "t": "Sarria",
+    "en": 15.35,
+    "fin": 15.93
+   },
+   {
+    "t": "or",
+    "en": 15.93,
+    "fin": 16.29
+   },
+   {
+    "t": "Tui.",
+    "en": 16.29,
+    "fin": 16.61
+   },
+   {
+    "t": "This",
+    "en": 17.27,
+    "fin": 17.51
+   },
+   {
+    "t": "is",
+    "en": 17.51,
+    "fin": 17.67
+   },
+   {
+    "t": "the",
+    "en": 17.67,
+    "fin": 17.91
+   },
+   {
+    "t": "English",
+    "en": 17.91,
+    "fin": 18.27
+   },
+   {
+    "t": "way.",
+    "en": 18.27,
+    "fin": 18.61
+   },
+   {
+    "t": "In",
+    "en": 18.98,
+    "fin": 19.29
+   },
+   {
+    "t": "the",
+    "en": 19.29,
+    "fin": 19.41
+   },
+   {
+    "t": "Middle",
+    "en": 19.41,
+    "fin": 19.57
+   },
+   {
+    "t": "Ages",
+    "en": 19.57,
+    "fin": 19.99
+   },
+   {
+    "t": "the",
+    "en": 19.99,
+    "fin": 20.35
+   },
+   {
+    "t": "journey",
+    "en": 20.35,
+    "fin": 20.63
+   },
+   {
+    "t": "over",
+    "en": 20.63,
+    "fin": 20.91
+   },
+   {
+    "t": "land",
+    "en": 20.91,
+    "fin": 21.21
+   },
+   {
+    "t": "from",
+    "en": 21.21,
+    "fin": 21.51
+   },
+   {
+    "t": "England",
+    "en": 21.51,
+    "fin": 21.87
+   },
+   {
+    "t": "to",
+    "en": 21.87,
+    "fin": 22.13
+   },
+   {
+    "t": "Spain",
+    "en": 22.13,
+    "fin": 22.47
+   },
+   {
+    "t": "was",
+    "en": 22.47,
+    "fin": 23.09
+   },
+   {
+    "t": "long",
+    "en": 23.09,
+    "fin": 23.53
+   },
+   {
+    "t": "and",
+    "en": 23.53,
+    "fin": 24.05
+   },
+   {
+    "t": "dangerous",
+    "en": 24.05,
+    "fin": 24.53
+   },
+   {
+    "t": "so",
+    "en": 24.53,
+    "fin": 25.35
+   },
+   {
+    "t": "pilgrims",
+    "en": 25.35,
+    "fin": 25.89
+   },
+   {
+    "t": "from",
+    "en": 25.89,
+    "fin": 26.19
+   },
+   {
+    "t": "the",
+    "en": 26.19,
+    "fin": 26.33
+   },
+   {
+    "t": "British",
+    "en": 26.33,
+    "fin": 26.59
+   },
+   {
+    "t": "Isles",
+    "en": 26.59,
+    "fin": 26.89
+   },
+   {
+    "t": "in",
+    "en": 26.89,
+    "fin": 27.23
+   },
+   {
+    "t": "northern",
+    "en": 27.23,
+    "fin": 27.51
+   },
+   {
+    "t": "Europe",
+    "en": 27.51,
+    "fin": 27.97
+   },
+   {
+    "t": "came",
+    "en": 27.97,
+    "fin": 28.31
+   },
+   {
+    "t": "by",
+    "en": 28.31,
+    "fin": 28.55
+   },
+   {
+    "t": "sea",
+    "en": 28.55,
+    "fin": 29.05
+   },
+   {
+    "t": "instead",
+    "en": 29.05,
+    "fin": 29.79
+   },
+   {
+    "t": "landing",
+    "en": 29.79,
+    "fin": 30.51
+   },
+   {
+    "t": "in",
+    "en": 30.51,
+    "fin": 30.81
+   },
+   {
+    "t": "Ferrol",
+    "en": 30.81,
+    "fin": 31.19
+   },
+   {
+    "t": "or",
+    "en": 31.19,
+    "fin": 31.59
+   },
+   {
+    "t": "A",
+    "en": 31.59,
+    "fin": 32.11
+   },
+   {
+    "t": "Coruña",
+    "en": 32.11,
+    "fin": 32.65
+   },
+   {
+    "t": "and",
+    "en": 32.65,
+    "fin": 33.29
+   },
+   {
+    "t": "walking",
+    "en": 33.29,
+    "fin": 33.75
+   },
+   {
+    "t": "on",
+    "en": 33.75,
+    "fin": 34.15
+   },
+   {
+    "t": "to",
+    "en": 34.15,
+    "fin": 34.47
+   },
+   {
+    "t": "Santiago.",
+    "en": 34.47,
+    "fin": 35.09
+   },
+   {
+    "t": "That's",
+    "en": 35.76,
+    "fin": 35.9
+   },
+   {
+    "t": "how",
+    "en": 35.9,
+    "fin": 35.98
+   },
+   {
+    "t": "it",
+    "en": 35.98,
+    "fin": 36.06
+   },
+   {
+    "t": "got",
+    "en": 36.06,
+    "fin": 36.22
+   },
+   {
+    "t": "its",
+    "en": 36.22,
+    "fin": 36.4
+   },
+   {
+    "t": "name.",
+    "en": 36.4,
+    "fin": 36.72
+   },
+   {
+    "t": "And",
+    "en": 37.03,
+    "fin": 37.59
+   },
+   {
+    "t": "if",
+    "en": 37.59,
+    "fin": 37.79
+   },
+   {
+    "t": "you're",
+    "en": 37.79,
+    "fin": 38.13
+   },
+   {
+    "t": "from",
+    "en": 38.13,
+    "fin": 38.43
+   },
+   {
+    "t": "the",
+    "en": 38.43,
+    "fin": 38.67
+   },
+   {
+    "t": "UK",
+    "en": 38.67,
+    "fin": 39.11
+   },
+   {
+    "t": "or",
+    "en": 39.11,
+    "fin": 39.47
+   },
+   {
+    "t": "Ireland,",
+    "en": 39.47,
+    "fin": 40.11
+   },
+   {
+    "t": "this",
+    "en": 40.27,
+    "fin": 40.47
+   },
+   {
+    "t": "route",
+    "en": 40.47,
+    "fin": 40.75
+   },
+   {
+    "t": "really",
+    "en": 40.75,
+    "fin": 41.27
+   },
+   {
+    "t": "does",
+    "en": 41.27,
+    "fin": 41.61
+   },
+   {
+    "t": "have",
+    "en": 41.61,
+    "fin": 41.91
+   },
+   {
+    "t": "your",
+    "en": 41.91,
+    "fin": 42.11
+   },
+   {
+    "t": "name",
+    "en": 42.11,
+    "fin": 42.35
+   },
+   {
+    "t": "on",
+    "en": 42.35,
+    "fin": 42.69
+   },
+   {
+    "t": "it.",
+    "en": 42.69,
+    "fin": 43.0
+   }
+  ],
+  "cartelas": [],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "k03-etapas-1-y-2",
+  "titulo": [
+   "English Way:",
+   "stages 1 and 2"
+  ],
+  "tituloCaja": [
+   "English Way:",
+   "[stages 1 and 2]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 34.633,
+  "finVoz": 30.633,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts_s3/k03-etapas-1-y-2.mp4",
+    "desde": 0,
+    "dur": 30.633,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 5.76,
+    "dur": 1.57,
+    "src": "s4/r/yt-sendero.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 11.05,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v70.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 16.19,
+    "dur": 1.66,
+    "src": "cesar-v/Vertical/v120.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 20.97,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v121.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 27.57,
+    "dur": 3.16,
+    "src": "cesar-v/Vertical/v107.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Stage",
+    "en": 0.05,
+    "fin": 0.37
+   },
+   {
+    "t": "one,",
+    "en": 0.37,
+    "fin": 0.71
+   },
+   {
+    "t": "Ferrol",
+    "en": 1.01,
+    "fin": 1.29
+   },
+   {
+    "t": "to",
+    "en": 1.29,
+    "fin": 1.55
+   },
+   {
+    "t": "Pontedeume.",
+    "en": 1.55,
+    "fin": 2.45
+   },
+   {
+    "t": "Around",
+    "en": 2.77,
+    "fin": 3.15
+   },
+   {
+    "t": "30",
+    "en": 3.15,
+    "fin": 3.49
+   },
+   {
+    "t": "kilometers,",
+    "en": 3.49,
+    "fin": 3.97
+   },
+   {
+    "t": "the",
+    "en": 4.19,
+    "fin": 4.35
+   },
+   {
+    "t": "longest",
+    "en": 4.35,
+    "fin": 4.81
+   },
+   {
+    "t": "day",
+    "en": 4.81,
+    "fin": 5.17
+   },
+   {
+    "t": "following",
+    "en": 5.17,
+    "fin": 5.63
+   },
+   {
+    "t": "the",
+    "en": 5.63,
+    "fin": 5.91
+   },
+   {
+    "t": "estuary.",
+    "en": 5.91,
+    "fin": 6.41
+   },
+   {
+    "t": "Our",
+    "en": 6.69,
+    "fin": 6.87
+   },
+   {
+    "t": "tip,",
+    "en": 6.87,
+    "fin": 7.13
+   },
+   {
+    "t": "split",
+    "en": 7.33,
+    "fin": 7.55
+   },
+   {
+    "t": "it",
+    "en": 7.55,
+    "fin": 7.67
+   },
+   {
+    "t": "with",
+    "en": 7.67,
+    "fin": 7.81
+   },
+   {
+    "t": "a",
+    "en": 7.81,
+    "fin": 7.99
+   },
+   {
+    "t": "night",
+    "en": 7.99,
+    "fin": 8.13
+   },
+   {
+    "t": "in",
+    "en": 8.13,
+    "fin": 8.41
+   },
+   {
+    "t": "Neda",
+    "en": 8.41,
+    "fin": 8.65
+   },
+   {
+    "t": "and",
+    "en": 8.65,
+    "fin": 9.23
+   },
+   {
+    "t": "a",
+    "en": 9.23,
+    "fin": 9.49
+   },
+   {
+    "t": "lovely",
+    "en": 9.49,
+    "fin": 10.07
+   },
+   {
+    "t": "little",
+    "en": 10.07,
+    "fin": 10.39
+   },
+   {
+    "t": "town.",
+    "en": 10.39,
+    "fin": 10.77
+   },
+   {
+    "t": "If",
+    "en": 11.15,
+    "fin": 11.37
+   },
+   {
+    "t": "you'd",
+    "en": 11.37,
+    "fin": 11.65
+   },
+   {
+    "t": "like",
+    "en": 11.65,
+    "fin": 11.81
+   },
+   {
+    "t": "that",
+    "en": 11.81,
+    "fin": 12.05
+   },
+   {
+    "t": "extra",
+    "en": 12.05,
+    "fin": 12.35
+   },
+   {
+    "t": "night",
+    "en": 12.35,
+    "fin": 12.57
+   },
+   {
+    "t": "in",
+    "en": 12.57,
+    "fin": 12.75
+   },
+   {
+    "t": "Neda,",
+    "en": 12.75,
+    "fin": 12.99
+   },
+   {
+    "t": "we",
+    "en": 12.99,
+    "fin": 13.65
+   },
+   {
+    "t": "can",
+    "en": 13.65,
+    "fin": 13.87
+   },
+   {
+    "t": "build",
+    "en": 13.87,
+    "fin": 14.09
+   },
+   {
+    "t": "it",
+    "en": 14.09,
+    "fin": 14.23
+   },
+   {
+    "t": "into",
+    "en": 14.23,
+    "fin": 14.57
+   },
+   {
+    "t": "your",
+    "en": 14.57,
+    "fin": 14.75
+   },
+   {
+    "t": "trip.",
+    "en": 14.75,
+    "fin": 15.18
+   },
+   {
+    "t": "Stage",
+    "en": 15.18,
+    "fin": 15.57
+   },
+   {
+    "t": "two,",
+    "en": 15.57,
+    "fin": 16.01
+   },
+   {
+    "t": "Pontedeume",
+    "en": 16.29,
+    "fin": 17.07
+   },
+   {
+    "t": "to",
+    "en": 17.07,
+    "fin": 17.59
+   },
+   {
+    "t": "Betanzos.",
+    "en": 17.59,
+    "fin": 18.89
+   },
+   {
+    "t": "Around",
+    "en": 19.45,
+    "fin": 19.79
+   },
+   {
+    "t": "20",
+    "en": 19.79,
+    "fin": 20.21
+   },
+   {
+    "t": "kilometers.",
+    "en": 20.21,
+    "fin": 20.63
+   },
+   {
+    "t": "Betanzos",
+    "en": 21.07,
+    "fin": 21.71
+   },
+   {
+    "t": "has",
+    "en": 21.71,
+    "fin": 22.05
+   },
+   {
+    "t": "a",
+    "en": 22.05,
+    "fin": 22.33
+   },
+   {
+    "t": "stunning",
+    "en": 22.33,
+    "fin": 23.03
+   },
+   {
+    "t": "medieval",
+    "en": 23.03,
+    "fin": 23.47
+   },
+   {
+    "t": "old",
+    "en": 23.47,
+    "fin": 23.79
+   },
+   {
+    "t": "town",
+    "en": 23.79,
+    "fin": 24.21
+   },
+   {
+    "t": "and",
+    "en": 24.21,
+    "fin": 24.43
+   },
+   {
+    "t": "some",
+    "en": 24.43,
+    "fin": 24.65
+   },
+   {
+    "t": "say",
+    "en": 24.65,
+    "fin": 25.09
+   },
+   {
+    "t": "the",
+    "en": 25.09,
+    "fin": 25.61
+   },
+   {
+    "t": "best",
+    "en": 25.61,
+    "fin": 25.87
+   },
+   {
+    "t": "tortilla",
+    "en": 25.87,
+    "fin": 26.37
+   },
+   {
+    "t": "in",
+    "en": 26.37,
+    "fin": 26.77
+   },
+   {
+    "t": "Spain.",
+    "en": 26.77,
+    "fin": 27.13
+   },
+   {
+    "t": "You'll",
+    "en": 27.67,
+    "fin": 27.93
+   },
+   {
+    "t": "want",
+    "en": 27.93,
+    "fin": 28.07
+   },
+   {
+    "t": "to",
+    "en": 28.07,
+    "fin": 28.27
+   },
+   {
+    "t": "try",
+    "en": 28.27,
+    "fin": 28.47
+   },
+   {
+    "t": "it.",
+    "en": 28.47,
+    "fin": 28.69
+   },
+   {
+    "t": "Soft",
+    "en": 28.87,
+    "fin": 29.13
+   },
+   {
+    "t": "and",
+    "en": 29.13,
+    "fin": 29.59
+   },
+   {
+    "t": "runny",
+    "en": 29.59,
+    "fin": 29.85
+   },
+   {
+    "t": "in",
+    "en": 29.85,
+    "fin": 29.99
+   },
+   {
+    "t": "the",
+    "en": 29.99,
+    "fin": 30.11
+   },
+   {
+    "t": "middle.",
+    "en": 30.11,
+    "fin": 30.39
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 4.5,
+    "principal": "Ferrol → Pontedeume",
+    "secundaria": "Stage 1 · ~30 km"
+   },
+   {
+    "en": 15.18,
+    "dur": 4.5,
+    "principal": "Pontedeume → Betanzos",
+    "secundaria": "Stage 2 · ~20 km"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "k04-etapas-3-a-5",
+  "titulo": [
+   "English Way:",
+   "stages 3 to 5"
+  ],
+  "tituloCaja": [
+   "English Way:",
+   "[stages 3 to 5]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 55.233,
+  "finVoz": 51.233,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts_s3/k04-etapas-3-a-5.mp4",
+    "desde": 0,
+    "dur": 51.233,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 4.39,
+    "dur": 2.17,
+    "src": "s4/r/yt-subida.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 10.66,
+    "dur": 2.34,
+    "src": "cesar-v/Vertical/v136.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 15.88,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v137.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 18.27,
+    "dur": 2.4,
+    "src": "xacobeo/stock/bosque-peregrinos.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 30.28,
+    "dur": 2.4,
+    "src": "s2/b/llegada-a-santiago.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 37.26,
+    "dur": 2.2,
+    "src": "s2/b/compostela-sellada.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 43.56,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v141.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Stage",
+    "en": 0.06,
+    "fin": 0.24
+   },
+   {
+    "t": "three,",
+    "en": 0.24,
+    "fin": 0.56
+   },
+   {
+    "t": "Betanzos",
+    "en": 0.92,
+    "fin": 1.74
+   },
+   {
+    "t": "to",
+    "en": 1.74,
+    "fin": 2.1
+   },
+   {
+    "t": "Bruma.",
+    "en": 2.1,
+    "fin": 2.64
+   },
+   {
+    "t": "Around",
+    "en": 2.84,
+    "fin": 3.14
+   },
+   {
+    "t": "24",
+    "en": 3.14,
+    "fin": 3.62
+   },
+   {
+    "t": "kilometers.",
+    "en": 3.62,
+    "fin": 4.1
+   },
+   {
+    "t": "The",
+    "en": 4.4,
+    "fin": 4.54
+   },
+   {
+    "t": "toughest",
+    "en": 4.54,
+    "fin": 5.06
+   },
+   {
+    "t": "stage",
+    "en": 5.06,
+    "fin": 5.52
+   },
+   {
+    "t": "with",
+    "en": 5.52,
+    "fin": 5.72
+   },
+   {
+    "t": "a",
+    "en": 5.72,
+    "fin": 5.94
+   },
+   {
+    "t": "climb",
+    "en": 5.94,
+    "fin": 6.18
+   },
+   {
+    "t": "of",
+    "en": 6.18,
+    "fin": 6.34
+   },
+   {
+    "t": "around",
+    "en": 6.34,
+    "fin": 6.62
+   },
+   {
+    "t": "300",
+    "en": 6.62,
+    "fin": 7.08
+   },
+   {
+    "t": "meters.",
+    "en": 7.08,
+    "fin": 7.5
+   },
+   {
+    "t": "Nothing",
+    "en": 8.1,
+    "fin": 8.333
+   },
+   {
+    "t": "extreme,",
+    "en": 8.333,
+    "fin": 8.6
+   },
+   {
+    "t": "just",
+    "en": 9.04,
+    "fin": 9.12
+   },
+   {
+    "t": "start",
+    "en": 9.12,
+    "fin": 9.44
+   },
+   {
+    "t": "early",
+    "en": 9.44,
+    "fin": 9.76
+   },
+   {
+    "t": "and",
+    "en": 9.76,
+    "fin": 10.1
+   },
+   {
+    "t": "go",
+    "en": 10.1,
+    "fin": 10.26
+   },
+   {
+    "t": "at",
+    "en": 10.26,
+    "fin": 10.4
+   },
+   {
+    "t": "your",
+    "en": 10.4,
+    "fin": 10.52
+   },
+   {
+    "t": "own",
+    "en": 10.52,
+    "fin": 10.72
+   },
+   {
+    "t": "pace.",
+    "en": 10.72,
+    "fin": 11.32
+   },
+   {
+    "t": "Stage",
+    "en": 11.76,
+    "fin": 12.0
+   },
+   {
+    "t": "four,",
+    "en": 12.0,
+    "fin": 12.24
+   },
+   {
+    "t": "Bruma",
+    "en": 12.54,
+    "fin": 12.84
+   },
+   {
+    "t": "to",
+    "en": 12.84,
+    "fin": 13.16
+   },
+   {
+    "t": "Sigüeiro,",
+    "en": 13.16,
+    "fin": 13.6
+   },
+   {
+    "t": "around",
+    "en": 14.18,
+    "fin": 14.56
+   },
+   {
+    "t": "25",
+    "en": 14.56,
+    "fin": 15.16
+   },
+   {
+    "t": "kilometers,",
+    "en": 15.16,
+    "fin": 15.66
+   },
+   {
+    "t": "an",
+    "en": 15.98,
+    "fin": 16.1
+   },
+   {
+    "t": "easier",
+    "en": 16.1,
+    "fin": 16.62
+   },
+   {
+    "t": "day",
+    "en": 16.62,
+    "fin": 17.1
+   },
+   {
+    "t": "on",
+    "en": 17.1,
+    "fin": 17.36
+   },
+   {
+    "t": "quiet",
+    "en": 17.36,
+    "fin": 17.72
+   },
+   {
+    "t": "tracks",
+    "en": 17.72,
+    "fin": 18.2
+   },
+   {
+    "t": "through",
+    "en": 18.2,
+    "fin": 18.42
+   },
+   {
+    "t": "forests",
+    "en": 18.42,
+    "fin": 18.82
+   },
+   {
+    "t": "and",
+    "en": 18.82,
+    "fin": 19.04
+   },
+   {
+    "t": "little",
+    "en": 19.04,
+    "fin": 19.22
+   },
+   {
+    "t": "villages.",
+    "en": 19.22,
+    "fin": 19.74
+   },
+   {
+    "t": "This",
+    "en": 20.4,
+    "fin": 20.62
+   },
+   {
+    "t": "is",
+    "en": 20.62,
+    "fin": 20.78
+   },
+   {
+    "t": "where",
+    "en": 20.78,
+    "fin": 20.98
+   },
+   {
+    "t": "you",
+    "en": 20.98,
+    "fin": 21.16
+   },
+   {
+    "t": "really",
+    "en": 21.16,
+    "fin": 21.48
+   },
+   {
+    "t": "feel",
+    "en": 21.48,
+    "fin": 21.72
+   },
+   {
+    "t": "the",
+    "en": 21.72,
+    "fin": 21.92
+   },
+   {
+    "t": "silence",
+    "en": 21.92,
+    "fin": 22.24
+   },
+   {
+    "t": "of",
+    "en": 22.24,
+    "fin": 22.7
+   },
+   {
+    "t": "this",
+    "en": 22.7,
+    "fin": 22.94
+   },
+   {
+    "t": "Camino.",
+    "en": 22.94,
+    "fin": 23.54
+   },
+   {
+    "t": "Stage",
+    "en": 23.81,
+    "fin": 24.41
+   },
+   {
+    "t": "five,",
+    "en": 24.41,
+    "fin": 24.75
+   },
+   {
+    "t": "Sigüeiro",
+    "en": 24.97,
+    "fin": 25.39
+   },
+   {
+    "t": "to",
+    "en": 25.39,
+    "fin": 25.71
+   },
+   {
+    "t": "Santiago,",
+    "en": 25.71,
+    "fin": 26.39
+   },
+   {
+    "t": "around",
+    "en": 26.39,
+    "fin": 26.85
+   },
+   {
+    "t": "16",
+    "en": 26.85,
+    "fin": 27.51
+   },
+   {
+    "t": "kilometers,",
+    "en": 27.51,
+    "fin": 28.21
+   },
+   {
+    "t": "the",
+    "en": 28.21,
+    "fin": 28.67
+   },
+   {
+    "t": "final",
+    "en": 28.67,
+    "fin": 29.31
+   },
+   {
+    "t": "walk",
+    "en": 29.31,
+    "fin": 29.75
+   },
+   {
+    "t": "into",
+    "en": 29.75,
+    "fin": 30.21
+   },
+   {
+    "t": "the",
+    "en": 30.21,
+    "fin": 30.43
+   },
+   {
+    "t": "city,",
+    "en": 30.43,
+    "fin": 30.77
+   },
+   {
+    "t": "all",
+    "en": 30.89,
+    "fin": 31.47
+   },
+   {
+    "t": "the",
+    "en": 31.47,
+    "fin": 31.63
+   },
+   {
+    "t": "way",
+    "en": 31.63,
+    "fin": 31.77
+   },
+   {
+    "t": "to",
+    "en": 31.77,
+    "fin": 31.99
+   },
+   {
+    "t": "the",
+    "en": 31.99,
+    "fin": 32.17
+   },
+   {
+    "t": "Praza do Obradoiro",
+    "en": 32.17,
+    "fin": 33.705
+   },
+   {
+    "t": ".",
+    "en": 33.705,
+    "fin": 33.79
+   },
+   {
+    "t": "When",
+    "en": 34.33,
+    "fin": 34.49
+   },
+   {
+    "t": "you",
+    "en": 34.49,
+    "fin": 34.63
+   },
+   {
+    "t": "arrive,",
+    "en": 34.63,
+    "fin": 35.11
+   },
+   {
+    "t": "take",
+    "en": 35.29,
+    "fin": 35.39
+   },
+   {
+    "t": "your",
+    "en": 35.39,
+    "fin": 35.57
+   },
+   {
+    "t": "time,",
+    "en": 35.57,
+    "fin": 35.99
+   },
+   {
+    "t": "visit",
+    "en": 36.23,
+    "fin": 36.47
+   },
+   {
+    "t": "Pilgrim's",
+    "en": 36.47,
+    "fin": 37.41
+   },
+   {
+    "t": "office",
+    "en": 37.41,
+    "fin": 37.41
+   },
+   {
+    "t": "for",
+    "en": 37.41,
+    "fin": 37.75
+   },
+   {
+    "t": "your",
+    "en": 37.75,
+    "fin": 37.93
+   },
+   {
+    "t": "Compostela,",
+    "en": 37.93,
+    "fin": 38.59
+   },
+   {
+    "t": "walk",
+    "en": 38.83,
+    "fin": 39.05
+   },
+   {
+    "t": "into",
+    "en": 39.05,
+    "fin": 39.33
+   },
+   {
+    "t": "the",
+    "en": 39.33,
+    "fin": 39.51
+   },
+   {
+    "t": "cathedral,",
+    "en": 39.51,
+    "fin": 39.95
+   },
+   {
+    "t": "you're",
+    "en": 40.74,
+    "fin": 40.94
+   },
+   {
+    "t": "lucky",
+    "en": 40.94,
+    "fin": 41.24
+   },
+   {
+    "t": "you",
+    "en": 41.24,
+    "fin": 41.64
+   },
+   {
+    "t": "might",
+    "en": 41.64,
+    "fin": 41.98
+   },
+   {
+    "t": "see",
+    "en": 41.98,
+    "fin": 42.46
+   },
+   {
+    "t": "the",
+    "en": 42.46,
+    "fin": 42.98
+   },
+   {
+    "t": "botafumeiro,",
+    "en": 42.98,
+    "fin": 44.4
+   },
+   {
+    "t": "the",
+    "en": 44.76,
+    "fin": 44.9
+   },
+   {
+    "t": "giant",
+    "en": 44.9,
+    "fin": 45.72
+   },
+   {
+    "t": "incense",
+    "en": 45.72,
+    "fin": 46.3
+   },
+   {
+    "t": "burner",
+    "en": 46.3,
+    "fin": 46.6
+   },
+   {
+    "t": "swinging",
+    "en": 46.6,
+    "fin": 47.24
+   },
+   {
+    "t": "across",
+    "en": 47.24,
+    "fin": 47.74
+   },
+   {
+    "t": "the",
+    "en": 47.74,
+    "fin": 48.02
+   },
+   {
+    "t": "church.",
+    "en": 48.02,
+    "fin": 48.32
+   },
+   {
+    "t": "It's",
+    "en": 48.38,
+    "fin": 49.06
+   },
+   {
+    "t": "something",
+    "en": 49.06,
+    "fin": 49.38
+   },
+   {
+    "t": "you'll",
+    "en": 49.38,
+    "fin": 50.22
+   },
+   {
+    "t": "never",
+    "en": 50.22,
+    "fin": 50.44
+   },
+   {
+    "t": "forget.",
+    "en": 50.44,
+    "fin": 50.98
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 4.5,
+    "principal": "Betanzos → Bruma",
+    "secundaria": "Stage 3 · ~24 km"
+   },
+   {
+    "en": 11.76,
+    "dur": 4.5,
+    "principal": "Bruma → Sigüeiro",
+    "secundaria": "Stage 4 · ~25 km"
+   },
+   {
+    "en": 23.81,
+    "dur": 4.5,
+    "principal": "Sigüeiro → Santiago",
+    "secundaria": "Stage 5 · ~16 km"
+   },
+   {
+    "en": 28.41,
+    "dur": 4.0,
+    "principal": "Bruma → Sigüeiro",
+    "secundaria": "Stage 4 · ~25 km"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "k05-por-que-elegirlo",
+  "titulo": [
+   "Why walk",
+   "the English Way?"
+  ],
+  "tituloCaja": [
+   "Why walk",
+   "[the English Way?]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 40.4,
+  "finVoz": 36.4,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts_s3/k05-por-que-elegirlo.mp4",
+    "desde": 0,
+    "dur": 36.4,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 7.44,
+    "dur": 2.76,
+    "src": "cesar-v/Vertical/v182.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 10.15,
+    "dur": 2.1,
+    "src": "brutos/terraza.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 16.77,
+    "dur": 1.9,
+    "src": "brutos/brindis.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 22.77,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v192.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 29.27,
+    "dur": 3.18,
+    "src": "cesar-v/Vertical/v193.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 32.4,
+    "dur": 2.4,
+    "src": "s4/r/yt-pareja-contraluz.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Three",
+    "en": 0.16,
+    "fin": 0.337
+   },
+   {
+    "t": "reasons.",
+    "en": 0.337,
+    "fin": 0.62
+   },
+   {
+    "t": "It's",
+    "en": 0.8,
+    "fin": 1.16
+   },
+   {
+    "t": "short",
+    "en": 1.16,
+    "fin": 1.34
+   },
+   {
+    "t": "so",
+    "en": 1.34,
+    "fin": 1.68
+   },
+   {
+    "t": "it",
+    "en": 1.68,
+    "fin": 1.84
+   },
+   {
+    "t": "fits",
+    "en": 1.84,
+    "fin": 2.06
+   },
+   {
+    "t": "into",
+    "en": 2.06,
+    "fin": 2.4
+   },
+   {
+    "t": "one",
+    "en": 2.4,
+    "fin": 2.66
+   },
+   {
+    "t": "week.",
+    "en": 2.66,
+    "fin": 3.02
+   },
+   {
+    "t": "it's",
+    "en": 3.02,
+    "fin": 3.6
+   },
+   {
+    "t": "quiet.",
+    "en": 3.6,
+    "fin": 4.04
+   },
+   {
+    "t": "Only",
+    "en": 4.42,
+    "fin": 4.62
+   },
+   {
+    "t": "about",
+    "en": 4.62,
+    "fin": 4.98
+   },
+   {
+    "t": "six",
+    "en": 4.98,
+    "fin": 5.42
+   },
+   {
+    "t": "pilgrims",
+    "en": 5.42,
+    "fin": 5.88
+   },
+   {
+    "t": "in",
+    "en": 5.88,
+    "fin": 6.14
+   },
+   {
+    "t": "a",
+    "en": 6.14,
+    "fin": 6.26
+   },
+   {
+    "t": "hundred",
+    "en": 6.26,
+    "fin": 6.58
+   },
+   {
+    "t": "walk",
+    "en": 6.58,
+    "fin": 6.86
+   },
+   {
+    "t": "it,",
+    "en": 6.86,
+    "fin": 7.18
+   },
+   {
+    "t": "and",
+    "en": 7.54,
+    "fin": 7.76
+   },
+   {
+    "t": "it's",
+    "en": 7.76,
+    "fin": 8.1
+   },
+   {
+    "t": "real",
+    "en": 8.1,
+    "fin": 8.34
+   },
+   {
+    "t": "Galicia.",
+    "en": 8.34,
+    "fin": 8.82
+   },
+   {
+    "t": "Small",
+    "en": 9.14,
+    "fin": 9.38
+   },
+   {
+    "t": "villages,",
+    "en": 9.38,
+    "fin": 9.84
+   },
+   {
+    "t": "local",
+    "en": 10.12,
+    "fin": 10.3
+   },
+   {
+    "t": "bars,",
+    "en": 10.3,
+    "fin": 10.7
+   },
+   {
+    "t": "no",
+    "en": 10.94,
+    "fin": 11.1
+   },
+   {
+    "t": "crowds,",
+    "en": 11.1,
+    "fin": 11.66
+   },
+   {
+    "t": "no",
+    "en": 11.92,
+    "fin": 12.06
+   },
+   {
+    "t": "queues.",
+    "en": 12.06,
+    "fin": 12.44
+   },
+   {
+    "t": "And",
+    "en": 12.96,
+    "fin": 13.06
+   },
+   {
+    "t": "because",
+    "en": 13.06,
+    "fin": 13.4
+   },
+   {
+    "t": "there",
+    "en": 13.4,
+    "fin": 13.76
+   },
+   {
+    "t": "are",
+    "en": 13.76,
+    "fin": 13.92
+   },
+   {
+    "t": "fewer",
+    "en": 13.92,
+    "fin": 14.1
+   },
+   {
+    "t": "people,",
+    "en": 14.1,
+    "fin": 14.56
+   },
+   {
+    "t": "the",
+    "en": 14.8,
+    "fin": 14.92
+   },
+   {
+    "t": "ones",
+    "en": 14.92,
+    "fin": 15.12
+   },
+   {
+    "t": "you",
+    "en": 15.12,
+    "fin": 15.28
+   },
+   {
+    "t": "meet",
+    "en": 15.28,
+    "fin": 15.44
+   },
+   {
+    "t": "along",
+    "en": 15.44,
+    "fin": 15.66
+   },
+   {
+    "t": "the",
+    "en": 15.66,
+    "fin": 15.86
+   },
+   {
+    "t": "way",
+    "en": 15.86,
+    "fin": 16.04
+   },
+   {
+    "t": "often",
+    "en": 16.04,
+    "fin": 16.54
+   },
+   {
+    "t": "become",
+    "en": 16.54,
+    "fin": 16.92
+   },
+   {
+    "t": "friends",
+    "en": 16.92,
+    "fin": 17.46
+   },
+   {
+    "t": "for",
+    "en": 17.46,
+    "fin": 17.92
+   },
+   {
+    "t": "the",
+    "en": 17.92,
+    "fin": 18.08
+   },
+   {
+    "t": "rest",
+    "en": 18.08,
+    "fin": 18.42
+   },
+   {
+    "t": "of",
+    "en": 18.42,
+    "fin": 18.62
+   },
+   {
+    "t": "the",
+    "en": 18.62,
+    "fin": 18.8
+   },
+   {
+    "t": "Camino.",
+    "en": 18.8,
+    "fin": 19.14
+   },
+   {
+    "t": "This",
+    "en": 19.52,
+    "fin": 20.08
+   },
+   {
+    "t": "route",
+    "en": 20.08,
+    "fin": 20.26
+   },
+   {
+    "t": "is",
+    "en": 20.26,
+    "fin": 20.54
+   },
+   {
+    "t": "ideal",
+    "en": 20.54,
+    "fin": 21.08
+   },
+   {
+    "t": "if",
+    "en": 21.08,
+    "fin": 21.36
+   },
+   {
+    "t": "you've",
+    "en": 21.36,
+    "fin": 21.66
+   },
+   {
+    "t": "already",
+    "en": 21.66,
+    "fin": 22.02
+   },
+   {
+    "t": "walked",
+    "en": 22.02,
+    "fin": 22.34
+   },
+   {
+    "t": "a",
+    "en": 22.34,
+    "fin": 22.56
+   },
+   {
+    "t": "Camino",
+    "en": 22.56,
+    "fin": 22.86
+   },
+   {
+    "t": "and",
+    "en": 22.86,
+    "fin": 23.36
+   },
+   {
+    "t": "want",
+    "en": 23.36,
+    "fin": 23.78
+   },
+   {
+    "t": "something",
+    "en": 23.78,
+    "fin": 24.62
+   },
+   {
+    "t": "different,",
+    "en": 24.62,
+    "fin": 25.24
+   },
+   {
+    "t": "or",
+    "en": 25.24,
+    "fin": 25.9
+   },
+   {
+    "t": "if",
+    "en": 25.9,
+    "fin": 26.04
+   },
+   {
+    "t": "you're",
+    "en": 26.04,
+    "fin": 26.4
+   },
+   {
+    "t": "a",
+    "en": 26.4,
+    "fin": 26.64
+   },
+   {
+    "t": "first-timer",
+    "en": 26.64,
+    "fin": 27.26
+   },
+   {
+    "t": "who",
+    "en": 27.26,
+    "fin": 27.62
+   },
+   {
+    "t": "prefers",
+    "en": 27.62,
+    "fin": 28.16
+   },
+   {
+    "t": "peace",
+    "en": 28.16,
+    "fin": 28.66
+   },
+   {
+    "t": "and",
+    "en": 28.66,
+    "fin": 29.08
+   },
+   {
+    "t": "quiet",
+    "en": 29.08,
+    "fin": 29.46
+   },
+   {
+    "t": "over",
+    "en": 29.46,
+    "fin": 29.8
+   },
+   {
+    "t": "crowds.",
+    "en": 29.8,
+    "fin": 30.28
+   },
+   {
+    "t": "also",
+    "en": 30.87,
+    "fin": 31.21
+   },
+   {
+    "t": "a",
+    "en": 31.21,
+    "fin": 31.61
+   },
+   {
+    "t": "lovely",
+    "en": 31.61,
+    "fin": 31.87
+   },
+   {
+    "t": "option",
+    "en": 31.87,
+    "fin": 32.29
+   },
+   {
+    "t": "for",
+    "en": 32.29,
+    "fin": 32.55
+   },
+   {
+    "t": "couples",
+    "en": 32.55,
+    "fin": 33.09
+   },
+   {
+    "t": "or",
+    "en": 33.09,
+    "fin": 33.59
+   },
+   {
+    "t": "for",
+    "en": 33.59,
+    "fin": 33.83
+   },
+   {
+    "t": "anyone",
+    "en": 33.83,
+    "fin": 34.41
+   },
+   {
+    "t": "who",
+    "en": 34.41,
+    "fin": 34.65
+   },
+   {
+    "t": "wants",
+    "en": 34.65,
+    "fin": 34.91
+   },
+   {
+    "t": "time",
+    "en": 34.91,
+    "fin": 35.45
+   },
+   {
+    "t": "to",
+    "en": 35.45,
+    "fin": 35.69
+   },
+   {
+    "t": "think.",
+    "en": 35.69,
+    "fin": 36.15
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 4.98,
+    "dur": 4.0,
+    "principal": "About 6 in 100 pilgrims",
+    "secundaria": "Quiet"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "k06-donde-dormir",
+  "titulo": [
+   "Where to sleep",
+   "on the English Way"
+  ],
+  "tituloCaja": [
+   "Where to sleep",
+   "[on the English Way]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 50.067,
+  "finVoz": 46.067,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts_s3/k06-donde-dormir.mp4",
+    "desde": 0,
+    "dur": 46.067,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 4.34,
+    "dur": 2.4,
+    "src": "s2/b/litera-albergue.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 15.03,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v100.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 26.71,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v101.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 33.4,
+    "dur": 2.36,
+    "src": "s2/b/188.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 35.76,
+    "dur": 2.4,
+    "src": "s2/b/app.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 42.05,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v183.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "So",
+    "en": 0.05,
+    "fin": 0.37
+   },
+   {
+    "t": "where",
+    "en": 0.37,
+    "fin": 0.55
+   },
+   {
+    "t": "do",
+    "en": 0.55,
+    "fin": 0.69
+   },
+   {
+    "t": "you",
+    "en": 0.69,
+    "fin": 0.85
+   },
+   {
+    "t": "sleep?",
+    "en": 0.85,
+    "fin": 1.23
+   },
+   {
+    "t": "Because",
+    "en": 1.63,
+    "fin": 1.99
+   },
+   {
+    "t": "it's",
+    "en": 1.99,
+    "fin": 2.23
+   },
+   {
+    "t": "a",
+    "en": 2.23,
+    "fin": 2.47
+   },
+   {
+    "t": "quieter",
+    "en": 2.47,
+    "fin": 2.79
+   },
+   {
+    "t": "route,",
+    "en": 2.79,
+    "fin": 3.23
+   },
+   {
+    "t": "there",
+    "en": 3.53,
+    "fin": 3.79
+   },
+   {
+    "t": "are",
+    "en": 3.79,
+    "fin": 3.99
+   },
+   {
+    "t": "fewer",
+    "en": 3.99,
+    "fin": 4.49
+   },
+   {
+    "t": "albergues,",
+    "en": 4.49,
+    "fin": 5.09
+   },
+   {
+    "t": "and",
+    "en": 5.47,
+    "fin": 6.01
+   },
+   {
+    "t": "in",
+    "en": 6.01,
+    "fin": 6.37
+   },
+   {
+    "t": "some",
+    "en": 6.37,
+    "fin": 6.65
+   },
+   {
+    "t": "villages,",
+    "en": 6.65,
+    "fin": 7.21
+   },
+   {
+    "t": "very",
+    "en": 7.73,
+    "fin": 7.95
+   },
+   {
+    "t": "few",
+    "en": 7.95,
+    "fin": 8.23
+   },
+   {
+    "t": "beds",
+    "en": 8.23,
+    "fin": 8.53
+   },
+   {
+    "t": "at",
+    "en": 8.53,
+    "fin": 8.73
+   },
+   {
+    "t": "all.",
+    "en": 8.73,
+    "fin": 8.97
+   },
+   {
+    "t": "public",
+    "en": 9.55,
+    "fin": 10.17
+   },
+   {
+    "t": "albergues",
+    "en": 10.17,
+    "fin": 10.73
+   },
+   {
+    "t": "can't",
+    "en": 10.73,
+    "fin": 11.85
+   },
+   {
+    "t": "be",
+    "en": 11.85,
+    "fin": 12.09
+   },
+   {
+    "t": "booked",
+    "en": 12.09,
+    "fin": 12.53
+   },
+   {
+    "t": "first",
+    "en": 12.53,
+    "fin": 13.17
+   },
+   {
+    "t": "come",
+    "en": 13.17,
+    "fin": 13.49
+   },
+   {
+    "t": "first",
+    "en": 13.49,
+    "fin": 13.85
+   },
+   {
+    "t": "served",
+    "en": 13.85,
+    "fin": 14.31
+   },
+   {
+    "t": "arrive",
+    "en": 14.31,
+    "fin": 14.67
+   },
+   {
+    "t": "late",
+    "en": 14.67,
+    "fin": 15.03
+   },
+   {
+    "t": "and",
+    "en": 15.03,
+    "fin": 15.57
+   },
+   {
+    "t": "the",
+    "en": 15.57,
+    "fin": 15.73
+   },
+   {
+    "t": "next",
+    "en": 15.73,
+    "fin": 15.97
+   },
+   {
+    "t": "bed",
+    "en": 15.97,
+    "fin": 16.21
+   },
+   {
+    "t": "could",
+    "en": 16.21,
+    "fin": 16.41
+   },
+   {
+    "t": "be",
+    "en": 16.41,
+    "fin": 16.65
+   },
+   {
+    "t": "many",
+    "en": 16.65,
+    "fin": 17.45
+   },
+   {
+    "t": "kilometers",
+    "en": 17.45,
+    "fin": 18.03
+   },
+   {
+    "t": "away",
+    "en": 18.03,
+    "fin": 18.71
+   },
+   {
+    "t": "if",
+    "en": 18.71,
+    "fin": 19.47
+   },
+   {
+    "t": "you'd",
+    "en": 19.47,
+    "fin": 19.69
+   },
+   {
+    "t": "rather",
+    "en": 19.69,
+    "fin": 19.89
+   },
+   {
+    "t": "not",
+    "en": 19.89,
+    "fin": 20.11
+   },
+   {
+    "t": "think",
+    "en": 20.11,
+    "fin": 20.33
+   },
+   {
+    "t": "about",
+    "en": 20.33,
+    "fin": 20.57
+   },
+   {
+    "t": "that",
+    "en": 20.57,
+    "fin": 20.93
+   },
+   {
+    "t": "book",
+    "en": 20.93,
+    "fin": 21.17
+   },
+   {
+    "t": "ahead",
+    "en": 21.17,
+    "fin": 21.55
+   },
+   {
+    "t": "a",
+    "en": 21.55,
+    "fin": 21.95
+   },
+   {
+    "t": "hotel",
+    "en": 21.95,
+    "fin": 22.41
+   },
+   {
+    "t": "or",
+    "en": 22.41,
+    "fin": 22.75
+   },
+   {
+    "t": "a",
+    "en": 22.75,
+    "fin": 22.99
+   },
+   {
+    "t": "rural",
+    "en": 22.99,
+    "fin": 23.07
+   },
+   {
+    "t": "house",
+    "en": 23.07,
+    "fin": 23.51
+   },
+   {
+    "t": "a",
+    "en": 23.51,
+    "fin": 23.86
+   },
+   {
+    "t": "private",
+    "en": 24.13,
+    "fin": 24.41
+   },
+   {
+    "t": "room",
+    "en": 24.41,
+    "fin": 24.79
+   },
+   {
+    "t": "with",
+    "en": 24.79,
+    "fin": 25.07
+   },
+   {
+    "t": "its",
+    "en": 25.07,
+    "fin": 25.23
+   },
+   {
+    "t": "own",
+    "en": 25.23,
+    "fin": 25.51
+   },
+   {
+    "t": "bathroom",
+    "en": 25.51,
+    "fin": 25.87
+   },
+   {
+    "t": "every",
+    "en": 25.87,
+    "fin": 26.31
+   },
+   {
+    "t": "night",
+    "en": 26.31,
+    "fin": 26.65
+   },
+   {
+    "t": "and",
+    "en": 26.65,
+    "fin": 27.19
+   },
+   {
+    "t": "your",
+    "en": 27.19,
+    "fin": 27.31
+   },
+   {
+    "t": "bag",
+    "en": 27.31,
+    "fin": 27.55
+   },
+   {
+    "t": "waiting",
+    "en": 27.55,
+    "fin": 27.81
+   },
+   {
+    "t": "for",
+    "en": 27.81,
+    "fin": 28.05
+   },
+   {
+    "t": "you",
+    "en": 28.05,
+    "fin": 28.17
+   },
+   {
+    "t": "when",
+    "en": 28.17,
+    "fin": 28.461
+   },
+   {
+    "t": "you",
+    "en": 28.461,
+    "fin": 28.68
+   },
+   {
+    "t": "arrive.",
+    "en": 28.68,
+    "fin": 29.19
+   },
+   {
+    "t": "That's",
+    "en": 29.35,
+    "fin": 29.83
+   },
+   {
+    "t": "what",
+    "en": 29.83,
+    "fin": 29.95
+   },
+   {
+    "t": "we",
+    "en": 29.95,
+    "fin": 30.07
+   },
+   {
+    "t": "do",
+    "en": 30.07,
+    "fin": 30.27
+   },
+   {
+    "t": "at",
+    "en": 30.27,
+    "fin": 30.45
+   },
+   {
+    "t": "Santiago",
+    "en": 30.45,
+    "fin": 30.95
+   },
+   {
+    "t": "Ways.",
+    "en": 30.95,
+    "fin": 31.39
+   },
+   {
+    "t": "We",
+    "en": 31.65,
+    "fin": 31.77
+   },
+   {
+    "t": "book",
+    "en": 31.77,
+    "fin": 32.01
+   },
+   {
+    "t": "the",
+    "en": 32.01,
+    "fin": 32.23
+   },
+   {
+    "t": "rooms,",
+    "en": 32.23,
+    "fin": 32.63
+   },
+   {
+    "t": "move",
+    "en": 33.07,
+    "fin": 33.29
+   },
+   {
+    "t": "your",
+    "en": 33.29,
+    "fin": 33.55
+   },
+   {
+    "t": "luggage",
+    "en": 33.55,
+    "fin": 33.91
+   },
+   {
+    "t": "every",
+    "en": 33.91,
+    "fin": 34.31
+   },
+   {
+    "t": "day,",
+    "en": 34.31,
+    "fin": 34.77
+   },
+   {
+    "t": "give",
+    "en": 35.03,
+    "fin": 35.53
+   },
+   {
+    "t": "you",
+    "en": 35.53,
+    "fin": 35.71
+   },
+   {
+    "t": "a",
+    "en": 35.71,
+    "fin": 35.91
+   },
+   {
+    "t": "navigation",
+    "en": 35.91,
+    "fin": 36.43
+   },
+   {
+    "t": "app",
+    "en": 36.43,
+    "fin": 36.77
+   },
+   {
+    "t": "made",
+    "en": 36.77,
+    "fin": 37.23
+   },
+   {
+    "t": "for",
+    "en": 37.23,
+    "fin": 37.53
+   },
+   {
+    "t": "your",
+    "en": 37.53,
+    "fin": 37.65
+   },
+   {
+    "t": "trip,",
+    "en": 37.65,
+    "fin": 38.03
+   },
+   {
+    "t": "and",
+    "en": 38.61,
+    "fin": 38.89
+   },
+   {
+    "t": "we're",
+    "en": 38.89,
+    "fin": 39.27
+   },
+   {
+    "t": "a",
+    "en": 39.27,
+    "fin": 39.41
+   },
+   {
+    "t": "phone",
+    "en": 39.41,
+    "fin": 39.55
+   },
+   {
+    "t": "call",
+    "en": 39.55,
+    "fin": 39.81
+   },
+   {
+    "t": "away",
+    "en": 39.81,
+    "fin": 40.13
+   },
+   {
+    "t": "24",
+    "en": 40.13,
+    "fin": 40.75
+   },
+   {
+    "t": "hours",
+    "en": 40.75,
+    "fin": 41.07
+   },
+   {
+    "t": "a",
+    "en": 41.07,
+    "fin": 41.33
+   },
+   {
+    "t": "day.",
+    "en": 41.33,
+    "fin": 41.57
+   },
+   {
+    "t": "If",
+    "en": 42.15,
+    "fin": 42.37
+   },
+   {
+    "t": "you'd",
+    "en": 42.37,
+    "fin": 42.63
+   },
+   {
+    "t": "like",
+    "en": 42.63,
+    "fin": 42.79
+   },
+   {
+    "t": "a",
+    "en": 42.79,
+    "fin": 42.95
+   },
+   {
+    "t": "hand",
+    "en": 42.95,
+    "fin": 43.13
+   },
+   {
+    "t": "planning",
+    "en": 43.13,
+    "fin": 43.43
+   },
+   {
+    "t": "your",
+    "en": 43.43,
+    "fin": 43.65
+   },
+   {
+    "t": "trip,",
+    "en": 43.65,
+    "fin": 43.93
+   },
+   {
+    "t": "the",
+    "en": 44.07,
+    "fin": 44.31
+   },
+   {
+    "t": "link",
+    "en": 44.31,
+    "fin": 44.55
+   },
+   {
+    "t": "is",
+    "en": 44.55,
+    "fin": 44.83
+   },
+   {
+    "t": "in",
+    "en": 44.83,
+    "fin": 45.01
+   },
+   {
+    "t": "the",
+    "en": 45.01,
+    "fin": 45.19
+   },
+   {
+    "t": "description.",
+    "en": 45.19,
+    "fin": 45.67
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 13.85,
+    "dur": 4.0,
+    "principal": "First come, first served",
+    "secundaria": "Public albergues"
+   },
+   {
+    "en": 21.17,
+    "dur": 4.0,
+    "principal": "Your own room and bathroom",
+    "secundaria": "Book ahead"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "k07-la-parte-dura",
+  "titulo": [
+   "The honest part",
+   "of this Camino"
+  ],
+  "tituloCaja": [
+   "The honest part",
+   "[of this Camino]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 30.267,
+  "finVoz": 26.267,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts_s3/k07-la-parte-dura.mp4",
+    "desde": 0,
+    "dur": 26.267,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 8.21,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v184.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 14.71,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v196.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 18.86,
+    "dur": 2.4,
+    "src": "s4/r/yt-mochila.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "honest",
+    "en": 0.17,
+    "fin": 0.47
+   },
+   {
+    "t": "version,",
+    "en": 0.47,
+    "fin": 0.97
+   },
+   {
+    "t": "the",
+    "en": 1.27,
+    "fin": 1.41
+   },
+   {
+    "t": "English",
+    "en": 1.41,
+    "fin": 1.71
+   },
+   {
+    "t": "way",
+    "en": 1.71,
+    "fin": 1.95
+   },
+   {
+    "t": "isn't",
+    "en": 1.95,
+    "fin": 2.47
+   },
+   {
+    "t": "a",
+    "en": 2.47,
+    "fin": 2.61
+   },
+   {
+    "t": "hard",
+    "en": 2.61,
+    "fin": 2.85
+   },
+   {
+    "t": "Camino,",
+    "en": 2.85,
+    "fin": 3.29
+   },
+   {
+    "t": "but",
+    "en": 3.39,
+    "fin": 3.53
+   },
+   {
+    "t": "some",
+    "en": 3.53,
+    "fin": 3.99
+   },
+   {
+    "t": "stages",
+    "en": 3.99,
+    "fin": 4.43
+   },
+   {
+    "t": "are",
+    "en": 4.43,
+    "fin": 4.77
+   },
+   {
+    "t": "long.",
+    "en": 4.77,
+    "fin": 5.11
+   },
+   {
+    "t": "The",
+    "en": 5.63,
+    "fin": 5.83
+   },
+   {
+    "t": "first",
+    "en": 5.83,
+    "fin": 6.03
+   },
+   {
+    "t": "day",
+    "en": 6.03,
+    "fin": 6.27
+   },
+   {
+    "t": "is",
+    "en": 6.27,
+    "fin": 6.45
+   },
+   {
+    "t": "around",
+    "en": 6.45,
+    "fin": 6.75
+   },
+   {
+    "t": "30",
+    "en": 6.75,
+    "fin": 7.39
+   },
+   {
+    "t": "kilometers,",
+    "en": 7.39,
+    "fin": 7.89
+   },
+   {
+    "t": "and",
+    "en": 8.31,
+    "fin": 8.45
+   },
+   {
+    "t": "the",
+    "en": 8.45,
+    "fin": 8.57
+   },
+   {
+    "t": "first",
+    "en": 8.57,
+    "fin": 8.77
+   },
+   {
+    "t": "hours",
+    "en": 8.77,
+    "fin": 9.05
+   },
+   {
+    "t": "out",
+    "en": 9.05,
+    "fin": 9.33
+   },
+   {
+    "t": "of",
+    "en": 9.33,
+    "fin": 9.59
+   },
+   {
+    "t": "Ferrol",
+    "en": 9.59,
+    "fin": 9.85
+   },
+   {
+    "t": "are",
+    "en": 9.85,
+    "fin": 10.17
+   },
+   {
+    "t": "urban",
+    "en": 10.17,
+    "fin": 10.63
+   },
+   {
+    "t": "and",
+    "en": 10.63,
+    "fin": 10.93
+   },
+   {
+    "t": "industrial,",
+    "en": 10.93,
+    "fin": 11.55
+   },
+   {
+    "t": "so",
+    "en": 12.13,
+    "fin": 12.35
+   },
+   {
+    "t": "split",
+    "en": 12.35,
+    "fin": 12.67
+   },
+   {
+    "t": "it",
+    "en": 12.67,
+    "fin": 12.89
+   },
+   {
+    "t": "in",
+    "en": 12.89,
+    "fin": 13.11
+   },
+   {
+    "t": "Neda",
+    "en": 13.11,
+    "fin": 13.31
+   },
+   {
+    "t": "if",
+    "en": 13.31,
+    "fin": 13.57
+   },
+   {
+    "t": "you",
+    "en": 13.57,
+    "fin": 13.75
+   },
+   {
+    "t": "need",
+    "en": 13.75,
+    "fin": 13.93
+   },
+   {
+    "t": "to.",
+    "en": 13.93,
+    "fin": 14.29
+   },
+   {
+    "t": "The",
+    "en": 14.81,
+    "fin": 15.07
+   },
+   {
+    "t": "biggest",
+    "en": 15.07,
+    "fin": 15.53
+   },
+   {
+    "t": "climb",
+    "en": 15.53,
+    "fin": 15.95
+   },
+   {
+    "t": "is",
+    "en": 15.95,
+    "fin": 16.15
+   },
+   {
+    "t": "on",
+    "en": 16.15,
+    "fin": 16.31
+   },
+   {
+    "t": "the",
+    "en": 16.31,
+    "fin": 16.39
+   },
+   {
+    "t": "way",
+    "en": 16.39,
+    "fin": 16.53
+   },
+   {
+    "t": "to",
+    "en": 16.53,
+    "fin": 16.79
+   },
+   {
+    "t": "Bruma,",
+    "en": 16.79,
+    "fin": 17.09
+   },
+   {
+    "t": "so",
+    "en": 17.33,
+    "fin": 17.43
+   },
+   {
+    "t": "start",
+    "en": 17.43,
+    "fin": 17.79
+   },
+   {
+    "t": "early",
+    "en": 17.79,
+    "fin": 18.25
+   },
+   {
+    "t": "and",
+    "en": 18.25,
+    "fin": 18.61
+   },
+   {
+    "t": "carry",
+    "en": 18.61,
+    "fin": 19.01
+   },
+   {
+    "t": "water",
+    "en": 19.01,
+    "fin": 19.39
+   },
+   {
+    "t": "and",
+    "en": 19.39,
+    "fin": 19.79
+   },
+   {
+    "t": "some",
+    "en": 19.79,
+    "fin": 19.97
+   },
+   {
+    "t": "food.",
+    "en": 19.97,
+    "fin": 20.37
+   },
+   {
+    "t": "And",
+    "en": 20.95,
+    "fin": 21.09
+   },
+   {
+    "t": "if",
+    "en": 21.09,
+    "fin": 21.19
+   },
+   {
+    "t": "those",
+    "en": 21.19,
+    "fin": 21.41
+   },
+   {
+    "t": "distances",
+    "en": 21.41,
+    "fin": 21.95
+   },
+   {
+    "t": "feel",
+    "en": 21.95,
+    "fin": 22.27
+   },
+   {
+    "t": "like",
+    "en": 22.27,
+    "fin": 22.43
+   },
+   {
+    "t": "a",
+    "en": 22.43,
+    "fin": 22.57
+   },
+   {
+    "t": "lot,",
+    "en": 22.57,
+    "fin": 22.79
+   },
+   {
+    "t": "we",
+    "en": 22.95,
+    "fin": 23.09
+   },
+   {
+    "t": "can",
+    "en": 23.09,
+    "fin": 23.31
+   },
+   {
+    "t": "split",
+    "en": 23.31,
+    "fin": 23.51
+   },
+   {
+    "t": "the",
+    "en": 23.51,
+    "fin": 23.71
+   },
+   {
+    "t": "stages",
+    "en": 23.71,
+    "fin": 24.15
+   },
+   {
+    "t": "so",
+    "en": 24.15,
+    "fin": 24.57
+   },
+   {
+    "t": "every",
+    "en": 24.57,
+    "fin": 24.95
+   },
+   {
+    "t": "day",
+    "en": 24.95,
+    "fin": 25.27
+   },
+   {
+    "t": "is",
+    "en": 25.27,
+    "fin": 25.61
+   },
+   {
+    "t": "shorter.",
+    "en": 25.61,
+    "fin": 25.93
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 6.75,
+    "dur": 4.0,
+    "principal": "Around 30 km",
+    "secundaria": "Day one"
+   },
+   {
+    "en": 15.53,
+    "dur": 4.0,
+    "principal": "On the way to Bruma",
+    "secundaria": "The biggest climb"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "k08-cuantos-dias",
+  "titulo": [
+   "How many days",
+   "do you need?"
+  ],
+  "tituloCaja": [
+   "How many days",
+   "[do you need?]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 45.0,
+  "finVoz": 41.0,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts_s3/k08-cuantos-dias.mp4",
+    "desde": 0,
+    "dur": 41.0,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 6.1,
+    "dur": 1.27,
+    "src": "s4/r/yt-sendero.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 7.32,
+    "dur": 1.6,
+    "src": "brutos/catedral-a.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 11.45,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v137.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 31.17,
+    "dur": 2.4,
+    "src": "s2/b/llegada-a-santiago.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 37.83,
+    "dur": 3.27,
+    "src": "cesar-v/Vertical/v141.mp4",
+    "desde": 0.0,
+    "velocidad": 0.829
+   }
+  ],
+  "palabras": [
+   {
+    "t": "English",
+    "en": 0.13,
+    "fin": 0.47
+   },
+   {
+    "t": "way",
+    "en": 0.47,
+    "fin": 0.71
+   },
+   {
+    "t": "is",
+    "en": 0.71,
+    "fin": 1.01
+   },
+   {
+    "t": "perfect",
+    "en": 1.01,
+    "fin": 1.55
+   },
+   {
+    "t": "if",
+    "en": 1.55,
+    "fin": 1.79
+   },
+   {
+    "t": "you",
+    "en": 1.79,
+    "fin": 1.91
+   },
+   {
+    "t": "have",
+    "en": 1.91,
+    "fin": 2.05
+   },
+   {
+    "t": "only",
+    "en": 2.05,
+    "fin": 2.43
+   },
+   {
+    "t": "one",
+    "en": 2.43,
+    "fin": 2.71
+   },
+   {
+    "t": "week.",
+    "en": 2.71,
+    "fin": 3.05
+   },
+   {
+    "t": "Plan",
+    "en": 3.33,
+    "fin": 3.41
+   },
+   {
+    "t": "for",
+    "en": 3.41,
+    "fin": 3.65
+   },
+   {
+    "t": "seven",
+    "en": 3.65,
+    "fin": 3.89
+   },
+   {
+    "t": "days",
+    "en": 3.89,
+    "fin": 4.19
+   },
+   {
+    "t": "in",
+    "en": 4.19,
+    "fin": 4.37
+   },
+   {
+    "t": "total.",
+    "en": 4.37,
+    "fin": 4.71
+   },
+   {
+    "t": "Arrive",
+    "en": 4.99,
+    "fin": 5.25
+   },
+   {
+    "t": "in",
+    "en": 5.25,
+    "fin": 5.43
+   },
+   {
+    "t": "Ferrol,",
+    "en": 5.43,
+    "fin": 5.69
+   },
+   {
+    "t": "walk",
+    "en": 6.25,
+    "fin": 6.41
+   },
+   {
+    "t": "for",
+    "en": 6.41,
+    "fin": 6.61
+   },
+   {
+    "t": "five",
+    "en": 6.61,
+    "fin": 6.83
+   },
+   {
+    "t": "days,",
+    "en": 6.83,
+    "fin": 7.21
+   },
+   {
+    "t": "and",
+    "en": 7.37,
+    "fin": 7.47
+   },
+   {
+    "t": "spend",
+    "en": 7.47,
+    "fin": 7.69
+   },
+   {
+    "t": "your",
+    "en": 7.69,
+    "fin": 7.87
+   },
+   {
+    "t": "last",
+    "en": 7.87,
+    "fin": 8.23
+   },
+   {
+    "t": "night",
+    "en": 8.23,
+    "fin": 8.57
+   },
+   {
+    "t": "in",
+    "en": 8.57,
+    "fin": 8.83
+   },
+   {
+    "t": "Santiago.",
+    "en": 8.83,
+    "fin": 9.23
+   },
+   {
+    "t": "If",
+    "en": 9.79,
+    "fin": 10.09
+   },
+   {
+    "t": "you'd",
+    "en": 10.09,
+    "fin": 10.29
+   },
+   {
+    "t": "like",
+    "en": 10.29,
+    "fin": 10.43
+   },
+   {
+    "t": "it",
+    "en": 10.43,
+    "fin": 10.57
+   },
+   {
+    "t": "more",
+    "en": 10.57,
+    "fin": 10.71
+   },
+   {
+    "t": "relaxed,",
+    "en": 10.71,
+    "fin": 11.29
+   },
+   {
+    "t": "add",
+    "en": 11.55,
+    "fin": 11.65
+   },
+   {
+    "t": "a",
+    "en": 11.65,
+    "fin": 11.79
+   },
+   {
+    "t": "night",
+    "en": 11.79,
+    "fin": 11.93
+   },
+   {
+    "t": "in",
+    "en": 11.93,
+    "fin": 12.15
+   },
+   {
+    "t": "Neda",
+    "en": 12.15,
+    "fin": 12.35
+   },
+   {
+    "t": "to",
+    "en": 12.35,
+    "fin": 12.65
+   },
+   {
+    "t": "split",
+    "en": 12.65,
+    "fin": 12.89
+   },
+   {
+    "t": "the",
+    "en": 12.89,
+    "fin": 13.13
+   },
+   {
+    "t": "first",
+    "en": 13.13,
+    "fin": 13.41
+   },
+   {
+    "t": "stage,",
+    "en": 13.41,
+    "fin": 13.93
+   },
+   {
+    "t": "or",
+    "en": 14.01,
+    "fin": 14.39
+   },
+   {
+    "t": "an",
+    "en": 14.39,
+    "fin": 14.53
+   },
+   {
+    "t": "extra",
+    "en": 14.53,
+    "fin": 14.81
+   },
+   {
+    "t": "night",
+    "en": 14.81,
+    "fin": 15.03
+   },
+   {
+    "t": "in",
+    "en": 15.03,
+    "fin": 15.19
+   },
+   {
+    "t": "Santiago,",
+    "en": 15.19,
+    "fin": 15.75
+   },
+   {
+    "t": "and",
+    "en": 15.95,
+    "fin": 16.23
+   },
+   {
+    "t": "you'll",
+    "en": 16.23,
+    "fin": 16.49
+   },
+   {
+    "t": "have",
+    "en": 16.49,
+    "fin": 16.67
+   },
+   {
+    "t": "eight",
+    "en": 16.67,
+    "fin": 16.99
+   },
+   {
+    "t": "days.",
+    "en": 16.99,
+    "fin": 17.49
+   },
+   {
+    "t": "The",
+    "en": 18.03,
+    "fin": 18.21
+   },
+   {
+    "t": "closest",
+    "en": 18.21,
+    "fin": 18.47
+   },
+   {
+    "t": "airports",
+    "en": 18.47,
+    "fin": 19.11
+   },
+   {
+    "t": "are",
+    "en": 19.11,
+    "fin": 19.77
+   },
+   {
+    "t": "A",
+    "en": 19.77,
+    "fin": 19.883
+   },
+   {
+    "t": "Coruña,",
+    "en": 19.883,
+    "fin": 20.67
+   },
+   {
+    "t": "about",
+    "en": 21.04,
+    "fin": 21.32
+   },
+   {
+    "t": "45",
+    "en": 21.32,
+    "fin": 21.88
+   },
+   {
+    "t": "minutes",
+    "en": 21.88,
+    "fin": 22.22
+   },
+   {
+    "t": "from",
+    "en": 22.22,
+    "fin": 22.5
+   },
+   {
+    "t": "Ferrol,",
+    "en": 22.5,
+    "fin": 22.96
+   },
+   {
+    "t": "and",
+    "en": 23.26,
+    "fin": 23.52
+   },
+   {
+    "t": "Santiago,",
+    "en": 23.52,
+    "fin": 24.18
+   },
+   {
+    "t": "just",
+    "en": 24.46,
+    "fin": 24.84
+   },
+   {
+    "t": "over",
+    "en": 24.84,
+    "fin": 25.14
+   },
+   {
+    "t": "an",
+    "en": 25.14,
+    "fin": 25.4
+   },
+   {
+    "t": "hour",
+    "en": 25.4,
+    "fin": 25.62
+   },
+   {
+    "t": "away.",
+    "en": 25.62,
+    "fin": 26.06
+   },
+   {
+    "t": "The",
+    "en": 26.06,
+    "fin": 26.94
+   },
+   {
+    "t": "nice",
+    "en": 26.94,
+    "fin": 27.14
+   },
+   {
+    "t": "thing",
+    "en": 27.14,
+    "fin": 27.46
+   },
+   {
+    "t": "is",
+    "en": 27.46,
+    "fin": 27.7
+   },
+   {
+    "t": "that",
+    "en": 27.7,
+    "fin": 27.86
+   },
+   {
+    "t": "you",
+    "en": 27.86,
+    "fin": 28.0
+   },
+   {
+    "t": "just",
+    "en": 28.0,
+    "fin": 28.32
+   },
+   {
+    "t": "finished",
+    "en": 28.32,
+    "fin": 28.82
+   },
+   {
+    "t": "just",
+    "en": 28.82,
+    "fin": 29.2
+   },
+   {
+    "t": "20",
+    "en": 29.2,
+    "fin": 29.54
+   },
+   {
+    "t": "minutes",
+    "en": 29.54,
+    "fin": 29.78
+   },
+   {
+    "t": "from",
+    "en": 29.78,
+    "fin": 30.06
+   },
+   {
+    "t": "Santiago",
+    "en": 30.06,
+    "fin": 30.56
+   },
+   {
+    "t": "Airport,",
+    "en": 30.56,
+    "fin": 30.98
+   },
+   {
+    "t": "so",
+    "en": 31.12,
+    "fin": 31.32
+   },
+   {
+    "t": "going",
+    "en": 31.32,
+    "fin": 31.52
+   },
+   {
+    "t": "home",
+    "en": 31.52,
+    "fin": 31.82
+   },
+   {
+    "t": "is",
+    "en": 31.82,
+    "fin": 32.32
+   },
+   {
+    "t": "easy.",
+    "en": 32.32,
+    "fin": 32.78
+   },
+   {
+    "t": "And",
+    "en": 33.11,
+    "fin": 33.17
+   },
+   {
+    "t": "if",
+    "en": 33.17,
+    "fin": 33.35
+   },
+   {
+    "t": "you",
+    "en": 33.35,
+    "fin": 33.53
+   },
+   {
+    "t": "want,",
+    "en": 33.53,
+    "fin": 33.83
+   },
+   {
+    "t": "we",
+    "en": 34.03,
+    "fin": 34.13
+   },
+   {
+    "t": "can",
+    "en": 34.13,
+    "fin": 34.37
+   },
+   {
+    "t": "organize",
+    "en": 34.37,
+    "fin": 34.75
+   },
+   {
+    "t": "a",
+    "en": 34.75,
+    "fin": 35.13
+   },
+   {
+    "t": "private",
+    "en": 35.13,
+    "fin": 35.41
+   },
+   {
+    "t": "transfer",
+    "en": 35.41,
+    "fin": 35.93
+   },
+   {
+    "t": "from",
+    "en": 35.93,
+    "fin": 36.27
+   },
+   {
+    "t": "Santiago",
+    "en": 36.27,
+    "fin": 36.87
+   },
+   {
+    "t": "to",
+    "en": 36.87,
+    "fin": 37.15
+   },
+   {
+    "t": "Ferrol,",
+    "en": 37.15,
+    "fin": 37.45
+   },
+   {
+    "t": "so",
+    "en": 37.93,
+    "fin": 38.41
+   },
+   {
+    "t": "you",
+    "en": 38.41,
+    "fin": 38.71
+   },
+   {
+    "t": "can",
+    "en": 38.71,
+    "fin": 38.89
+   },
+   {
+    "t": "start",
+    "en": 38.89,
+    "fin": 39.07
+   },
+   {
+    "t": "the",
+    "en": 39.07,
+    "fin": 39.25
+   },
+   {
+    "t": "Camino",
+    "en": 39.25,
+    "fin": 39.61
+   },
+   {
+    "t": "relaxed.",
+    "en": 39.61,
+    "fin": 40.51
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 3.8,
+    "dur": 4.0,
+    "principal": "7 days: 5 of walking",
+    "secundaria": "In total"
+   },
+   {
+    "en": 21.32,
+    "dur": 4.0,
+    "principal": "A Coruña and Santiago",
+    "secundaria": "Closest airports"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "k09-que-llevar",
+  "titulo": [
+   "What to pack",
+   "and when to go"
+  ],
+  "tituloCaja": [
+   "What to pack",
+   "[and when to go]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 39.267,
+  "finVoz": 35.267,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts_s3/k09-que-llevar.mp4",
+    "desde": 0,
+    "dur": 35.267,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 8.53,
+    "dur": 2.4,
+    "src": "s2/b/atando-botas.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 14.29,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v107.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 16.48,
+    "dur": 2.4,
+    "src": "s2/b/chciha-poneidno-mochila-con-logo-snatiagoways.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 22.36,
+    "dur": 1.57,
+    "src": "brutos/campo-flores.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 27.77,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/112.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 31.98,
+    "dur": 3.39,
+    "src": "s2/b/fuego.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Basic",
+    "en": 0.05,
+    "fin": 0.48
+   },
+   {
+    "t": "preparation",
+    "en": 0.48,
+    "fin": 0.92
+   },
+   {
+    "t": "is",
+    "en": 0.92,
+    "fin": 1.26
+   },
+   {
+    "t": "enough.",
+    "en": 1.26,
+    "fin": 1.62
+   },
+   {
+    "t": "Walk",
+    "en": 1.92,
+    "fin": 2.12
+   },
+   {
+    "t": "regularly",
+    "en": 2.12,
+    "fin": 2.82
+   },
+   {
+    "t": "before",
+    "en": 2.82,
+    "fin": 3.3
+   },
+   {
+    "t": "your",
+    "en": 3.3,
+    "fin": 3.56
+   },
+   {
+    "t": "trip.",
+    "en": 3.56,
+    "fin": 3.8
+   },
+   {
+    "t": "Because",
+    "en": 4.22,
+    "fin": 4.32
+   },
+   {
+    "t": "some",
+    "en": 4.32,
+    "fin": 4.48
+   },
+   {
+    "t": "stages",
+    "en": 4.48,
+    "fin": 4.8
+   },
+   {
+    "t": "here",
+    "en": 4.8,
+    "fin": 5.16
+   },
+   {
+    "t": "are",
+    "en": 5.16,
+    "fin": 5.48
+   },
+   {
+    "t": "long,",
+    "en": 5.48,
+    "fin": 5.82
+   },
+   {
+    "t": "your",
+    "en": 6.0,
+    "fin": 6.24
+   },
+   {
+    "t": "shoes",
+    "en": 6.24,
+    "fin": 6.6
+   },
+   {
+    "t": "do",
+    "en": 6.6,
+    "fin": 6.94
+   },
+   {
+    "t": "matter",
+    "en": 6.94,
+    "fin": 7.3
+   },
+   {
+    "t": "even",
+    "en": 7.3,
+    "fin": 7.64
+   },
+   {
+    "t": "more.",
+    "en": 7.64,
+    "fin": 7.98
+   },
+   {
+    "t": "Wear",
+    "en": 7.98,
+    "fin": 8.68
+   },
+   {
+    "t": "trail",
+    "en": 8.68,
+    "fin": 9.04
+   },
+   {
+    "t": "shoes",
+    "en": 9.04,
+    "fin": 9.48
+   },
+   {
+    "t": "you've",
+    "en": 9.48,
+    "fin": 9.78
+   },
+   {
+    "t": "already",
+    "en": 9.78,
+    "fin": 10.14
+   },
+   {
+    "t": "broken",
+    "en": 10.14,
+    "fin": 10.48
+   },
+   {
+    "t": "in,",
+    "en": 10.48,
+    "fin": 10.9
+   },
+   {
+    "t": "bring",
+    "en": 10.98,
+    "fin": 11.2
+   },
+   {
+    "t": "good",
+    "en": 11.2,
+    "fin": 11.52
+   },
+   {
+    "t": "walking",
+    "en": 11.52,
+    "fin": 11.92
+   },
+   {
+    "t": "socks,",
+    "en": 11.92,
+    "fin": 12.34
+   },
+   {
+    "t": "and",
+    "en": 12.5,
+    "fin": 12.72
+   },
+   {
+    "t": "don't",
+    "en": 12.72,
+    "fin": 12.98
+   },
+   {
+    "t": "forget",
+    "en": 12.98,
+    "fin": 13.22
+   },
+   {
+    "t": "the",
+    "en": 13.22,
+    "fin": 13.48
+   },
+   {
+    "t": "rain",
+    "en": 13.48,
+    "fin": 13.7
+   },
+   {
+    "t": "jacket.",
+    "en": 13.7,
+    "fin": 14.12
+   },
+   {
+    "t": "This",
+    "en": 14.39,
+    "fin": 14.55
+   },
+   {
+    "t": "is",
+    "en": 14.55,
+    "fin": 14.77
+   },
+   {
+    "t": "Galicia",
+    "en": 14.77,
+    "fin": 15.09
+   },
+   {
+    "t": "after",
+    "en": 15.09,
+    "fin": 15.47
+   },
+   {
+    "t": "all.",
+    "en": 15.47,
+    "fin": 15.73
+   },
+   {
+    "t": "A",
+    "en": 15.85,
+    "fin": 16.05
+   },
+   {
+    "t": "small",
+    "en": 16.05,
+    "fin": 16.41
+   },
+   {
+    "t": "day",
+    "en": 16.41,
+    "fin": 16.63
+   },
+   {
+    "t": "pack,",
+    "en": 16.63,
+    "fin": 16.95
+   },
+   {
+    "t": "water,",
+    "en": 17.27,
+    "fin": 17.67
+   },
+   {
+    "t": "and",
+    "en": 17.81,
+    "fin": 17.95
+   },
+   {
+    "t": "a",
+    "en": 17.95,
+    "fin": 18.05
+   },
+   {
+    "t": "snack,",
+    "en": 18.05,
+    "fin": 18.41
+   },
+   {
+    "t": "and",
+    "en": 18.47,
+    "fin": 18.77
+   },
+   {
+    "t": "you're",
+    "en": 18.77,
+    "fin": 18.99
+   },
+   {
+    "t": "ready!",
+    "en": 18.99,
+    "fin": 19.25
+   },
+   {
+    "t": "You",
+    "en": 19.65,
+    "fin": 19.93
+   },
+   {
+    "t": "can",
+    "en": 19.93,
+    "fin": 20.77
+   },
+   {
+    "t": "walk",
+    "en": 20.77,
+    "fin": 20.99
+   },
+   {
+    "t": "it",
+    "en": 20.99,
+    "fin": 21.21
+   },
+   {
+    "t": "all",
+    "en": 21.21,
+    "fin": 21.57
+   },
+   {
+    "t": "year",
+    "en": 21.57,
+    "fin": 21.85
+   },
+   {
+    "t": "round.",
+    "en": 21.85,
+    "fin": 22.19
+   },
+   {
+    "t": "Spring",
+    "en": 22.51,
+    "fin": 22.65
+   },
+   {
+    "t": "and",
+    "en": 22.65,
+    "fin": 22.87
+   },
+   {
+    "t": "autumn",
+    "en": 22.87,
+    "fin": 23.07
+   },
+   {
+    "t": "are",
+    "en": 23.07,
+    "fin": 23.37
+   },
+   {
+    "t": "the",
+    "en": 23.37,
+    "fin": 23.53
+   },
+   {
+    "t": "most",
+    "en": 23.53,
+    "fin": 23.93
+   },
+   {
+    "t": "comfortable",
+    "en": 23.93,
+    "fin": 24.45
+   },
+   {
+    "t": "with",
+    "en": 24.45,
+    "fin": 24.85
+   },
+   {
+    "t": "mild",
+    "en": 24.85,
+    "fin": 25.35
+   },
+   {
+    "t": "temperatures",
+    "en": 25.35,
+    "fin": 25.99
+   },
+   {
+    "t": "and",
+    "en": 25.99,
+    "fin": 26.51
+   },
+   {
+    "t": "green",
+    "en": 26.51,
+    "fin": 26.93
+   },
+   {
+    "t": "landscapes.",
+    "en": 26.93,
+    "fin": 27.59
+   },
+   {
+    "t": "Summer",
+    "en": 27.87,
+    "fin": 27.99
+   },
+   {
+    "t": "is",
+    "en": 27.99,
+    "fin": 28.25
+   },
+   {
+    "t": "warm",
+    "en": 28.25,
+    "fin": 28.67
+   },
+   {
+    "t": "but",
+    "en": 28.67,
+    "fin": 28.85
+   },
+   {
+    "t": "still",
+    "en": 28.85,
+    "fin": 29.13
+   },
+   {
+    "t": "quiet",
+    "en": 29.13,
+    "fin": 29.79
+   },
+   {
+    "t": "compared",
+    "en": 29.79,
+    "fin": 30.37
+   },
+   {
+    "t": "to",
+    "en": 30.37,
+    "fin": 30.65
+   },
+   {
+    "t": "the",
+    "en": 30.65,
+    "fin": 30.83
+   },
+   {
+    "t": "other",
+    "en": 30.83,
+    "fin": 30.97
+   },
+   {
+    "t": "routes.",
+    "en": 30.97,
+    "fin": 31.33
+   },
+   {
+    "t": "In",
+    "en": 31.33,
+    "fin": 32.13
+   },
+   {
+    "t": "winter,",
+    "en": 32.13,
+    "fin": 32.39
+   },
+   {
+    "t": "expect",
+    "en": 32.55,
+    "fin": 32.85
+   },
+   {
+    "t": "some",
+    "en": 32.85,
+    "fin": 33.11
+   },
+   {
+    "t": "rain",
+    "en": 33.11,
+    "fin": 33.59
+   },
+   {
+    "t": "and",
+    "en": 33.59,
+    "fin": 33.93
+   },
+   {
+    "t": "a",
+    "en": 33.93,
+    "fin": 34.25
+   },
+   {
+    "t": "lot",
+    "en": 34.25,
+    "fin": 34.43
+   },
+   {
+    "t": "of",
+    "en": 34.43,
+    "fin": 34.69
+   },
+   {
+    "t": "peace.",
+    "en": 34.69,
+    "fin": 35.03
+   }
+  ],
+  "cartelas": [],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "k10-comida-y-consejos",
+  "titulo": [
+   "Food and tips",
+   "for Galicia"
+  ],
+  "tituloCaja": [
+   "Food and tips",
+   "[for Galicia]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 36.433,
+  "finVoz": 32.433,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts_s3/k10-comida-y-consejos.mp4",
+    "desde": 0,
+    "dur": 32.433,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 4.67,
+    "dur": 2.0,
+    "src": "s2/b/caldo-gallego.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 12.97,
+    "dur": 2.0,
+    "src": "s2/b/pan.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "As",
+    "en": 0.12,
+    "fin": 0.18
+   },
+   {
+    "t": "for",
+    "en": 0.18,
+    "fin": 0.42
+   },
+   {
+    "t": "food,",
+    "en": 0.42,
+    "fin": 0.74
+   },
+   {
+    "t": "the",
+    "en": 1.1,
+    "fin": 1.1
+   },
+   {
+    "t": "tortilla",
+    "en": 1.1,
+    "fin": 1.66
+   },
+   {
+    "t": "in",
+    "en": 1.66,
+    "fin": 1.88
+   },
+   {
+    "t": "Betanzos,",
+    "en": 2.32,
+    "fin": 4.12
+   },
+   {
+    "t": "Galician",
+    "en": 4.42,
+    "fin": 4.82
+   },
+   {
+    "t": "soup,",
+    "en": 4.82,
+    "fin": 5.12
+   },
+   {
+    "t": "octopus,",
+    "en": 5.34,
+    "fin": 5.84
+   },
+   {
+    "t": "local",
+    "en": 6.1,
+    "fin": 6.3
+   },
+   {
+    "t": "cheese,",
+    "en": 6.3,
+    "fin": 6.76
+   },
+   {
+    "t": "and",
+    "en": 7.14,
+    "fin": 7.34
+   },
+   {
+    "t": "of",
+    "en": 7.34,
+    "fin": 7.48
+   },
+   {
+    "t": "course",
+    "en": 7.48,
+    "fin": 7.72
+   },
+   {
+    "t": "a",
+    "en": 7.72,
+    "fin": 8.06
+   },
+   {
+    "t": "slice",
+    "en": 8.06,
+    "fin": 8.36
+   },
+   {
+    "t": "of",
+    "en": 8.36,
+    "fin": 8.72
+   },
+   {
+    "t": "tarta",
+    "en": 8.72,
+    "fin": 9.1
+   },
+   {
+    "t": "de",
+    "en": 9.1,
+    "fin": 9.28
+   },
+   {
+    "t": "Santiago",
+    "en": 9.28,
+    "fin": 9.68
+   },
+   {
+    "t": "when",
+    "en": 9.68,
+    "fin": 10.06
+   },
+   {
+    "t": "you",
+    "en": 10.06,
+    "fin": 10.18
+   },
+   {
+    "t": "arrive.",
+    "en": 10.18,
+    "fin": 10.6
+   },
+   {
+    "t": "In",
+    "en": 11.16,
+    "fin": 11.34
+   },
+   {
+    "t": "the",
+    "en": 11.34,
+    "fin": 11.46
+   },
+   {
+    "t": "villages,",
+    "en": 11.46,
+    "fin": 11.82
+   },
+   {
+    "t": "ask",
+    "en": 12.24,
+    "fin": 12.52
+   },
+   {
+    "t": "for",
+    "en": 12.52,
+    "fin": 12.72
+   },
+   {
+    "t": "the",
+    "en": 12.72,
+    "fin": 12.86
+   },
+   {
+    "t": "pilgrim's",
+    "en": 12.86,
+    "fin": 13.12
+   },
+   {
+    "t": "menu.",
+    "en": 13.12,
+    "fin": 13.58
+   },
+   {
+    "t": "Simple,",
+    "en": 13.98,
+    "fin": 14.28
+   },
+   {
+    "t": "homemade,",
+    "en": 14.58,
+    "fin": 14.92
+   },
+   {
+    "t": "and",
+    "en": 15.18,
+    "fin": 15.3
+   },
+   {
+    "t": "a",
+    "en": 15.3,
+    "fin": 15.46
+   },
+   {
+    "t": "great",
+    "en": 15.46,
+    "fin": 15.8
+   },
+   {
+    "t": "value.",
+    "en": 15.8,
+    "fin": 16.28
+   },
+   {
+    "t": "In",
+    "en": 16.65,
+    "fin": 16.87
+   },
+   {
+    "t": "Galicia,",
+    "en": 16.87,
+    "fin": 17.25
+   },
+   {
+    "t": "lunch",
+    "en": 17.57,
+    "fin": 17.73
+   },
+   {
+    "t": "is",
+    "en": 17.73,
+    "fin": 17.95
+   },
+   {
+    "t": "usually",
+    "en": 17.95,
+    "fin": 18.33
+   },
+   {
+    "t": "from",
+    "en": 18.33,
+    "fin": 18.93
+   },
+   {
+    "t": "1",
+    "en": 18.93,
+    "fin": 19.17
+   },
+   {
+    "t": "to",
+    "en": 19.17,
+    "fin": 19.27
+   },
+   {
+    "t": "4",
+    "en": 19.27,
+    "fin": 19.65
+   },
+   {
+    "t": "and",
+    "en": 19.65,
+    "fin": 19.99
+   },
+   {
+    "t": "dinner",
+    "en": 19.99,
+    "fin": 20.37
+   },
+   {
+    "t": "rarely",
+    "en": 20.37,
+    "fin": 21.09
+   },
+   {
+    "t": "before",
+    "en": 21.09,
+    "fin": 21.51
+   },
+   {
+    "t": "8",
+    "en": 21.51,
+    "fin": 21.81
+   },
+   {
+    "t": "or",
+    "en": 21.81,
+    "fin": 21.97
+   },
+   {
+    "t": "9.",
+    "en": 21.97,
+    "fin": 22.33
+   },
+   {
+    "t": "In",
+    "en": 22.43,
+    "fin": 22.77
+   },
+   {
+    "t": "an",
+    "en": 22.77,
+    "fin": 22.97
+   },
+   {
+    "t": "emergency,",
+    "en": 22.97,
+    "fin": 23.59
+   },
+   {
+    "t": "the",
+    "en": 24.05,
+    "fin": 24.17
+   },
+   {
+    "t": "number",
+    "en": 24.17,
+    "fin": 24.47
+   },
+   {
+    "t": "in",
+    "en": 24.47,
+    "fin": 24.75
+   },
+   {
+    "t": "Spain",
+    "en": 24.75,
+    "fin": 24.97
+   },
+   {
+    "t": "is",
+    "en": 24.97,
+    "fin": 25.49
+   },
+   {
+    "t": "112,",
+    "en": 25.49,
+    "fin": 26.17
+   },
+   {
+    "t": "and",
+    "en": 26.69,
+    "fin": 27.11
+   },
+   {
+    "t": "check",
+    "en": 27.11,
+    "fin": 27.33
+   },
+   {
+    "t": "the",
+    "en": 27.33,
+    "fin": 27.53
+   },
+   {
+    "t": "weather",
+    "en": 27.53,
+    "fin": 27.69
+   },
+   {
+    "t": "forecast",
+    "en": 27.69,
+    "fin": 28.17
+   },
+   {
+    "t": "before",
+    "en": 28.17,
+    "fin": 28.57
+   },
+   {
+    "t": "each",
+    "en": 28.57,
+    "fin": 28.93
+   },
+   {
+    "t": "stage.",
+    "en": 28.93,
+    "fin": 29.45
+   },
+   {
+    "t": "in",
+    "en": 29.45,
+    "fin": 30.03
+   },
+   {
+    "t": "Galicia,",
+    "en": 30.03,
+    "fin": 30.43
+   },
+   {
+    "t": "it",
+    "en": 30.97,
+    "fin": 31.09
+   },
+   {
+    "t": "can",
+    "en": 31.09,
+    "fin": 31.29
+   },
+   {
+    "t": "change",
+    "en": 31.29,
+    "fin": 31.59
+   },
+   {
+    "t": "quickly.",
+    "en": 31.59,
+    "fin": 32.03
+   }
+  ],
+  "cartelas": [
+   {
+    "en": 25.49,
+    "dur": 3.5,
+    "principal": "112 in Spain",
+    "secundaria": "Emergencies"
+   }
+  ],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ },
+ {
+  "id": "k11-preguntas",
+  "titulo": [
+   "5 questions",
+   "about this Camino"
+  ],
+  "tituloCaja": [
+   "5 questions",
+   "[about this Camino]"
+  ],
+  "tituloCentrado": true,
+  "duracion": 41.067,
+  "finVoz": 37.067,
+  "ctaFinal": 4.0,
+  "ctaYoutube": "@santiagoways-EN",
+  "subtitulosSinBorde": true,
+  "planos": [
+   {
+    "src": "hshorts_s3/k11-preguntas.mp4",
+    "desde": 0,
+    "dur": 37.067,
+    "en": 0.0,
+    "zoom": 1.0
+   }
+  ],
+  "recursos": [
+   {
+    "en": 7.25,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v46.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 11.08,
+    "dur": 1.63,
+    "src": "s2/b/plaza-peregrinos.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 17.65,
+    "dur": 2.14,
+    "src": "cesar-v/Vertical/v47.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 24.4,
+    "dur": 2.4,
+    "src": "s2/b/pareja-mayor-mojon.mp4",
+    "desde": 0.0
+   },
+   {
+    "en": 29.61,
+    "dur": 2.4,
+    "src": "cesar-v/Vertical/v48.mp4",
+    "desde": 0.0
+   }
+  ],
+  "palabras": [
+   {
+    "t": "Can",
+    "en": 0.1,
+    "fin": 0.12
+   },
+   {
+    "t": "I",
+    "en": 0.12,
+    "fin": 0.24
+   },
+   {
+    "t": "do",
+    "en": 0.24,
+    "fin": 0.38
+   },
+   {
+    "t": "it",
+    "en": 0.38,
+    "fin": 0.52
+   },
+   {
+    "t": "in",
+    "en": 0.52,
+    "fin": 0.66
+   },
+   {
+    "t": "a",
+    "en": 0.66,
+    "fin": 0.78
+   },
+   {
+    "t": "week?",
+    "en": 0.78,
+    "fin": 0.96
+   },
+   {
+    "t": "Yes,",
+    "en": 1.24,
+    "fin": 1.42
+   },
+   {
+    "t": "that's",
+    "en": 1.5,
+    "fin": 2.18
+   },
+   {
+    "t": "exactly",
+    "en": 2.18,
+    "fin": 2.74
+   },
+   {
+    "t": "why",
+    "en": 2.74,
+    "fin": 2.96
+   },
+   {
+    "t": "so",
+    "en": 2.96,
+    "fin": 3.14
+   },
+   {
+    "t": "many",
+    "en": 3.14,
+    "fin": 3.36
+   },
+   {
+    "t": "people",
+    "en": 3.36,
+    "fin": 3.6
+   },
+   {
+    "t": "choose",
+    "en": 3.6,
+    "fin": 3.9
+   },
+   {
+    "t": "it.",
+    "en": 3.9,
+    "fin": 4.24
+   },
+   {
+    "t": "Is",
+    "en": 4.73,
+    "fin": 4.75
+   },
+   {
+    "t": "it",
+    "en": 4.75,
+    "fin": 5.57
+   },
+   {
+    "t": "too",
+    "en": 5.57,
+    "fin": 5.77
+   },
+   {
+    "t": "quiet",
+    "en": 5.77,
+    "fin": 6.17
+   },
+   {
+    "t": "to",
+    "en": 6.17,
+    "fin": 6.47
+   },
+   {
+    "t": "walk",
+    "en": 6.47,
+    "fin": 6.61
+   },
+   {
+    "t": "alone?",
+    "en": 6.61,
+    "fin": 7.01
+   },
+   {
+    "t": "It's",
+    "en": 7.35,
+    "fin": 7.63
+   },
+   {
+    "t": "quiet",
+    "en": 7.63,
+    "fin": 7.93
+   },
+   {
+    "t": "but",
+    "en": 7.93,
+    "fin": 8.17
+   },
+   {
+    "t": "never",
+    "en": 8.17,
+    "fin": 8.33
+   },
+   {
+    "t": "empty.",
+    "en": 8.33,
+    "fin": 8.75
+   },
+   {
+    "t": "You'll",
+    "en": 8.99,
+    "fin": 9.11
+   },
+   {
+    "t": "meet",
+    "en": 9.11,
+    "fin": 9.23
+   },
+   {
+    "t": "other",
+    "en": 9.23,
+    "fin": 9.53
+   },
+   {
+    "t": "pilgrims",
+    "en": 9.53,
+    "fin": 9.91
+   },
+   {
+    "t": "most",
+    "en": 9.91,
+    "fin": 10.51
+   },
+   {
+    "t": "days",
+    "en": 10.51,
+    "fin": 10.93
+   },
+   {
+    "t": "and",
+    "en": 10.93,
+    "fin": 11.23
+   },
+   {
+    "t": "locals",
+    "en": 11.23,
+    "fin": 11.47
+   },
+   {
+    "t": "are",
+    "en": 11.47,
+    "fin": 11.79
+   },
+   {
+    "t": "very",
+    "en": 11.79,
+    "fin": 12.07
+   },
+   {
+    "t": "welcoming.",
+    "en": 12.07,
+    "fin": 12.53
+   },
+   {
+    "t": "Do",
+    "en": 12.87,
+    "fin": 12.97
+   },
+   {
+    "t": "I",
+    "en": 12.97,
+    "fin": 13.11
+   },
+   {
+    "t": "need",
+    "en": 13.11,
+    "fin": 13.23
+   },
+   {
+    "t": "to",
+    "en": 13.23,
+    "fin": 13.43
+   },
+   {
+    "t": "speak",
+    "en": 13.43,
+    "fin": 13.61
+   },
+   {
+    "t": "Spanish?",
+    "en": 13.61,
+    "fin": 14.03
+   },
+   {
+    "t": "No,",
+    "en": 14.45,
+    "fin": 14.71
+   },
+   {
+    "t": "but",
+    "en": 14.83,
+    "fin": 14.93
+   },
+   {
+    "t": "a",
+    "en": 14.93,
+    "fin": 15.09
+   },
+   {
+    "t": "smile",
+    "en": 15.09,
+    "fin": 15.39
+   },
+   {
+    "t": "and",
+    "en": 15.39,
+    "fin": 15.57
+   },
+   {
+    "t": "a",
+    "en": 15.57,
+    "fin": 15.73
+   },
+   {
+    "t": "gracias",
+    "en": 15.73,
+    "fin": 16.29
+   },
+   {
+    "t": "always",
+    "en": 16.29,
+    "fin": 16.93
+   },
+   {
+    "t": "help,",
+    "en": 16.93,
+    "fin": 17.35
+   },
+   {
+    "t": "especially",
+    "en": 17.75,
+    "fin": 18.23
+   },
+   {
+    "t": "in",
+    "en": 18.23,
+    "fin": 18.53
+   },
+   {
+    "t": "small",
+    "en": 18.53,
+    "fin": 18.77
+   },
+   {
+    "t": "villages.",
+    "en": 18.77,
+    "fin": 19.31
+   },
+   {
+    "t": "Will",
+    "en": 19.59,
+    "fin": 19.71
+   },
+   {
+    "t": "I",
+    "en": 19.71,
+    "fin": 19.77
+   },
+   {
+    "t": "get",
+    "en": 19.77,
+    "fin": 19.91
+   },
+   {
+    "t": "lost?",
+    "en": 19.91,
+    "fin": 20.25
+   },
+   {
+    "t": "Very",
+    "en": 20.75,
+    "fin": 21.11
+   },
+   {
+    "t": "unlikely.",
+    "en": 21.11,
+    "fin": 21.73
+   },
+   {
+    "t": "It's",
+    "en": 21.91,
+    "fin": 22.15
+   },
+   {
+    "t": "signposted",
+    "en": 22.15,
+    "fin": 22.63
+   },
+   {
+    "t": "with",
+    "en": 22.63,
+    "fin": 22.99
+   },
+   {
+    "t": "yellow",
+    "en": 22.99,
+    "fin": 23.31
+   },
+   {
+    "t": "arrows",
+    "en": 23.31,
+    "fin": 23.75
+   },
+   {
+    "t": "and",
+    "en": 23.75,
+    "fin": 24.27
+   },
+   {
+    "t": "stone",
+    "en": 24.27,
+    "fin": 24.55
+   },
+   {
+    "t": "markers",
+    "en": 24.55,
+    "fin": 24.91
+   },
+   {
+    "t": "with",
+    "en": 24.91,
+    "fin": 25.19
+   },
+   {
+    "t": "a",
+    "en": 25.19,
+    "fin": 25.35
+   },
+   {
+    "t": "scallop",
+    "en": 25.35,
+    "fin": 25.69
+   },
+   {
+    "t": "shell",
+    "en": 25.69,
+    "fin": 25.97
+   },
+   {
+    "t": "all",
+    "en": 25.97,
+    "fin": 26.35
+   },
+   {
+    "t": "the",
+    "en": 26.35,
+    "fin": 26.49
+   },
+   {
+    "t": "way",
+    "en": 26.49,
+    "fin": 26.63
+   },
+   {
+    "t": "to",
+    "en": 26.63,
+    "fin": 26.79
+   },
+   {
+    "t": "Santiago.",
+    "en": 26.79,
+    "fin": 27.21
+   },
+   {
+    "t": "Can",
+    "en": 27.73,
+    "fin": 27.89
+   },
+   {
+    "t": "someone",
+    "en": 27.89,
+    "fin": 28.21
+   },
+   {
+    "t": "plan",
+    "en": 28.21,
+    "fin": 28.51
+   },
+   {
+    "t": "it",
+    "en": 28.51,
+    "fin": 28.69
+   },
+   {
+    "t": "all",
+    "en": 28.69,
+    "fin": 28.93
+   },
+   {
+    "t": "for",
+    "en": 28.93,
+    "fin": 29.21
+   },
+   {
+    "t": "me?",
+    "en": 29.21,
+    "fin": 29.47
+   },
+   {
+    "t": "Yes,",
+    "en": 29.71,
+    "fin": 30.15
+   },
+   {
+    "t": "that's",
+    "en": 30.27,
+    "fin": 30.79
+   },
+   {
+    "t": "what",
+    "en": 30.79,
+    "fin": 30.93
+   },
+   {
+    "t": "we",
+    "en": 30.93,
+    "fin": 31.09
+   },
+   {
+    "t": "do.",
+    "en": 31.09,
+    "fin": 31.43
+   },
+   {
+    "t": "Rooms,",
+    "en": 31.81,
+    "fin": 32.11
+   },
+   {
+    "t": "luggage,",
+    "en": 32.47,
+    "fin": 32.61
+   },
+   {
+    "t": "and",
+    "en": 32.93,
+    "fin": 33.15
+   },
+   {
+    "t": "support",
+    "en": 33.15,
+    "fin": 33.67
+   },
+   {
+    "t": "every",
+    "en": 33.67,
+    "fin": 34.17
+   },
+   {
+    "t": "day.",
+    "en": 34.17,
+    "fin": 34.53
+   },
+   {
+    "t": "The",
+    "en": 34.91,
+    "fin": 35.15
+   },
+   {
+    "t": "link",
+    "en": 35.15,
+    "fin": 35.37
+   },
+   {
+    "t": "is",
+    "en": 35.37,
+    "fin": 35.69
+   },
+   {
+    "t": "in",
+    "en": 35.69,
+    "fin": 35.89
+   },
+   {
+    "t": "the",
+    "en": 35.89,
+    "fin": 36.07
+   },
+   {
+    "t": "description.",
+    "en": 36.07,
+    "fin": 36.49
+   }
+  ],
+  "cartelas": [],
+  "musica": {
+   "src": "musica/chill_Backbay_Lounge.mp3",
+   "vol": 0
+  },
+  "sinCierre": true,
+  "cartelasTop": 230
+ }
+]
