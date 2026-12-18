@@ -31,7 +31,7 @@ SHORTS = {
         tramos=[("the french way is the most famous", "perfect for a first camino", 128)],
         titulo=["The French Way:", "[where to start]"],
         cartelas=[("763", 4.0, "From Saint-Jean", "Around 763 km, a month"), ("111", 4.0, "From Sarria", "Around 111 km, a week")],
-        recursos=[("bugou", R + "yt-burgos", 2.4), ("busiest", B + "211", 2.4)]),
+        recursos=[("burgos", R + "yt-burgos", 2.4), ("busiest", B + "211", 2.4)]),
     "g04-camino-portugues": dict(
         tramos=[("the portuguese way is the second", "this is your route", 162)],
         titulo=["Portuguese Way:", "[inland or coast?]"],
@@ -51,7 +51,7 @@ SHORTS = {
         tramos=[("so which one would you choose", "adapted to your pace", 303)],
         titulo=["Which Camino", "[should you walk?]"],
         cartelas=[("week,", 4.0, "One week", "100 to 160 km"), ("20", 4.0, "Most stages", "About 20 km a day")],
-        recursos=[("sea,", V + "peregrino-olas", 2.2), ("adventure", R + "yt-subida", 2.2)]),
+        recursos=[("sea", V + "peregrino-olas", 2.2), ("adventure", R + "yt-subida", 2.2)]),
     "g08-cuando-ir": dict(
         tramos=[("spring has mild temperatures", "the perfect balance", 355)],
         titulo=["When to walk", "[the Camino?]"],
