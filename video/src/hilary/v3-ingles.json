@@ -131,7 +131,7 @@
  "cara": "50% 30%",
  "base": "s3/base.mp4",
  "intro": 3,
- "total": 461.53,
+ "total": 461.533,
  "cola": 5.0,
  "titulo": [
   "Camino Inglés",
@@ -1466,7 +1466,7 @@
   {
    "tipo": "recurso",
    "en": 455.99,
-   "dur": 5.54,
+   "dur": 5.55,
    "src": "s4/r/yt-atardecer-grupo.mp4",
    "desde": 0.0
   }
