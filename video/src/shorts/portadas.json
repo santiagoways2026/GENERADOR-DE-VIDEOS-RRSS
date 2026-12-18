@@ -916,9 +916,9 @@
   {
     "id": "g10-donde-dormir",
     "lineas": [
-      "Where to sleep",
-      "[on the Camino]",
-      "albergue or hotel?"
+      "Where to",
+      "[sleep]",
+      "on the Camino"
     ],
     "foto": "fotos-paula/Copia de IMG_5439.JPEG"
   },
@@ -947,7 +947,8 @@
       "[by bike]",
       "what changes"
     ],
-    "foto": "fotos-clientes/1326323705618315.jpeg"
+    "foto": "fotos-clientes/1555635705908356.jpeg",
+    "alto": 250
   },
   {
     "id": "g14-precio",
@@ -965,7 +966,8 @@
       "[for the Camino?]",
       "honest answer"
     ],
-    "foto": "fotos-clientes/1015539871406208.jpeg"
+    "foto": "fotos-clientes/1015539871406208.jpeg",
+    "alto": 250
   },
   {
     "id": "g16-preguntas",
@@ -979,9 +981,9 @@
   {
     "id": "k01-ferrol-o-coruna",
     "lineas": [
-      "English Way:",
-      "[Ferrol or A Coruña?]",
-      "where to start"
+      "Ferrol or",
+      "[A Coruña?]",
+      "English Way"
     ],
     "foto": "fotos-paula/Copia de IMG_5510.JPEG"
   },
@@ -998,8 +1000,8 @@
     "id": "k03-etapas-1-y-2",
     "lineas": [
       "English Way",
-      "[stages 1 and 2]",
-      "Ferrol to Betanzos"
+      "[stages 1 & 2]",
+      "from Ferrol"
     ],
     "foto": "fotos-paula/Copia de IMG_5297.JPEG"
   },
@@ -1025,8 +1027,8 @@
     "id": "k06-donde-dormir",
     "lineas": [
       "Where to sleep",
-      "[on the English Way]",
-      "albergues and more"
+      "[English Way]",
+      "albergue or hotel"
     ],
     "foto": "fotos-paula/Copia de a2486336-e9ea-427a-9409-8dfcc893d0a7.jpg"
   },
@@ -1034,7 +1036,7 @@
     "id": "k07-la-parte-dura",
     "lineas": [
       "The hard part",
-      "[of the English Way]",
+      "[English Way]",
       "be ready"
     ],
     "foto": "fotos-paula/Copia de bf7ec75d-3d0e-49a0-8efb-7c2f3eaeff8d.jpg"
@@ -1042,9 +1044,9 @@
   {
     "id": "k08-cuantos-dias",
     "lineas": [
-      "How many days",
-      "[do you need?]",
-      "on the English Way"
+      "How many",
+      "[days]",
+      "do you need?"
     ],
     "foto": "fotos-paula/Copia de IMG_5507.JPEG"
   },
@@ -1062,7 +1064,7 @@
     "lineas": [
       "Food and tips",
       "[for Galicia]",
-      "on the English Way"
+      "English Way"
     ],
     "foto": "fotos-clientes/1709448846744899.jpeg"
   },
@@ -1070,8 +1072,8 @@
     "id": "k11-preguntas",
     "lineas": [
       "5 questions",
-      "[about the English Way]",
-      "answered"
+      "[answered]",
+      "English Way"
     ],
     "foto": "fotos-paula/Copia de IMG_5506.JPEG"
   }
