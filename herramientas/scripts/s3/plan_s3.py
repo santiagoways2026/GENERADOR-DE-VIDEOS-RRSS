@@ -57,7 +57,7 @@ def rec(en, d, src, desde=0.0, vel=1.0, ventana=False, mapa=False, **kw):
 
 
 def mapa(en, hasta_en, nombre, desde=0.0):
-    src = f's4/m/{nombre}.mp4'
+    src = f's3/m/{nombre}.mp4' if nombre.endswith('sin-km') else f's4/m/{nombre}.mp4'
     d = hasta_en - en
     vel = round(max(1.0, (dur(src) - desde - 0.05) / d), 3)
     rec(en, d, src, desde, vel, mapa=True)
@@ -70,7 +70,7 @@ R, B, BR, XS, V = 's4/r/', 's2/b/', 'brutos/', 'xacobeo/stock/', 'hilary1v/'
 rec(t('sailed across the sea'), t('today its one of') - 0.2 - t('sailed across the sea'), V + 'costa-dron.mp4', ventana='h', tamano=0.8, fijo=True)
 rec(t('far quieter than'), t('this is the english way') - 0.15 - t('far quieter than'), B + '211.mp4')
 # Dos salidas: el mapa del Camino Inglés
-mapa(t('this is the english way') - 0.1, t('from farol its') - 0.15, 'ingles')
+mapa(t('this is the english way') - 0.1, t('from farol its') - 0.15, 'ingles-sin-km')  # sin contador: el mapa marca 120 km y Hilary dice 115
 rec(t('collect two stamps'), 2.4, B + 'sellando-credencial.mp4')
 rec(t('in your pilgrims credential'), 2.2, BR + 'credencial.mp4')
 rec(t('help you plan your stages'), 3.0, R + 'yt-mapa-papel.mp4')
