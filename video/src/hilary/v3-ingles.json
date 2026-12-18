@@ -1,0 +1,1474 @@
+{
+ "id": "v3-ingles",
+ "cortes": [
+  9.6,
+  17.24,
+  29.97,
+  35.17,
+  43.38,
+  58.7,
+  75.33,
+  76.7,
+  83.4,
+  97.93,
+  100.63,
+  113.17,
+  129.03,
+  136.9,
+  140.83,
+  153.37,
+  169.8,
+  181.23,
+  190.6,
+  201.2,
+  210.67,
+  231.43,
+  248.07,
+  262.88,
+  274.47,
+  284.62,
+  295.9,
+  308.38,
+  316.2,
+  324.08,
+  336.3,
+  344.94,
+  355.13,
+  369.47,
+  387.2,
+  393.03,
+  403.1,
+  407.8,
+  416.13,
+  423.56,
+  431.6,
+  438.89,
+  448.37,
+  455.94
+ ],
+ "zooms": [
+  [
+   13.13,
+   15.73
+  ],
+  [
+   62.81,
+   65.41
+  ],
+  [
+   81.63,
+   84.03
+  ],
+  [
+   90.15,
+   92.55
+  ],
+  [
+   127.32,
+   129.32
+  ],
+  [
+   151.04,
+   153.84
+  ],
+  [
+   192.45,
+   195.05
+  ],
+  [
+   197.79,
+   200.79
+  ],
+  [
+   241.37,
+   244.37
+  ],
+  [
+   250.07,
+   253.07
+  ],
+  [
+   272.69,
+   275.09
+  ],
+  [
+   306.19,
+   308.59
+  ],
+  [
+   331.05,
+   333.25
+  ],
+  [
+   335.13,
+   337.13
+  ],
+  [
+   351.05,
+   353.65
+  ],
+  [
+   366.79,
+   369.59
+  ],
+  [
+   385.51,
+   387.91
+  ],
+  [
+   401.57,
+   403.97
+  ],
+  [
+   411.63,
+   413.83
+  ],
+  [
+   448.55,
+   450.95
+  ]
+ ],
+ "cara": "50% 30%",
+ "base": "s3/base.mp4",
+ "intro": 3,
+ "total": 461.53,
+ "cola": 5.0,
+ "titulo": [
+  "Camino Inglés",
+  "Ferrol or A Coruña?"
+ ],
+ "piezas": [
+  {
+   "tipo": "recurso",
+   "en": 2.89,
+   "dur": 6.56,
+   "src": "hilary1v/costa-dron.mp4",
+   "desde": 0.0,
+   "ventana": "h",
+   "tamano": 0.8,
+   "fijo": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 13.13,
+   "dur": 4.46,
+   "src": "s2/b/211.mp4",
+   "desde": 0.0,
+   "velocidad": 0.865,
+   "sinSalida": true
+  },
+  {
+   "tipo": "frase",
+   "en": 13.13,
+   "dur": 2.6,
+   "texto": "Far [quieter]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 13.18,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "sonido",
+   "en": 17.04,
+   "dur": 1.5,
+   "src": "sfx/whoosh.wav",
+   "vol": 0.6
+  },
+  {
+   "tipo": "recurso",
+   "en": 17.19,
+   "dur": 12.84,
+   "src": "s4/m/ingles.mp4",
+   "desde": 0.0,
+   "velocidad": 1.601,
+   "mapa": true
+  },
+  {
+   "tipo": "dos",
+   "en": 30.18,
+   "dur": 12.95,
+   "opciones": [
+    {
+     "titulo": "Ferrol",
+     "lineas": [
+      "Around 115 km",
+      "Enough for the Compostela"
+     ]
+    },
+    {
+     "titulo": "A Coruña",
+     "lineas": [
+      "About 75 km",
+      "Not enough"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 30.23,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "dato",
+   "en": 44.83,
+   "dur": 6.0,
+   "antetitulo": "The Compostela",
+   "cifra": "100 km",
+   "texto": "the minimum on foot, with two stamps a day"
+  },
+  {
+   "tipo": "sonido",
+   "en": 44.88,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 47.63,
+   "dur": 1.68,
+   "src": "s2/b/sellando-credencial.mp4",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 48.91,
+   "dur": 1.56,
+   "src": "brutos/credencial.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "recurso",
+   "en": 56.17,
+   "dur": 2.53,
+   "src": "s4/r/yt-mapa-papel.mp4",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 58.3,
+   "dur": 2.49,
+   "src": "s2/b/capiteles-portico.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "frase",
+   "en": 62.81,
+   "dur": 2.6,
+   "texto": "Long and [dangerous]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 62.86,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 67.69,
+   "dur": 2.8,
+   "src": "hilary1v/peregrino-olas.mp4",
+   "desde": 0.0,
+   "ventana": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 73.01,
+   "dur": 2.54,
+   "src": "brutos/catedral-a.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "banda",
+   "en": 75.47,
+   "dur": 6.5,
+   "antetitulo": "Why “English”?",
+   "titulo": "Pilgrims came by sea",
+   "texto": "From the British Isles and Northern Europe"
+  },
+  {
+   "tipo": "sonido",
+   "en": 75.52,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 81.63,
+   "dur": 2.4,
+   "texto": "Your [name] on it"
+  },
+  {
+   "tipo": "sonido",
+   "en": 81.68,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 83.59,
+   "dur": 2.54,
+   "src": "brutos/catedral-b.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "recurso",
+   "en": 88.25,
+   "dur": 2.6,
+   "src": "s2/b/botas.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "frase",
+   "en": 90.15,
+   "dur": 2.4,
+   "texto": "A bit of [curiosity]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 90.2,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 94.09,
+   "dur": 2.59,
+   "src": "s4/r/yt-pareja-mayor.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "etapa",
+   "en": 98.04,
+   "dur": 6.34,
+   "ruta": "English Way",
+   "num": "Stage 1",
+   "antetitulo": "The longest day",
+   "tramo": "Ferrol to Pontedeume",
+   "datos": [
+    [
+     "Distance",
+     "~30 km"
+    ],
+    [
+     "Climb",
+     "+380 m"
+    ],
+    [
+     "Terrain",
+     "Easy"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 98.09,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 102.18,
+   "dur": 2.49,
+   "src": "s4/r/yt-sendero.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "consejo",
+   "en": 104.68,
+   "dur": 8.09,
+   "antetitulo": "Our tip",
+   "titulo": "Split it with a night in Neda"
+  },
+  {
+   "tipo": "sonido",
+   "en": 104.73,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "etapa",
+   "en": 113.17,
+   "dur": 8.35,
+   "ruta": "English Way",
+   "num": "Stage 2",
+   "antetitulo": "Medieval Betanzos",
+   "tramo": "Pontedeume to Betanzos",
+   "datos": [
+    [
+     "Distance",
+     "~20 km"
+    ],
+    [
+     "Climb",
+     "+510 m"
+    ],
+    [
+     "Terrain",
+     "Moderate"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 113.22,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "banda",
+   "en": 126.12,
+   "dur": 2.73,
+   "antetitulo": "In Betanzos",
+   "titulo": "Try the tortilla",
+   "texto": "Soft and runny in the middle"
+  },
+  {
+   "tipo": "sonido",
+   "en": 126.17,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 127.32,
+   "dur": 2.0,
+   "texto": "Soft and [runny]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 127.37,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "etapa",
+   "en": 129.25,
+   "dur": 7.84,
+   "ruta": "English Way",
+   "num": "Stage 3",
+   "antetitulo": "The toughest stage",
+   "tramo": "Betanzos to Bruma",
+   "datos": [
+    [
+     "Distance",
+     "~24 km"
+    ],
+    [
+     "Climb",
+     "+630 m"
+    ],
+    [
+     "Terrain",
+     "High"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 129.3,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 133.59,
+   "dur": 3.2,
+   "src": "s4/r/yt-subida.mp4",
+   "desde": 0.0,
+   "velocidad": 0.693
+  },
+  {
+   "tipo": "consejo",
+   "en": 137.29,
+   "dur": 3.43,
+   "antetitulo": "One climb of ~300 m",
+   "titulo": "Start early, go at your pace"
+  },
+  {
+   "tipo": "sonido",
+   "en": 137.34,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 139.29,
+   "dur": 2.4,
+   "src": "brutos/piernas.mp4",
+   "desde": 0.0,
+   "velocidad": 0.91
+  },
+  {
+   "tipo": "etapa",
+   "en": 140.92,
+   "dur": 9.04,
+   "ruta": "English Way",
+   "num": "Stage 4",
+   "antetitulo": "An easier day",
+   "tramo": "Bruma to Sigüeiro",
+   "datos": [
+    [
+     "Distance",
+     "~25 km"
+    ],
+    [
+     "Climb",
+     "+220 m"
+    ],
+    [
+     "Terrain",
+     "Easy"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 140.97,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 146.66,
+   "dur": 3.4,
+   "src": "xacobeo/stock/bosque-peregrinos.mp4",
+   "desde": 0.0,
+   "velocidad": 0.838
+  },
+  {
+   "tipo": "frase",
+   "en": 151.04,
+   "dur": 2.8,
+   "texto": "Feel [the silence]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 151.09,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "etapa",
+   "en": 153.37,
+   "dur": 10.53,
+   "ruta": "English Way",
+   "num": "Stage 5",
+   "antetitulo": "Into the city",
+   "tramo": "Sigüeiro to Santiago",
+   "datos": [
+    [
+     "Distance",
+     "~16 km"
+    ],
+    [
+     "Climb",
+     "+230 m"
+    ],
+    [
+     "Terrain",
+     "Easy"
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 153.42,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 157.77,
+   "dur": 6.12,
+   "src": "s2/b/llegada-a-santiago.mp4",
+   "desde": 2.0,
+   "velocidad": 0.92
+  },
+  {
+   "tipo": "recurso",
+   "en": 165.79,
+   "dur": 2.6,
+   "src": "s2/b/compostela-sellada.mp4",
+   "desde": 0.0,
+   "velocidad": 0.873
+  },
+  {
+   "tipo": "recurso",
+   "en": 168.39,
+   "dur": 2.4,
+   "src": "s2/b/catedral-berenguela.mp4",
+   "desde": 0.0,
+   "velocidad": 0.66,
+   "ventana": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 178.33,
+   "dur": 3.6,
+   "src": "s2/b/santiago-plaza-obradoiro-gente-abrazandose.mp4",
+   "desde": 0.0,
+   "velocidad": 0.664
+  },
+  {
+   "tipo": "lista",
+   "en": 181.67,
+   "dur": 19.65,
+   "titulo": "Why the English Way?",
+   "items": [
+    [
+     "Short: it fits into one week",
+     0.4
+    ],
+    [
+     "Quiet: 6 in 100 pilgrims",
+     2.86
+    ],
+    [
+     "Real Galicia",
+     7.38
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 181.72,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 190.65,
+   "dur": 3.2,
+   "src": "brutos/terraza.mp4",
+   "desde": 0.0,
+   "velocidad": 0.672
+  },
+  {
+   "tipo": "frase",
+   "en": 192.45,
+   "dur": 2.6,
+   "texto": "No crowds, [no queues]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 192.5,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 197.79,
+   "dur": 3.0,
+   "src": "brutos/brindis.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "frase",
+   "en": 197.79,
+   "dur": 3.0,
+   "texto": "Strangers become [friends]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 197.84,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 205.09,
+   "dur": 3.4,
+   "src": "s2/b/litera-albergue.mp4",
+   "desde": 0.0,
+   "ventana": true
+  },
+  {
+   "tipo": "aviso",
+   "en": 211.65,
+   "dur": 8.86,
+   "antetitulo": "Albergues",
+   "titulo": "First come, first served",
+   "texto": "Most public ones can’t be booked"
+  },
+  {
+   "tipo": "sonido",
+   "en": 211.7,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "servicio",
+   "en": 222.63,
+   "dur": 4.0,
+   "icono": "casa",
+   "antetitulo": "Book ahead",
+   "titulo": "Your own room",
+   "texto": "Private bathroom, every night"
+  },
+  {
+   "tipo": "sonido",
+   "en": 222.68,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 223.65,
+   "dur": 1.72,
+   "src": "brutos/casa-rural.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 225.37,
+   "dur": 2.64,
+   "src": "s2/b/35.mp4",
+   "desde": 0.0,
+   "sinEntrada": true,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 227.61,
+   "dur": 2.6,
+   "src": "s2/b/185.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "lista",
+   "en": 231.45,
+   "dur": 12.5,
+   "titulo": "What we do for you",
+   "items": [
+    [
+     "Rooms booked",
+     2.3
+    ],
+    [
+     "Luggage moved every day",
+     3.72
+    ],
+    [
+     "Navigation app",
+     5.68
+    ],
+    [
+     "24-hour support",
+     9.92
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 231.5,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 235.17,
+   "dur": 1.96,
+   "src": "s2/b/188.mp4",
+   "desde": 0.0,
+   "velocidad": 0.929,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 236.73,
+   "dur": 3.0,
+   "src": "s2/b/app.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "frase",
+   "en": 241.37,
+   "dur": 3.0,
+   "texto": "A call away, [24 hours a day]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 241.42,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "banda",
+   "en": 244.25,
+   "dur": 3.84,
+   "antetitulo": "Free quote",
+   "titulo": "Link in the description"
+  },
+  {
+   "tipo": "sonido",
+   "en": 244.3,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "lista",
+   "en": 248.29,
+   "dur": 20.48,
+   "titulo": "The honest version",
+   "items": [
+    [
+     "30 km on day one",
+     5.46
+    ],
+    [
+     "The climb to Bruma",
+     14.64
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 248.34,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 250.07,
+   "dur": 3.0,
+   "texto": "Not hard, [but long]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 250.12,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 266.73,
+   "dur": 2.6,
+   "src": "s4/r/yt-mochila.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "frase",
+   "en": 272.69,
+   "dur": 2.4,
+   "texto": "Shorter [days]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 272.74,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "lista",
+   "en": 277.87,
+   "dur": 6.5,
+   "titulo": "One week in total",
+   "items": [
+    [
+     "Day 1: arrive in Ferrol",
+     1.66
+    ],
+    [
+     "Days 2 to 6: walk",
+     2.92
+    ],
+    [
+     "Day 7: Santiago, home",
+     4.14
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 277.92,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "dato",
+   "en": 284.67,
+   "dur": 7.94,
+   "antetitulo": "More relaxed",
+   "cifra": "8 days",
+   "texto": "A night in Neda or an extra night in Santiago"
+  },
+  {
+   "tipo": "sonido",
+   "en": 284.72,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "dos",
+   "en": 292.91,
+   "dur": 7.82,
+   "opciones": [
+    {
+     "titulo": "A Coruña",
+     "lineas": [
+      "Airport",
+      "About 45 min to Ferrol"
+     ]
+    },
+    {
+     "titulo": "Santiago",
+     "lineas": [
+      "Airport",
+      "Just over 1 hour"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 292.96,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "banda",
+   "en": 300.93,
+   "dur": 7.2,
+   "antetitulo": "Going home",
+   "titulo": "20 min to Santiago airport"
+  },
+  {
+   "tipo": "sonido",
+   "en": 300.98,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 306.19,
+   "dur": 2.4,
+   "texto": "Going home is [easy]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 306.24,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "servicio",
+   "en": 310.07,
+   "dur": 4.2,
+   "icono": "maleta",
+   "antetitulo": "On request",
+   "titulo": "Private transfer",
+   "texto": "From Santiago to Ferrol"
+  },
+  {
+   "tipo": "sonido",
+   "en": 310.12,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 318.07,
+   "dur": 2.6,
+   "src": "s4/r/yt-piernas-baston.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "recurso",
+   "en": 324.13,
+   "dur": 3.0,
+   "src": "s2/b/atando-botas.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "lista",
+   "en": 324.13,
+   "dur": 11.88,
+   "titulo": "What to pack",
+   "items": [
+    [
+     "Trail shoes, broken in",
+     0.3
+    ],
+    [
+     "Good walking socks",
+     3.0
+    ],
+    [
+     "A rain jacket",
+     4.74
+    ],
+    [
+     "Daypack, water, a snack",
+     8.38
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 324.18,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 331.05,
+   "dur": 2.2,
+   "texto": "This is [Galicia]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 331.1,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 332.51,
+   "dur": 3.0,
+   "src": "s2/b/chciha-poneidno-mochila-con-logo-snatiagoways.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "frase",
+   "en": 335.13,
+   "dur": 2.0,
+   "texto": "You’re [ready]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 335.18,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 339.17,
+   "dur": 2.49,
+   "src": "brutos/campo-flores.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "banda",
+   "en": 339.17,
+   "dur": 5.52,
+   "antetitulo": "Spring and autumn",
+   "titulo": "The most comfortable",
+   "texto": "Mild and green"
+  },
+  {
+   "tipo": "sonido",
+   "en": 339.22,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 344.99,
+   "dur": 2.13,
+   "src": "brutos/contraluz.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "banda",
+   "en": 344.99,
+   "dur": 3.16,
+   "antetitulo": "Summer",
+   "titulo": "Warm, still quiet"
+  },
+  {
+   "tipo": "sonido",
+   "en": 345.04,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 347.12,
+   "dur": 4.93,
+   "src": "s2/b/fuego.mp4",
+   "desde": 0.5
+  },
+  {
+   "tipo": "banda",
+   "en": 348.45,
+   "dur": 4.18,
+   "antetitulo": "Winter",
+   "titulo": "Some rain, a lot of peace"
+  },
+  {
+   "tipo": "sonido",
+   "en": 348.5,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 351.05,
+   "dur": 2.6,
+   "texto": "A lot of [peace]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 351.1,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "lista",
+   "en": 352.93,
+   "dur": 16.42,
+   "titulo": "What to eat",
+   "items": [
+    [
+     "Tortilla in Betanzos",
+     0.98
+    ],
+    [
+     "Galician soup",
+     4.3
+    ],
+    [
+     "Octopus and local cheese",
+     5.22
+    ],
+    [
+     "Tarta de Santiago",
+     7.02
+    ],
+    [
+     "The pilgrim’s menu",
+     12.12
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 352.98,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 356.88,
+   "dur": 1.27,
+   "src": "s2/b/caldo-gallego.mp4",
+   "desde": 0.0,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 358.15,
+   "dur": 1.8,
+   "src": "s2/b/pulpo.mp4",
+   "desde": 0.0,
+   "sinEntrada": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 365.05,
+   "dur": 2.8,
+   "src": "s2/b/pan.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "frase",
+   "en": 366.79,
+   "dur": 2.8,
+   "texto": "Simple, homemade, [great value]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 366.84,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 371.79,
+   "dur": 3.0,
+   "src": "s4/r/yt-sendero-grupo.mp4",
+   "desde": 0.0,
+   "velocidad": 0.872
+  },
+  {
+   "tipo": "recurso",
+   "en": 378.29,
+   "dur": 3.0,
+   "src": "s4/r/yt-sendero-monte.mp4",
+   "desde": 0.0,
+   "velocidad": 0.717,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 380.89,
+   "dur": 2.6,
+   "src": "s4/r/yt-pareja-contraluz.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "frase",
+   "en": 385.51,
+   "dur": 2.4,
+   "texto": "Time [to think]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 385.56,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "lista",
+   "en": 387.25,
+   "dur": 15.69,
+   "titulo": "Good to know",
+   "items": [
+    [
+     "Lunch: 1 to 4",
+     0.3
+    ],
+    [
+     "Dinner: from 8 or 9",
+     3.0
+    ],
+    [
+     "Emergencies: 112",
+     5.78
+    ],
+    [
+     "Check the forecast",
+     10.03
+    ]
+   ]
+  },
+  {
+   "tipo": "sonido",
+   "en": 387.3,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 401.57,
+   "dur": 2.4,
+   "texto": "It can [change quickly]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 401.62,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "pregunta",
+   "en": 403.24,
+   "dur": 4.65,
+   "antetitulo": "Your questions",
+   "titulo": "Can I do it in a week?",
+   "texto": "Yes, that’s why so many choose it"
+  },
+  {
+   "tipo": "sonido",
+   "en": 403.29,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "pregunta",
+   "en": 408.19,
+   "dur": 7.84,
+   "antetitulo": "Your questions",
+   "titulo": "Too quiet to walk alone?",
+   "texto": "Quiet, but never empty"
+  },
+  {
+   "tipo": "sonido",
+   "en": 408.24,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 411.63,
+   "dur": 2.2,
+   "texto": "Quiet, [never empty]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 411.68,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 414.69,
+   "dur": 2.59,
+   "src": "s2/b/plaza-peregrinos.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65
+  },
+  {
+   "tipo": "pregunta",
+   "en": 416.33,
+   "dur": 6.98,
+   "antetitulo": "Your questions",
+   "titulo": "Do I need Spanish?",
+   "texto": "No, but a “gracias” always helps"
+  },
+  {
+   "tipo": "sonido",
+   "en": 416.38,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "pregunta",
+   "en": 423.61,
+   "dur": 7.85,
+   "antetitulo": "Your questions",
+   "titulo": "Will I get lost?",
+   "texto": "Very unlikely: yellow arrows all the way"
+  },
+  {
+   "tipo": "sonido",
+   "en": 423.66,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 427.01,
+   "dur": 1.28,
+   "src": "brutos/flecha.mp4",
+   "desde": 0.0,
+   "velocidad": 0.65,
+   "sinSalida": true
+  },
+  {
+   "tipo": "recurso",
+   "en": 427.89,
+   "dur": 2.6,
+   "src": "s2/b/pareja-mayor-mojon.mp4",
+   "desde": 0.0
+  },
+  {
+   "tipo": "pregunta",
+   "en": 431.76,
+   "dur": 9.34,
+   "antetitulo": "Your questions",
+   "titulo": "Can someone plan it all?",
+   "texto": "Yes: rooms, luggage and daily support"
+  },
+  {
+   "tipo": "sonido",
+   "en": 431.81,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "pregunta",
+   "en": 441.4,
+   "dur": 8.65,
+   "antetitulo": "Your turn",
+   "titulo": "Heard of the English Way?",
+   "texto": "Tell us where you’re from, and how many days"
+  },
+  {
+   "tipo": "sonido",
+   "en": 441.45,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "frase",
+   "en": 448.55,
+   "dur": 2.4,
+   "texto": "We answer [every one]"
+  },
+  {
+   "tipo": "sonido",
+   "en": 448.6,
+   "dur": 0.8,
+   "src": "sfx/pop.wav",
+   "vol": 0.3
+  },
+  {
+   "tipo": "recurso",
+   "en": 455.99,
+   "dur": 5.54,
+   "src": "s4/r/yt-atardecer-grupo.mp4",
+   "desde": 0.0
+  }
+ ]
+}
